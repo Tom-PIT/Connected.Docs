@@ -120,8 +120,9 @@ nav:
                   - Operations: en/Domains/Production/Management/Operations.md
                   - Organization units: en/Domains/Production/Management/OrganizationUnits.md
                   - Outputs: en/Domains/Production/Management/Outputs.md
-                  - Process import: en/Domains/Production/Management/ProcessImport.md
                   - Processes: en/Domains/Production/Management/Processes.md
+                  - How to create a process: en/Domains/Production/Management/ProcessCreate.md
+                  - Process import: en/Domains/Production/Management/ProcessImport.md
                   - Production configuration: en/Domains/Production/Management/ProductionConfiguration.md
                   - Protocol operations instance templates: en/Domains/Production/Management/ProtocolOperationsInstanceTemplates.md
                   - Quality checklists: en/Domains/Production/Management/QualityChecklists.md
@@ -475,10 +476,11 @@ nav:
                   - Oznake zastojev: sl/Domene/Proizvodnja/Upravljanje/OznakeZastojev.md
                   - Predloge za operacije: sl/Domene/Proizvodnja/Upravljanje/PredlogeZaOperacije.md
                   - Procesi: sl/Domene/Proizvodnja/Upravljanje/Procesi.md
+                  - Kako ustvariti proces: sl/Domene/Proizvodnja/Upravljanje/ProcesUstvarjanje.md
+                  - Uvoz procesov: sl/Domene/Proizvodnja/Upravljanje/UvozProcesov.md
                   - Sistematizacija delovnih mest: sl/Domene/Proizvodnja/Upravljanje/SistematizacijaDelovnihMest.md
                   - Skladiščne lokacije: sl/Domene/Proizvodnja/Upravljanje/SkladiscneLokacije.md
                   - Stvarni viri: sl/Domene/Proizvodnja/Upravljanje/StvarniViri.md
-                  - Uvoz procesov: sl/Domene/Proizvodnja/Upravljanje/UvozProcesov.md
                   - Vhodi: sl/Domene/Proizvodnja/Upravljanje/Vhodi.md
                   - Viri: sl/Domene/Viri/Upravljanje/Viri.md
 
@@ -835,10 +837,10 @@ nav:
                   - Pravilnici za operacije: hr/Domene/Proizvodnja/Upravljanje/PravilniciZaOperacije.md
                   - Procesi: hr/Domene/Proizvodnja/Upravljanje/Procesi.md
                   - Kako kreirati proces: hr/Domene/Proizvodnja/Upravljanje/ProcesiIzrada.md
+                  - Uvoz procesa: hr/Domene/Proizvodnja/Upravljanje/UvozProcesa.md
                   - Sistematizacija radnih mjesta: hr/Domene/Proizvodnja/Upravljanje/SistematizacijaRadnihMjesta.md
                   - Skladišne lokacije: hr/Domene/Proizvodnja/Upravljanje/SkladisneLokacije.md
                   - Troškovi operacije: hr/Domene/Proizvodnja/Upravljanje/TroskoviOperacije.md
-                  - Uvoz procesa: hr/Domene/Proizvodnja/Upravljanje/UvozProcesa.md
 
           - Kvaliteta:
               - hr/Domene/Kvaliteta/README.md
