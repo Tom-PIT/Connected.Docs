@@ -55,7 +55,7 @@ When linking an existing document:
 
 - No new document is created
 - The relationship between the documents is recorded
-- Both documents become visible in each other's Linked documents section
+- Both documents become visible in each other’s Linked documents section
 
 This can be useful when related documents were created independently but should still be connected for traceability purposes.
 

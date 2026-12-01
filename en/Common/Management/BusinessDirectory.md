@@ -27,9 +27,9 @@ To open the list, go to **Management / Business directory** in one of the follow
 | **Customer** | Checkbox indicating whether the entity acts as a customer. |
 | **Cooperator** | Checkbox indicating whether the entity acts as a cooperator. |
 | **Person** | Checkbox indicating whether the entity is a natural person. |
-| **Street** | Entity's street address, for example **Dunajska cesta 10**. |
-| [**Country**](Countries.md) | Country where the entity's headquarters are located. |
-| [**Postal code**](PostalCodes.md) | Postal code of the entity's headquarters. |
+| **Street** | Entity’s street address, for example **Dunajska cesta 10**. |
+| [**Country**](Countries.md) | Country where the entity’s headquarters are located. |
+| [**Postal code**](PostalCodes.md) | Postal code of the entity’s headquarters. |
 | **Type** | Defines the tax status of the entity (see the list section below). |
 | **Tax number** | VAT identification number, for example **SI12345678**. |
 | **Registration number** | Company registration number. |
@@ -41,7 +41,7 @@ To open the list, go to **Management / Business directory** in one of the follow
 | [**Primary contact**](Contacts.md) | Name and surname of the primary contact person. |
 | **Phone** | Phone number of the primary contact. |
 | **Email** | Email address of the primary contact. |
-| **Use partner currency on documents** | Checkbox defining whether the entity's [currency](Currencies.md) is used in documents. |
+| **Use partner currency on documents** | Checkbox defining whether the entity’s [currency](Currencies.md) is used in documents. |
 
 ## Management
 
@@ -135,7 +135,7 @@ This section allows entering the primary contact information for the business pa
 
 #### Currency
 
-This section allows you to define whether the business partner uses the **company currency** when appearing on documents. If enabled, all related transactions (such as sales or purchase documents) default to the company's currency instead of the partner's own currency settings.
+This section allows you to define whether the business partner uses the **company currency** when appearing on documents. If enabled, all related transactions (such as sales or purchase documents) default to the company’s currency instead of the partner’s own currency settings.
 
 ![New Business Directory Collapsible Sections](../Images/BusinessDirectoryCollapsibleOptionsV2.png "New business collapsible sections")
 
@@ -143,7 +143,7 @@ This section allows you to define whether the business partner uses the **compan
 
 To edit an existing record, follow these steps:
 
-1. Click the entry's **Name** in the list. The interface switches to edit mode, displaying the existing data for modification.
+1. Click the entry’s **Name** in the list. The interface switches to edit mode, displaying the existing data for modification.
 2. Update the relevant fields as needed.
 3. Click **Save** to confirm changes or **Cancel** to discard them.
 
@@ -152,7 +152,7 @@ To edit an existing record, follow these steps:
 ### Delete an existing business directory entry
 
 To delete an existing record, follow these steps:
-1. Click the entry's **Name** in the list. The interface switches to edit mode, displaying the existing data for modification.
+1. Click the entry’s **Name** in the list. The interface switches to edit mode, displaying the existing data for modification.
 2. Click **Delete** on the edit screen to open a confirmation dialog.
 
 **Are you sure you want to delete this record?**  

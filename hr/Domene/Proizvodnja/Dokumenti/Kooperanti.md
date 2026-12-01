@@ -75,7 +75,7 @@ Nakon odabira nastavlja se standardni tijek:
 
 Nakon izdavanja materijala operacija se uklanja s popisa Za izdavanje.
 
-> [!EXAMPLE]
+> [!NOTE]
 > **Primjer:** 
 >
 > Za lakiranje stolova koristite usluge vanjske tvrtke. U prikazu **Za izdavanje** odaberite operaciju lakiranja za stol od bora, odaberite kooperanta, izradite **Otpremnicu**, a zatim potpunu **Izdatnicu**. Stolovi se otpremaju, a operacija prelazi na popis **Za zaprimanje**.
@@ -96,7 +96,7 @@ Ovdje je tijek rada obrnut:
 
 Nakon zaprimanja materijala operacija više ne čeka.
 
-> [!EXAMPLE]
+> [!NOTE]
 > **Primjer:**
 > 
 > Lakirani stolovi od bora spremni su za povrat od kooperanta. Izradite **Narudžbenicu** za uslugu lakiranja, a zatim **Primku** za zaprimanje stolova na zalihu. Operacija nestaje s popisa **Za zaprimanje**.

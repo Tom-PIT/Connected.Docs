@@ -57,7 +57,7 @@ Click **Add** to save the new position.
 
 ### Edit a job position
 
-To edit an existing job position, click on its name in the list. This opens the edit screen where you can modify the position's details.
+To edit an existing job position, click on its name in the list. This opens the edit screen where you can modify the position’s details.
 
 ## Delete a job position
 

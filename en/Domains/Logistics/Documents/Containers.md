@@ -99,7 +99,7 @@ The packaged container is now ready, and the status changes to **Packaged**. You
 
 > [!TIP]
 > - Click on the **Location** link to open the [**Stock view by location**](../Views/StockViewByLocation.md) filtered to show only items in that location. 
-> - Click on a material's serial number to open the [**Stock view by serial number**](../Views/Stock.md#stock-view-by-serial-number).
+> - Click on a material’s serial number to open the [**Stock view by serial number**](../Views/Stock.md#stock-view-by-serial-number).
 
 ## Partial quantity usage
 

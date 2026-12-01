@@ -7,7 +7,7 @@
 
 The **Execution** module is used by production workers to perform and record work on assigned production orders. It provides real-time tracking of progress, produced quantities, [downtime](Downtime.md), [losses](Loss.md), [quality checklists](Quality.md), and other activities.
 
-Most production workers are automatically redirected to the **Execution** view upon login.
+Most production workers are automatically redirected to the **Execution** view upon sign-in.
 
 ```mermaid
 flowchart LR
@@ -168,7 +168,7 @@ When a card is scanned:
 * If the worker already has an active effort record on the operation, the system stops the effort record.
 
 > [!NOTE]
-> Only the worker's effort time is affected. Scanning a card does **not**:
+> Only the worker’s effort time is affected. Scanning a card does **not**:
 >
 > * Start or stop the operation
 > * Change the operation status

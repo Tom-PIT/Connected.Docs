@@ -93,7 +93,7 @@ To create a new country record, follow these steps:
 
 To edit an existing country, follow these steps:
 
-1. Click the country's **Name** in the list. The interface switches to edit mode, displaying the existing values for modification.
+1. Click the country’s **Name** in the list. The interface switches to edit mode, displaying the existing values for modification.
 2. Make the necessary changes.
 3. Click **Save** to confirm changes or **Cancel** to discard them.
 
@@ -101,7 +101,7 @@ To edit an existing country, follow these steps:
 
 To delete a country, follow these steps:
 
-1. Click the country's **Name** in the list. The interface switches to edit mode, displaying the existing values for modification.
+1. Click the country’s **Name** in the list. The interface switches to edit mode, displaying the existing values for modification.
 2. Click **Delete** in the edit screen to open a confirmation dialog. If confirmed, the entry is permanently removed; otherwise, the system keeps the record unchanged.
 
 > [!NOTE]

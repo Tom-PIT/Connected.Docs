@@ -194,7 +194,7 @@ When creating the check point:
 
 ## Step 9: Add the checklist to a process
 
-Once configured, the checklist can be attached to production or maintenance processes according to your organization's setup.
+Once configured, the checklist can be attached to production or maintenance processes according to your organization’s setup.
 
 ![Attach checklist to process](../Images/ChecklistExampleAddToProcess.png "Attach checklist to process")
 

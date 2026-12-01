@@ -100,7 +100,7 @@ To upload a document, first select a folder in the sidebar, click **Upload docum
 
 The uploaded document will be added to the list. The following actions are available for each document:
 - **Check out** – locks the document for editing. Other users cannot modify the document until it is checked in again.
-- **Copy** – copies the document's URL to the clipboard.
+- **Copy** – copies the document’s URL to the clipboard.
 - **Download** – downloads the document to your device.
 
 ### Edit documents

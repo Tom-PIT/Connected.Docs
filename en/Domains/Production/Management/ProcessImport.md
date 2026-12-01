@@ -96,9 +96,9 @@ You can use this screen to create or update checklists without importing any pro
 
 Choose the option that matches what you want to do:
 
-- **Create a new checklist.** Use a ChecklistCode that doesn't exist yet. Fill in ChecklistName and Description on **8_Checklists**, and add the check points on **9_CheckPoints**. To link the checklist to an operation, also fill in ProcessCode, VersionCode and OperationCode, and set an ExecutionMode.
+- **Create a new checklist.** Use a ChecklistCode that doesn’t exist yet. Fill in ChecklistName and Description on **8_Checklists**, and add the check points on **9_CheckPoints**. To link the checklist to an operation, also fill in ProcessCode, VersionCode and OperationCode, and set an ExecutionMode.
 - **Update an existing checklist.** Use the code of the existing checklist. Change ChecklistName and Description on **8_Checklists**, and list the check points on **9_CheckPoints**. Existing check points are matched by their instruction. Updated instructions change the check points, and new instructions are added as new check points.
-- **Add an existing checklist to a new process.** Use the code of the existing checklist on **8_Checklists**, and fill in ProcessCode, VersionCode and OperationCode for the new operation, with an ExecutionMode. Leave the checklist's rows out of **9_CheckPoints**, so its check points stay as they are. Do not change ChecklistName and Description, because they would overwrite the current values.
+- **Add an existing checklist to a new process.** Use the code of the existing checklist on **8_Checklists**, and fill in ProcessCode, VersionCode and OperationCode for the new operation, with an ExecutionMode. Leave the checklist’s rows out of **9_CheckPoints**, so its check points stay as they are. Do not change ChecklistName and Description, because they would overwrite the current values.
 
 > [!WARNING]
 > Updating an existing checklist changes it for every process that uses it, not only for the process in the file.

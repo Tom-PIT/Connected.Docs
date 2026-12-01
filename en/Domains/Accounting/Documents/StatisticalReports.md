@@ -19,7 +19,7 @@ To access this screen, go to **Accounting / Ledger / Statistical reports** in th
 | Field | Description |
 |------|-------------|
 | **Statistical report type** | Select the report type: **Balance sheet** or **Income statement**. |
-| **Date** | Select the current year and last year's date ranges to display values. |
+| **Date** | Select the current year and last year’s date ranges to display values. |
 
 ## Statistical reports list
 

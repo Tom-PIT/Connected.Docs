@@ -45,8 +45,8 @@ This table lists the fields used in the **Basic details** section of the resourc
 | **First name** | First name of the resource. |
 | **Last name** | Last name of the resource. |
 | **Country** | Country of residence. | 
-| **Postal code** | Postal code of the resource's location. |
-| **Street address** | Street address of the resource's location. |
+| **Postal code** | Postal code of the resource’s location. |
+| **Street address** | Street address of the resource’s location. |
 | **Date of birth** | Date of birth of the resource. |
 | **Tax number** | Tax number of the resource (mandatory field to create tax-compliant [retail issued invoices](../../Sales/Documents/RetailIssuedInvoices.md). |
 

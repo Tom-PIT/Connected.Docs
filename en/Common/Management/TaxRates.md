@@ -37,7 +37,7 @@ Each record includes a status indicator to the left of its name:
 
 ![Tax rates list](../Images/TaxRates.png "Tax rates list")
 
-The list displays each tax rate's name and the applicable percentage. A search field is available in the upper-right corner to help filter the list.
+The list displays each tax rate’s name and the applicable percentage. A search field is available in the upper-right corner to help filter the list.
 
 ## Actions
 
@@ -67,7 +67,7 @@ The **Debit** and **Credit** fields allow selection of accounts from the [**Char
 
 To edit an existing tax rate, follow these steps:
 
-1. Click the tax rate's **Name** in the list. The interface switches to edit mode, displaying the existing values for modification.
+1. Click the tax rate’s **Name** in the list. The interface switches to edit mode, displaying the existing values for modification.
 2. Make the necessary changes.
 3. Click **Save** to confirm changes or **Cancel** to discard them.
 
@@ -75,7 +75,7 @@ To edit an existing tax rate, follow these steps:
 
 To delete an existing tax rate, follow these steps:
 
-1. Click the tax rate's **Name** in the list. The interface switches to edit mode, displaying the existing values for modification.
+1. Click the tax rate’s **Name** in the list. The interface switches to edit mode, displaying the existing values for modification.
 2. Click **Delete** in the edit screen to open a confirmation dialog. If confirmed, the entry is permanently removed; otherwise, the system keeps the record unchanged.
 
 > [!NOTE]

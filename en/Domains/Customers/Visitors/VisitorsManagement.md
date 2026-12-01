@@ -146,7 +146,7 @@ To delete a visit:
 In addition to the administrative view, the system provides a simplified operational view intended for use on a tablet device at the entrance. Open it at `/customers/visitors/public-facing`.
 
 > [!TIP]
-> The entrance view is not listed in the navigation or the sitemap. Save the address as a bookmark in the tablet's browser, so that you can open the view quickly.
+> The entrance view is not listed in the navigation or the sitemap. Save the address as a bookmark in the tablet’s browser, so that you can open the view quickly.
 
 This view:
 

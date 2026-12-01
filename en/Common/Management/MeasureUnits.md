@@ -47,7 +47,7 @@ Each record includes a status indicator to the left of its name:
 
 ![Measure units](../Images/MeasureUnits.png "Measure units")
 
-The list displays each measure unit's name, abbreviation, and precision.
+The list displays each measure unit’s name, abbreviation, and precision.
 
 ## Actions
 
@@ -68,7 +68,7 @@ To create a new measure unit, follow these steps:
 
 To edit an existing measure unit, follow these steps:
 
-1. Click the unit's **Name** in the list. The interface switches to edit mode, displaying the existing values for modification.
+1. Click the unit’s **Name** in the list. The interface switches to edit mode, displaying the existing values for modification.
 2. Update the name, abbreviation, precision, or activity status as needed.
 3. Click **Save** to apply the changes or **Cancel** to discard them.
 

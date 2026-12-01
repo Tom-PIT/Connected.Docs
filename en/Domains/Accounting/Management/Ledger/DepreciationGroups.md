@@ -83,7 +83,7 @@ Click **Save** to apply changes or **Cancel** to discard the entry.
 
 ## Practical examples
 
-The following example illustrate a typical depreciation group. Let's imagine a company that needs to define a depreciation group for its production machinery, which has an expected useful life of 10 years. 
+The following example illustrate a typical depreciation group. Let’s imagine a company that needs to define a depreciation group for its production machinery, which has an expected useful life of 10 years. 
 
 ### Machinery – 10 years
 

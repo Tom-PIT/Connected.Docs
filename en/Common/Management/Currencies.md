@@ -67,7 +67,7 @@ To edit an existing currency, follow these steps:
 
 To delete a currency, follow these steps:
 
-1. Click the currency's **Name** in the list. The interface switches to edit mode, displaying the existing values for modification.
+1. Click the currency’s **Name** in the list. The interface switches to edit mode, displaying the existing values for modification.
 2. Click **Delete** in the edit screen to open a confirmation dialog. If confirmed, the entry is permanently removed; otherwise, the system keeps the record unchanged.
 
 > [!NOTE]  

@@ -5,7 +5,7 @@
 
 # Users
 
-The **Users** code list contains all user accounts registered in the system. User accounts define login credentials, role-based access rights, personal profile details (name, email, time zone, language), and whether the user may access specific system areas (warehouse/domain rules still under review). These settings ensure that each user has appropriate permissions according to their responsibilities. 
+The **Users** code list contains all user accounts registered in the system. User accounts define sign-in credentials, role-based access rights, personal profile details (name, email, time zone, language), and whether the user may access specific system areas (warehouse/domain rules still under review). These settings ensure that each user has appropriate permissions according to their responsibilities. 
 
 To access the Users page, go to **System / Users** in the [navigation](../../../Common/UI/Navigation.md).
 
@@ -16,7 +16,7 @@ To access the Users page, go to **System / Users** in the [navigation](../../../
 | **First name** | User’s given name. |
 | **Last name** | User’s family name. |
 | **Email** | Email address used for account identification and communication. |
-| **Username** | Login name used for signing into the system. |
+| **Username** | Name used to sign in to the system. |
 | **Roles** | One or more system roles determining access rights. |
 | **PIN** | Optional numeric code for simplified authentication scenarios. |
 | **Security code** | Optional additional authentication code (usage rules may vary by system). |
@@ -43,7 +43,7 @@ You may **search**, **sort**, or open a user to edit its details.
 
 Click the [action button](../../../Common/UI/ActionButton.md) to create a new user.
 
-The form includes personal details, login credentials, assigned roles, and localization settings.
+The form includes personal details, sign-in credentials, assigned roles, and localization settings.
 
 ![New User](../Images/UsersNew.png "New User")
 

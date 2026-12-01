@@ -30,7 +30,7 @@ Prepayments track received funds and do not affect inventory.
 | Field | Description |
 |-------|-------------|
 | [**Code**](../../../Common/UI/DocumentCodes.md) | System-generated identifier of the prepayment. |
-| **Purchase order code** | Optional reference to the customer's purchase order. |
+| **Purchase order code** | Optional reference to the customer’s purchase order. |
 | **Customer** | Customer making the payment, selected from the [**Business directory**](../../../Common/Management/BusinessDirectory.md) (mandatory). |
 | **Issue date** | Date when the prepayment document is issued. |
 | **Delivery date** | Estimated delivery date related to the sale. |

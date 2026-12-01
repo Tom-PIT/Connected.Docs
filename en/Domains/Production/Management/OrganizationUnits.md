@@ -20,7 +20,7 @@ To access Organization units, navigate to the **Production** or **Maintenance** 
 |-------|-------------|
 | [**Code**](../../../Common/UI/DocumentCodes.md) | Unique code for the organization unit (system-generated). |
 | **Name**  | Display name of the organization unit (mandatory). |
-| **Description** | Short description of the unit's responsibilities or scope. |
+| **Description** | Short description of the unit’s responsibilities or scope. |
 | **Ordinal** | Integer to control ordering in lists. |
 | **Tags** | Optional tags for categorization (for example, Production, Maintenance). |
 | **Parent** | Optional parent organization unit (hierarchy). |

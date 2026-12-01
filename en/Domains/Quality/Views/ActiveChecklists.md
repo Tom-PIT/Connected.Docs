@@ -54,7 +54,7 @@ Use filters to narrow down the list:
 
 ## Review a checklist 
 
-The checklist review page shows the current checklist **code** and **name**, followed by an overview of the checklist's checkpoints.
+The checklist review page shows the current checklist **code** and **name**, followed by an overview of the checklist’s checkpoints.
 
 ![Active Checklists Checklist Edit](../Images/ActiveChecklistsChecklistEdit.png "Checklist edit")
 

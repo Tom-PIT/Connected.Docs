@@ -17,7 +17,7 @@ To access this screen, go to **Assets / Asset price lists** in the [navigation](
 | [**Entity**](../../../Common/Management/BusinessDirectory.md) | Customer or other partner to whom the price list applies. |
 | **Name** | Display name of the price list (mandatory). |
 | **Valid from** | Start date when the price list becomes active. |
-| **Valid to** | End date of the price list's validity period. |
+| **Valid to** | End date of the price list’s validity period. |
 | [**Asset**](Assets.md) | Selected asset for which a price is defined in the list. |
 | **Item price net 100%** | Base net price of the asset before discounts. |
 | **Ranges** | Optional volume-based rules that adjust the net price based on quantity purchased. Includes **From**, **To**, **Percentage (%)**, and **Item price net**. |

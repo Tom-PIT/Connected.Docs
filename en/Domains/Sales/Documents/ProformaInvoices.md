@@ -40,7 +40,7 @@ A committed proforma invoice is informational and does not affect financial or s
 | **Reference number** | Reference number based on the selected reference type. |
 | **[Organization bank account](../Management/OrganizationBankAccounts.md)** | Bank account displayed on the document (mandatory). |
 | **[Cost center](../../../Common/Management/CostCenters.md)** | Optional allocation to a cost center. |
-| **Purpose code** | Optional description of the document's purpose. |
+| **Purpose code** | Optional description of the document’s purpose. |
 | **Rebate** | Overall rebate applied to the total amount. |
 | **Content top** | Introductory text from [**Predefined texts**](../../../Common/Management/PredefinedTexts.md). |
 | **Content bottom** | Closing or legal text from [**Predefined texts**](../../../Common/Management/PredefinedTexts.md). |
