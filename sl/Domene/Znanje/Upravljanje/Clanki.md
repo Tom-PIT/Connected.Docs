@@ -11,20 +11,6 @@
 
 Za upravljanje člankov pojdite na **Znanje / Upravljanje / Imeniki** v [navigaciji](../../../Skupno/UI/Navigacija.md) in kliknite **Članki** pod želenim imenikom (glejte [**Imeniki**](Imeniki.md)).
 
-## Shema
-
-| Polje | Opis |
-|------|------|
-| **Naslov** | Prikazni naslov članka (obvezno). |
-| **Ključ** | Kratek enolični identifikator članka (obvezno). |
-| **Vsebina** | Glavno besedilo članka, urejeno z urejevalnikom besedila. |
-| **Priponke** | Neobvezne datoteke, priložene članku. |
-| **Oznake** | Oznake za kategorizacijo in filtriranje članka. |
-| **Datum objave** | Datum, od katerega je članek viden. |
-| **Datum veljavnosti** | Datum, po katerem članek ni več viden. |
-| **Sodelovanje** | Omogoča ali onemogoča komentarje na članku. |
-| **Samodejno shranjevanje** | Samodejno shranjuje spremembe med urejanjem. |
-
 ## Upravljanje
 
 ### Seznam člankov
@@ -41,13 +27,27 @@ Vsaka vrstica prikazuje:
 
 Klik na članek ga odpre za urejanje.
 
+## Polja
+
+| Polje | Opis |
+|------|------|
+| **Naslov** | Prikazni naslov članka (obvezno). |
+| **Ključ** | Kratek enolični identifikator članka (obvezno). |
+| **Vsebina** | Glavno besedilo članka, urejeno z urejevalnikom besedila. |
+| **Priponke** | Neobvezne datoteke, priložene članku. |
+| **Oznake** | Oznake za kategorizacijo in filtriranje članka. |
+| **Datum objave** | Datum, od katerega je članek viden. |
+| **Datum veljavnosti** | Datum, po katerem članek ni več viden. |
+| **Sodelovanje** | Omogoča ali onemogoča komentarje na članku. |
+| **Samodejno shranjevanje** | Samodejno shranjuje spremembe med urejanjem. |
+
 ## Dejanja
 
 Kliknite akcijski gumb, da ustvarite nov članek.
 
 ### Ustvariti nov članek
 
-Pri ustvarjanju ali urejanju članka so na voljo polja, ki so opisana v razdelku [**Shema**](#shema) zgoraj.
+Pri ustvarjanju ali urejanju članka so na voljo polja, ki so opisana v razdelku [**Polja**](#polja) zgoraj.
 
 ![Urejanje članka](../Images/ArticlesEditSL.png "Urejanje članka")
 

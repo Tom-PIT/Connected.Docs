@@ -9,15 +9,6 @@ Določite **urne stroškovne postavke za vire** (človeške in nečloveške). Te
 
 Za dostop do **Postavk virov** pojdite na **Viri / Upravljanje / Postavke virov** v [navigaciji](../../../Skupno/UI/Navigacija.md).
 
-## Shema
-
-| Polje | Opis |
-|------|------|
-| **Vir** | Vir, za katerega je definirana postavka. |
-| **Postavka (€/h)** | Urna postavka, dodeljena viru. |
-| **Veljavno od** | Datum in čas, od katerega je postavka veljavna. |
-| **Veljavno do** | Datum in čas, do katerega je postavka veljavna. Če je polje prazno, je postavka veljavna neomejeno. |
-
 ## Upravljanje
 
 ## Seznam 
@@ -34,6 +25,15 @@ Razširite vir za prikaz njegove **zgodovine postavk** in hitrih dejanj.
 
 Uporabite filtre na levi strani za zoženje nabora virov:
 - **Tip vira** — Človeški vir / Nečloveški vir
+
+## Polja
+
+| Polje | Opis |
+|------|------|
+| **Vir** | Vir, za katerega je definirana postavka. |
+| **Postavka (€/h)** | Urna postavka, dodeljena viru. |
+| **Veljavno od** | Datum in čas, od katerega je postavka veljavna. |
+| **Veljavno do** | Datum in čas, do katerega je postavka veljavna. Če je polje prazno, je postavka veljavna neomejeno. |
 
 ## Dejanja
 
@@ -52,7 +52,7 @@ Za dodajanje nove postavke za vir uporabite [akcijski gumb](../../../Skupno/UI/A
 ### Dodati postavko obstoječemu viru
 
 1. Razširite obstoječi vir in kliknite **Dodaj postavko**.
-2. Izpolnite polja, opisana v razdelku [**Shema**](#shema).
+2. Izpolnite polja, opisana v razdelku [**Polja**](#polja).
 3. Kliknite **Dodaj** za shranjevanje.
 
 ![Dodaj postavko vira](../Images/ResourcesCostsAddCostSL.png "Dodaj postavko vira")

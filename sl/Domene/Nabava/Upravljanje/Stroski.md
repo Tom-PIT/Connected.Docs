@@ -11,7 +11,28 @@ Ta seznam zagotavlja doslednost, saj so vsi stroški shranjeni na enem mestu in 
 
 Za dostop do **Stroškov** pojdite na **Nabava / Šifranti / Stroški** v [navigaciji](../../../Skupno/UI/Navigacija.md).
 
-## Shema
+## Upravljanje
+
+### Seznam stroškov
+
+Seznam prikazuje vse definirane stroške skupaj z njihovo privzeto neto ceno artikla.
+
+![Seznam stroškov](../Images/ExpensesListV3SL.png "Seznam stroškov")
+
+Vsak zapis vključuje indikator stanja na levi strani naziva:
+- **Modra** – strošek je **omogočen**
+- **Siva** – strošek je **onemogočen**
+
+### Filtri
+
+Leva stranska vrstica vsebuje dva filtra:
+
+- **Omogočeno**
+- **Onemogočeno**
+
+Filtri določajo, ali seznam prikazuje aktivne ali neaktivne zapise stroškov.
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Dokument</strong></summary>
@@ -54,27 +75,6 @@ Za dostop do **Stroškov** pojdite na **Nabava / Šifranti / Stroški** v [navig
 | **Upoštevaj za finančno zalogo** | Strošek se zabeleži, vendar se ne vključi v finančno vrednost zaloge ob obdelavi prejetega računa. |
 
 </details>
-
-## Upravljanje
-
-### Seznam stroškov
-
-Seznam prikazuje vse definirane stroške skupaj z njihovo privzeto neto ceno artikla.
-
-![Seznam stroškov](../Images/ExpensesListV3SL.png "Seznam stroškov")
-
-Vsak zapis vključuje indikator stanja na levi strani naziva:
-- **Modra** – strošek je **omogočen**
-- **Siva** – strošek je **onemogočen**
-
-### Filtri
-
-Leva stranska vrstica vsebuje dva filtra:
-
-- **Omogočeno**
-- **Onemogočeno**
-
-Filtri določajo, ali seznam prikazuje aktivne ali neaktivne zapise stroškov.
 
 ## Dejanja
 

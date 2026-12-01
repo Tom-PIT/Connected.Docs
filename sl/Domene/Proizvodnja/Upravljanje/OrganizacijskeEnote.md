@@ -15,19 +15,6 @@ Za dostop do dokumentov **Organizacijske enote** pojdite na **Proizvodnja / Upra
 > [!TIP]
 > Za celovit prikaz si oglejte video vodič **[Organizacijske enote](https://www.youtube.com/watch?v=qGkHEuOEWT4)**.
 
-## Shema
-
-| Polje | Opis |
-|------|------|
-| [**Šifra**](../../../Skupno/UI/SifreDokumentov.md) | Enolična šifra organizacijske enote (sistemsko generirana). |
-| **Naziv** | Prikazno ime organizacijske enote (obvezno). |
-| **Opis** | Kratek opis odgovornosti ali področja delovanja enote. |
-| **Vrstni red** | Celo število za določanje vrstnega reda v seznamih. |
-| **Oznake** | Neobvezne oznake za kategorizacijo (npr. Proizvodnja, Vzdrževanje). |
-| **Nadrejen** | Neobvezna nadrejena organizacijska enota (hierarhija). |
-| **Članek** | Neobvezna povezava do določenega članka z navodili iz [**Baze znanja**](../../Znanje/BazaZnanja/BazaZnanja.md. |
-| **Omogočeno** | Stikalo za vklop ali izklop organizacijske enote. Onemogočene enote se ne uporabljajo v novih potekih dela. |
-
 ## Upravljanje
 
 Ta pogled omogoča ogled, dodajanje in urejanje organizacijskih enot, ki se uporabljajo v domenah Proizvodnja in Vzdrževanje.
@@ -102,6 +89,19 @@ Kliknite organizacijsko enoto v seznamu, da odprete obrazec za urejanje. Na tej 
 Kliknite **Shrani** za shranjevanje sprememb ali **Prekliči** za opustitev. Za odstranitev zapisa uporabite **Izbriši**, kadar enota ni več potrebna.
 
 ![Organizacijske enote – Urejanje](../Images/OrganizationUnitsEditSL.png)
+
+## Polja
+
+| Polje | Opis |
+|------|------|
+| [**Šifra**](../../../Skupno/UI/SifreDokumentov.md) | Enolična šifra organizacijske enote (sistemsko generirana). |
+| **Naziv** | Prikazno ime organizacijske enote (obvezno). |
+| **Opis** | Kratek opis odgovornosti ali področja delovanja enote. |
+| **Vrstni red** | Celo število za določanje vrstnega reda v seznamih. |
+| **Oznake** | Neobvezne oznake za kategorizacijo (npr. Proizvodnja, Vzdrževanje). |
+| **Nadrejen** | Neobvezna nadrejena organizacijska enota (hierarhija). |
+| **Članek** | Neobvezna povezava do določenega članka z navodili iz [**Baze znanja**](../../Znanje/BazaZnanja/BazaZnanja.md. |
+| **Omogočeno** | Stikalo za vklop ali izklop organizacijske enote. Onemogočene enote se ne uporabljajo v novih potekih dela. |
 
 ## Izbrisati organizacijsko enoto
 

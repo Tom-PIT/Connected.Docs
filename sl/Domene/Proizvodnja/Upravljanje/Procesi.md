@@ -32,7 +32,22 @@ Za dostop do tega pogleda pojdite na **Proizvodnja / Upravljanje / Procesi** v [
 > [!TIP]
 > Za celovit prikaz si oglejte video vodič **[Processes and versions](https://www.youtube.com/watch?v=4svpFCm7rkk)**.
 
-## Shema
+## Seznam procesov
+
+Seznam procesov prikazuje vse konfigurirane procese. Vsaka vrstica vkljuÄuje kodo procesa, naziv, opis in oznake. Za iskanje po nazivu ali kodi uporabite polje **Iskanje**.
+
+![Seznam procesov](../Images/ProcessesListSL.png "Seznam procesov")
+
+Levi stranski panel omogoča filtriranje po:
+
+- **Pogledu**: Aktiven / Neaktiven  
+- **Oznakah procesa** (npr. Proizvodnja, Vzdrževanje)  
+- **Tipu vhoda**  
+- **Vhodu**  
+- **Tipu izhoda**  
+- **Izhodih**
+
+## Polja
 
 ### Polja procesa
 
@@ -51,21 +66,6 @@ Za dostop do tega pogleda pojdite na **Proizvodnja / Upravljanje / Procesi** v [
 | **Naziv** | Naziv verzije (obvezno). |
 | **Opis** | Dodatne podrobnosti o verziji (neobvezno). |
 | **Članek** | Neobvezna povezava do določenega članka z navodili iz [**Baze znanja**](../../Znanje/BazaZnanja/BazaZnanja.md. |
-
-## Seznam procesov
-
-Seznam procesov prikazuje vse konfigurirane procese. Vsaka vrstica vkljuÄuje kodo procesa, naziv, opis in oznake. Za iskanje po nazivu ali kodi uporabite polje **Iskanje**.
-
-![Seznam procesov](../Images/ProcessesListSL.png "Seznam procesov")
-
-Levi stranski panel omogoča filtriranje po:
-
-- **Pogledu**: Aktiven / Neaktiven  
-- **Oznakah procesa** (npr. Proizvodnja, Vzdrževanje)  
-- **Tipu vhoda**  
-- **Vhodu**  
-- **Tipu izhoda**  
-- **Izhodih**
 
 ## Ustvariti nov proces
 

@@ -14,14 +14,6 @@ Za odpiranje seznama pojdite v razdelek **Upravljanje / Davčne stopnje** v nasl
 - **Prodaja**
 - **Nabava**
 
-## Shema
-| Polje | Opis |
-|------|------|
-| **Naziv** | Opisno ime davčne stopnje (npr. *Standardna davčna stopnja 22* ali *Znižana davčna stopnja 9,5*). |
-| **Davčna stopnja (%)** | Številčni odstotek davka (npr. **22** ali **9,5**). |
-| **Aktivna** | Označuje, ali je davčna stopnja trenutno v uporabi. Neaktivnih stopenj ni mogoče izbrati v novih vnosih, ostanejo pa vidne v zgodovini. |
-| **Glavna knjiga – Debet/Kredit** | Konto glavne knjige, izbran iz **[Konti](../../Domene/Racunovodstvo/Upravljanje/GlavnaKnjiga/Konti.md)**, ki se bremeni oziroma odobri, ko se davčni znesek knjiži z uporabo te davčne stopnje. |
-
 ## Upravljanje
 
 ### Seznam davčnih stopenj
@@ -35,6 +27,14 @@ Vsak zapis vključuje indikator stanja levo od imena:
 
 Seznam prikazuje ime davčne stopnje in pripadajoči odstotek. V zgornjem desnem kotu je na voljo iskalno polje.
 
+## Polja
+| Polje | Opis |
+|------|------|
+| **Naziv** | Opisno ime davčne stopnje (npr. *Standardna davčna stopnja 22* ali *Znižana davčna stopnja 9,5*). |
+| **Davčna stopnja (%)** | Številčni odstotek davka (npr. **22** ali **9,5**). |
+| **Aktivna** | Označuje, ali je davčna stopnja trenutno v uporabi. Neaktivnih stopenj ni mogoče izbrati v novih vnosih, ostanejo pa vidne v zgodovini. |
+| **Glavna knjiga – Debet/Kredit** | Konto glavne knjige, izbran iz **[Konti](../../Domene/Racunovodstvo/Upravljanje/GlavnaKnjiga/Konti.md)**, ki se bremeni oziroma odobri, ko se davčni znesek knjiži z uporabo te davčne stopnje. |
+
 ## Dejanja
 
 ### Dodati novo davčno stopnjo
@@ -44,7 +44,7 @@ Seznam prikazuje ime davčne stopnje in pripadajoči odstotek. V zgornjem desnem
 3. Kliknite **Dodaj** za shranjevanje ali **Prekliči** za vrnitev na seznam.
 
 > [!NOTE]
-> Za več podrobnosti o poljih si oglejte zgoraj omenjeno razdelitev [**Shema**](#shema).
+> Za več podrobnosti o poljih si oglejte zgoraj omenjeno razdelitev [**Polja**](#polja).
 
 ![Dodaj novo davčno stopnjo](../Images/TaxRatesNewSL.png "Dodaj novo davčno stopnjo")
 

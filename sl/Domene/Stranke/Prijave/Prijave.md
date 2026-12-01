@@ -12,24 +12,6 @@ Prijave so organizirane po **Področjih** (na primer Vzdrževanje, Prodajna podp
 
 Za dostop do tega zaslona pojdite na **Stranke / Prijave** v [navigaciji](../../../Skupno/UI/Navigacija.md).
 
-## Shema
-
-| Polje | Opis |
-|-----|------|
-| **Zadeva** | Kratek naslov, ki opisuje težavo |
-| **Opis** | Podroben opis prijave |
-| **[Področje](../Upravljanje/Podrocja.md)** | Področje, kateremu prijava pripada |
-| **Kanal** | Izvor prijave (**Splet**, **Telefon**, **E-pošta**) |
-| **Avtor** | Uporabnik, ki je ustvaril prijavo |
-| **Dodeljeno** | Uporabnik, odgovoren za reševanje prijave |
-| **Oznake** | Klasifikacijske oznake |
-| **Prioriteta** | Prioriteta prijave (**Nizka**, **Normalna**, **Visoka**) |
-| **Ocena** | Ocenjen napor |
-| **Ustvarjeno** | Čas ustvarjanja prijave |
-| **Aktivirano** | Čas, ko prijava postane aktivna |
-| **Rešeno** | Čas rešitve prijave |
-| **Priponke** | Datoteke, priložene prijavi |
-
 ## Seznam prijav
 
 Seznam prikazuje prijave v stanjih **Novo** in **Aktivno**. Na vrhu seznama so prikazane povzetne kartice:
@@ -70,6 +52,24 @@ Prijave se premikajo skozi naslednja glavna stanja:
 - **Novo** – prijava je ustvarjena, vendar še ni aktivirana
 - **Aktivno** – prijava je v obravnavi
 - **Rešeno** – prijava je zaključena in premaknjena v **[Rešene prijave](ResenePrijave.md)**
+
+## Polja
+
+| Polje | Opis |
+|-----|------|
+| **Zadeva** | Kratek naslov, ki opisuje težavo |
+| **Opis** | Podroben opis prijave |
+| **[Področje](../Upravljanje/Podrocja.md)** | Področje, kateremu prijava pripada |
+| **Kanal** | Izvor prijave (**Splet**, **Telefon**, **E-pošta**) |
+| **Avtor** | Uporabnik, ki je ustvaril prijavo |
+| **Dodeljeno** | Uporabnik, odgovoren za reševanje prijave |
+| **Oznake** | Klasifikacijske oznake |
+| **Prioriteta** | Prioriteta prijave (**Nizka**, **Normalna**, **Visoka**) |
+| **Ocena** | Ocenjen napor |
+| **Ustvarjeno** | Čas ustvarjanja prijave |
+| **Aktivirano** | Čas, ko prijava postane aktivna |
+| **Rešeno** | Čas rešitve prijave |
+| **Priponke** | Datoteke, priložene prijavi |
 
 ## Ustvariti nove prijave
 

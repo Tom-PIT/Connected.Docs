@@ -20,19 +20,6 @@
 
 Za dostop do nastavitev pakiranja pojdite na **Sredstva / Materiali / Pakiranje** v [navigaciji](../../../Skupno/UI/Navigacija.md).
 
-## Shema
-
-| Polje | Opis |
-|-------|------|
-| **Tip materiala** | Kategorija materiala, ki mu je dodeljeno pakiranje (npr. Izdelki, Polizdelki, Repro materiali, Surovine). |
-| **Entiteta** | Konkretni materialni zapis znotraj izbrane vrste materiala. |
-| **EAN** | Enolični identifikator pakiranja. Uporablja se tudi za označevanje. |
-| **Količina** | Število kosov, vključenih v eno pakiranje. |
-| **Alternativna merska enota** | (Neobvezno) Alternativna merska enota za vsebino pakiranja. |
-| **Neto teža** | Teža brez embalaže. |
-| **Bruto teža** | Teža skupaj z embalažo. |
-| **Dimenzije** | Širina, višina in globina. |
-
 ## Upravljanje
 
 Za dodelitev pakiranja materialu morate najprej izbrati **Vrsto materiala** (npr. Izdelki, Polizdelki) in nato konkretno **Entiteto** na levi strani zaslona.
@@ -53,6 +40,19 @@ Seznam prikazuje:
 - oznako **Nalepke**
 
 V zgornjem desnem kotu je na voljo **iskalno polje**.
+
+## Polja
+
+| Polje | Opis |
+|-------|------|
+| **Tip materiala** | Kategorija materiala, ki mu je dodeljeno pakiranje (npr. Izdelki, Polizdelki, Repro materiali, Surovine). |
+| **Entiteta** | Konkretni materialni zapis znotraj izbrane vrste materiala. |
+| **EAN** | Enolični identifikator pakiranja. Uporablja se tudi za označevanje. |
+| **Količina** | Število kosov, vključenih v eno pakiranje. |
+| **Alternativna merska enota** | (Neobvezno) Alternativna merska enota za vsebino pakiranja. |
+| **Neto teža** | Teža brez embalaže. |
+| **Bruto teža** | Teža skupaj z embalažo. |
+| **Dimenzije** | Širina, višina in globina. |
 
 ## Dejanja
 

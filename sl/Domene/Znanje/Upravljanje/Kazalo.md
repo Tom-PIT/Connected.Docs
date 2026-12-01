@@ -27,7 +27,7 @@ Vnosi so razvrščeni po **ordinalni vrednosti**.
 > [!TIP]
 > Razvrščanje poteka prek polja **Ordinal**. Povleci-in-spusti ni podprt.
 
-## Shema
+## Polja
 
 | Polje | Opis |
 |------|------|

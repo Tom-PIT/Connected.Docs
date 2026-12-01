@@ -25,7 +25,28 @@ Predračuni se uporabljajo kot vmesni korak pri potrjevanju komercialnih pogojev
 
 Potrjeni predračuni so informativni in ne vplivajo na finančna ali skladiščna stanja.
 
-## Shema
+## Upravljanje
+
+Predračuni imajo lahko status **Osnutek** ali **Potrjeno**.
+
+### Seznam
+
+Seznam predračunov je mogoče filtrirati po:
+- **Datumih dokumentov**
+- **Pogledu** (Osnutek / Potrjeno)
+- **Stranki**
+
+Vsaka vrstica prikazuje:
+- Stranko  
+- Kodo dokumenta  
+- Datum dokumenta  
+- Znesek dokumenta  
+
+![Seznam predračunov](../Images/ProformaInvoiceListSL.png "Seznam predračunov")
+
+Osnutke je mogoče urejati, potrjeni predračuni pa so dokončni, razen če so stornirani.
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Dokument</strong></summary>
@@ -93,27 +114,6 @@ Potrjeni predračuni so informativni in ne vplivajo na finančna ali skladiščn
 | **Intrastat – Statistična vrednost** | Prijavljena statistična vrednost blaga za poročanje Intrastat. |
 
 </details>
-
-## Upravljanje
-
-Predračuni imajo lahko status **Osnutek** ali **Potrjeno**.
-
-### Seznam
-
-Seznam predračunov je mogoče filtrirati po:
-- **Datumih dokumentov**
-- **Pogledu** (Osnutek / Potrjeno)
-- **Stranki**
-
-Vsaka vrstica prikazuje:
-- Stranko  
-- Kodo dokumenta  
-- Datum dokumenta  
-- Znesek dokumenta  
-
-![Seznam predračunov](../Images/ProformaInvoiceListSL.png "Seznam predračunov")
-
-Osnutke je mogoče urejati, potrjeni predračuni pa so dokončni, razen če so stornirani.
 
 ## Dejanja
 

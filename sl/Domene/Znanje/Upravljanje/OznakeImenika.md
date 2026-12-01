@@ -12,12 +12,6 @@ Oznake so skupne celotni domeni **Znanje** in jih je mogoče uporabljati v več 
 
 Za dostop pojdite na **Znanje / Upravljanje / Oznake imenika** v [navigaciji](../../../Skupno/UI/Navigacija.md).
 
-## Shema
-
-| Polje | Opis |
-|------|------|
-| **Oznaka** | Ime oznake imenika (obvezno). |
-
 ## Upravljanje
 
 ### Seznam oznak imenika
@@ -32,6 +26,12 @@ Vsaka vrstica prikazuje:
 Na voljo je **iskalno polje** za hitro filtriranje oznak po imenu.
 
 Klik na oznako odpre zaslon za urejanje.
+
+## Polja
+
+| Polje | Opis |
+|------|------|
+| **Oznaka** | Ime oznake imenika (obvezno). |
 
 ## Dejanja
 

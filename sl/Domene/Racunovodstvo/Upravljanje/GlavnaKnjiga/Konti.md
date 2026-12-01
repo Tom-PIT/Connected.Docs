@@ -31,7 +31,21 @@ Sistem je zasnovan tako, da podpira ta model in hkrati ostaja prilagodljiv za ra
 
 Sistem ne vsiljuje enega samega nacionalnega kontnega plana, temveč podpira uvoz in razširitev predlog, specifičnih za posamezno državo.
 
-## Shema
+## Seznam
+
+Seznam prikazuje vse definirane konte v hierarhični strukturi.
+
+Vsaka vrstica prikazuje:
+
+- **Številko konta**
+- **Ime konta**
+- **Tip konta in pravila knjiženja**
+
+Nadrejene konte je mogoče razširiti za prikaz podrejenih kontov. Seznam je mogoče iskati z iskalnim poljem v zgornjem desnem kotu.
+
+![Seznam kontov](../../Images/ChartOfAccountsListSL.png "Seznam kontov")
+
+## Polja
 
 | Polje | Opis |
 |------|------|
@@ -65,20 +79,6 @@ Sistem ne vsiljuje enega samega nacionalnega kontnega plana, temveč podpira uvo
 
 > [!NOTE]
 > Operativna knjiženja se vedno izvajajo na analitičnih kontih, ki so definirani kot podrejeni sintetičnim kontom.
-
-## Seznam
-
-Seznam prikazuje vse definirane konte v hierarhični strukturi.
-
-Vsaka vrstica prikazuje:
-
-- **Številko konta**
-- **Ime konta**
-- **Tip konta in pravila knjiženja**
-
-Nadrejene konte je mogoče razširiti za prikaz podrejenih kontov. Seznam je mogoče iskati z iskalnim poljem v zgornjem desnem kotu.
-
-![Seznam kontov](../../Images/ChartOfAccountsListSL.png "Seznam kontov")
 
 ## Dejanja
 

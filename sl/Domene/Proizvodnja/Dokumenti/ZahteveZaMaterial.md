@@ -24,36 +24,6 @@ flowchart LR
   class ZM current
 ```
 
-## Shema
-
-<details open markdown="1">
-<summary><strong>Dokument</strong></summary>
-
-| Polje | Opis |
-|------|------|
-| [**Koda**](../../../Skupno/UI/SifreDokumentov.md) | Sistemsko generiran enolični identifikator zahtevka za material. |
-| **Datum dokumenta** | Datum zahtevka. |
-| **Opomba** | Dodatne opombe za skladišče. |
-| **Priponke** | Datoteke, povezane z zahtevkom. |
-
-</details>
-
-<details markdown="1">
-<summary><strong>Materiali</strong></summary>
-
-| Polje | Opis |
-|------|------|
-| [**Material**](../../Sredstva/Materiali/README.md) | Zahtevani material. |
-| **Koda** | Koda materiala. Vnesite ali poskenirajte kodo, da dodate material. |
-| **Zahtevana količina** | Zahtevana količina v enoti materiala (na primer kos). |
-| **Premaknjena količina** | Količina, ki so jo že premaknili dokumenti med-skladiščnega prometa, ustvarjeni iz zahtevka. Izpolni se samodejno. |
-| **Preostala količina** | Količina, ki jo je še treba premakniti. Izpolni se samodejno. |
-
-</details>
-
-> [!NOTE]
-> Postavke ne vsebujejo cen in davkov. Zahtevek za material je zahteva za zalogo, ne finančni dokument.
-
 ## Upravljanje
 
 ### Stanja dokumenta
@@ -152,6 +122,36 @@ Za premik samo dela materialov glejte [**Med-skladiščni promet**](../../Logist
 3. Vodja izmene zahtevek pregleda in ga objavi.
 4. V ponedeljek skladišče iz zahtevka ustvari dokument med-skladiščnega prometa in premakne približno 50 % materialov v proizvodnjo.
 5. V sredo skladišče iz istega zahtevka ustvari drug dokument med-skladiščnega prometa in premakne preostanek.
+
+## Polja
+
+<details open markdown="1">
+<summary><strong>Dokument</strong></summary>
+
+| Polje | Opis |
+|------|------|
+| [**Koda**](../../../Skupno/UI/SifreDokumentov.md) | Sistemsko generiran enolični identifikator zahtevka za material. |
+| **Datum dokumenta** | Datum zahtevka. |
+| **Opomba** | Dodatne opombe za skladišče. |
+| **Priponke** | Datoteke, povezane z zahtevkom. |
+
+</details>
+
+<details markdown="1">
+<summary><strong>Materiali</strong></summary>
+
+| Polje | Opis |
+|------|------|
+| [**Material**](../../Sredstva/Materiali/README.md) | Zahtevani material. |
+| **Koda** | Koda materiala. Vnesite ali poskenirajte kodo, da dodate material. |
+| **Zahtevana količina** | Zahtevana količina v enoti materiala (na primer kos). |
+| **Premaknjena količina** | Količina, ki so jo že premaknili dokumenti med-skladiščnega prometa, ustvarjeni iz zahtevka. Izpolni se samodejno. |
+| **Preostala količina** | Količina, ki jo je še treba premakniti. Izpolni se samodejno. |
+
+</details>
+
+> [!NOTE]
+> Postavke ne vsebujejo cen in davkov. Zahtevek za material je zahteva za zalogo, ne finančni dokument.
 
 ## Meni
 

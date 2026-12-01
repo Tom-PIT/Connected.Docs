@@ -15,7 +15,7 @@ Ta dokument opisuje, kako lahko s datoteko Excel naenkrat dodate več procesov s
 
 Do uvoza pridete tako, da odprete seznam **Procesi**, kliknete [akcijski gumb](../../../Skupno/UI/AkcijskiGumb.md) in izberete **Uvoz**.
 
-## Shema
+## Polja
 
 Seznam uvozov prikazuje vse naložene datoteke.
 
@@ -25,7 +25,6 @@ Seznam uvozov prikazuje vse naložene datoteke.
 | **Status** | Število postavk v datoteki. Zelena kljukica pomeni, da je uvoz uspel. Rdeči križ prikazuje število postavk, ki niso uspele. |
 | **Tip datoteke** | Format naložene datoteke. Podprta je samo datoteka **xlsx**. |
 | **Dodane spremembe** | Označeno, ko so bile spremembe zapisane v Connected. Pri preskusnem ali neuspelem uvozu ni označeno. |
-
 ## Tip datoteke
 
 Uvoz sprejema samo format **xlsx**. Kliknite **Prenos** ob **Primer datoteke za uvoz**, da prenesete predlogo. Predloga vsebuje zahtevane liste in stolpce v pravilnem vrstnem redu.

@@ -28,7 +28,38 @@ flowchart LR
   class OF current
 ```
 
-## Shema
+## Upravljanje
+
+### Statusi dokumenta
+
+Dokumenti v svojem življenjskem ciklu prehajajo med naslednjimi statusi:
+
+- **Osnutki** – Dokument še ni objavljen; vsa polja so prosto uredljiva.
+- **Obdelan** – Dokument je objavljen; ni ga mogoče izbrisati ali prosto spreminjati.
+  - **Na voljo** – Dokument je veljaven in pripravljen za nadaljnjo obdelavo.
+  - **V zaključevanju** – Dokument je delno obdelan (npr. delno dobavljen).
+  - **Zaključen** – Vsa dejanja, povezana z dokumentom, so izvedena.
+
+### Seznam
+
+Seznam ponudb omogoča pregled vseh ponudb, razdeljenih na **Osnutke**, **Na voljo**, **V zaključevanju** in **Zaključene**.
+
+Na vrhu seznama sistem prikazuje ključne kazalnike za trenutno filtrirane podatke:
+
+- **Pretečene ponudbe** – Ponudbe, katerih datum veljavnosti je potekel in niso bile potrjene ali zaključene.
+- **Plačane ponudbe** (interaktivno) – Ponudbe, za katere je bilo evidentirano celotno plačilo; klik prikaže samo plačane ponudbe.
+- **Skupna cena** – Skupna vrednost vseh ponudb, vključenih v aktivni filter.
+
+Filtri na levi strani omogočajo zoženje rezultatov po **datumih dokumentov**, **statusu** in **stranki**.
+
+![Seznam ponudb](../Images/OffersListDraftsSL.png "Seznam ponudb")
+
+Primer seznama **Zaključenih** ponudb:
+
+![Zaključene ponudbe](../Images/OffersListCompletedSL.png "Zaključene ponudbe")
+
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Dokument</strong></summary>
@@ -87,37 +118,6 @@ flowchart LR
 | **Intrastat – Statistična vrednost** | Prijavljena statistična vrednost blaga za Intrastat poročanje. |
 
 </details>
-
-## Upravljanje
-
-### Statusi dokumenta
-
-Dokumenti v svojem življenjskem ciklu prehajajo med naslednjimi statusi:
-
-- **Osnutki** – Dokument še ni objavljen; vsa polja so prosto uredljiva.
-- **Obdelan** – Dokument je objavljen; ni ga mogoče izbrisati ali prosto spreminjati.
-  - **Na voljo** – Dokument je veljaven in pripravljen za nadaljnjo obdelavo.
-  - **V zaključevanju** – Dokument je delno obdelan (npr. delno dobavljen).
-  - **Zaključen** – Vsa dejanja, povezana z dokumentom, so izvedena.
-
-### Seznam
-
-Seznam ponudb omogoča pregled vseh ponudb, razdeljenih na **Osnutke**, **Na voljo**, **V zaključevanju** in **Zaključene**.
-
-Na vrhu seznama sistem prikazuje ključne kazalnike za trenutno filtrirane podatke:
-
-- **Pretečene ponudbe** – Ponudbe, katerih datum veljavnosti je potekel in niso bile potrjene ali zaključene.
-- **Plačane ponudbe** (interaktivno) – Ponudbe, za katere je bilo evidentirano celotno plačilo; klik prikaže samo plačane ponudbe.
-- **Skupna cena** – Skupna vrednost vseh ponudb, vključenih v aktivni filter.
-
-Filtri na levi strani omogočajo zoženje rezultatov po **datumih dokumentov**, **statusu** in **stranki**.
-
-![Seznam ponudb](../Images/OffersListDraftsSL.png "Seznam ponudb")
-
-Primer seznama **Zaključenih** ponudb:
-
-![Zaključene ponudbe](../Images/OffersListCompletedSL.png "Zaključene ponudbe")
-
 
 ## Dejanja
 

@@ -13,13 +13,6 @@ Ti sektorji se kasneje uporabljajo pri definiranju in upravljanju podatkov o str
 
 Za dostop do tega zaslona pojdite na **Stranke / Upravljanje / Institucionalni sektorji** v [navigaciji](../../../Skupno/UI/Navigacija.md).
 
-## Shema
-
-| Polje | Opis |
-|------|------|
-| **[Šifra](../../../Skupno/UI/SifreDokumentov.md)** | Kratka, enolična oznaka institucionalnega sektorja. |
-| **Naziv** | Opisni naziv institucionalnega sektorja. |
-
 ## Seznam institucionalnih sektorjev
 
 Seznam prikazuje vse definirane institucionalne sektorje v sistemu.
@@ -30,6 +23,13 @@ Značilnosti seznama:
 - klik na vrstico odpre sektor v načinu urejanja.
 
 ![Seznam institucionalnih sektorjev](../Images/InstitutionalSectorsListSL.png)
+
+## Polja
+
+| Polje | Opis |
+|------|------|
+| **[Šifra](../../../Skupno/UI/SifreDokumentov.md)** | Kratka, enolična oznaka institucionalnega sektorja. |
+| **Naziv** | Opisni naziv institucionalnega sektorja. |
 
 ## Dejanja
 

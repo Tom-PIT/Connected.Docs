@@ -9,15 +9,6 @@
 
 Za dostop do te strani pojdite na **Prodaja / Šifranti / Način plačila** v [navigaciji](../../../Skupno/UI/Navigacija.md).
 
-## Shema
-
-| Polje | Opis |
-|------|------|
-| [**Šifra**](../../../Skupno/UI/SifreDokumentov.md) | Kratek identifikator načina plačila (obvezno). |
-| **Naziv** | Polno prikazno ime načina plačila (obvezno). |
-| **Tags** | Neobvezne oznake za razvrščanje (npr. *kreditna kartica*, *spletno plačilo*). |
-| **Slika / ikona** | Neobvezen logotip, naložen za vizualno predstavitev načina plačila. |
-
 ## Upravljanje
 
 ### Seznam
@@ -27,6 +18,15 @@ Seznam prikazuje vse obstoječe načine plačila, skupaj z njihovo **šifro**, *
 ![Način plačila](../Images/PaymentMethodsSL.png "Seznam načinov plačila")
 
 Za hitro filtriranje načinov plačila po kodi ali nazivu lahko uporabite iskalno polje **Iskanje**.
+
+## Polja
+
+| Polje | Opis |
+|------|------|
+| [**Šifra**](../../../Skupno/UI/SifreDokumentov.md) | Kratek identifikator načina plačila (obvezno). |
+| **Naziv** | Polno prikazno ime načina plačila (obvezno). |
+| **Tags** | Neobvezne oznake za razvrščanje (npr. *kreditna kartica*, *spletno plačilo*). |
+| **Slika / ikona** | Neobvezen logotip, naložen za vizualno predstavitev načina plačila. |
 
 ## Dejanja
 

@@ -8,18 +8,18 @@
 
 Za dostop do te strani pojdite na **Stranke / Upravljanje / Nazivi delovnih mest** v [navigaciji](../../Skupno/UI/Navigacija.md).
 
-## Shema
-| Polje | Opis |
-|------|------|
-| **Ime** | Naziv delovnega mesta ali vloga (npr. *Skrbnik kupcev*, *Direktor*). |
-| **Aktiven** | Označuje, ali je naziv delovnega mesta na voljo za izbiro pri ustvarjanju kontaktov. |
-
 ## Seznamski pogled
 Seznam prikazuje vse nazive delovnih mest, definirane v sistemu.
 
 ![Seznam nazivov delovnih mest](../Images/JobTitlesListSL.png "Seznam nazivov delovnih mest")
 
 Uporabite filtre **Omogočeno / Onemogočeno** na levi strani za prikaz aktivnih ali neaktivnih nazivov.
+
+## Polja
+| Polje | Opis |
+|------|------|
+| **Ime** | Naziv delovnega mesta ali vloga (npr. *Skrbnik kupcev*, *Direktor*). |
+| **Aktiven** | Označuje, ali je naziv delovnega mesta na voljo za izbiro pri ustvarjanju kontaktov. |
 
 ## Dejanja
 
@@ -32,7 +32,7 @@ Za ustvarjanje novega naziva delovnega mesta:
 3. Kliknite **Dodaj**, da shranite nov naziv delovnega mesta.
 
 > [!NOTE]
-> Za več podrobnosti o poljih si oglejte zgoraj omenjeno razdelitev [**Shema**](#shema).
+> Za več podrobnosti o poljih si oglejte zgoraj omenjeno razdelitev [**Polja**](#polja).
 
 ![Dodaj nov naziv delovnega mesta](../Images/JobTitlesNewSL.png "Dodaj nov naziv delovnega mesta")
 

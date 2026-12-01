@@ -12,14 +12,6 @@ Za dostop do šifranta Banke se pomaknite na **Prodaja / Upravljanje / Banke** v
 > **Predpogoji**  
 > Pred upravljanjem zapisov bank zagotovite, da je šifrant [**Države**](../../Skupno/Upravljanje/Drzave.md) pravilno konfiguriran.
 
-## Shema
-| Polje | Opis |
-|------|------|
-| **Ime** | Polno ime banke (obvezno). |
-| **BIC banke** | Koda BIC (Bank Identifier Code), ki se uporablja za mednarodne transakcije (obvezno). |
-| [**Država**](../../Skupno/Upravljanje/Drzave.md) | Država, v kateri je banka registrirana (obvezno). |
-| **Aktivna** | Označuje, ali je banka na voljo za uporabo v dokumentih (privzeto izbrano). |
-
 ## Upravljanje
 Na tem zaslonu lahko pregledujete, dodajate in urejate banke, ki se uporabljajo v celotnem sistemu.
 
@@ -34,6 +26,14 @@ Vsak zapis vključuje indikator stanja levo od imena:
 
 Za hitro filtriranje bank po kodi ali imenu lahko uporabite **iskalno vrstico**.
 
+## Polja
+| Polje | Opis |
+|------|------|
+| **Ime** | Polno ime banke (obvezno). |
+| **BIC banke** | Koda BIC (Bank Identifier Code), ki se uporablja za mednarodne transakcije (obvezno). |
+| [**Država**](../../Skupno/Upravljanje/Drzave.md) | Država, v kateri je banka registrirana (obvezno). |
+| **Aktivna** | Označuje, ali je banka na voljo za uporabo v dokumentih (privzeto izbrano). |
+
 ## Dejanja
 
 ### Dodati novo banko
@@ -45,7 +45,7 @@ Za vstvarjanje nove banke:
 3. Kliknite **Dodaj** za shranjevanje ali **Prekliči** za vrnitev na seznam.
 
 > [!NOTE]
-> Za več podrobnosti o poljih si oglejte zgoraj omenjeno razdelitev [**Shema**](#shema).
+> Za več podrobnosti o poljih si oglejte zgoraj omenjeno razdelitev [**Polja**](#polja).
 
 ![Banke – nova](../Images/BanksNewSL.png "Dodaj novo banko")
 

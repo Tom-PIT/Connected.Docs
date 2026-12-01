@@ -26,7 +26,29 @@ Avansni računi se uporabljajo, kadar stranka plača del ali celoten znesek vnap
 
 Avansni računi sledijo prejetim sredstvom in **ne vplivajo na zalogo**.
 
-## Shema
+## Upravljanje
+
+Avansni računi imajo lahko status **Osnutek** ali **Potrjeno**.
+
+### Seznam
+
+
+![Seznam avansnih računov](../Images/PrepaymentsListSL.png "Seznam avansnih računov")
+
+Seznam avansnih računov je mogoče filtrirati po:
+- **Datumih dokumentov**
+- **Pogledu** (Osnutek / Potrjeno)
+- **Stranki**
+
+Vsaka vrstica prikazuje:
+- Stranko  
+- Šifro dokumenta  
+- Datum dokumenta  
+- Znesek avansnega računa  
+
+Osnutke je mogoče urejati, potrjeni avansni računi pa so dokončni, razen če so stornirani.
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Dokument</strong></summary>
@@ -96,29 +118,6 @@ Avansni računi sledijo prejetim sredstvom in **ne vplivajo na zalogo**.
 | **Intrastat – Statistična vrednost** | Prijavljena statistična vrednost blaga za poročanje Intrastat. |
 
 </details>
-
-
-## Upravljanje
-
-Avansni računi imajo lahko status **Osnutek** ali **Potrjeno**.
-
-### Seznam
-
-
-![Seznam avansnih računov](../Images/PrepaymentsListSL.png "Seznam avansnih računov")
-
-Seznam avansnih računov je mogoče filtrirati po:
-- **Datumih dokumentov**
-- **Pogledu** (Osnutek / Potrjeno)
-- **Stranki**
-
-Vsaka vrstica prikazuje:
-- Stranko  
-- Šifro dokumenta  
-- Datum dokumenta  
-- Znesek avansnega računa  
-
-Osnutke je mogoče urejati, potrjeni avansni računi pa so dokončni, razen če so stornirani.
 
 ## Dejanja
 

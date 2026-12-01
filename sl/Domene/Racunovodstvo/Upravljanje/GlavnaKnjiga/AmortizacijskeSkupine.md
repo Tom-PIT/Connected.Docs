@@ -27,17 +27,6 @@ Amortizacijska skupina:
 
 Amortizacijske skupine ne predstavljajo osnovnih sredstev. Gre za nastavitvene zapise, ki standardizirajo način amortizacije.
 
-## Shema
-
-| Polje | Opis |
-|------|------|
-| **Šifra** | Tehnični identifikator amortizacijske skupine. |
-| **Ime** | Opisno ime amortizacijske skupine. |
-| **Amortizacijska stopnja (%)** | Letna amortizacijska stopnja, izražena v odstotkih. |
-| **Konto nabavne vrednosti** | Konto, na katerega se knjiži prvotna nabavna vrednost sredstva. |
-| **Konto popravka vrednosti** | Konto za akumuliranje zneskov amortizacije (popravki vrednosti). |
-| **Konto stroška amortizacije** | Odhodkovni konto za knjiženje stroškov amortizacije. |
-
 ## Seznam
 
 Seznam prikazuje vse definirane amortizacijske skupine.
@@ -50,6 +39,17 @@ Vsaka vrstica prikazuje:
 - **Amortizacijsko stopnjo**
 
 Klik na amortizacijsko skupino odpre zapis v načinu urejanja.
+
+## Polja
+
+| Polje | Opis |
+|------|------|
+| **Šifra** | Tehnični identifikator amortizacijske skupine. |
+| **Ime** | Opisno ime amortizacijske skupine. |
+| **Amortizacijska stopnja (%)** | Letna amortizacijska stopnja, izražena v odstotkih. |
+| **Konto nabavne vrednosti** | Konto, na katerega se knjiži prvotna nabavna vrednost sredstva. |
+| **Konto popravka vrednosti** | Konto za akumuliranje zneskov amortizacije (popravki vrednosti). |
+| **Konto stroška amortizacije** | Odhodkovni konto za knjiženje stroškov amortizacije. |
 
 ## Dejanja
 

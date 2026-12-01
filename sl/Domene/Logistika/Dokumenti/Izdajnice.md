@@ -17,7 +17,27 @@ Med postopkom izdaje poiščete ali skenirate postavke, ki jih želite izdati, p
 
 Za dostop do **Izdajnic** pojdite na **Logistika / Dokumenti / Izdajnice** v [navigaciji](../../../Skupno/UI/Navigacija.md).
 
-## Shema
+## Seznam izdajnic
+
+Stran **Izdajnice** prikazuje vse izdajnike dokumente. Dokument lahko poiščete z iskalnikom ali uporabite filtre v levem stranskem meniju:
+
+- **Datumi dokumentov**
+- **Pogled:**  
+  - *Osnutki* — dokumenti, ki še niso objavljeni  
+  - *Potrjeni* — dokončni in zaklenjeni dokumenti
+- **Avtor**
+- **Skladišče**
+
+Barvni indikator ob dokumentu prikazuje njegovo stanje:
+
+- **Zelena** — objavljeno  
+- **Siva** — osnutek
+
+S klikom na dokument odprete njegov podroben pregled.
+
+![Izdajnice](../Images/IssuesSL.png "Seznam izdajnic")
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Dokument</strong></summary>
@@ -44,26 +64,6 @@ Za dostop do **Izdajnic** pojdite na **Logistika / Dokumenti / Izdajnice** v [na
 | **Količina (kos)** | Količina, ki se izdaja. |
 
 </details>
-
-## Seznam izdajnic
-
-Stran **Izdajnice** prikazuje vse izdajnike dokumente. Dokument lahko poiščete z iskalnikom ali uporabite filtre v levem stranskem meniju:
-
-- **Datumi dokumentov**
-- **Pogled:**  
-  - *Osnutki* — dokumenti, ki še niso objavljeni  
-  - *Potrjeni* — dokončni in zaklenjeni dokumenti
-- **Avtor**
-- **Skladišče**
-
-Barvni indikator ob dokumentu prikazuje njegovo stanje:
-
-- **Zelena** — objavljeno  
-- **Siva** — osnutek
-
-S klikom na dokument odprete njegov podroben pregled.
-
-![Izdajnice](../Images/IssuesSL.png "Seznam izdajnic")
 
 ## Dejanja
 

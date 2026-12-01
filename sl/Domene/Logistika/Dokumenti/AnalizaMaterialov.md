@@ -15,16 +15,6 @@ Dokumenti **Analiza materialov** prikazujejo materiale, ki so bili prevzeti in z
 
 Za dostop do **Analize materialov** pojdite na **Logistika / Dokumenti / Analiza materialov** v [navigaciji](../../../Skupno/UI/Navigacija.md).
 
-## Shema
-
-| Polje | Opis |
-|-------|------|
-| [**Šifra**](../../../Skupno/UI/SifreDokumentov.md) | Sistemsko generiran enolični identifikator dokumenta analize materialov. |
-| **Datum dokumenta** | Datum, ko je bil dokument analize ustvarjen. |
-| [**Material**](../../Sredstva/Materiali/README.md) | Material v analizi (kot je določen s prevzemom in konfiguracijo analize). |
-| **Izvor** | Serijska številka prevzetega materiala. |
-| **Status analize** | Stanje analize: **Ni nastavljeno**, **Uspešno**, ali **Neuspešno**. |
-
 ## Seznam analiz materialov
 
 Seznam prikazuje vse dokumente **Analize materialov**, ustvarjene ob prevzemu materialov, za katere je zahtevana analiza. Uporabite iskalnik ali filtre za iskanje po stanju.
@@ -70,6 +60,16 @@ Nato se prikaže **Status analize** z rezultatom. Za pregled kontrolne liste kli
 Razdelek **Priponke** uporabite za nalaganje in upravljanje datotek, povezanih z dokumentom, kot so fotografije, PDF datoteke, certifikati ali podporni dokumenti.
 
 Za podrobna navodila glejte [**Priponke**](../../../Skupno/Koncepti/Priponke.md).
+
+## Polja
+
+| Polje | Opis |
+|-------|------|
+| [**Šifra**](../../../Skupno/UI/SifreDokumentov.md) | Sistemsko generiran enolični identifikator dokumenta analize materialov. |
+| **Datum dokumenta** | Datum, ko je bil dokument analize ustvarjen. |
+| [**Material**](../../Sredstva/Materiali/README.md) | Material v analizi (kot je določen s prevzemom in konfiguracijo analize). |
+| **Izvor** | Serijska številka prevzetega materiala. |
+| **Status analize** | Stanje analize: **Ni nastavljeno**, **Uspešno**, ali **Neuspešno**. |
 
 ## Izbrisati analize materialov
 

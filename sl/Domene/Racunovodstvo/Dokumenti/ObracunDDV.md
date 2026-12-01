@@ -28,7 +28,31 @@ Prikazani zneski predstavljajo **neto pozicijo DDV** za izbrano obdobje:
 - DDV, obračunan na prodaji  
 - zmanjšan za odbitni DDV pri nabavah
 
-## Shema
+## Seznam
+
+Seznam prikazuje vse ustvarjene obračune DDV. S klikom na vrstico odprete podrobni pogled posameznega obračuna.
+
+![Seznam obračunov DDV](../Images/TaxReturnsListSL.png)
+
+Objavljeni obračuni so označeni z zeleno barvo, osnutki pa s sivo.
+
+## Poročila in izvozi
+
+Na vrhu odprtega dokumenta obračuna DDV so na voljo hitra dejanja za poročila.
+
+![Poročila obračuna DDV](../Images/TaxReturnsReportsSL.png)
+
+Na voljo so naslednji izvozi:
+- **Davčna knjiga izdanih računov**
+- **Davčna knjiga prejetih računov**
+- **Rekapitulacijsko poročilo** (PDF / XML)
+
+Ti izvozi se običajno uporabljajo za:
+- notranji pregled,
+- arhiviranje,
+- oddajo davčnim organom.
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Dokument</strong></summary>
@@ -104,30 +128,6 @@ Prikazani zneski predstavljajo **neto pozicijo DDV** za izbrano obdobje:
 | **Presežek DDV** | Presežek DDV, ki se lahko vrne ali prenese v naslednje obdobje. |
 
 </details>
-
-## Seznam
-
-Seznam prikazuje vse ustvarjene obračune DDV. S klikom na vrstico odprete podrobni pogled posameznega obračuna.
-
-![Seznam obračunov DDV](../Images/TaxReturnsListSL.png)
-
-Objavljeni obračuni so označeni z zeleno barvo, osnutki pa s sivo.
-
-## Poročila in izvozi
-
-Na vrhu odprtega dokumenta obračuna DDV so na voljo hitra dejanja za poročila.
-
-![Poročila obračuna DDV](../Images/TaxReturnsReportsSL.png)
-
-Na voljo so naslednji izvozi:
-- **Davčna knjiga izdanih računov**
-- **Davčna knjiga prejetih računov**
-- **Rekapitulacijsko poročilo** (PDF / XML)
-
-Ti izvozi se običajno uporabljajo za:
-- notranji pregled,
-- arhiviranje,
-- oddajo davčnim organom.
 
 ## Dejanja
 

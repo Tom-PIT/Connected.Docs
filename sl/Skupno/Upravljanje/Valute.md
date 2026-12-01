@@ -12,16 +12,6 @@ Ta stran je na voljo v domenah **Prodaja** in **Nabava**. Za dostop pojdite na *
 > **Predpogoji**  
 > Valuta mora biti konfigurirana, preden se lahko uporablja v cenikih, dokumentih ali finančnih izračunih.
 
-## Shema
-| Polje | Opis |
-|------|------|
-| **Ime** | Polno ime valute, npr. *Evro*, *Ameriški dolar* (obvezno). |
-| **Šifra** | Mednarodna trimestna koda valute, npr. *EUR*, *USD* (obvezno). |
-| **Simbol** | Simbol valute, uporabljen pri prikazu zneskov in cen, npr. *€*, *$* (obvezno). |
-| **Pozicija simbola** | Določa, ali se simbol prikaže **pred** ali **za** zneskom (obvezno). |
-| **LCID** | Lokalizacijski identifikator za standardizacijo prikaza števil in valut. |
-| **Aktiven** | Označuje, ali je valuta trenutno na voljo za uporabo v sistemu. |
-
 ## Upravljanje
 
 ### Seznamski pogled
@@ -35,6 +25,16 @@ Vsak zapis vključuje indikator stanja levo od imena:
 
 Za hitro filtriranje valut po kodi ali imenu lahko uporabite **iskalno vrstico**.
 
+## Polja
+| Polje | Opis |
+|------|------|
+| **Ime** | Polno ime valute, npr. *Evro*, *Ameriški dolar* (obvezno). |
+| **Šifra** | Mednarodna trimestna koda valute, npr. *EUR*, *USD* (obvezno). |
+| **Simbol** | Simbol valute, uporabljen pri prikazu zneskov in cen, npr. *€*, *$* (obvezno). |
+| **Pozicija simbola** | Določa, ali se simbol prikaže **pred** ali **za** zneskom (obvezno). |
+| **LCID** | Lokalizacijski identifikator za standardizacijo prikaza števil in valut. |
+| **Aktiven** | Označuje, ali je valuta trenutno na voljo za uporabo v sistemu. |
+
 ## Dejanja
 
 ### Dodati novo valuto
@@ -46,7 +46,7 @@ Za ustvarjanje nove valute:
 3. Kliknite **Dodaj**, da shranite novo valuto.
 
 > [!NOTE]
-> Za več podrobnosti o poljih si oglejte zgoraj omenjeno razdelitev [**Shema**](#shema).
+> Za več podrobnosti o poljih si oglejte zgoraj omenjeno razdelitev [**Polja**](#polja).
 
 ![Dodaj novo valuto](../Images/CurrenciesNewSL.png)
 

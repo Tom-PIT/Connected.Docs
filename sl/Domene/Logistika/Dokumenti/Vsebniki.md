@@ -12,7 +12,17 @@
 
 Za dostop do **Vsebnikov** pojdite na **Logistika / Dokumenti / Vsebniki** v [navigaciji](../../../Skupno/UI/Navigacija.md).
 
-## Shema
+## Seznam dokumentov vsebnikov
+
+![Seznam vsebnikov](../Images/ContainersListSL.png "Seznam vsebnikov")
+
+Stran **Vsebniki** prikazuje vse dokumente vsebnikov. Na voljo so filtri:
+- **Datumi dokumentov**
+- **Pogled** (Odprti, Zapakirano)
+- **Skladišče**
+- **Avtor**
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Dokument</strong></summary>
@@ -39,16 +49,6 @@ Za dostop do **Vsebnikov** pojdite na **Logistika / Dokumenti / Vsebniki** v [na
 | **Količina** | Količina zapakirane postavke. |
 
 </details>
-
-## Seznam dokumentov vsebnikov
-
-![Seznam vsebnikov](../Images/ContainersListSL.png "Seznam vsebnikov")
-
-Stran **Vsebniki** prikazuje vse dokumente vsebnikov. Na voljo so filtri:
-- **Datumi dokumentov**
-- **Pogled** (Odprti, Zapakirano)
-- **Skladišče**
-- **Avtor**
 
 ## Dejanja
 

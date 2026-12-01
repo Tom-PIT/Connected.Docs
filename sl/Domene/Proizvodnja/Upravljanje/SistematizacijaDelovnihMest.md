@@ -9,15 +9,6 @@
 
 Za dostop do dokumenta **Sistematizacija delovnih mest** pojdite na **Proizvodnja / Upravljanje / Sistematizacija delovnih mest** v [navigaciji](../../../Skupno/UI/Navigacija.md).
 
-## Shema
-
-| Polje | Opis |
-|------|------|
-| **Šifra** | Enolična oznaka delovnega mesta (obvezno). |
-| **Naziv** | Ime delovnega mesta (obvezno). |
-| **Opis** | Dodatni opis odgovornosti ali nalog delovnega mesta (neobvezno). |
-| **Aktiven** | Določa, ali je delovno mesto aktivno in ga je mogoče dodeliti uporabnikom. |
-
 ## Upravljanje
 
 Na tem zaslonu lahko pregledujete, dodajate in urejate delovna mesta, ki se uporabljajo v modulih **Proizvodnja** in **Vzdrževanje**.
@@ -37,6 +28,15 @@ Za ogled ali dodelitev uporabnikov delovnemu mestu razširite zapis s klikom na 
 Klik na **Dodaj uporabniški vir** odpre pogovorno okno, kjer lahko izberete enega ali več obstoječih uporabnikov sistema in jih dodelite delovnemu mestu.
 
 ![Dodaj uporabniški vir](../Images/JobPositionsListAddUserResource.png)
+
+## Polja
+
+| Polje | Opis |
+|------|------|
+| **Šifra** | Enolična oznaka delovnega mesta (obvezno). |
+| **Naziv** | Ime delovnega mesta (obvezno). |
+| **Opis** | Dodatni opis odgovornosti ali nalog delovnega mesta (neobvezno). |
+| **Aktiven** | Določa, ali je delovno mesto aktivno in ga je mogoče dodeliti uporabnikom. |
 
 ## Dejanja
 

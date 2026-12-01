@@ -28,32 +28,6 @@ flowchart LR
 > [!NOTE]
 > Povpraševanja niso obvezna — **nabavne naloge** je mogoče ustvariti tudi neposredno, brez predhodnega povpraševanja. Organizacija lahko uporablja vse ali le nekatere korake, odvisno od nabavnega procesa.
 
-## Shema
-
-<details open markdown="1">
-<summary><strong>Dokument</strong></summary>
-
-| Polje | Opis |
-|------|------|
-| [**Šifra**](../../../Skupno/UI/SifreDokumentov.md) | Sistemsko generiran enolični identifikator povpraševanja. |
-| **Dobavitelj** | Dobavitelj, ki prejme povpraševanje, izbran iz **[Poslovnega imenika](../../../Skupno/Upravljanje/PoslovniImenik.md)** (obvezno). |
-| **Datum dokumenta** | Datum nastanka povpraševanja. |
-| **Datum opravljene storitve** | Rok, do katerega je povpraševanje veljavno (podobno datumu poteka). |
-
-</details>
-
-<details markdown="1">
-<summary><strong>Postavke</strong></summary>
-
-| Polje | Opis |
-|------|------|
-| [**Material**](../../Sredstva/Materiali/README.md) | Material, za katerega se zahteva informacija. |
-| **Datum opravljene storitve** | Predviden ali ponujen dobavni datum. |
-| **Količina** | Zahtevana količina izbranega materiala. |
-| **Dobaviteljeva šifra** | Interna oznaka materiala pri dobavitelju (neobvezno). |
-
-</details>
-
 ## Upravljanje
 
 ### Stanja dokumenta
@@ -94,6 +68,32 @@ Filtri na levi strani omogočajo zoženje rezultatov po:
 - Iskalnem polju
 
 Filtri omogočajo hitro navigacijo med povpraševanji različnih dobaviteljev, stanj in časovnih obdobij.
+
+## Polja
+
+<details open markdown="1">
+<summary><strong>Dokument</strong></summary>
+
+| Polje | Opis |
+|------|------|
+| [**Šifra**](../../../Skupno/UI/SifreDokumentov.md) | Sistemsko generiran enolični identifikator povpraševanja. |
+| **Dobavitelj** | Dobavitelj, ki prejme povpraševanje, izbran iz **[Poslovnega imenika](../../../Skupno/Upravljanje/PoslovniImenik.md)** (obvezno). |
+| **Datum dokumenta** | Datum nastanka povpraševanja. |
+| **Datum opravljene storitve** | Rok, do katerega je povpraševanje veljavno (podobno datumu poteka). |
+
+</details>
+
+<details markdown="1">
+<summary><strong>Postavke</strong></summary>
+
+| Polje | Opis |
+|------|------|
+| [**Material**](../../Sredstva/Materiali/README.md) | Material, za katerega se zahteva informacija. |
+| **Datum opravljene storitve** | Predviden ali ponujen dobavni datum. |
+| **Količina** | Zahtevana količina izbranega materiala. |
+| **Dobaviteljeva šifra** | Interna oznaka materiala pri dobavitelju (neobvezno). |
+
+</details>
 
 ## Dejanja
 

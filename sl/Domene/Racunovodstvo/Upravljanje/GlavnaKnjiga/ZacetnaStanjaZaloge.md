@@ -11,7 +11,20 @@ Začetna stanja zaloge so **dokumentna** in neposredno povezana z računovodstvo
 
 Za dostop do tega zaslona pojdite na **Računovodstvo / Glavna knjiga / Upravljanje / Začetna stanja zaloge** v [navigaciji](../../../../Skupno/UI/Navigacija.md).
 
-## Shema
+## Seznam dokumentov
+
+Seznam prikazuje po en dokument začetnega stanja na skladišče, v stanju **Osnutek** ali **Objavljeno**. Na voljo sta iskanje in filtriranje.
+
+![Seznam začetnih stanj zaloge](../../Images/StockInitialStatesListSL.png "Seznam začetnih stanj zaloge")
+
+Vsaka vrstica prikazuje:
+- **Šifro**
+- **Skladišče**
+- **Datum dokumenta**
+
+Seznam je mogoče filtrirati glede na stanje dokumenta (**Osnutek** ali **Objavljeno**).
+
+## Polja
 
 | Polje | Opis |
 |------|------|
@@ -30,19 +43,6 @@ Za dostop do tega zaslona pojdite na **Računovodstvo / Glavna knjiga / Upravlja
 - **Dejanski znesek (na enoto)** se uporablja za ročni vnos začetne vrednosti zaloge. Pri materialih z več serijskimi številkami se praviloma vnese enaka vrednost na enoto za vse serije istega materiala.
 
 ![Urejanje začetnega stanja – vnos vrednosti](../../Images/StockInitialStatesDocumentDraftEditSL.png "Urejanje začetnega stanja – vnos vrednosti")
-
-## Seznam dokumentov
-
-Seznam prikazuje po en dokument začetnega stanja na skladišče, v stanju **Osnutek** ali **Objavljeno**. Na voljo sta iskanje in filtriranje.
-
-![Seznam začetnih stanj zaloge](../../Images/StockInitialStatesListSL.png "Seznam začetnih stanj zaloge")
-
-Vsaka vrstica prikazuje:
-- **Šifro**
-- **Skladišče**
-- **Datum dokumenta**
-
-Seznam je mogoče filtrirati glede na stanje dokumenta (**Osnutek** ali **Objavljeno**).
 
 ## Dejanja
 

@@ -13,7 +13,15 @@ Kontakti so prikazani kot oznaka pod vsakim vnosom v poslovnem imeniku. Kliknite
 
 ![Gumb kontakti](../Images/ContactsButtonSL.png "Gumb kontakti")
 
-## Shema
+## Seznamski pogled
+
+Seznam kontaktov prikazuje vse kontakte, povezane z izbranim vnosom v Poslovnem imeniku.
+
+![Seznam kontaktov](../Images/ContactsListSL.png "Seznam kontaktov")
+
+Uporabite filtre **Omogočeno / Onemogočeno** na levi strani za prikaz aktivnih ali neaktivnih kontaktov.
+
+## Polja
 | Polje | Opis |
 |------|------|
 | **Ime** | Ime kontaktne osebe (obvezno). |
@@ -26,14 +34,6 @@ Kontakti so prikazani kot oznaka pod vsakim vnosom v poslovnem imeniku. Kliknite
 | **Oznake** | Klasifikacijske oznake za združevanje ali filtriranje kontaktov. |
 | **Aktiven** | Označuje, ali je kontakt na voljo za izbiro v dokumentih. |
 
-## Seznamski pogled
-
-Seznam kontaktov prikazuje vse kontakte, povezane z izbranim vnosom v Poslovnem imeniku.
-
-![Seznam kontaktov](../Images/ContactsListSL.png "Seznam kontaktov")
-
-Uporabite filtre **Omogočeno / Onemogočeno** na levi strani za prikaz aktivnih ali neaktivnih kontaktov.
-
 ## Dodati novega kontakta
 
 Za ustvarjanje novega kontakta: 
@@ -43,7 +43,7 @@ Za ustvarjanje novega kontakta:
 3.Kliknite **Dodaj**, da shranite nov kontakt.
 
 > [!NOTE]
-> Za več podrobnosti o poljih si oglejte zgoraj omenjeno razdelitev [**Shema**](#shema).
+> Za več podrobnosti o poljih si oglejte zgoraj omenjeno razdelitev [**Polja**](#polja).
 
 ![Nov kontakt](../Images/ContactsNewSL.png "Nov kontakt")
 

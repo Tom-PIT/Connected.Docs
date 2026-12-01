@@ -13,13 +13,6 @@ Za dostop do tega zaslona pojdite na **Prodaja / Upravljanje / Kode namenov pla�
 > [!NOTE]
 > Kode namenov pla훾il same po sebi nimajo vnaprej dolo훾enega pomena. Njihova interpretacija je odvisna od tega, kako in kje so uporabljene v drugih dokumentih ali integracijah.
 
-## Shema
-
-| Polje | Opis |
-|------|------|
-| **Koda** | Enoli훾na identifikacija nabora kod, uporabljena za reference in integracije. |
-| **Naziv** | Opisni naziv, ki pojasnjuje namen nabora kod. |
-
 ## Upravljanje
 
 ### Seznam kod namenov pla훾il
@@ -33,6 +26,13 @@ Vsaka vrstica vsebuje:
 Seznam podpira iskanje po kodi ali nazivu.
 
 ![Seznam kod namenov pla훾il](../Images/ExternalCodeSetsListSL.png)
+
+## Polja
+
+| Polje | Opis |
+|------|------|
+| **Koda** | Enoli훾na identifikacija nabora kod, uporabljena za reference in integracije. |
+| **Naziv** | Opisni naziv, ki pojasnjuje namen nabora kod. |
 
 ## Dejanja
 

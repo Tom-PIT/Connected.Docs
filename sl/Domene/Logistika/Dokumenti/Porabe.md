@@ -13,7 +13,20 @@ Za vnos porabljenih materialov na proizvodni strani glejte
 
 Za dostop do **Porab** pojdite na **Logistika / Dokumenti / Porabe** v [navigaciji](../../../Skupno/UI/Navigacija.md).
 
-## Shema
+## Seznam dokumentov porabe
+
+Stran **Porabe** prikazuje vse dokumente porabe, ustvarjene med izvajanjem proizvodnje. Seznam lahko filtrirate po:
+
+- **Datumih dokumentov**
+- **Pogledu**
+  - *Osnutek* — poraba je še v teku (beleženje še ni zaključeno)
+  - *Potrjeno* — zaključen dokument porabe
+- **Avtor**
+- **Skladišče**
+
+![Seznam porab](../Images/ConsumptionsListSL.png "Seznam porab")
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Dokument</strong></summary>
@@ -36,19 +49,6 @@ Za dostop do **Porab** pojdite na **Logistika / Dokumenti / Porabe** v [navigaci
 | **Količina** | Zabeležena porabljena količina za posamezno postavko. |
 
 </details>
-
-## Seznam dokumentov porabe
-
-Stran **Porabe** prikazuje vse dokumente porabe, ustvarjene med izvajanjem proizvodnje. Seznam lahko filtrirate po:
-
-- **Datumih dokumentov**
-- **Pogledu**
-  - *Osnutek* — poraba je še v teku (beleženje še ni zaključeno)
-  - *Potrjeno* — zaključen dokument porabe
-- **Avtor**
-- **Skladišče**
-
-![Seznam porab](../Images/ConsumptionsListSL.png "Seznam porab")
 
 ## Dejanja
 

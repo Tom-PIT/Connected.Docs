@@ -24,14 +24,6 @@ Za odpiranje seznama pojdite v razdelek **Upravljanje / Merske enote** v nasledn
 - **Prodaja**
 - **Nabava**
 
-## Shema
-| Polje | Opis |
-|------|------|
-| **Naziv** | Ime merske enote, uporabljeno v seznamih in dokumentih (npr. **kilogram** ali **meter**) (obvezno). |
-| **Kratica** | Kratka oznaka merske enote, prikazana po celotnem sistemu (npr. **kg** ali **m**) (obvezno). |
-| **Natančnost** | Privzeto število decimalnih mest za vrednosti v tej merski enoti (npr. **3** za **1,255** ali **1** za **2,5**). |
-| **Aktiven** | Označuje, ali je merska enota na voljo za uporabo v novih dokumentih. Neaktivne enote ni mogoče izbrati v novih vnosih, vendar ostanejo vidne v zgodovini. |
-
 ## Upravljanje
 
 ### Seznam merskih enot
@@ -45,6 +37,14 @@ Vsak zapis vključuje indikator stanja levo od imena:
 
 Seznam prikazuje ime merske enote, okrajšavo in natančnost.
 
+## Polja
+| Polje | Opis |
+|------|------|
+| **Naziv** | Ime merske enote, uporabljeno v seznamih in dokumentih (npr. **kilogram** ali **meter**) (obvezno). |
+| **Kratica** | Kratka oznaka merske enote, prikazana po celotnem sistemu (npr. **kg** ali **m**) (obvezno). |
+| **Natančnost** | Privzeto število decimalnih mest za vrednosti v tej merski enoti (npr. **3** za **1,255** ali **1** za **2,5**). |
+| **Aktiven** | Označuje, ali je merska enota na voljo za uporabo v novih dokumentih. Neaktivne enote ni mogoče izbrati v novih vnosih, vendar ostanejo vidne v zgodovini. |
+
 ## Dejanja
 
 ### Dodati novo mersko enoto
@@ -56,7 +56,7 @@ Za dodajanje nove merske enote:
 3. Po vnosu zahtevanih podatkov kliknite **Dodaj** za shranjevanje merske enote ali **Prekliči** za vrnitev na seznam.
 
 > [!NOTE]
-> Za več podrobnosti o poljih si oglejte zgoraj omenjeno razdelitev [**Shema**](#shema).
+> Za več podrobnosti o poljih si oglejte zgoraj omenjeno razdelitev [**Polja**](#polja).
 
 ![Dodaj mersko enoto](../Images/NewMeasureUnitSL.png "Dodaj mersko enoto")
 

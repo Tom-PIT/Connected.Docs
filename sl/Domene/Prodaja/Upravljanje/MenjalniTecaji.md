@@ -19,15 +19,6 @@ Vsak menjalni tečaj je definiran **iz ene valute v drugo** (Osnovna → Ciljna)
 
 Za dostop do te strani pojdite na **Prodaja / Šifranti / Menjalni tečaji** v [navigaciji](../../../Skupno/UI/Navigacija.md).
 
-## Shema
-
-| Polje | Opis |
-|------|------|
-| **Iz valute** | Osnovna valuta za pretvorbo, izbrana iz šifranta [**Valute**](../../../Skupno/Upravljanje/Valute.md). |
-| **V valuto** | Ciljna valuta, v katero se znesek pretvori, izbrana iz šifranta [**Valute**](../../../Skupno/Upravljanje/Valute.md). |
-| **Datum** | Datum, za katerega velja menjalni tečaj. |
-| **Tečaj** | Faktor pretvorbe iz osnovne v ciljno valuto. |
-
 ## Upravljanje
 
 Menjalni tečaji se vzdržujejo ročno in jih je mogoče ustvariti za različne datume in valutne pare.
@@ -46,6 +37,15 @@ Razpoložljivi filtri na levi strani:
 Vsaka vrstica prikazuje:
 - Valutni par (Iz → V)
 - Vrednost menjalnega tečaja
+
+## Polja
+
+| Polje | Opis |
+|------|------|
+| **Iz valute** | Osnovna valuta za pretvorbo, izbrana iz šifranta [**Valute**](../../../Skupno/Upravljanje/Valute.md). |
+| **V valuto** | Ciljna valuta, v katero se znesek pretvori, izbrana iz šifranta [**Valute**](../../../Skupno/Upravljanje/Valute.md). |
+| **Datum** | Datum, za katerega velja menjalni tečaj. |
+| **Tečaj** | Faktor pretvorbe iz osnovne v ciljno valuto. |
 
 ## Dejanja
 
