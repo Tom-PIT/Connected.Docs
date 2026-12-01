@@ -11,12 +11,6 @@ Directory tags are shared across the **Knowledge** domain and can be reused by m
 
 To access this screen, go to **Knowledge / Management / Directory tags** in the [navigation](../../../Common/UI/Navigation.md).
 
-## Schema
-
-| Field | Description |
-|------|-------------|
-| **Tag** | Name of the directory tag (mandatory). |
-
 ## Management
 
 ### Directory tags list
@@ -31,6 +25,12 @@ Each row shows:
 You can use the **Search** bar to quickly filter tags by name.
 
 Clicking a tag opens it for editing.
+
+## Fields
+
+| Field | Description |
+|------|-------------|
+| **Tag** | Name of the directory tag (mandatory). |
 
 ## Actions
 

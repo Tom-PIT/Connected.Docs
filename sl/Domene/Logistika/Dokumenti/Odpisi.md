@@ -14,7 +14,28 @@ Odpisi neposredno prilagodijo stanje zaloge. Če je bila odpisana napačna koli�
 
 Za dostop do **Odpisov** pojdite na **Logistika / Dokumenti / Odpisi** v [navigaciji](../../../Skupno/UI/Navigacija.md).
 
-## Shema
+## Seznam dokumentov odpisa
+
+Stran **Odpisi** prikazuje vse dokumente odpisa. 
+
+![Seznam odpisov](../Images/WriteoffsListSL.png)
+
+Posamezen dokument lahko poiščete z iskalnikom ali uporabite filtre v levem stranskem meniju:
+
+- **Datumi dokumentov**
+- **Pogled**
+  - *Osnutki* — ustvarjeni, a še ne objavljeni dokumenti  
+  - *Potrjeni* — zaključeni odpisi
+- **Avtor**
+- **Skladišče**
+
+Barvni indikator prikazuje stanje dokumenta:
+- **Zelena** — objavljeno  
+- **Siva** — osnutek
+
+S klikom na dokument odprete njegov podroben pregled.
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Dokument</strong></summary>
@@ -40,27 +61,6 @@ Za dostop do **Odpisov** pojdite na **Logistika / Dokumenti / Odpisi** v [naviga
 | **Količina** | Število kosov za odpis. Privzeta vrednost je celotna razpoložljiva količina na lokaciji, vendar jo je potrebno prilagoditi dejanskemu stanju. |
 
 </details>
-
-## Seznam dokumentov odpisa
-
-Stran **Odpisi** prikazuje vse dokumente odpisa. 
-
-![Seznam odpisov](../Images/WriteoffsListSL.png)
-
-Posamezen dokument lahko poiščete z iskalnikom ali uporabite filtre v levem stranskem meniju:
-
-- **Datumi dokumentov**
-- **Pogled**
-  - *Osnutki* — ustvarjeni, a še ne objavljeni dokumenti  
-  - *Potrjeni* — zaključeni odpisi
-- **Avtor**
-- **Skladišče**
-
-Barvni indikator prikazuje stanje dokumenta:
-- **Zelena** — objavljeno  
-- **Siva** — osnutek
-
-S klikom na dokument odprete njegov podroben pregled.
 
 ## Dejanja
 

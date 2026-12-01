@@ -9,12 +9,6 @@ Travel order reasons define the possible purposes of a business trip. They are u
 
 To access **Travel order reasons**, go to **Resources / Management / Travel order reasons** in the [navigation](../../../Common/UI/Navigation.md).
 
-## Schema
-
-| Field | Description |
-|------|------------|
-| **Name** | The name of the travel order reason as shown to users when creating a travel order (for example: *Supplier visit*, *Customer meeting*). |
-
 ## Management
 
 ### Travel order reasons list
@@ -26,6 +20,12 @@ The list displays all configured travel order reasons.
 - The search field can be used to quickly find specific reasons.
 
 ![Travel order reasons list](../Images/TravelOrderReasonsList.png "Travel order reasons")
+
+## Fields
+
+| Field | Description |
+|------|------------|
+| **Name** | The name of the travel order reason as shown to users when creating a travel order (for example: *Supplier visit*, *Customer meeting*). |
 
 ## Actions
 

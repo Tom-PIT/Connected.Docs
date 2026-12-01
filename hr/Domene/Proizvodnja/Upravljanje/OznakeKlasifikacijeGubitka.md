@@ -12,7 +12,13 @@ Za pristup ovoj stranici otvorite **Proizvodnja / Upravljanje / Oznake klasifika
 > [!TIP]
 > Za detaljan prikaz pogledajte video **[Oznake klasifikacije gubitka](https://www.youtube.com/watch?v=pC8TELowUgA)**.
 
-## Shema
+## Pregled popisa
+
+Popis prikazuje sve oznake klasifikacije gubitka definirane u sustavu. Polje **Pretraživanje** omogućuje brzo filtriranje prema nazivu.
+
+![Popis oznaka klasifikacije gubitka](../Images/LossClassificationTagsHR.png)
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Oznaka klasifikacije gubitka (škarta)</strong></summary>
@@ -22,12 +28,6 @@ Za pristup ovoj stranici otvorite **Proizvodnja / Upravljanje / Oznake klasifika
 | **Naziv** | Naziv kategorije proizvodnog gubitka (npr. Estetski nedostatak, Oštećenje tijekom rukovanja) (obavezno). |
 
 </details>
-
-## Pregled popisa
-
-Popis prikazuje sve oznake klasifikacije gubitka definirane u sustavu. Polje **Pretraživanje** omogućuje brzo filtriranje prema nazivu.
-
-![Popis oznaka klasifikacije gubitka](../Images/LossClassificationTagsHR.png)
 
 ## Dodavanje oznake klasifikacije gubitka
 

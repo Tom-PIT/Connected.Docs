@@ -9,13 +9,6 @@ Reminder categories define **classification labels** that can be assigned to rem
 
 To access **Reminder categories**, go to **Resources / Management / Reminder categories** in the [navigation](../../../Common/UI/Navigation.md).
 
-## Schema
-
-| Field | Description |
-|------|------------|
-| **Name** | Name of the reminder category, shown when selecting a category while creating or editing a reminder. |
-| **Status** | Determines whether the category is active and available for selection. Disabled categories cannot be used for new reminders. |
-
 ## Management
 
 ### List view
@@ -27,6 +20,13 @@ The reminder categories list displays all defined categories.
 Each row represents a single reminder category. Clicking a category opens it for editing.
 
 Active categories are indicated by a blue status icon, while inactive ones show a gray icon.
+
+## Fields
+
+| Field | Description |
+|------|------------|
+| **Name** | Name of the reminder category, shown when selecting a category while creating or editing a reminder. |
+| **Status** | Determines whether the category is active and available for selection. Disabled categories cannot be used for new reminders. |
 
 ## Actions
 

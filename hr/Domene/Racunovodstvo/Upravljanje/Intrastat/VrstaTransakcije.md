@@ -11,13 +11,6 @@ Ovom ekranu pristupate odabirom **Računovodstvo / Upravljanje / Intrastat / Vrs
 
 U dokumentima, primjerice u [primkama](../../../Logistika/Dokumenti/Primke.md), ta se šifra bira u polju **Vrsta posla**.
 
-## Shema
-
-| Polje | Opis |
-|------|-------------|
-| **Oznaka** | Numerički identifikator vrste transakcije. |
-| **Opis** | Objašnjenje vrste transakcije. |
-
 ## Popis
 
 Popis prikazuje sve definirane šifre vrste transakcije. Popis se može pretraživati pomoću polja za pretraživanje u gornjem desnom kutu.
@@ -39,6 +32,13 @@ Tipični primjeri uključuju:
 
 > [!NOTE]
 > Opisi na slici podaci su aplikacije. Dio ih je na engleskom, a dio na slovenskom jeziku, kako su uneseni u sustav.
+
+## Polja
+
+| Polje | Opis |
+|------|-------------|
+| **Oznaka** | Numerički identifikator vrste transakcije. |
+| **Opis** | Objašnjenje vrste transakcije. |
 
 ## Radnje
 

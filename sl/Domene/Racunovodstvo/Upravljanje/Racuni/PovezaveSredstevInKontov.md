@@ -19,7 +19,19 @@ Povezave sredstev in kontov:
 
 Te povezave same po sebi ne ustvarjajo knjižb. Predstavljajo pravila knjiženja, ki se uporabijo, ko se obdelujejo računi, ki se nanašajo na sredstvo.
 
-## Shema
+## Seznam
+
+Seznam prikazuje vse definirane povezave med sredstvi in konti.
+
+![Seznam povezav sredstev in kontov](../../Images/AssetAccountConnectionsListSL.png "Seznam povezav sredstev in kontov")
+
+Vsaka vrstica prikazuje:
+* **Sredstvo**
+* **Tip knjiženja**
+* **Konto**
+
+
+## Polja
 
 | Polje | Opis |
 |------|------|
@@ -38,18 +50,6 @@ Te povezave same po sebi ne ustvarjajo knjižb. Predstavljajo pravila knjiženja
 
 > [!NOTE]
 > Vsak tip knjiženja predstavlja drugačen računovodski scenarij. Za isto sredstvo je mogoče definirati več povezav, po eno za vsak tip knjiženja.
-
-## Seznam
-
-Seznam prikazuje vse definirane povezave med sredstvi in konti.
-
-![Seznam povezav sredstev in kontov](../../Images/AssetAccountConnectionsListSL.png "Seznam povezav sredstev in kontov")
-
-Vsaka vrstica prikazuje:
-* **Sredstvo**
-* **Tip knjiženja**
-* **Konto**
-
 
 ## Dejanja
 

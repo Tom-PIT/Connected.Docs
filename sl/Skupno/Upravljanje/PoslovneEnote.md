@@ -11,7 +11,14 @@ Poslovne enote so prikazani kot oznaka pod vsakim vnosom v poslovnem imeniku. Kl
 
 ![Oznaka poslovnih enot](../Images/BusinessUnitsButtonSL.png "Oznaka poslovnih enot")
 
-## Shema
+## Seznamski pogled
+Seznam poslovnih enot prikazuje vse enote, povezane z izbranim vnosom v Poslovnem imeniku.
+
+![Seznam poslovnih enot](../Images/BusinessUnitsListSL.png)
+
+Uporabite filtre **Omogočeno / Onemogočeno** na levi strani za prikaz aktivnih ali neaktivnih enot.
+
+## Polja
 | Polje | Opis |
 |------|------|
 | **Ime** | Ime poslovne enote (npr. *Glavni sedež*, *Slovenska podružnica*). |
@@ -19,13 +26,6 @@ Poslovne enote so prikazani kot oznaka pod vsakim vnosom v poslovnem imeniku. Kl
 | **Država** | Izbrana iz šifranta [**Države**](../../Skupno/Upravljanje/Drzave.md). |
 | **Pošta** | Izbrana iz seznama [**Poštne številke**](PostneStevilke.md) glede na državo. |
 | **Aktivna** | Označuje, ali je poslovna enota na voljo za izbiro v dokumentih. |
-
-## Seznamski pogled
-Seznam poslovnih enot prikazuje vse enote, povezane z izbranim vnosom v Poslovnem imeniku.
-
-![Seznam poslovnih enot](../Images/BusinessUnitsListSL.png)
-
-Uporabite filtre **Omogočeno / Onemogočeno** na levi strani za prikaz aktivnih ali neaktivnih enot.
 
 ## Dejanja
 
@@ -38,7 +38,7 @@ Za dodajanje nove poslovne enote:
 3. Kliknite **Dodaj**, da shranite novo poslovno enoto.
 
 > [!NOTE]
-> Za več podrobnosti o poljih si oglejte zgoraj omenjeno razdelitev [**Shema**](#shema).
+> Za več podrobnosti o poljih si oglejte razdelek [**Polja**](#polja).
 
 ![Dodaj poslovno enoto](../Images/BusinessUnitsNewSL.png)
 

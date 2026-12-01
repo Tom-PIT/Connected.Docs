@@ -17,13 +17,6 @@ Each container acts as a root structure where documents can be grouped into fold
 
 To access this screen, navigate to **Documents / Containers** in the [navigation](../../../Common/UI/Navigation.md).
 
-## Schema
-
-| Field | Description |
-|------|-------------|
-| **Name** | Name of the container (mandatory). |
-| **Enabled** | Indicates whether the container is active and available. |
-
 ## Containers list
 
 ![Containers list](../Images/DocumentsContainers.png "Containers list")
@@ -44,6 +37,13 @@ Each record includes a status indicator to the left of its name:
 
 > [!NOTE]
 > Containers define the **top-level structure** for document organization.
+
+## Fields
+
+| Field | Description |
+|------|-------------|
+| **Name** | Name of the container (mandatory). |
+| **Enabled** | Indicates whether the container is active and available. |
 
 ## Actions
 

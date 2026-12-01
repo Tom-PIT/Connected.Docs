@@ -39,7 +39,31 @@ Različne vrste dokumentov imajo pri storniranju različne učinke:
 - Finančni dokumenti razveljavijo finančne vrednosti.
 - Dobropisi razveljavijo učinek prvotne finančne transakcije.
 
-## Shema
+## Seznam dokumentov storna
+
+Stran **Storno** prikazuje vse dokumente storna. Seznam lahko filtrirate z:
+
+* **Datumi dokumentov**
+* **Pogled**
+
+  * *Osnutki* — dokumenti storna, ustvarjeni, vendar še ne objavljeni
+  * *Potrjeni* — potrjeni dokumenti storna
+* **Avtor**
+* **Skladišče**
+
+Vsaka vrstica prikazuje:
+
+* dokument storna
+* razveljavljen dokument (z navedeno vrsto dokumenta)
+
+Barvni indikatorji:
+
+* **Zelena** — potrjeno
+* **Siva** — osnutek
+
+![Seznam stornov](../Images/ReversalsSL.png)
+
+## Polja
 
 
 <details open markdown="1">
@@ -77,30 +101,6 @@ Različne vrste dokumentov imajo pri storniranju različne učinke:
 | **Količina (kos)** | Količina za razveljavitev — **urejanje dovoljeno**, za delno ali polno razveljavitev. |
 
 </details>
-
-## Seznam dokumentov storna
-
-Stran **Storno** prikazuje vse dokumente storna. Seznam lahko filtrirate z:
-
-* **Datumi dokumentov**
-* **Pogled**
-
-  * *Osnutki* — dokumenti storna, ustvarjeni, vendar še ne objavljeni
-  * *Potrjeni* — potrjeni dokumenti storna
-* **Avtor**
-* **Skladišče**
-
-Vsaka vrstica prikazuje:
-
-* dokument storna
-* razveljavljen dokument (z navedeno vrsto dokumenta)
-
-Barvni indikatorji:
-
-* **Zelena** — potrjeno
-* **Siva** — osnutek
-
-![Seznam stornov](../Images/ReversalsSL.png)
 
 ## Dejanja
 

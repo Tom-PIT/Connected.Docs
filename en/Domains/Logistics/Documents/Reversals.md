@@ -40,7 +40,30 @@ Examples:
 - Financial documents reverse financial values.
 - Credit notes reverse the effect of the original credit transaction.
 
-## Schema
+## List of reversal documents
+
+The **Reversals** page displays all reversal documents. You can filter the list using:
+
+- **Document dates**
+- **View**  
+  - *Drafts* — reversal documents created but not yet published  
+  - *Committed* — confirmed reversal documents  
+- **Author**
+- **Warehouse**
+
+Each row includes:
+
+- The reversal document  
+- The reversed document (with document type)
+
+Color indicators:
+
+- **Green** — committed  
+- **Gray** — draft
+
+![ReversalsList](../Images/Reversals.png)
+
+## Fields
 
 <details open markdown="1">
 <summary><strong>Reversed document section</strong></summary>
@@ -75,29 +98,6 @@ Examples:
 | **Quantity (pc)** | Quantity to reverse — **editable**, used for partial or full reversal. |
 
 </details>
-
-## List of reversal documents
-
-The **Reversals** page displays all reversal documents. You can filter the list using:
-
-- **Document dates**
-- **View**  
-  - *Drafts* — reversal documents created but not yet published  
-  - *Committed* — confirmed reversal documents  
-- **Author**
-- **Warehouse**
-
-Each row includes:
-
-- The reversal document  
-- The reversed document (with document type)
-
-Color indicators:
-
-- **Green** — committed  
-- **Gray** — draft
-
-![ReversalsList](../Images/Reversals.png)
 
 ## Actions
 

@@ -9,13 +9,6 @@ The **Nature of transactions** code list is used for Intrastat and accounting re
 
 To access this screen, go to **Accounting / Management / Intrastat / Nature of transactions** in the [navigation](../../../../Common/UI/Navigation.md).
 
-## Schema
-
-| Field        | Description                                                                 |
-|--------------|-----------------------------------------------------------------------------|
-| Code         | Numeric identifier of the nature of transaction                              |
-| Description  | Explanation of the transaction type                                          |
-
 ## List view
 
 The list view displays all defined nature-of-transaction codes.
@@ -34,6 +27,13 @@ Typical examples include:
 - Processing under contract
 
 ![Nature of transactions list](../../Images/NatureOfTransactionsList.png)
+
+## Fields
+
+| Field        | Description                                                                 |
+|--------------|-----------------------------------------------------------------------------|
+| Code         | Numeric identifier of the nature of transaction                              |
+| Description  | Explanation of the transaction type                                          |
 
 ## Actions
 

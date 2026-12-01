@@ -27,7 +27,28 @@ Bremepisi se uporabljajo po tem, ko je bil račun že izdan:
 
 Bremepisi vplivajo izključno na računovodstvo in ne vplivajo na zalogo.
 
-## Shema
+## Upravljanje
+
+Bremepisi imajo lahko status **Osnutek** ali **Potrjeno**.
+
+### Seznam bremepisov
+
+Seznam bremepisov je mogoče filtrirati po:
+- **Datumih dokumentov**
+- **Pogledu** (Osnutki / Potrjeno)
+- **Stranki**
+
+Vsaka vrstica prikazuje:
+- Stranko  
+- Šifro dokumenta  
+- Datum dokumenta  
+- Znesek bremepisa  
+
+Osnutke je mogoče urejati, potrjeni bremepisi pa so dokončni, razen če so stornirani.
+
+![Seznam bremepisov](../Images/DebitNotesListSL.png "Seznam bremepisov")
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Dokument</strong></summary>
@@ -97,27 +118,6 @@ Bremepisi vplivajo izključno na računovodstvo in ne vplivajo na zalogo.
 | **Intrastat – Statistična vrednost** | Prijavljena statistična vrednost blaga za poročanje Intrastat. |
 
 </details>
-
-## Upravljanje
-
-Bremepisi imajo lahko status **Osnutek** ali **Potrjeno**.
-
-### Seznam bremepisov
-
-Seznam bremepisov je mogoče filtrirati po:
-- **Datumih dokumentov**
-- **Pogledu** (Osnutki / Potrjeno)
-- **Stranki**
-
-Vsaka vrstica prikazuje:
-- Stranko  
-- Šifro dokumenta  
-- Datum dokumenta  
-- Znesek bremepisa  
-
-Osnutke je mogoče urejati, potrjeni bremepisi pa so dokončni, razen če so stornirani.
-
-![Seznam bremepisov](../Images/DebitNotesListSL.png "Seznam bremepisov")
 
 ## Dejanja
 

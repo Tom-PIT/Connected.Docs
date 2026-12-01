@@ -11,24 +11,6 @@ Tickets are organized by **Desk** (for example Maintenance, Sales support, Techn
 
 To access this screen, go to **Customers / Tickets** in the [navigation](../../../Common/UI/Navigation.md).
 
-## Schema
-
-| Field | Description |
-|-----|------------|
-| **Subject** | Short title describing the issue |
-| **Description** | Detailed description of the ticket |
-| **[Desk](../Management/Desks.md)** | Support desk the ticket belongs to |
-| **Channel** | Origin of the ticket (**Web**, **Phone**, **Email**) |
-| **Author** | User who created the ticket |
-| **Assigned** | User responsible for resolving the ticket |
-| **Tags** | Classification labels |
-| **Priority** | Ticket priority level (**Low**, **Normal**, or **High**) |
-| **Estimation** | Estimated effort |
-| **Created** | Ticket creation timestamp |
-| **Activated** | Timestamp when ticket becomes active |
-| **Resolved** | Timestamp when ticket is resolved |
-| **Attachments** | Files attached to the ticket |
-
 ## Tickets list
 
 The list displays **New** and **Active** tickets. At the top of the list, summary cards show:
@@ -67,6 +49,24 @@ Tickets move through the following main statuses:
 - **New** – the ticket has been created but not yet activated
 - **Active** – the ticket is being worked on
 - **Resolved** – the ticket is completed and moved to [**Resolved tickets**](ResolvedTickets.md)
+
+## Fields
+
+| Field | Description |
+|-----|------------|
+| **Subject** | Short title describing the issue |
+| **Description** | Detailed description of the ticket |
+| **[Desk](../Management/Desks.md)** | Support desk the ticket belongs to |
+| **Channel** | Origin of the ticket (**Web**, **Phone**, **Email**) |
+| **Author** | User who created the ticket |
+| **Assigned** | User responsible for resolving the ticket |
+| **Tags** | Classification labels |
+| **Priority** | Ticket priority level (**Low**, **Normal**, or **High**) |
+| **Estimation** | Estimated effort |
+| **Created** | Ticket creation timestamp |
+| **Activated** | Timestamp when ticket becomes active |
+| **Resolved** | Timestamp when ticket is resolved |
+| **Attachments** | Files attached to the ticket |
 
 ## Create a new ticket
 

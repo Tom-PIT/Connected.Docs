@@ -35,7 +35,37 @@ To adjust inventory:
 - Create an [issue](../../Logistics/Documents/Issues.md) document, or  
 - Create a [delivery note](DeliveryNotes.md) followed by an [issue](../../Logistics/Documents/Issues.md).
 
-## Schema
+## Management
+
+Retail proforma invoices support the following states:
+
+- **Draft**
+- **Unpaid invoices**
+- **Partially paid invoices**
+- **Fully paid invoices**
+
+Once published, the **Payment** button becomes available and payments can be recorded.
+
+### List view
+
+The list view can be filtered by:
+
+- **Document dates**
+- **View**
+  - Drafts
+  - Unpaid invoices
+  - Partially paid invoices
+  - Fully paid invoices
+- **Customer**
+
+Each row displays:
+- Customer
+- Document code
+- Document date
+- Paid amount
+- Total amount
+
+## Fields
 
 <details open markdown="1">
 <summary><strong>Document</strong></summary>
@@ -104,36 +134,6 @@ To adjust inventory:
 | **Intrastat – Statistical value** | Declared statistical value of goods for Intrastat reporting. |
 
 </details>
-
-## Management
-
-Retail proforma invoices support the following states:
-
-- **Draft**
-- **Unpaid invoices**
-- **Partially paid invoices**
-- **Fully paid invoices**
-
-Once published, the **Payment** button becomes available and payments can be recorded.
-
-### List view
-
-The list view can be filtered by:
-
-- **Document dates**
-- **View**
-  - Drafts
-  - Unpaid invoices
-  - Partially paid invoices
-  - Fully paid invoices
-- **Customer**
-
-Each row displays:
-- Customer
-- Document code
-- Document date
-- Paid amount
-- Total amount
 
 ## Actions
 

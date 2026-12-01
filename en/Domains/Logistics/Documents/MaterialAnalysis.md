@@ -16,7 +16,13 @@ Material analysis documents list the materials that were received and require an
 
 To access **Material analysis**, go to **Logistics / Documents / Material analysis** in the [navigation](../../../Common/UI/Navigation.md).
 
-## Schema
+## List of material analysis documents
+
+The list shows all material analysis documents created during receiving for materials with configured analyses. Use search or filters to locate entries by status.
+
+![Material Analysis List](../Images/MaterialAnalysisListV2.png)
+
+## Fields
 
 | Field | Description |
 |-------|-------------|
@@ -25,12 +31,6 @@ To access **Material analysis**, go to **Logistics / Documents / Material analys
 | [**Material**](../../Assets/Materials/README.md) | The material under analysis (as defined by the receipt and analysis configuration). |
 | **Source** | Serial number of the material received. |
 | **Status** | Analysis status: **Not set**, **Passed**, or **Failed**. |
-
-## List of material analysis documents
-
-The list shows all material analysis documents created during receiving for materials with configured analyses. Use search or filters to locate entries by status.
-
-![Material Analysis List](../Images/MaterialAnalysisListV2.png)
 
 ## Review a material analysis
 

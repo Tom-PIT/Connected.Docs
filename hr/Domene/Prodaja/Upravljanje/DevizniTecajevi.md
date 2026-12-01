@@ -20,15 +20,6 @@ Svaki tečaj definiran je za prijelaz **iz jedne valute u drugu** na određeni d
 
 Za pristup ovom dokumentu idite na **Prodaja / Upravljanje / Devizni tečajevi** u [navigaciji](../../../Zajednicko/UI/Navigacija.md).
 
-## Shema
-
-| Polje | Opis |
-|-------|------|
-| [**Od valute**](../../../Zajednicko/Upravljanje/Valute.md) | Polazna valuta koja se koristi za preračunavanje. |
-| [**Do valute**](../../../Zajednicko/Upravljanje/Valute.md) | Odredišna valuta u koju se iznos preračunava. |
-| **Datum** | Datum na koji tečaj vrijedi. |
-| **Tečaj** | Vrijednost tečaja koja se koristi za preračunavanje između odabranih valuta. |
-
 ## Upravljanje
 
 Devizni tečajevi unose se ručno te se mogu definirati za različite datume i parove valuta.
@@ -49,6 +40,15 @@ Svaki zapis prikazuje:
 
 - Par valuta (**Od valute → Do valute**)
 - **Tečaj**
+
+## Polja
+
+| Polje | Opis |
+|-------|------|
+| [**Od valute**](../../../Zajednicko/Upravljanje/Valute.md) | Polazna valuta koja se koristi za preračunavanje. |
+| [**Do valute**](../../../Zajednicko/Upravljanje/Valute.md) | Odredišna valuta u koju se iznos preračunava. |
+| **Datum** | Datum na koji tečaj vrijedi. |
+| **Tečaj** | Vrijednost tečaja koja se koristi za preračunavanje između odabranih valuta. |
 
 ## Radnje
 

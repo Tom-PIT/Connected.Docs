@@ -15,20 +15,6 @@ To access this page, go to **Sales / Management / Clause templates for issued in
 > • The partner company exists in the [Business directory](../../../Common/Management/BusinessDirectory.md).  
 > • The clause text exists in the [Predefined texts](../../../Common/Management/PredefinedTexts.md) code list (entity: *Issued invoice*).
 
-## Schema
-
-### Template fields  
-| Field | Description |
-|--------|-------------|
-| **Company** | The company for which the clause template applies. Selected from the [Business directory](../../../Common/Management/BusinessDirectory.md). (mandatory) |
-
-### Clause fields (inside a template)  
-| Field | Description |
-|--------|-------------|
-| **Location** | Where the clause appears on the invoice (top or bottom). |
-| **Ordinal** | Numeric order of appearance (for example, 1, 2, 3…). |
-| **Clause** | A predefined text selected from [Predefined texts](../../../Common/Management/PredefinedTexts.md) (entity = *Issued invoice*). |
-
 ## Management
 
 ### List view
@@ -46,6 +32,20 @@ All clauses assigned to the template are shown in order:
 ![Clause list](../Images/ClauseTemplatesIssuedInvoicesClausesList.png "Clause list")
 
 You may reorder clauses by editing the **Ordinal** value.
+
+## Fields
+
+### Template fields  
+| Field | Description |
+|--------|-------------|
+| **Company** | The company for which the clause template applies. Selected from the [Business directory](../../../Common/Management/BusinessDirectory.md). (mandatory) |
+
+### Clause fields (inside a template)  
+| Field | Description |
+|--------|-------------|
+| **Location** | Where the clause appears on the invoice (top or bottom). |
+| **Ordinal** | Numeric order of appearance (for example, 1, 2, 3…). |
+| **Clause** | A predefined text selected from [Predefined texts](../../../Common/Management/PredefinedTexts.md) (entity = *Issued invoice*). |
 
 ## Actions
 

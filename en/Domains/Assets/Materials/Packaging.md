@@ -20,21 +20,6 @@ Packaging defines how a material is packaged, including quantity, weight, dimens
 
 To access packaging configuration, go to: **Assets / Materials / Packaging** in the [navigation](../../../Common/UI/Navigation.md).
 
-## Schema
-
-| Field | Description |
-|-------|-------------|
-| **Material type** | The material category this packaging is assigned to (for example, Products, Semi products, Repro materials, Raw materials). |
-| **Entity** | The specific material record selected within the chosen material type. |
-| **EAN** | Unique packaging identifier. Also used for labeling. |
-| **Quantity (pc)** | Number of items included inside one package. |
-| **Alternative measure unit** | (Optional) Alternative unit of measure for packaging content. |
-| **Net weight (kg)** | Weight excluding packaging. |
-| **Gross weight (kg)** | Weight including packaging. |
-| **Width (mm)** | Width dimension in millimeters. |
-| **Height (mm)** | Height dimension in millimeters. |
-| **Depth (mm)** | Depth dimension in millimeters. |
-
 ## Management
 
 To assign packaging to a material, you must first select the **Material type** (for example, Products, Semi products) and then the specific **Entity** on the left side of the screen.
@@ -55,6 +40,21 @@ The list shows:
 - A **Labels** tag
 
 A search field is available in the upper-right corner.
+
+## Fields
+
+| Field | Description |
+|-------|-------------|
+| **Material type** | The material category this packaging is assigned to (for example, Products, Semi products, Repro materials, Raw materials). |
+| **Entity** | The specific material record selected within the chosen material type. |
+| **EAN** | Unique packaging identifier. Also used for labeling. |
+| **Quantity (pc)** | Number of items included inside one package. |
+| **Alternative measure unit** | (Optional) Alternative unit of measure for packaging content. |
+| **Net weight (kg)** | Weight excluding packaging. |
+| **Gross weight (kg)** | Weight including packaging. |
+| **Width (mm)** | Width dimension in millimeters. |
+| **Height (mm)** | Height dimension in millimeters. |
+| **Depth (mm)** | Depth dimension in millimeters. |
 
 ## Actions
 

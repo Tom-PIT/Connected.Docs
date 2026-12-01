@@ -9,7 +9,19 @@ The **Users** code list contains all user accounts registered in the system. Use
 
 To access the Users page, go to **System / Users** in the [navigation](../../../Common/UI/Navigation.md).
 
-## Schema
+## Management
+
+You can access the **Users** code list from **System / Users** in the [navigation](../../../Common/UI/Navigation.md). The list displays all system users with their status indicators:
+
+- **Green** — Active  
+- **Grey** — Inactive or Locked  
+
+You may **search**, **sort**, or open a user to edit its details.
+
+![Users List](../Images/UserList.png "Users List")
+
+
+## Fields
 
 | Field | Description |
 |-------|-------------|
@@ -23,19 +35,6 @@ To access the Users page, go to **System / Users** in the [navigation](../../../
 | **Status** | User status: *Active*, *Inactive*, or *Locked*. |
 | **Time zone** | Defines the user’s default time zone for all date- and time-related operations. |
 | **Language** | User interface language (Default, Slovenian, English). |
-
-
-## Management
-
-You can access the **Users** code list from **System / Users** in the [navigation](../../../Common/UI/Navigation.md). The list displays all system users with their status indicators:
-
-- **Green** — Active  
-- **Grey** — Inactive or Locked  
-
-You may **search**, **sort**, or open a user to edit its details.
-
-![Users List](../Images/UserList.png "Users List")
-
 
 ## Actions
 

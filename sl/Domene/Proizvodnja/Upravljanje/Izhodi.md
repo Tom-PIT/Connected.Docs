@@ -15,19 +15,6 @@ Za dostop do te strani odprite verzijo procesa v **Proizvodnja / Upravljanje / [
 > [!TIP]
 > Za celovit prikaz si oglejte video vodič **[Vhodi in izhodi](https://www.youtube.com/watch?v=647sT70tNZc)**.
 
-## Shema
-
-| Polje | Opis |
-|------|------|
-| **Entiteta** | Izberite, ali se izhod nanaša na **[Material](../../Sredstva/Materiali/README.md)** ali na oznako materiala. |
-| **Tip** | Kategorija materiala, ki nastane: <br>• **[Izdelki](../../Sredstva/Materiali/Izdelki.md)**<br>• **[Surovine](../../Sredstva/Materiali/Surovine.md)**<br>• **[Repro materiali](../../Sredstva/Materiali/ReproMateriali.md)**<br>• **[Polizdelki](../../Sredstva/Materiali/Polizdelki.md)** |
-| **Material** | Konkreten material ali izdelek, ki nastane v operaciji. |
-| **Tip kalkulacije** | Določa način izračuna količine: **Dinamično** ali **Statično**. |
-| **Količina** | Nastala količina. Merska enota je odvisna od izbranega materiala (kos, kg, m itd.). |
-| **Tip izhoda** | Dodatna razvrstitev izhoda (spustni seznam). |
-| **Oznake** | Neobvezne oznake za kategorizacijo izhoda. |
-| **Vrstni red** | Določa zaporedje prikaza izhodov. |
-
 ## Seznamski pogled
 
 Seznam prikazuje vse izhode, ki pripadajo izbrani operaciji. Vsaka vrstica prikazuje material, njegov tip in količino.
@@ -39,6 +26,19 @@ Seznam prikazuje vse izhode, ki pripadajo izbrani operaciji. Vsaka vrstica prika
 Meni v zgornjem desnem kotu zaslona omogoča hiter dostop do naslednjih dejanj:
 
 - **Izbriši vse izhode** – Izbriše vse izhode, povezane z operacijo.
+
+## Polja
+
+| Polje | Opis |
+|------|------|
+| **Entiteta** | Izberite, ali se izhod nanaša na **[Material](../../Sredstva/Materiali/README.md)** ali na oznako materiala. |
+| **Tip** | Kategorija materiala, ki nastane: <br>• **[Izdelki](../../Sredstva/Materiali/Izdelki.md)**<br>• **[Surovine](../../Sredstva/Materiali/Surovine.md)**<br>• **[Repro materiali](../../Sredstva/Materiali/ReproMateriali.md)**<br>• **[Polizdelki](../../Sredstva/Materiali/Polizdelki.md)** |
+| **Material** | Konkreten material ali izdelek, ki nastane v operaciji. |
+| **Tip kalkulacije** | Določa način izračuna količine: **Dinamično** ali **Statično**. |
+| **Količina** | Nastala količina. Merska enota je odvisna od izbranega materiala (kos, kg, m itd.). |
+| **Tip izhoda** | Dodatna razvrstitev izhoda (spustni seznam). |
+| **Oznake** | Neobvezne oznake za kategorizacijo izhoda. |
+| **Vrstni red** | Določa zaporedje prikaza izhodov. |
 
 ## Dodati nov izhod
 

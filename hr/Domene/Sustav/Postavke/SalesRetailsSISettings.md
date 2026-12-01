@@ -35,7 +35,7 @@ Konfiguracija obuhvaća dvije vrste certifikata:
 
 Promjenom ove opcije mijenja se mjesto na koje se šalju fiskalni podaci.
 
-## Shema
+## Polja
 
 | Polje | Opis |
 |------|-------------|

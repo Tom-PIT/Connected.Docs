@@ -19,7 +19,27 @@ Postupak zaprimanja bilježi ključne informacije poput materijala, [pakiranja](
 
 Za pristup primkama otvorite **Logistika / Dokumenti / Primke** u [navigaciji](../../../Zajednicko/UI/Navigacija.md).
 
-## Shema
+## Popis primki
+
+Na zaslonu **Primke** prikazane su sve primke. Dokumente možete pronaći pretraživanjem ili pomoću filtera na lijevoj strani:
+
+- **Datumi dokumenata**
+- **Pogled**
+    - **Nacrti** — dokumenti koji još nisu objavljeni
+    - **Obrađen** — objavljeni dokumenti
+- **Autor**
+- **Skladište**
+
+Boja indikatora uz dokument označava njegov status:
+
+- **Zelena** — obrađen
+- **Siva** — nacrt
+
+Kliknite dokument za otvaranje njegovih pojedinosti.
+
+![Primke](../Images/ReceivesHR.png "Primke")
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Dokument</strong></summary>
@@ -81,26 +101,6 @@ Ovaj odjeljak prikazuje se kada je Intrastat omogućen i kada je dobavljač iz d
 | **Statistička vrijednost** | Dodatna statistička vrijednost propisana zakonskim zahtjevima. |
 
 </details>
-
-## Popis primki
-
-Na zaslonu **Primke** prikazane su sve primke. Dokumente možete pronaći pretraživanjem ili pomoću filtera na lijevoj strani:
-
-- **Datumi dokumenata**
-- **Pogled**
-    - **Nacrti** — dokumenti koji još nisu objavljeni
-    - **Obrađen** — objavljeni dokumenti
-- **Autor**
-- **Skladište**
-
-Boja indikatora uz dokument označava njegov status:
-
-- **Zelena** — obrađen
-- **Siva** — nacrt
-
-Kliknite dokument za otvaranje njegovih pojedinosti.
-
-![Primke](../Images/ReceivesHR.png "Primke")
 
 ## Radnje
 

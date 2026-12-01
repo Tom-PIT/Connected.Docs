@@ -9,13 +9,6 @@ Job titles are part of the **Customer Support** module and define the roles that
 
 To access this page, go to **Customer Support / Management / Job titles** in the [navigation](../../Common/UI/Navigation.md).
 
-## Schema
-
-| Field | Description |
-|-------|-------------|
-| **Name** | The job title or role (for example, *Account Manager*, *Director*) (required). |
-| **Active** | Indicates whether the job title is available for selection when creating contacts. |
-
 ## List view
 
 The list displays all job titles defined in the system.
@@ -23,6 +16,13 @@ The list displays all job titles defined in the system.
 ![Job titles list](../Images/JobTitlesList.png)
 
 Use the **Enabled / Disabled** filters on the left to show active or inactive titles.
+
+## Fields
+
+| Field | Description |
+|-------|-------------|
+| **Name** | The job title or role (for example, *Account Manager*, *Director*) (required). |
+| **Active** | Indicates whether the job title is available for selection when creating contacts. |
 
 ## Actions
 
@@ -35,7 +35,7 @@ To create a new job title, follow these steps:
 3. Click **Add** to save the new job title.
 
 > [!NOTE]
-> For more details on the fields, see the [**Schema**](#schema) section above. 
+> For more details on the fields, see the [**Fields**](#fields) section. 
 
 ![Add new job title](../Images/JobTitlesNew.png)
 

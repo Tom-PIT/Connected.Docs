@@ -14,15 +14,6 @@ Za otvaranje **Bankovnih računa** kliknite karticu ispod odgovarajućeg zapisa 
 
 ![Kartica Bankovni računi](../Images/BankAccountsButtonHR.png)
 
-## Shema
-
-| Polje | Opis |
-|-------|------|
-| [**Banka**](Banke.md) | Banka u kojoj je otvoren račun. Odabire se iz šifrarnika **Banke** (obavezno). |
-| **IBAN** | Međunarodni broj bankovnog računa (obavezno). |
-| **Aktivan** | Označava može li se račun koristiti u dokumentima. |
-| **Upotrijebi masku** | Prikazuje IBAN u formatiranom obliku (s razmacima i grupiranjem) bez promjene njegove vrijednosti. |
-
 ## Popis
 
 Popis **Bankovnih računa** prikazuje sve bankovne račune povezane s odabranim zapisom u **Poslovnom imeniku**.
@@ -30,6 +21,15 @@ Popis **Bankovnih računa** prikazuje sve bankovne račune povezane s odabranim 
 ![Popis bankovnih računa](../Images/BankAccountsListHR.png)
 
 Pomoću filtara na lijevoj strani (**Omogućeno / Onemogućeno**) možete prikazati samo aktivne ili neaktivne bankovne račune.
+
+## Polja
+
+| Polje | Opis |
+|-------|------|
+| [**Banka**](Banke.md) | Banka u kojoj je otvoren račun. Odabire se iz šifrarnika **Banke** (obavezno). |
+| **IBAN** | Međunarodni broj bankovnog računa (obavezno). |
+| **Aktivan** | Označava može li se račun koristiti u dokumentima. |
+| **Upotrijebi masku** | Prikazuje IBAN u formatiranom obliku (s razmacima i grupiranjem) bez promjene njegove vrijednosti. |
 
 ## Radnje
 
@@ -46,7 +46,7 @@ Za dodavanje novog bankovnog računa:
 3. Kliknite **Dodaj** za spremanje novog bankovnog računa ili **Poništi** za povratak na popis bez spremanja.
 
 > [!NOTE]
-> Više informacija o pojedinim poljima nalazi se u odjeljku [**Shema**](#shema).
+> Više informacija o pojedinim poljima nalazi se u odjeljku [**Polja**](#polja).
 
 ### Urediti postojeći bankovni račun
 

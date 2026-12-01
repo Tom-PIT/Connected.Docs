@@ -55,7 +55,7 @@ Tim postavkama pristupate na način da idete na **Sustav / Postavke** i u popisu
 
 ![Podaci o organizaciji](../Images/ConfigurationSystemOrganization1HR.png "Podaci o organizaciji")
 
-### Shema
+### Polja
 
 | Polje | Opis |
 |---|---|

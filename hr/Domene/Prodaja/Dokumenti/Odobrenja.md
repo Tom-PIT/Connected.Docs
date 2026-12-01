@@ -27,7 +27,30 @@ Odobrenja se koriste nakon što je izlazni račun već izdan:
 
 Odobrenja utječu samo na računovodstvo i ne utječu na stanje zaliha.
 
-## Shema
+## Upravljanje
+
+Odobrenja mogu biti u statusima **Nacrt** i **Potvrđeno**.
+
+### Prikaz popisa
+
+Popis odobrenja može se filtrirati prema:
+
+- **Datumima dokumenata**
+- **Pogledu** (Nacrt / Potvrđeno)
+- **Kupcu**
+
+Svaki red prikazuje:
+
+- Kupca
+- Oznaku dokumenta
+- Datum dokumenta
+- Iznos odobrenja (negativna vrijednost)
+
+Dokumenti u statusu **Nacrt** mogu se uređivati, dok su **Potvrđena** odobrenja konačna.
+
+![Popis odobrenja](../Images/CreditNotesListHR.png)
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Dokument</strong></summary>
@@ -98,29 +121,6 @@ Odobrenja utječu samo na računovodstvo i ne utječu na stanje zaliha.
 | **Iznos** | Iznos dodijeljen odabranom načinu plaćanja. |
 
 </details>
-
-## Upravljanje
-
-Odobrenja mogu biti u statusima **Nacrt** i **Potvrđeno**.
-
-### Prikaz popisa
-
-Popis odobrenja može se filtrirati prema:
-
-- **Datumima dokumenata**
-- **Pogledu** (Nacrt / Potvrđeno)
-- **Kupcu**
-
-Svaki red prikazuje:
-
-- Kupca
-- Oznaku dokumenta
-- Datum dokumenta
-- Iznos odobrenja (negativna vrijednost)
-
-Dokumenti u statusu **Nacrt** mogu se uređivati, dok su **Potvrđena** odobrenja konačna.
-
-![Popis odobrenja](../Images/CreditNotesListHR.png)
 
 ## Radnje
 

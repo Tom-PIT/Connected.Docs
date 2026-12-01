@@ -12,7 +12,31 @@ To access this screen, go to **Accounting / Ledger / Bank statements** in the [n
 > [!NOTE]
 > When a bank statement is published, the system automatically creates a corresponding journal entry. This journal entry can be viewed under **Connected documents** on the bank statement.
 
-## Schema
+## Management
+
+### List view
+
+The list view displays all bank statements.
+
+![Bank Statements List](../Images/BankStatementsList.png "Bank Statements List")
+
+Available filters:
+
+* **View**
+
+  * Draft
+  * Committed
+
+Committed bank statements are visually marked to indicate that they have been posted to the ledger.
+
+### Document states
+
+Bank statements can be in one of the following states:
+
+* **Draft** – The statement is editable and bank movements can be added or modified.
+* **Committed** – The statement is published and its related journal entry has been created.
+
+## Fields
 
 <details open markdown="1">
 <summary><strong>Document</strong></summary>
@@ -37,30 +61,6 @@ To access this screen, go to **Accounting / Ledger / Bank statements** in the [n
 | **Description**       | Description of the bank transaction.                 |
 
 </details>
-
-## Management
-
-### List view
-
-The list view displays all bank statements.
-
-![Bank Statements List](../Images/BankStatementsList.png "Bank Statements List")
-
-Available filters:
-
-* **View**
-
-  * Draft
-  * Committed
-
-Committed bank statements are visually marked to indicate that they have been posted to the ledger.
-
-### Document states
-
-Bank statements can be in one of the following states:
-
-* **Draft** – The statement is editable and bank movements can be added or modified.
-* **Committed** – The statement is published and its related journal entry has been created.
 
 ## Actions
 

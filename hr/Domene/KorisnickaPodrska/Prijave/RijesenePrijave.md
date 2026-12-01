@@ -9,22 +9,6 @@ Ekran **Riješene prijave** prikazuje pregled prijava koje su završile svoj ži
 
 Do ovog ekrana dolazite tako da u [navigaciji](../../../Zajednicko/UI/Navigacija.md) odaberete **Korisnička podrška / Prijave / Riješene prijave**.
 
-## Shema
-
-| Polje | Opis |
-|-----|------------|
-| **Predmet** | Kratki naslov riješenog problema |
-| **Broj** | Jedinstveni identifikator prijave |
-| **[Područje](../Upravljanje/Podrucja.md)** | Područje kojem prijava pripada |
-| **Kanal** | Izvor prijave (**Internet**, **Telefon**, **E-mail**) |
-| **Autor** | Korisnik koji je stvorio prijavu |
-| **Dodijeljeno** | Korisnik koji je obradio prijavu |
-| **[Oznake](Prijave.md#shema)** | Oznake za razvrstavanje |
-| **Prioritet** | Razina prioriteta prijave (**Nizak**, **Uobičajen**, **Visok**) |
-| **Kreirano** | Vremenska oznaka stvaranja prijave |
-| **Aktiviran** | Vremenska oznaka kada je prijava postala aktivna |
-| **Riješeno** | Vremenska oznaka kada je prijava riješena |
-
 ## Popis riješenih prijava
 
 Popis prikazuje sve prijave sa statusom **Riješeno**.
@@ -71,6 +55,22 @@ Kada se prijava ponovno otvori:
 - uklanja se s popisa **Riješene prijave**
 - ponovno se pojavljuje na ekranu [**Prijave**](Prijave.md)
 - njezin se status ažurira u skladu s odabirom
+
+## Polja
+
+| Polje | Opis |
+|-----|------------|
+| **Predmet** | Kratki naslov riješenog problema |
+| **Broj** | Jedinstveni identifikator prijave |
+| **[Područje](../Upravljanje/Podrucja.md)** | Područje kojem prijava pripada |
+| **Kanal** | Izvor prijave (**Internet**, **Telefon**, **E-mail**) |
+| **Autor** | Korisnik koji je stvorio prijavu |
+| **Dodijeljeno** | Korisnik koji je obradio prijavu |
+| **[Oznake](Prijave.md#polja)** | Oznake za razvrstavanje |
+| **Prioritet** | Razina prioriteta prijave (**Nizak**, **Uobičajen**, **Visok**) |
+| **Kreirano** | Vremenska oznaka stvaranja prijave |
+| **Aktiviran** | Vremenska oznaka kada je prijava postala aktivna |
+| **Riješeno** | Vremenska oznaka kada je prijava riješena |
 
 ## Izbornik
 

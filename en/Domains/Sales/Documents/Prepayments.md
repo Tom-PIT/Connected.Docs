@@ -22,7 +22,28 @@ Prepayments are used when a customer pays part of the amount in advance. They in
 
 Prepayments track received funds and do not affect inventory.
 
-## Schema
+## Management
+
+Prepayments can have **Draft** and **Committed** states.
+
+### List view
+
+![Prepayments list](../Images/PrepaymentsList.png "Prepayments list")
+
+The prepayments list can be filtered by:
+- **Document dates**
+- **View** (Draft / Committed)
+- **Customer**
+
+Each row displays:
+- Customer name  
+- Document code  
+- Document date  
+- Prepayment amount  
+
+Drafts can be edited; committed prepayments are final unless reversed.
+
+## Fields
 
 <details open markdown="1">
 <summary><strong>Document</strong></summary>
@@ -103,27 +124,6 @@ Prepayments track received funds and do not affect inventory.
 | **Intrastat – Statistical value** | Declared statistical value of goods for Intrastat reporting. |
 
 </details>
-
-## Management
-
-Prepayments can have **Draft** and **Committed** states.
-
-### List view
-
-![Prepayments list](../Images/PrepaymentsList.png "Prepayments list")
-
-The prepayments list can be filtered by:
-- **Document dates**
-- **View** (Draft / Committed)
-- **Customer**
-
-Each row displays:
-- Customer name  
-- Document code  
-- Document date  
-- Prepayment amount  
-
-Drafts can be edited; committed prepayments are final unless reversed.
 
 ## Actions
 

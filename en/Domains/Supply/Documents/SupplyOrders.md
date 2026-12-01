@@ -29,44 +29,6 @@ flowchart LR
   class SU current
 ```
 
-## Schema
-
-<details open markdown="1">
-<summary><strong>Document</strong></summary>
-
-| Field | Description |
-|-------|-------------|
-| [**Code**](../../../Common/UI/DocumentCodes.md) | System-generated identifier of the supply order. |
-| **Vendor** | Vendor providing the materials or services, selected from the [Business directory](../../../Common/Management/BusinessDirectory.md). |
-| **Document date** | Date when the supply order is created. |
-| **Supply date** | Planned supply or delivery date for the requested materials (mandatory). |
-| **Rebate** | Optional discount applied to the entire supply order. |
-| **[Cost center](../../../Common/Management/CostCenters.md)** | Internal cost center associated with this purchase. |
-| **Offer code** | Optional reference to the vendor’s offer or external document. |
-| **Delivery – Company / Address** | Delivery location details, taken from the Business directory or manually adjusted if needed. |
-| **Top content** | Predefined introductory text from [Predefined texts](../../../Common/Management/PredefinedTexts.md) (entity: *Supply order*). |
-| **Bottom content** | Closing or legal statements from predefined texts. |
-| **Details** | List of ordered materials or expenses, including quantities, prices, taxes, and delivery information. |
-
-</details>
-
-<details markdown="1">
-<summary><strong>Details</strong></summary>
-
-| Field | Description |
-|--------|-------------|
-| **[Material](../../Assets/Materials/README.md)** | Material being purchased. |
-| **EAN** | Barcode identifier for the material (optional). |
-| **Quantity** | Ordered quantity. |
-| **Supply date** | Specific supply date for this material line. |
-| **Net price (per unit)** | Unit price taken from supplier material records or entered manually. |
-| **Discount (%)** | Optional discount applied to this specific detail line. |
-| **[Tax rate](../../../Common/Management/TaxRates.md)** | Applied tax rule. If a **0%** tax rate is defined, it is automatically applied when ordering from a supplier located outside the home country. |
-| **Supplier code** | Vendor’s internal code/reference for the selected material. |
-| **Total cost** | Line total (quantity × net price − discount + tax). |
-
-</details>
-
 ## Management
 
 ### Document states
@@ -105,6 +67,44 @@ At the top of the Supply orders list, the system displays two key indicators sum
 - **Reversal state: Reversed**  
 - **Vendor**  
 - Search bar  
+
+## Fields
+
+<details open markdown="1">
+<summary><strong>Document</strong></summary>
+
+| Field | Description |
+|-------|-------------|
+| [**Code**](../../../Common/UI/DocumentCodes.md) | System-generated identifier of the supply order. |
+| **Vendor** | Vendor providing the materials or services, selected from the [Business directory](../../../Common/Management/BusinessDirectory.md). |
+| **Document date** | Date when the supply order is created. |
+| **Supply date** | Planned supply or delivery date for the requested materials (mandatory). |
+| **Rebate** | Optional discount applied to the entire supply order. |
+| **[Cost center](../../../Common/Management/CostCenters.md)** | Internal cost center associated with this purchase. |
+| **Offer code** | Optional reference to the vendor’s offer or external document. |
+| **Delivery – Company / Address** | Delivery location details, taken from the Business directory or manually adjusted if needed. |
+| **Top content** | Predefined introductory text from [Predefined texts](../../../Common/Management/PredefinedTexts.md) (entity: *Supply order*). |
+| **Bottom content** | Closing or legal statements from predefined texts. |
+| **Details** | List of ordered materials or expenses, including quantities, prices, taxes, and delivery information. |
+
+</details>
+
+<details markdown="1">
+<summary><strong>Details</strong></summary>
+
+| Field | Description |
+|--------|-------------|
+| **[Material](../../Assets/Materials/README.md)** | Material being purchased. |
+| **EAN** | Barcode identifier for the material (optional). |
+| **Quantity** | Ordered quantity. |
+| **Supply date** | Specific supply date for this material line. |
+| **Net price (per unit)** | Unit price taken from supplier material records or entered manually. |
+| **Discount (%)** | Optional discount applied to this specific detail line. |
+| **[Tax rate](../../../Common/Management/TaxRates.md)** | Applied tax rule. If a **0%** tax rate is defined, it is automatically applied when ordering from a supplier located outside the home country. |
+| **Supplier code** | Vendor’s internal code/reference for the selected material. |
+| **Total cost** | Line total (quantity × net price − discount + tax). |
+
+</details>
 
 ## Actions
 

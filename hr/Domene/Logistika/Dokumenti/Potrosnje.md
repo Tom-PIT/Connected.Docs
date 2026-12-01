@@ -11,7 +11,20 @@ Za evidentiranje utroška materijala u proizvodnji pogledajte **[Potrošnja](../
 
 Za pristup dokumentu **Potrošnje** otvorite **Logistika / Dokumenti / Potrošnje** u [navigaciji](../../../Zajednicko/UI/Navigacija.md).
 
-## Shema
+## Popis dokumenata potrošnje
+
+Stranica **Potrošnje** prikazuje sve dokumente potrošnje nastale tijekom izvršavanja proizvodnje. Popis možete filtrirati pomoću:
+
+- **Datumi dokumenata**
+- **Pogled**
+    - *Nacrt* — potrošnja je još u tijeku
+    - *Potvrđeno* — dovršeni dokument potrošnje
+- **Autor**
+- **Skladište**
+
+![Consumptions list](../Images/ConsumptionsListHR.png)
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Dokument</strong></summary>
@@ -34,19 +47,6 @@ Za pristup dokumentu **Potrošnje** otvorite **Logistika / Dokumenti / Potrošnj
 | **Količina** | Evidentirana količina utrošenog materijala. |
 
 </details>
-
-## Popis dokumenata potrošnje
-
-Stranica **Potrošnje** prikazuje sve dokumente potrošnje nastale tijekom izvršavanja proizvodnje. Popis možete filtrirati pomoću:
-
-- **Datumi dokumenata**
-- **Pogled**
-    - *Nacrt* — potrošnja je još u tijeku
-    - *Potvrđeno* — dovršeni dokument potrošnje
-- **Autor**
-- **Skladište**
-
-![Consumptions list](../Images/ConsumptionsListHR.png)
 
 ## Radnje
 

@@ -9,13 +9,6 @@ The **Place of delivery** code list is used for Intrastat and accounting reporti
 
 To access this screen, go to **Accounting / Management / Intrastat / Place of delivery** in the [navigation](../../../../Common/UI/Navigation.md).
 
-## Schema
-
-| Field        | Description                                                                 |
-|--------------|-----------------------------------------------------------------------------|
-| Code         | Numeric identifier of the place of delivery                                 |
-| Description  | Explanation of the delivery location category                                |
-
 ## List view
 
 The list view displays all defined place-of-delivery codes.
@@ -32,6 +25,13 @@ Example values include:
 - Delivery outside the European Union
 
 ![Place of delivery list](../../Images/PlaceOfDeliveryList.png)
+
+## Fields
+
+| Field        | Description                                                                 |
+|--------------|-----------------------------------------------------------------------------|
+| Code         | Numeric identifier of the place of delivery                                 |
+| Description  | Explanation of the delivery location category                                |
 
 ## Actions
 

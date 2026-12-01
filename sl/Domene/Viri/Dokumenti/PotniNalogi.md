@@ -9,7 +9,20 @@ Potni nalogi se uporabljajo za evidentiranje in upravljanje službenih poti zapo
 
 Za dostop do dokumentov **Potni nalogi** pojdite na **Viri / Dokumenti / Potni nalogi** v [navigaciji](../../../Skupno/UI/Navigacija.md).
 
-## Shema
+## Seznamski pogled
+
+Seznam prikazuje vse potne naloge ter pregled skupnih stroškov poti.
+
+![Seznam potnih nalogov](../Images/TravelOrdersListSL.png "Seznam potnih nalogov")
+
+### Filtri
+
+- **Datumi dokumentov**
+- **Pogled** — Osnutek / Objavljeno
+- **Podjetje**
+- **Zaposleni**
+
+## Polja
 
 | Polje | Opis |
 |------|------|
@@ -66,22 +79,9 @@ Vrednosti dnevnic (znižane, polovične, polne) se izračunajo samodejno glede n
 | **Cena** | Znesek stroška (npr. *0,00 €*). |
 | **Opis** | Neobvezen opis. |
 
-## Seznamski pogled
-
-Seznam prikazuje vse potne naloge ter pregled skupnih stroškov poti.
-
-![Seznam potnih nalogov](../Images/TravelOrdersListSL.png "Seznam potnih nalogov")
-
-### Filtri
-
-- **Datumi dokumentov**
-- **Pogled** — Osnutek / Objavljeno
-- **Podjetje**
-- **Zaposleni**
-
 ## Dejanja
 
-Pri ustvarjanju ali urejanju potnega naloga so na voljo polja, opisana v razdelku [**Shema**](#shema).
+Pri ustvarjanju ali urejanju potnega naloga so na voljo polja, opisana v razdelku [**Polja**](#polja).
 
 ### Ustvariti novi potni nalog
 

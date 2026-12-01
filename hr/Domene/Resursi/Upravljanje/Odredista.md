@@ -9,16 +9,6 @@ Definirajte **unaprijed određena odredišta putovanja** koja se koriste pri stv
 
 Do ovog popisa dolazite tako da u [navigaciji](../../../Zajednicko/UI/Navigacija.md) odaberete **Resursi / Upravljanje / Odredišta**.
 
-## Shema
-
-| Polje | Opis |
-|------|------|
-| **Ime** | Opisni naziv odredišta (na primjer: *Main Office – Alpine Timber Supply d.o.o.*). |
-| **Početak** | Početna adresa putovanja, obično glavna lokacija tvrtke. |
-| **Odredište** | Ciljna adresa putovanja. |
-| **Udaljenost** | Udaljenost između početka i odredišta. |
-| [**Mjerna jedinica**](../../../Zajednicko/Upravljanje/MjerneJedinice.md) | Jedinica za udaljenost (na primjer kilometar). |
-
 ## Upravljanje
 
 ### Popis
@@ -34,12 +24,22 @@ Svaki redak prikazuje:
 
 Klik na odredište otvara ga za uređivanje.
 
+## Polja
+
+| Polje | Opis |
+|------|------|
+| **Ime** | Opisni naziv odredišta (na primjer: *Main Office – Alpine Timber Supply d.o.o.*). |
+| **Početak** | Početna adresa putovanja, obično glavna lokacija tvrtke. |
+| **Odredište** | Ciljna adresa putovanja. |
+| **Udaljenost** | Udaljenost između početka i odredišta. |
+| [**Mjerna jedinica**](../../../Zajednicko/Upravljanje/MjerneJedinice.md) | Jedinica za udaljenost (na primjer kilometar). |
+
 ## Radnje
 
 ### Dodavanje novog odredišta
 
 1. Kliknite [gumb radnji](../../../Zajednicko/UI/AkcijskiGumb.md) da biste stvorili novo odredište.
-2. Ispunite polja opisana u odjeljku [**Shema**](#shema).
+2. Ispunite polja opisana u odjeljku [**Polja**](#polja).
 3. Kliknite **Dodaj** da biste spremili.
 
 ![Dodavanje odredišta](../Images/TravelDestinationsNewHR.png "Dodavanje odredišta")

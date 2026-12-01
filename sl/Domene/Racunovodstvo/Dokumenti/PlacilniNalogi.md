@@ -15,7 +15,39 @@ Za dostop do tega zaslona pojdite na **Računovodstvo / Banka / Plačilni nalogi
 > - Plačilni nalogi se praviloma ustvarijo na podlagi **prejetih računov**.
 > - Objava plačilnega naloga **ne pomeni samodejne izvedbe bančnega plačila**.
 
-## Shema
+## Seznam
+
+Seznam prikazuje vse plačilne naloge in omogoča filtriranje za lažje upravljanje.
+
+![Seznam plačilnih nalogov](../Images/PaymentOrdersListSL.png "Seznam plačilnih nalogov")
+
+Na voljo so naslednji filtri:
+
+- **Datum dokumenta**
+- **Pogled**
+  - Osnutek
+  - Neplačani
+  - Plačani
+- **Bančni račun organizacije**
+
+Vsaka vrstica prikazuje dokument, prejemnika, datum in znesek.
+
+## Potek stanj
+
+Plačilni nalogi sledijo enostavnemu življenjskemu ciklu:
+
+1. **Osnutek**
+   - Plačilni nalog je v pripravi
+   - Polja je mogoče urejati
+
+2. **Neplačani**
+   - Plačilni nalog je objavljen
+   - Plačilo še ni izvedeno
+
+3. **Plačani**
+   - Plačilo je bilo zaključeno
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Dokument</strong></summary>
@@ -56,38 +88,6 @@ Za dostop do tega zaslona pojdite na **Računovodstvo / Banka / Plačilni nalogi
 | **Sklic** | Sklic prejemnika (obvezno). |
 
 </details>
-
-## Seznam
-
-Seznam prikazuje vse plačilne naloge in omogoča filtriranje za lažje upravljanje.
-
-![Seznam plačilnih nalogov](../Images/PaymentOrdersListSL.png "Seznam plačilnih nalogov")
-
-Na voljo so naslednji filtri:
-
-- **Datum dokumenta**
-- **Pogled**
-  - Osnutek
-  - Neplačani
-  - Plačani
-- **Bančni račun organizacije**
-
-Vsaka vrstica prikazuje dokument, prejemnika, datum in znesek.
-
-## Potek stanj
-
-Plačilni nalogi sledijo enostavnemu življenjskemu ciklu:
-
-1. **Osnutek**
-   - Plačilni nalog je v pripravi
-   - Polja je mogoče urejati
-
-2. **Neplačani**
-   - Plačilni nalog je objavljen
-   - Plačilo še ni izvedeno
-
-3. **Plačani**
-   - Plačilo je bilo zaključeno
 
 ## Dejanja
 

@@ -13,20 +13,20 @@ Bančni računi so prikazani kot oznaka pod vsakim vnosom v poslovnem imeniku. K
 
 ![Oznaka bančnih računov](../Images/BankAccountsButtonSL.png)
 
-## Shema
-| Polje | Opis |
-|-------|------|
-| [**Banka**](Banke.md) | Finančna institucija, ki zagotavlja račun. Izbrana iz šifranta **Banke** (obvezno). |
-| **IBAN** | Celotna mednarodna številka bančnega računa (obvezno). |
-| **Aktiven** | Označuje, ali se lahko račun uporablja v dokumentih. |
-| **Uporabljaj IBAN masko** | Vizualno oblikuje IBAN (presledki in skupine) brez spreminjanja vrednosti. |
-
 ## Seznamski pogled
 Seznam bančnih računov prikazuje vse račune, povezane z izbranim vnosom v Poslovnem imeniku.
 
 ![Seznam bančnih računov](../Images/BankAccountsListSL.png)
 
 Uporabite filtre na levi strani (Omogočeno / Onemogočeno) za prikaz samo aktivnih ali neaktivnih računov.
+
+## Polja
+| Polje | Opis |
+|-------|------|
+| [**Banka**](Banke.md) | Finančna institucija, ki zagotavlja račun. Izbrana iz šifranta **Banke** (obvezno). |
+| **IBAN** | Celotna mednarodna številka bančnega računa (obvezno). |
+| **Aktiven** | Označuje, ali se lahko račun uporablja v dokumentih. |
+| **Uporabljaj IBAN masko** | Vizualno oblikuje IBAN (presledki in skupine) brez spreminjanja vrednosti. |
 
 ## Dejanja
 
@@ -40,7 +40,7 @@ Za ustvarjanje novega bančnega računa:
 3. Kliknite **Dodaj**, da shranite nov račun.
 
 > [!NOTE]
-> Za več podrobnosti o poljih si oglejte zgoraj omenjeno razdelitev [**Shema**](#shema).
+> Za več podrobnosti o poljih si oglejte razdelek [**Polja**](#polja).
 
 ### Urediti bančni račun
 

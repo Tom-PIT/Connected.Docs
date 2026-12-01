@@ -21,7 +21,25 @@ Ta šifrant predstavlja register vseh surovin znotraj strukture materialov.
 Za dostop do šifranta **Surovine** pojdite na  
 **Sredstva / Materiali / Surovine** v [navigaciji](../../../Skupno/UI/Navigacija.md).
 
-## Shema
+## Upravljanje
+
+### Seznam surovin
+
+Uporabniški vmesnik vsebuje seznam surovin.
+
+![Surovine](../Images/RawMaterialsListSL.png "Surovine")
+
+Na levi strani je na voljo filter po **Oznakah**, v zgornjem desnem kotu pa **iskalno polje** za hitro iskanje.
+
+### Meni
+
+Meni omogoča dodatna dejanja, ki so na voljo na zaslonu s seznamom.
+
+Razpoložljiva dejanja:
+
+- **Izvoz CSV** – Izvozite seznam materialov kot datoteko CSV. Datoteko lahko pregledate, uredite in jo pozneje ponovno uvozite za posodobitev seznama materialov.
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Surovina</strong></summary>
@@ -81,24 +99,6 @@ Za dostop do šifranta **Surovine** pojdite na
 | **Pretvornik merske enote** | Faktor za pretvorbo osnovne merske enote materiala v drugo mersko enoto, na primer iz kilogramov v funte, če se količina v dokumentih ali poročilih beleži v drugi enoti. |
 
 </details>
-
-## Upravljanje
-
-### Seznam surovin
-
-Uporabniški vmesnik vsebuje seznam surovin.
-
-![Surovine](../Images/RawMaterialsListSL.png "Surovine")
-
-Na levi strani je na voljo filter po **Oznakah**, v zgornjem desnem kotu pa **iskalno polje** za hitro iskanje.
-
-### Meni
-
-Meni omogoča dodatna dejanja, ki so na voljo na zaslonu s seznamom.
-
-Razpoložljiva dejanja:
-
-- **Izvoz CSV** – Izvozite seznam materialov kot datoteko CSV. Datoteko lahko pregledate, uredite in jo pozneje ponovno uvozite za posodobitev seznama materialov.
 
 ## Dejanja
 

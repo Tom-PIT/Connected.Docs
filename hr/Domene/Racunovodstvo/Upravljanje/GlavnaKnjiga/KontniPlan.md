@@ -32,7 +32,21 @@ Iako je ukupna struktura kontnih planova u EU slična, pojedinačno označavanje
 
 Sustav ne nameće jedinstveni nacionalni kontni plan, nego podržava uvoz i proširenje predložaka specifičnih za pojedinu zemlju.
 
-## Shema
+## Popis
+
+Prikaz popisa prikazuje sve definirane konte u hijerarhijskoj strukturi.
+
+Svaki redak prikazuje:
+
+* **Konto** (broj konta)
+* **Ime** konta
+* **Tip konta i pravila knjiženja**
+
+Nadređeni konti mogu se proširiti kako bi prikazali podređene konte. Popis se može pretraživati pomoću polja za pretraživanje u gornjem desnom kutu.
+
+![Kontni plan – popis](../../Images/KontniPlanListaHR.png "Kontni plan – popis")
+
+## Polja
 
 | Polje | Opis |
 |------|-------------|
@@ -66,20 +80,6 @@ Sustav ne nameće jedinstveni nacionalni kontni plan, nego podržava uvoz i pro�
 
 > [!NOTE]
 > Operativna knjiženja uvijek se evidentiraju na analitičkim kontima, koja su definirana kao podređena sintetičkim kontima.
-
-## Popis
-
-Prikaz popisa prikazuje sve definirane konte u hijerarhijskoj strukturi.
-
-Svaki redak prikazuje:
-
-* **Konto** (broj konta)
-* **Ime** konta
-* **Tip konta i pravila knjiženja**
-
-Nadređeni konti mogu se proširiti kako bi prikazali podređene konte. Popis se može pretraživati pomoću polja za pretraživanje u gornjem desnom kutu.
-
-![Kontni plan – popis](../../Images/KontniPlanListaHR.png "Kontni plan – popis")
 
 ## Radnje
 

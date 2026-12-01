@@ -12,15 +12,6 @@ Za pristup ovoj šifrarnici idite na **Logistika / Upravljanje / Skladišta** u 
 > [!TIP]
 > Za potpuni prikaz rada pogledajte video **[Warehouses and warehouse locations](https://www.youtube.com/watch?v=3sEE9Mrtx6M)**.
 
-## Shema
-
-| Polje | Opis |
-|-------|------|
-| **Šifra** | Jedinstvena oznaka skladišta. Šifra mora biti jedinstvena unutar šifrarnice. |
-| **Naziv** | Naziv skladišta. |
-| **Opis** | Kratak opis skladišta. Ovo polje nije obavezno. |
-| **External key** | Identifikator skladišta u vanjskom sustavu, za povezivanje s drugim sustavima. Ovo polje nije obavezno. |
-
 ## Upravljanje
 
 ### Popis skladišta
@@ -30,6 +21,15 @@ Sučelje prikazuje popis svih skladišta. Ako još nije uneseno nijedno skladiš
 ![Popis skladišta](../Images/WarehousesHR.png "Popis skladišta")
 
 Popis prikazuje osnovne informacije o svakom skladištu, uključujući njegov naziv i šifru.
+
+## Polja
+
+| Polje | Opis |
+|-------|------|
+| **Šifra** | Jedinstvena oznaka skladišta. Šifra mora biti jedinstvena unutar šifrarnice. |
+| **Naziv** | Naziv skladišta. |
+| **Opis** | Kratak opis skladišta. Ovo polje nije obavezno. |
+| **External key** | Identifikator skladišta u vanjskom sustavu, za povezivanje s drugim sustavima. Ovo polje nije obavezno. |
 
 ## Akcije
 

@@ -27,15 +27,6 @@ Za otvaranje šifrarnika idite na **Upravljanje / Mjerne jedinice** u jednoj od 
 - **Prodaja**
 - **Nabava**
 
-## Shema
-
-| Polje | Opis |
-|-------|------|
-| **Naziv** | Naziv mjerne jedinice koji se koristi u dokumentima i popisima, primjerice **Kilogram** ili **Metar** (obavezno). |
-| **Skraćenica** | Kratki naziv mjerne jedinice koji se prikazuje u cijelom sustavu, primjerice **kg** ili **m** (obavezno). |
-| **Broj decimalnih mjesta** | Zadani broj decimalnih mjesta za vrijednosti iskazane u toj mjernoj jedinici. Primjerice **3** za vrijednost **1,255** ili **1** za vrijednost **2,5**. |
-| **Aktivan** | Označava može li se mjerna jedinica koristiti u novim dokumentima. Neaktivne mjerne jedinice nije moguće odabrati u novim zapisima, ali ostaju vidljive u postojećim podacima. |
-
 ## Upravljanje
 
 ### Popis mjernih jedinica
@@ -51,6 +42,15 @@ Svaki zapis sadrži indikator statusa lijevo od naziva:
 
 Popis prikazuje **naziv**, **skraćenicu** i **broj decimalnih mjesta** za svaku mjernu jedinicu.
 
+## Polja
+
+| Polje | Opis |
+|-------|------|
+| **Naziv** | Naziv mjerne jedinice koji se koristi u dokumentima i popisima, primjerice **Kilogram** ili **Metar** (obavezno). |
+| **Skraćenica** | Kratki naziv mjerne jedinice koji se prikazuje u cijelom sustavu, primjerice **kg** ili **m** (obavezno). |
+| **Broj decimalnih mjesta** | Zadani broj decimalnih mjesta za vrijednosti iskazane u toj mjernoj jedinici. Primjerice **3** za vrijednost **1,255** ili **1** za vrijednost **2,5**. |
+| **Aktivan** | Označava može li se mjerna jedinica koristiti u novim dokumentima. Neaktivne mjerne jedinice nije moguće odabrati u novim zapisima, ali ostaju vidljive u postojećim podacima. |
+
 ## Radnje
 
 ### Dodati novu mjernu jedinicu
@@ -62,7 +62,7 @@ Za dodavanje nove mjerne jedinice:
 3. Kliknite **Dodaj** za spremanje nove mjerne jedinice ili **Poništi** za povratak na popis bez spremanja.
 
 > [!NOTE]
-> Više informacija o pojedinim poljima nalazi se u odjeljku [**Shema**](#shema).
+> Više informacija o pojedinim poljima nalazi se u odjeljku [**Polja**](#polja).
 
 ![Nova mjerna jedinica](../Images/NewMeasureUnitHR.png "Nova mjerna jedinica")
 

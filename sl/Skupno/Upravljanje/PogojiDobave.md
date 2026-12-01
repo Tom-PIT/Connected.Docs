@@ -12,13 +12,6 @@ Večina pogojev dobave temelji na mednarodno priznanih **Incoterms®**, ki jih i
 
 Za dostop do tega zaslona pojdite na **Računovodstvo / Upravljanje / Intrastat / Pogoji dobave** v [navigaciji](../../Skupno/UI/Navigacija.md). Prikazano je tudi pod **Upravljanje** v področju **Prodaja**.
 
-## Shema
-| Polje | Opis |
-|-----|------|
-| **Šifra** | Kratka identifikacija pogoja dobave (na primer EXW, DAP, CIF). |
-| **Opis** | Opis dobavnega pogoja. |
-| **Navedena lokacija** | Neobvezno polje, uporabljeno pri pogojih dobave, ki zahtevajo navedbo kraja (na primer pristanišče, terminal ali naslov dobave). |
-
 ## Seznam pogojev dobave
 Seznam prikazuje vse razpoložljive pogoje dobave z njihovimi šiframi in opisi.
 
@@ -30,6 +23,13 @@ Pogoji dobave so **deljeni med domenami** in se lahko uporabljajo v dokumentih, 
 
 Seznam je mogoče preiskovati z iskalnim poljem v zgornjem desnem kotu.
 
+## Polja
+| Polje | Opis |
+|-----|------|
+| **Šifra** | Kratka identifikacija pogoja dobave (na primer EXW, DAP, CIF). |
+| **Opis** | Opis dobavnega pogoja. |
+| **Navedena lokacija** | Neobvezno polje, uporabljeno pri pogojih dobave, ki zahtevajo navedbo kraja (na primer pristanišče, terminal ali naslov dobave). |
+
 ## Dejanja
 
 ### Dodati pogoj dobave
@@ -37,11 +37,11 @@ Seznam je mogoče preiskovati z iskalnim poljem v zgornjem desnem kotu.
 Za ustvarjanje novega pogoja dobave:
 
 1. Kliknite [akcijski gumb](../../Skupno/UI/AkcijskiGumb.md), da ustvarite nov pogoj dobave.
-2. Izpolnite vsa obvezna polja. Neobvezna polja izpolnite, če so relevantna. Za več podrobnosti o poljih si oglejte zgoraj omenjeno razdelitev [**Shema**](#shema).
+2. Izpolnite vsa obvezna polja. Neobvezna polja izpolnite, če so relevantna. Za več podrobnosti o poljih si oglejte razdelek [**Polja**](#polja).
 3.Kliknite **Dodaj**, da shranite pogoj dobave.
 
 > [!NOTE]
-> Za več podrobnosti o poljih si oglejte zgoraj omenjeno razdelitev [**Shema**](#shema).
+> Za več podrobnosti o poljih si oglejte razdelek [**Polja**](#polja).
 
 > [!TIP]
 > Kadar je to mogoče, uporabljajte standardne **Incoterms®** šifre in opise, da zagotovite jasnost in doslednost v mednarodnem poslovanju.

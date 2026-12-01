@@ -29,45 +29,6 @@ flowchart LR
   class SU current
 ```
 
-## Shema
-
-<details open markdown="1">
-<summary><strong>Dokument</strong></summary>
-
-| Polje | Opis |
-|------|------|
-| [**Šifra**](../../../Skupno/UI/SifreDokumentov.md) | Sistemsko generiran enolični identifikator nabavnega naloga. |
-| **Dobavitelj** | Dobavitelj materialov ali storitev, izbran iz **[Poslovnega imenika](../../../Skupno/Upravljanje/PoslovniImenik.md)**. |
-| **Datum dokumenta** | Datum nastanka nabavnega naloga. |
-| **Datum dobave** | Načrtovani datum dobave zahtevanih materialov (obvezno). |
-| **Rabat** | Neobvezni popust, uporabljen za celoten nabavni nalog. |
-| [**Stroškovno mesto**](../../../Skupno/Upravljanje/StroskovnaMesta.md) | Interno stroškovno mesto, povezano z nabavo. Če je določena davčna stopnja **0 %**, se samodejno uporabi pri naročilu pri dobavitelju s sedežem zunaj matične države. |
-| **Šifra ponudbe** | Neobvezna referenca na ponudbo dobavitelja ali zunanji dokument. |
-| **Dostava – podjetje / naslov** | Podatki o lokaciji dostave, povzeti iz Poslovnega imenika ali ročno prilagojeni. |
-| **Vsebina na vrhu** | Vnaprej določeno uvodno besedilo iz **[Vnaprej določenih besedil](../../../Skupno/Upravljanje/VnaprejDolocenaBesedila.md)** (entiteta: *Nabavni nalog*). |
-| **Vsebina na dnu** | Zaključna ali pravna besedila iz vnaprej določenih besedil. |
-
-</details>
-
-<details markdown="1">
-<summary><strong>Postavke</strong></summary>
-
-### Polja postavk
-
-| Polje | Opis |
-|------|------|
-| [**Material**](../../Sredstva/Materiali/README.md) | Material, ki se nabavlja. |
-| **EAN** | Črtna koda materiala (neobvezno). |
-| **Količina** | Naročena količina. |
-| **Datum opravljene storitve** | Specifični datum dobave za to postavko. |
-| **Neto cena (na enoto)** | Cena na enoto, povzeta iz **[Materialov dobaviteljev](../Upravljanje/MaterialiDobaviteljev.md)** ali vnesena ročno. |
-| **Popust (%)** | Neobvezni popust za posamezno postavko. |
-| [**Davčna stopnja**](../../../Skupno/Upravljanje/DavcneStopnje.md) | Uporabljena davčna stopnja. |
-| **Dobaviteljeva šifra** | Interna oznaka materiala pri dobavitelju. |
-| **Skupna cena** | Znesek postavke (količina × neto cena − popust + davek). |
-
-</details>
-
 ## Upravljanje
 
 ### Stanja dokumenta
@@ -112,6 +73,45 @@ Razpoložljivi filtri vključujejo:
 - **Stanje storna: Stornirano**  
 - **Dobavitelj**  
 - Iskalno polje  
+
+## Polja
+
+<details open markdown="1">
+<summary><strong>Dokument</strong></summary>
+
+| Polje | Opis |
+|------|------|
+| [**Šifra**](../../../Skupno/UI/SifreDokumentov.md) | Sistemsko generiran enolični identifikator nabavnega naloga. |
+| **Dobavitelj** | Dobavitelj materialov ali storitev, izbran iz **[Poslovnega imenika](../../../Skupno/Upravljanje/PoslovniImenik.md)**. |
+| **Datum dokumenta** | Datum nastanka nabavnega naloga. |
+| **Datum dobave** | Načrtovani datum dobave zahtevanih materialov (obvezno). |
+| **Rabat** | Neobvezni popust, uporabljen za celoten nabavni nalog. |
+| [**Stroškovno mesto**](../../../Skupno/Upravljanje/StroskovnaMesta.md) | Interno stroškovno mesto, povezano z nabavo. Če je določena davčna stopnja **0 %**, se samodejno uporabi pri naročilu pri dobavitelju s sedežem zunaj matične države. |
+| **Šifra ponudbe** | Neobvezna referenca na ponudbo dobavitelja ali zunanji dokument. |
+| **Dostava – podjetje / naslov** | Podatki o lokaciji dostave, povzeti iz Poslovnega imenika ali ročno prilagojeni. |
+| **Vsebina na vrhu** | Vnaprej določeno uvodno besedilo iz **[Vnaprej določenih besedil](../../../Skupno/Upravljanje/VnaprejDolocenaBesedila.md)** (entiteta: *Nabavni nalog*). |
+| **Vsebina na dnu** | Zaključna ali pravna besedila iz vnaprej določenih besedil. |
+
+</details>
+
+<details markdown="1">
+<summary><strong>Postavke</strong></summary>
+
+### Polja postavk
+
+| Polje | Opis |
+|------|------|
+| [**Material**](../../Sredstva/Materiali/README.md) | Material, ki se nabavlja. |
+| **EAN** | Črtna koda materiala (neobvezno). |
+| **Količina** | Naročena količina. |
+| **Datum opravljene storitve** | Specifični datum dobave za to postavko. |
+| **Neto cena (na enoto)** | Cena na enoto, povzeta iz **[Materialov dobaviteljev](../Upravljanje/MaterialiDobaviteljev.md)** ali vnesena ročno. |
+| **Popust (%)** | Neobvezni popust za posamezno postavko. |
+| [**Davčna stopnja**](../../../Skupno/Upravljanje/DavcneStopnje.md) | Uporabljena davčna stopnja. |
+| **Dobaviteljeva šifra** | Interna oznaka materiala pri dobavitelju. |
+| **Skupna cena** | Znesek postavke (količina × neto cena − popust + davek). |
+
+</details>
 
 ## Dejanja
 

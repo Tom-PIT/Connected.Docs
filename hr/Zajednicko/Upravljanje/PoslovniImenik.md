@@ -16,7 +16,32 @@ Za otvaranje šifrarnika idite na **Upravljanje / Poslovni imenik** u jednoj od 
 - **Prodaja**
 - **Nabava**
 
-## Shema
+## Upravljanje
+
+### Popis zapisa poslovnog imenika
+
+Korisničko sučelje prikazuje popis svih zapisa poslovnog imenika. Svaki zapis prikazuje broj, naziv i adresu.
+
+![Poslovni imenik](../Images/BusinessDirectoryHR.png)
+
+Kartica na vrhu prikazuje ukupan broj zapisa u poslovnom imeniku.
+
+Svaki zapis prikazuje oznake koje predstavljaju povezane podatke. Putem njih možete pristupiti sljedećim povezanim šifrarnicima:
+
+- [**Kontakti**](Kontakti.md)
+- [**Bankovni računi**](BankovniRacuni.md)
+- [**Poslovne jedinice**](PoslovneJedinice.md)
+- [**Kartice tvrtke**](../../Domene/Prodaja/Pogledi/KarticeTvrtke.md)
+
+Filtri na lijevoj strani omogućuju filtriranje prema **Pogledu**, **Odnosu**, **Vrsti** i **Državi**.
+
+Polje **Vrsta** određuje porezni status poslovnog partnera. Dostupne vrijednosti su:
+
+- **Obveznik PDV-a** – Poslovni partner registriran je za PDV te se porezna pravila primjenjuju prema konfiguraciji sustava.
+- **Nije obveznik PDV-a** – Poslovni partner nije obveznik PDV-a te se koriste odgovarajuće porezne stope ili oslobođenja.
+- **Krajnji kupac** – Fizička osoba ili krajnji kupac za kojeg se primjenjuju pravila poslovanja s krajnjim kupcima.
+
+## Polja
 
 | Polje | Opis |
 |-------|------|
@@ -42,31 +67,6 @@ Za otvaranje šifrarnika idite na **Upravljanje / Poslovni imenik** u jednoj od 
 | **Telefon** | Telefonski broj primarne kontakt osobe. |
 | **E-mail** | Adresa e-pošte primarne kontakt osobe. |
 | **Koristi valutu kupca na dokumentima** | Određuje koristi li se valuta poslovnog partnera na dokumentima. |
-
-## Upravljanje
-
-### Popis zapisa poslovnog imenika
-
-Korisničko sučelje prikazuje popis svih zapisa poslovnog imenika. Svaki zapis prikazuje broj, naziv i adresu.
-
-![Poslovni imenik](../Images/BusinessDirectoryHR.png)
-
-Kartica na vrhu prikazuje ukupan broj zapisa u poslovnom imeniku.
-
-Svaki zapis prikazuje oznake koje predstavljaju povezane podatke. Putem njih možete pristupiti sljedećim povezanim šifrarnicima:
-
-- [**Kontakti**](Kontakti.md)
-- [**Bankovni računi**](BankovniRacuni.md)
-- [**Poslovne jedinice**](PoslovneJedinice.md)
-- [**Kartice tvrtke**](../../Domene/Prodaja/Pogledi/KarticeTvrtke.md)
-
-Filtri na lijevoj strani omogućuju filtriranje prema **Pogledu**, **Odnosu**, **Vrsti** i **Državi**.
-
-Polje **Vrsta** određuje porezni status poslovnog partnera. Dostupne vrijednosti su:
-
-- **Obveznik PDV-a** – Poslovni partner registriran je za PDV te se porezna pravila primjenjuju prema konfiguraciji sustava.
-- **Nije obveznik PDV-a** – Poslovni partner nije obveznik PDV-a te se koriste odgovarajuće porezne stope ili oslobođenja.
-- **Krajnji kupac** – Fizička osoba ili krajnji kupac za kojeg se primjenjuju pravila poslovanja s krajnjim kupcima.
 
 ## Radnje
 

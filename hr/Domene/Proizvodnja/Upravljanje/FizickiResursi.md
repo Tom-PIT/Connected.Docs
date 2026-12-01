@@ -15,18 +15,6 @@ Za pristup ovoj stranici otvorite **Proizvodnja / Upravljanje / [Procesi](Proces
 > [!TIP]
 > Za detaljan prikaz rada pogledajte video **[Human and Non-human resources](https://www.youtube.com/watch?v=iq7fQiPh_i4)**.
 
-## Shema
-
-| Polje | Opis |
-|-------|------|
-| **Tip** | Određuje vrstu fizičkog resursa: **Resurs** ili **Kategorija resursa**. |
-| **Resurs** | Konkretan resurs ili kategorija resursa, ovisno o odabranom tipu. |
-| **Tip kalkulacije** | Određuje način izračuna planiranog vremena: **Dinamično**, **Dinamično po seriji** ili **Statično**. |
-| **Količina** | Planirano vrijeme korištenja resursa izraženo u danima, satima, minutama, sekundama i milisekundama. |
-| **Oznake** | Opcionalne oznake za grupiranje i filtriranje fizičkih resursa. |
-| **Neobvezno** | Kada je uključeno, resurs nije obvezan za izvođenje operacije. |
-
-
 ## Popis
 
 Popis prikazuje sve fizičke resurse povezane s odabranom operacijom.
@@ -40,6 +28,17 @@ Za svaki fizički resurs prikazani su:
 Za pronalaženje fizičkih resursa koristite **Pretraživanje**.
 
 ![Popis fizičkih resursa](../Images/NonHumanResourcesListHR.png "Popis fizičkih resursa")
+
+## Polja
+
+| Polje | Opis |
+|-------|------|
+| **Tip** | Određuje vrstu fizičkog resursa: **Resurs** ili **Kategorija resursa**. |
+| **Resurs** | Konkretan resurs ili kategorija resursa, ovisno o odabranom tipu. |
+| **Tip kalkulacije** | Određuje način izračuna planiranog vremena: **Dinamično**, **Dinamično po seriji** ili **Statično**. |
+| **Količina** | Planirano vrijeme korištenja resursa izraženo u danima, satima, minutama, sekundama i milisekundama. |
+| **Oznake** | Opcionalne oznake za grupiranje i filtriranje fizičkih resursa. |
+| **Neobvezno** | Kada je uključeno, resurs nije obvezan za izvođenje operacije. |
 
 ## Dodavanje fizičkog resursa
 

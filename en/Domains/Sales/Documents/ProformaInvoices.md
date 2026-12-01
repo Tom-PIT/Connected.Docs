@@ -24,7 +24,28 @@ Proforma invoices are used as an intermediate step when confirming commercial te
 
 A committed proforma invoice is informational and does not affect financial or stock balances.
 
-## Schema
+## Management
+
+Proforma invoices can have **Draft** and **Committed** states.
+
+### List view
+
+The list can be filtered by:
+- **Document dates**
+- **View** (Draft / Committed)
+- **Customer**
+
+Each row shows:
+- Customer name  
+- Document code  
+- Document date  
+- Document amount  
+
+![Proforma invoice list](../Images/ProformaInvoiceList.png "Proforma invoice list")
+
+Drafts can be edited; committed proforma invoices are final unless reversed.
+
+## Fields
 
 <details open markdown="1">
 <summary><strong>Document</strong></summary>
@@ -102,27 +123,6 @@ A committed proforma invoice is informational and does not affect financial or s
 | **Intrastat – Statistical value** | Declared statistical value of goods for Intrastat reporting. |
 
 </details>
-
-## Management
-
-Proforma invoices can have **Draft** and **Committed** states.
-
-### List view
-
-The list can be filtered by:
-- **Document dates**
-- **View** (Draft / Committed)
-- **Customer**
-
-Each row shows:
-- Customer name  
-- Document code  
-- Document date  
-- Document amount  
-
-![Proforma invoice list](../Images/ProformaInvoiceList.png "Proforma invoice list")
-
-Drafts can be edited; committed proforma invoices are final unless reversed.
 
 ## Actions
 

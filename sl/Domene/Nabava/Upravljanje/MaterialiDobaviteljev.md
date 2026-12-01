@@ -11,17 +11,6 @@ Ta šifrant zagotavlja, da procesi nabave pravilno prepoznajo, **kateri material
 
 Za dostop do **Materialov dobaviteljev** pojdite na **Nabava / Šifranti / Materiali dobaviteljev** v [navigaciji](../../../Skupno/UI/Navigacija.md).
 
-## Shema
-
-| Polje | Opis |
-|------|------|
-| **Dobavitelj** | Dobavitelj, ki ponuja material. Mora obstajati v **[Poslovnem imeniku](../../../Skupno/Upravljanje/PoslovniImenik.md)** (obvezno). |
-| [**Tip materiala**](../../Sredstva/Materiali/README.md) | Tip materiala ([**Surovina**](../../Sredstva/Materiali/Surovine.md), [**Polizdelek**](../../Sredstva/Materiali/Polizdelki.md), [**Izdelek**](../../Sredstva/Materiali/Izdelki.md), [**Repro material**](../../Sredstva/Materiali/ReproMateriali.md)). Mora ustrezati obstoječi vrsti materiala (obvezno). |
-| [**Material**](../../Sredstva/Materiali/README.md) | Material, ki ga dobavitelj ponuja. Mora že obstajati v področju **Materiali** (obvezno). |
-| **Dobaviteljeva šifra** | Interna oznaka materiala pri dobavitelju. |
-| **Cena** | Neto cena, po kateri dobavitelj dobavlja material. |
-| **Dobavni dostave (dni)** | Dobavni čas, izražen v številu dni. |
-
 ## Upravljanje
 
 ### Seznam materialov dobaviteljev
@@ -45,6 +34,17 @@ Leva stranska vrstica vsebuje naslednje filtre:
 - **Entiteta**
 
 Filtri omogočajo zoženje rezultatov glede na dobavitelja in kategorijo materiala.
+
+## Polja
+
+| Polje | Opis |
+|------|------|
+| **Dobavitelj** | Dobavitelj, ki ponuja material. Mora obstajati v **[Poslovnem imeniku](../../../Skupno/Upravljanje/PoslovniImenik.md)** (obvezno). |
+| [**Tip materiala**](../../Sredstva/Materiali/README.md) | Tip materiala ([**Surovina**](../../Sredstva/Materiali/Surovine.md), [**Polizdelek**](../../Sredstva/Materiali/Polizdelki.md), [**Izdelek**](../../Sredstva/Materiali/Izdelki.md), [**Repro material**](../../Sredstva/Materiali/ReproMateriali.md)). Mora ustrezati obstoječi vrsti materiala (obvezno). |
+| [**Material**](../../Sredstva/Materiali/README.md) | Material, ki ga dobavitelj ponuja. Mora že obstajati v področju **Materiali** (obvezno). |
+| **Dobaviteljeva šifra** | Interna oznaka materiala pri dobavitelju. |
+| **Cena** | Neto cena, po kateri dobavitelj dobavlja material. |
+| **Dobavni dostave (dni)** | Dobavni čas, izražen v številu dni. |
 
 ## Dejanja
 

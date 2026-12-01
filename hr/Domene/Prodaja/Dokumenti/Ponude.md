@@ -28,7 +28,38 @@ flowchart LR
   class OF current
 ```
 
-## Shema
+## Upravljanje
+
+### Stanja dokumenta
+
+Dokument tijekom svog životnog ciklusa prolazi kroz sljedeća stanja:
+
+* **Nacrt** – Dokument još nije objavljen. Sva polja mogu se uređivati.
+* **Obrađen** – Dokument je obrađen te ga više nije moguće obrisati niti slobodno uređivati.
+
+  * **Dostupno** – Dokument je spreman za daljnju obradu.
+  * **U tijeku je dovršavanje** – Dokument je djelomično obrađen.
+  * **Dovršen** – Sve aktivnosti povezane s dokumentom su završene.
+
+### Pregled popisa
+
+Popis ponuda prikazuje dokumente podijeljene na **Nacrte**, **Dostupne**, **U tijeku je dovršavanje** i **Dovršene**.
+
+Na vrhu popisa prikazani su sljedeći pokazatelji:
+
+* **Istekle ponude** – Ponude kojima je istekao rok valjanosti, a nisu prihvaćene ili dovršene.
+* **Plaćene ponude** (interaktivno) – Prikazuje broj potpuno plaćenih ponuda. Klikom se prikazuju samo plaćene ponude.
+* **Ukupni iznos** – Ukupna vrijednost svih ponuda uključenih u trenutni filter.
+
+Filteri s lijeve strane omogućuju filtriranje prema **datumu dokumenta**, **statusu** i **kupcu**.
+
+![Popis ponuda](../Images/OffersListDraftsHR.png)
+
+Primjer popisa **Dovršenih** ponuda:
+
+![Dovršene ponude](../Images/OffersListCompletedHR.png)
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Dokument</strong></summary>
@@ -88,37 +119,6 @@ flowchart LR
 | **Vrijednost** | Ukupna vrijednost stavke (količina × jedinična cijena nakon primijenjenih popusta). |
 
 </details>
-
-## Upravljanje
-
-### Stanja dokumenta
-
-Dokument tijekom svog životnog ciklusa prolazi kroz sljedeća stanja:
-
-* **Nacrt** – Dokument još nije objavljen. Sva polja mogu se uređivati.
-* **Obrađen** – Dokument je obrađen te ga više nije moguće obrisati niti slobodno uređivati.
-
-  * **Dostupno** – Dokument je spreman za daljnju obradu.
-  * **U tijeku je dovršavanje** – Dokument je djelomično obrađen.
-  * **Dovršen** – Sve aktivnosti povezane s dokumentom su završene.
-
-### Pregled popisa
-
-Popis ponuda prikazuje dokumente podijeljene na **Nacrte**, **Dostupne**, **U tijeku je dovršavanje** i **Dovršene**.
-
-Na vrhu popisa prikazani su sljedeći pokazatelji:
-
-* **Istekle ponude** – Ponude kojima je istekao rok valjanosti, a nisu prihvaćene ili dovršene.
-* **Plaćene ponude** (interaktivno) – Prikazuje broj potpuno plaćenih ponuda. Klikom se prikazuju samo plaćene ponude.
-* **Ukupni iznos** – Ukupna vrijednost svih ponuda uključenih u trenutni filter.
-
-Filteri s lijeve strane omogućuju filtriranje prema **datumu dokumenta**, **statusu** i **kupcu**.
-
-![Popis ponuda](../Images/OffersListDraftsHR.png)
-
-Primjer popisa **Dovršenih** ponuda:
-
-![Dovršene ponude](../Images/OffersListCompletedHR.png)
 
 ## Radnje
 

@@ -11,22 +11,6 @@ Področja zagotavljajo, da so prejete zahteve pravilno usmerjene in dosledno obd
 
 Za dostop do tega zaslona pojdite na **Stranke / Upravljanje / Področja** v [navigaciji](../../../Skupno/UI/Navigacija.md).
 
-## Shema
-
-| Polje | Opis |
-|------|------|
-| **Naziv področja** | Naziv področja, prikazan v seznamih in pogledih prijav (obvezno). |
-| **Opis** | Kratek opis namena področja (neobvezno). |
-| **Omogočeno** | Določa, ali je področje aktivno in lahko prejema prijave. |
-| **Pred-definirane oznake** | Oznake, ki se samodejno dodelijo prijavam, ustvarjenim v tem področju. |
-| **E-pošta pošiljatelja (Obvestila)** | E-poštni naslov, ki se uporablja kot pošiljatelj obvestil za to področje. |
-| **IMAP omogočeno** | Omogoča ustvarjanje prijav iz prejetih e-poštnih sporočil. |
-| **IMAP e-pošta** | E-poštni naslov za prejemanje prijav. |
-| **IMAP poverilnice** | Identifikacijski podatki za IMAP nabiralnik. |
-| **IMAP strežnik** | Naslov IMAP strežnika. |
-| **IMAP vrata** | Vrata IMAP strežnika. |
-| **IMAP omejitve** | Pravila, ki omejujejo, kdo lahko ustvari prijavo prek e-pošte. |
-
 ## Upravljanje
 
 Področja so dostopna v razdelku **Upravljanje** sistema. Vsa področja se upravljajo centralno in se uporabljajo v vseh delovnih tokovih, povezanih s prijavami in podporo strankam.
@@ -42,13 +26,29 @@ Vsako področje vključuje:
 
 ![Seznam področij](../Images/DesksListSL.png "Seznam področij")
 
+## Polja
+
+| Polje | Opis |
+|------|------|
+| **Naziv področja** | Naziv področja, prikazan v seznamih in pogledih prijav (obvezno). |
+| **Opis** | Kratek opis namena področja (neobvezno). |
+| **Omogočeno** | Določa, ali je področje aktivno in lahko prejema prijave. |
+| **Pred-definirane oznake** | Oznake, ki se samodejno dodelijo prijavam, ustvarjenim v tem področju. |
+| **E-pošta pošiljatelja (Obvestila)** | E-poštni naslov, ki se uporablja kot pošiljatelj obvestil za to področje. |
+| **IMAP omogočeno** | Omogoča ustvarjanje prijav iz prejetih e-poštnih sporočil. |
+| **IMAP e-pošta** | E-poštni naslov za prejemanje prijav. |
+| **IMAP poverilnice** | Identifikacijski podatki za IMAP nabiralnik. |
+| **IMAP strežnik** | Naslov IMAP strežnika. |
+| **IMAP vrata** | Vrata IMAP strežnika. |
+| **IMAP omejitve** | Pravila, ki omejujejo, kdo lahko ustvari prijavo prek e-pošte. |
+
 ## Dejanja
 
 ### Ustvariti novo področje
 
 Za ustvarjanje novega področja kliknite [akcijski gumb](../../../Skupno/UI/AkcijskiGumb.md).
 
-Obrazec področja je razdeljen na več sklopov, ki določajo njegovo obnašanje. Pri dodajanju ali urejanju uporabite polja, opisana v razdelku [**Shema**](#shema).
+Obrazec področja je razdeljen na več sklopov, ki določajo njegovo obnašanje. Pri dodajanju ali urejanju uporabite polja, opisana v razdelku [**Polja**](#polja).
 
 ![Dodaj področje](../Images/DesksNewSL.png "Dodaj področje")
 

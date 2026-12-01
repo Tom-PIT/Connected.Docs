@@ -11,16 +11,6 @@ Directories are used to organize Knowledge content and determine how articles ar
 
 To access this screen, go to **Knowledge / Management / Directories** in the [navigation](../../../Common/UI/Navigation.md).
 
-## Schema
-
-| Field | Description |
-|------|-------------|
-| **Name** | Display name of the directory (mandatory). |
-| **Key** | Short unique identifier for the directory (mandatory). |
-| **Description** | Optional description explaining the directory’s purpose. |
-| **Image** | Optional image used to visually represent the directory (recommended ratio 1:1). |
-| **Enabled** | Indicates whether the directory is visible and available in the [**Knowledge base**](../KnowledgeBase/KnowledgeBase.md). |
-
 ## Management
 
 ### Directories list
@@ -42,6 +32,16 @@ A status indicator appears to the left of each directory name:
 Directories can be searched using the **Search** field in the top-right corner.
 
 Clicking a directory name opens it for editing.
+
+## Fields
+
+| Field | Description |
+|------|-------------|
+| **Name** | Display name of the directory (mandatory). |
+| **Key** | Short unique identifier for the directory (mandatory). |
+| **Description** | Optional description explaining the directory’s purpose. |
+| **Image** | Optional image used to visually represent the directory (recommended ratio 1:1). |
+| **Enabled** | Indicates whether the directory is visible and available in the [**Knowledge base**](../KnowledgeBase/KnowledgeBase.md). |
 
 ## Actions
 

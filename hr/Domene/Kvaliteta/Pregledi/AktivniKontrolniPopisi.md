@@ -13,17 +13,6 @@ Za pristup ovom prikazu otvorite **Kvaliteta / Pregledi / Aktivni kontrolni popi
 
 Ovaj prikaz omogućuje pregled svih trenutno aktivnih (nezavršenih) kontrolnih popisa. Namijenjen je operaterima, djelatnicima održavanja i nadzornicima za brzo prepoznavanje kontrolnih popisa koji zahtijevaju dovršetak.
 
-## Shema
-
-| Polje | Opis |
-|-------|------|
-| **Kontrolni popis** | Oznaka i naziv kontrolnog popisa koji se izvršava. Prikazuje i oznaku faze izvršavanja (npr. **Na početku** ili **Ručno**). |
-| **Dokument** | Izvorni dokument i njegova oznaka: [Proizvodni nalog](../../Proizvodnja/Dokumenti/ProizvodniNalozi.md) ili [Nalog za održavanje](../../Odrzavanje/Dokumenti/NaloziZaOdrzavanje.md). |
-| **Operacija** | Oznaka i naziv operacije povezane s izvršavanjem kontrolnog popisa. |
-| **Proizvod** | Naziv i oznaka proizvoda povezanog s operacijom (za proizvodne procese). |
-| [**Organizacijska jedinica**](../../Proizvodnja/Upravljanje/OrganizacijskeJedinice.md) | Organizacijska jedinica odgovorna za izvršavanje kontrolnog popisa. |
-| **Oprema** | Prikazuje se za kontrolne popise povezane s održavanjem te označava opremu na kojoj se izvršava kontrolni popis. |
-
 ## Popis aktivnih kontrolnih popisa
 
 ![Popis aktivnih kontrolnih popisa](../Images/ActiveChecklistsListHR.png "Popis aktivnih kontrolnih popisa")
@@ -59,6 +48,17 @@ Stranica za izvršavanje prikazuje oznaku i naziv kontrolnog popisa te popis svi
 ![Izvršavanje kontrolnog popisa](../Images/ActiveChecklistsChecklistEditHR.png "Izvršavanje kontrolnog popisa")
 
 Ovisno o konfiguraciji kontrolnog popisa, operater može potvrđivati stavke, unositi mjerne vrijednosti, odabirati unaprijed definirane vrijednosti, unositi tekst ili priložiti datoteke.
+
+## Polja
+
+| Polje | Opis |
+|-------|------|
+| **Kontrolni popis** | Oznaka i naziv kontrolnog popisa koji se izvršava. Prikazuje i oznaku faze izvršavanja (npr. **Na početku** ili **Ručno**). |
+| **Dokument** | Izvorni dokument i njegova oznaka: [Proizvodni nalog](../../Proizvodnja/Dokumenti/ProizvodniNalozi.md) ili [Nalog za održavanje](../../Odrzavanje/Dokumenti/NaloziZaOdrzavanje.md). |
+| **Operacija** | Oznaka i naziv operacije povezane s izvršavanjem kontrolnog popisa. |
+| **Proizvod** | Naziv i oznaka proizvoda povezanog s operacijom (za proizvodne procese). |
+| [**Organizacijska jedinica**](../../Proizvodnja/Upravljanje/OrganizacijskeJedinice.md) | Organizacijska jedinica odgovorna za izvršavanje kontrolnog popisa. |
+| **Oprema** | Prikazuje se za kontrolne popise povezane s održavanjem te označava opremu na kojoj se izvršava kontrolni popis. |
 
 ## Izbornik
 

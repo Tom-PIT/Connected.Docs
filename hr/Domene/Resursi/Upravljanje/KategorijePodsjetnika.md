@@ -9,13 +9,6 @@
 
 Do ovog popisa dolazite tako da u [navigaciji](../../../Zajednicko/UI/Navigacija.md) odaberete **Resursi / Upravljanje / Kategorije podsjetnika**.
 
-## Shema
-
-| Polje | Opis |
-|------|------------|
-| **Naziv** | Naziv kategorije podsjetnika, prikazan pri odabiru kategorije prilikom stvaranja ili uređivanja podsjetnika. |
-| **Status** | Određuje je li kategorija aktivna i dostupna za odabir. Onemogućene kategorije ne mogu se koristiti za nove podsjetnike. |
-
 ## Upravljanje
 
 ### Popis
@@ -27,6 +20,13 @@ Popis prikazuje sve definirane kategorije podsjetnika.
 Svaki redak predstavlja jednu kategoriju podsjetnika. Klik na kategoriju otvara je za uređivanje.
 
 Aktivne kategorije označene su plavom oznakom statusa, a neaktivne sivom.
+
+## Polja
+
+| Polje | Opis |
+|------|------------|
+| **Naziv** | Naziv kategorije podsjetnika, prikazan pri odabiru kategorije prilikom stvaranja ili uređivanja podsjetnika. |
+| **Status** | Određuje je li kategorija aktivna i dostupna za odabir. Onemogućene kategorije ne mogu se koristiti za nove podsjetnike. |
 
 ## Radnje
 

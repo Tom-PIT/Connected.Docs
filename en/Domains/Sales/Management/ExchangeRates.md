@@ -19,15 +19,6 @@ Each exchange rate is defined **from one currency to another** (Base → Target)
 
 To access this page, go to **Sales / Management / Exchange rates** in the [navigation](../../../Common/UI/Navigation.md).
 
-## Schema
-
-| Field | Description |
-|-------|-------------|
-| **From currency** | Base currency used for conversion, selected from [**Currencies**](../../../Common/Management/Currencies.md). |
-| **To currency** | Target currency to which the amount is converted, selected from [**Currencies**](../../../Common/Management/Currencies.md). |
-| **Date** | Date on which the exchange rate is valid. |
-| **Rate** | Conversion factor used to convert from the base currency to the target currency. |
-
 ## Management
 
 Exchange rates are maintained manually and can be created for different dates and currency pairs.
@@ -46,6 +37,15 @@ Available filters on the left:
 Each row shows:
 - Currency pair (From → To)
 - Exchange rate value
+
+## Fields
+
+| Field | Description |
+|-------|-------------|
+| **From currency** | Base currency used for conversion, selected from [**Currencies**](../../../Common/Management/Currencies.md). |
+| **To currency** | Target currency to which the amount is converted, selected from [**Currencies**](../../../Common/Management/Currencies.md). |
+| **Date** | Date on which the exchange rate is valid. |
+| **Rate** | Conversion factor used to convert from the base currency to the target currency. |
 
 ## Actions
 

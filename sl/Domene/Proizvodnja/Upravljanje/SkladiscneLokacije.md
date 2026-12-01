@@ -12,15 +12,6 @@ Za dostop do dokumentov **Skladiščne lokacije** pojdite na **Proizvodnja / Upr
 > [!TIP]
 > Za celovit prikaz si oglejte video vodič **[Warehouse locations](https://www.youtube.com/watch?v=qR3o0CpIGpo)**.
 
-## Shema
-
-| Polje | Opis |
-|------|------|
-| [**Organizacijska enota**](OrganizacijskeEnote.md) | Sklic na proizvodno organizacijsko enoto (obvezno). |
-| [**Skladišče**](../../Logistika/Upravljanje/Skladisca.md) | Skladišče, v katerem se nahaja fizična lokacija (obvezno). |
-| [**Skladiščna lokacija**](../../Logistika/Upravljanje/Lokacije.md) | Fizična lokacija (hodnik / regal / nivo / mesto) (obvezno). |
-| **Tip povezave** | Tip povezave: **Vhod** ali **Izhod** (obvezno). Določa, kako Proizvodnja uporablja lokacijo. |
-
 ## Upravljanje
 
 Ta zaslon uporabite za ogled, dodajanje, urejanje in brisanje skladiščnih lokacij, specifičnih za proizvodnjo, po organizacijskih enotah.
@@ -32,6 +23,15 @@ Seznam prikazuje **Organizacijsko enoto**, **Skladiščno lokacijo** in **Tip po
 ![Seznam skladiščnih lokacij](../Images/WarehouseLocationsListSL.png)
 
 Kliknite ime **Organizacijske enote**, da odprete obrazec za urejanje zapisa.
+
+## Polja
+
+| Polje | Opis |
+|------|------|
+| [**Organizacijska enota**](OrganizacijskeEnote.md) | Sklic na proizvodno organizacijsko enoto (obvezno). |
+| [**Skladišče**](../../Logistika/Upravljanje/Skladisca.md) | Skladišče, v katerem se nahaja fizična lokacija (obvezno). |
+| [**Skladiščna lokacija**](../../Logistika/Upravljanje/Lokacije.md) | Fizična lokacija (hodnik / regal / nivo / mesto) (obvezno). |
+| **Tip povezave** | Tip povezave: **Vhod** ali **Izhod** (obvezno). Določa, kako Proizvodnja uporablja lokacijo. |
 
 ## Dejanja
 

@@ -9,15 +9,6 @@ Tarife predstavljajo **klasifikacijske šifre blaga**, ki se uporabljajo za **po
 
 Za dostop do tega zaslona pojdite na **Računovodstvo / Upravljanje / Intrastat / Tarife** v [navigaciji](../../../../Skupno/UI/Navigacija.md).
 
-## Shema
-
-| Polje | Opis |
-|------|------|
-| **Šifra** | Tarifa (običajno numerična), uporabljena za klasifikacijo blaga. |
-| **Ime** | Opis vrste blaga, ki ga tarifa pokriva. |
-| **Merska enota** | Dodatna merska enota, zahtevana za poročanje Intrastat (npr. `kos`, `m2`). |
-| **Oddelek** | Funkcionalni oddelek, kjer se tarifa uporablja (npr. Prodaja, Logistika, Proizvodnja). |
-
 ## Seznam tarif
 
 Seznam prikazuje vse definirane tarife z naslednjimi stolpci:
@@ -30,6 +21,15 @@ Seznam prikazuje vse definirane tarife z naslednjimi stolpci:
 ![Seznam tarif](../../Images/TariffsListSL.png)
 
 Tarife je mogoče iskati z iskalnikom v zgornjem desnem kotu.
+
+## Polja
+
+| Polje | Opis |
+|------|------|
+| **Šifra** | Tarifa (običajno numerična), uporabljena za klasifikacijo blaga. |
+| **Ime** | Opis vrste blaga, ki ga tarifa pokriva. |
+| **Merska enota** | Dodatna merska enota, zahtevana za poročanje Intrastat (npr. `kos`, `m2`). |
+| **Oddelek** | Funkcionalni oddelek, kjer se tarifa uporablja (npr. Prodaja, Logistika, Proizvodnja). |
 
 ## Ustvariti tarife
 

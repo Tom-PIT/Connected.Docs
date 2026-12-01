@@ -12,37 +12,6 @@ Ovom ekranu pristupate odabirom **Računovodstvo / Glavna knjiga / Dvojno knjigo
 > [!NOTE]
 > Temeljnice se obično stvaraju automatski iz drugih dokumenata (kao što su ulazni računi, prodajni dokumenti, kretanja zaliha ili korekcije zaliha). Ručno stvaranje i uređivanje također je moguće za korekcije i ispravke.
 
-## Shema
-
-<details open markdown="1">
-<summary><strong>Dokument</strong></summary>
-
-| Polje               | Opis                                                                                       |
-| ------------------- | ------------------------------------------------------------------------------------------ |
-| [**Oznaka**](../../../Zajednicko/UI/OznakeDokumenata.md)            | Identifikator temeljnice koji generira sustav.                                             |
-| **Datum temeljnice** | Datum na koji se temeljnica knjiži u glavnu knjigu.                                        |
-| **Opis**            | Neobavezni opis temeljnice.                                                                |
-| [**Tip dokumenta**](../Upravljanje/GlavnaKnjiga/TipoviDokumenata.md)   | Klasifikacija temeljnice (npr. opća temeljnica, kretanje zaliha).                          |
-| [**Predložak**](../Upravljanje/GlavnaKnjiga/PredlosciZaTemeljnice.md)        | Neobavezni predložak temeljnice kojim se popunjavaju stavke knjiženja.                     |
-
-</details>
-
-<details markdown="1">
-<summary><strong>Pojedinosti</strong></summary>
-
-| Polje                 | Opis                                                                 |
-| --------------------- | -------------------------------------------------------------------- |
-| [**Konto**](../Upravljanje/GlavnaKnjiga/KontniPlan.md)        | Konto glavne knjige koji se koristi za stavku knjiženja.             |
-| **Smjer knjiženja**   | Pokazuje je li stavka na strani duguje ili na teret.                 |
-| **Iznos**             | Novčana vrijednost stavke knjiženja.                                 |
-| **Datum knjiženja**   | Datum primijenjen na stavku knjiženja.                               |
-| **Opis**              | Opis ili referenca na razini stavke.                                 |
-
-</details>
-
-> [!NOTE]
-> Svaka temeljnica mora sadržavati barem jednu stavku duguje i jednu stavku na teret, a ukupni iznos duguje mora biti jednak ukupnom iznosu na teret.
-
 ## Popis
 
 ### Prikaz popisa
@@ -83,6 +52,37 @@ Temeljnice mogu biti u jednom od sljedećih stanja:
 Potvrđena temeljnica ima gumb **Vrati**.
 
 Temeljnica u nacrtu s neusklađenim zbrojevima duguje i na teret ne može se objaviti. Prije objave zbrojevi moraju biti usklađeni.
+
+## Polja
+
+<details open markdown="1">
+<summary><strong>Dokument</strong></summary>
+
+| Polje               | Opis                                                                                       |
+| ------------------- | ------------------------------------------------------------------------------------------ |
+| [**Oznaka**](../../../Zajednicko/UI/OznakeDokumenata.md)            | Identifikator temeljnice koji generira sustav.                                             |
+| **Datum temeljnice** | Datum na koji se temeljnica knjiži u glavnu knjigu.                                        |
+| **Opis**            | Neobavezni opis temeljnice.                                                                |
+| [**Tip dokumenta**](../Upravljanje/GlavnaKnjiga/TipoviDokumenata.md)   | Klasifikacija temeljnice (npr. opća temeljnica, kretanje zaliha).                          |
+| [**Predložak**](../Upravljanje/GlavnaKnjiga/PredlosciZaTemeljnice.md)        | Neobavezni predložak temeljnice kojim se popunjavaju stavke knjiženja.                     |
+
+</details>
+
+<details markdown="1">
+<summary><strong>Pojedinosti</strong></summary>
+
+| Polje                 | Opis                                                                 |
+| --------------------- | -------------------------------------------------------------------- |
+| [**Konto**](../Upravljanje/GlavnaKnjiga/KontniPlan.md)        | Konto glavne knjige koji se koristi za stavku knjiženja.             |
+| **Smjer knjiženja**   | Pokazuje je li stavka na strani duguje ili na teret.                 |
+| **Iznos**             | Novčana vrijednost stavke knjiženja.                                 |
+| **Datum knjiženja**   | Datum primijenjen na stavku knjiženja.                               |
+| **Opis**              | Opis ili referenca na razini stavke.                                 |
+
+</details>
+
+> [!NOTE]
+> Svaka temeljnica mora sadržavati barem jednu stavku duguje i jednu stavku na teret, a ukupni iznos duguje mora biti jednak ukupnom iznosu na teret.
 
 ## Radnje
 

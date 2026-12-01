@@ -16,7 +16,23 @@ Roba ili usluge **ne** sudjeluju u kretanjima zaliha. Umjesto toga, one definira
 
 Do ovog ekrana dolazite tako da u [navigaciji](../../../Zajednicko/UI/Navigacija.md) odaberete **Roba i Usluge / Roba ili usluge**.
 
-## Shema
+## Upravljanje
+
+### Popis robe ili usluga
+
+Popis **Roba ili usluge** prikazuje sve postojeće stavke, zajedno s njihovom vrstom (usluga ili roba), neto cijenom i mjernom jedinicom.
+
+![Popis robe ili usluga](../Images/AssetsListHR.png "Popis robe ili usluga")
+
+Popis robe ili usluga možete filtrirati pomoću:
+
+- **Pogled**: Omogućeno / Onemogućeno  
+- **Tip**: Roba / Usluga  
+- **Oznaka**  
+
+Ovi filtri olakšavaju pronalaženje određenih stavki i pojednostavljuju upravljanje velikim katalozima robe i usluga.
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Roba ili usluga</strong></summary>
@@ -63,22 +79,6 @@ Do ovog ekrana dolazite tako da u [navigaciji](../../../Zajednicko/UI/Navigacija
 | **Količina** | Količina povezanog entiteta. |
 
 </details>
-
-## Upravljanje
-
-### Popis robe ili usluga
-
-Popis **Roba ili usluge** prikazuje sve postojeće stavke, zajedno s njihovom vrstom (usluga ili roba), neto cijenom i mjernom jedinicom.
-
-![Popis robe ili usluga](../Images/AssetsListHR.png "Popis robe ili usluga")
-
-Popis robe ili usluga možete filtrirati pomoću:
-
-- **Pogled**: Omogućeno / Onemogućeno  
-- **Tip**: Roba / Usluga  
-- **Oznaka**  
-
-Ovi filtri olakšavaju pronalaženje određenih stavki i pojednostavljuju upravljanje velikim katalozima robe i usluga.
 
 ## Radnje
 

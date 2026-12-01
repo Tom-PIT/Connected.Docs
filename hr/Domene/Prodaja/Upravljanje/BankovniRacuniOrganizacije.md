@@ -16,16 +16,6 @@ Za pristup ovom dokumentu idite na **Prodaja / Upravljanje / Bankovni računi** 
 >
 > Prije upravljanja bankovnim računima provjerite je li šifrarnik [**Banke**](../../../Zajednicko/Upravljanje/Banke.md) pravilno konfiguriran.
 
-## Shema
-
-| Polje | Opis |
-|-------|------|
-| [**Banka**](../../../Zajednicko/Upravljanje/Banke.md) | Banka kojoj račun pripada (obavezno). |
-| **IBAN** | Međunarodni broj bankovnog računa (obavezno). |
-| **Aktivan** | Određuje može li se račun koristiti u dokumentima (zadano označeno). |
-| **Upotrijebi masku** | Određuje prikazuje li se i unosi IBAN pomoću maske radi bolje čitljivosti. |
-| **Glavna knjiga – Duguje/Na teret** | Konto glavne knjige odabran iz [**Kontnog plana**](../../Racunovodstvo/Upravljanje/GlavnaKnjiga/KontniPlan.md) koji predstavlja bankovni račun organizacije u knjigovodstvenim transakcijama. |
-
 ## Upravljanje
 
 ### Popis bankovnih računa
@@ -38,6 +28,16 @@ Na zaslonu je prikazan popis bankovnih računa. Pomoću lijevog panela možete f
 ![Bankovni računi](../Images/OrganizationBankAccountsHR.png "Popis bankovnih računa")
 
 Kliknite na IBAN račun kako biste otvorili njegove pojedinosti.
+
+## Polja
+
+| Polje | Opis |
+|-------|------|
+| [**Banka**](../../../Zajednicko/Upravljanje/Banke.md) | Banka kojoj račun pripada (obavezno). |
+| **IBAN** | Međunarodni broj bankovnog računa (obavezno). |
+| **Aktivan** | Određuje može li se račun koristiti u dokumentima (zadano označeno). |
+| **Upotrijebi masku** | Određuje prikazuje li se i unosi IBAN pomoću maske radi bolje čitljivosti. |
+| **Glavna knjiga – Duguje/Na teret** | Konto glavne knjige odabran iz [**Kontnog plana**](../../Racunovodstvo/Upravljanje/GlavnaKnjiga/KontniPlan.md) koji predstavlja bankovni račun organizacije u knjigovodstvenim transakcijama. |
 
 ## Radnje
 

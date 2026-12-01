@@ -13,7 +13,30 @@ Za dostop do tega zaslona pojdite na **Računovodstvo / Glavna knjiga / Bančni 
 > Ko je bančni izpisek objavljen, sistem samodejno ustvari pripadajočo **knjižbo v glavni knjigi**.  
 > To knjižbo lahko vidite v razdelku **Povezani dokumenti** na bančnem izpisku.
 
-## Shema
+## Upravljanje
+
+### Seznam
+
+Seznam prikazuje vse bančne izpiske.
+
+![Seznam bančnih izpiskov](../Images/BankStatementsListSL.png "Seznam bančnih izpiskov")
+
+Na voljo so naslednji filtri:
+
+- **Pogled**
+  - *Osnutek*
+  - *Objavljeno*
+
+Objavljeni bančni izpiski so vizualno označeni, kar pomeni, da so že knjiženi v glavno knjigo.
+
+### Stanja dokumentov
+
+Bančni izpiski so lahko v enem izmed naslednjih stanj:
+
+- **Osnutek** – dokument je v urejanju in postavke je mogoče dodajati ali spreminjati.
+- **Objavljeno** – dokument je potrjen in pripadajoča knjižba je ustvarjena.
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Dokument</strong></summary>
@@ -38,29 +61,6 @@ Za dostop do tega zaslona pojdite na **Računovodstvo / Glavna knjiga / Bančni 
 | **Opis** | Opis bančne transakcije. |
 
 </details>
-
-## Upravljanje
-
-### Seznam
-
-Seznam prikazuje vse bančne izpiske.
-
-![Seznam bančnih izpiskov](../Images/BankStatementsListSL.png "Seznam bančnih izpiskov")
-
-Na voljo so naslednji filtri:
-
-- **Pogled**
-  - *Osnutek*
-  - *Objavljeno*
-
-Objavljeni bančni izpiski so vizualno označeni, kar pomeni, da so že knjiženi v glavno knjigo.
-
-### Stanja dokumentov
-
-Bančni izpiski so lahko v enem izmed naslednjih stanj:
-
-- **Osnutek** – dokument je v urejanju in postavke je mogoče dodajati ali spreminjati.
-- **Objavljeno** – dokument je potrjen in pripadajoča knjižba je ustvarjena.
 
 ## Dejanja
 

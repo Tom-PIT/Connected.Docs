@@ -12,13 +12,6 @@ Za pristup ovom dokumentu idite na **Prodaja / Upravljanje / Oznake svrha plaća
 > [!NOTE]
 > Značenje pojedine oznake ovisi o načinu na koji se koristi u dokumentima ili integracijama.
 
-## Shema
-
-| Polje | Opis |
-|-------|------|
-| **Oznaka** | Jedinstvena oznaka svrhe plaćanja koja se koristi za identifikaciju. |
-| **Naziv** | Naziv ili opis svrhe plaćanja. |
-
 ## Upravljanje
 
 ### Popis
@@ -33,6 +26,13 @@ Svaki zapis prikazuje:
 Pomoću polja **Pretraživanje** možete pretraživati oznake prema oznaci ili nazivu.
 
 ![Oznake svrha plaćanja](../Images/ExternalCodeSetsListHR.png "Oznake svrha plaćanja")
+
+## Polja
+
+| Polje | Opis |
+|-------|------|
+| **Oznaka** | Jedinstvena oznaka svrhe plaćanja koja se koristi za identifikaciju. |
+| **Naziv** | Naziv ili opis svrhe plaćanja. |
 
 ## Radnje
 

@@ -11,14 +11,6 @@ Tipi dokumentov so **obvezna konfiguracija** glavne knjige. Na njih se sklicujej
 
 Za dostop do tega zaslona pojdite na **Računovodstvo / Glavna knjiga / Upravljanje / Tipi dokumentov** v [navigaciji](../../../../Skupno/UI/Navigacija.md).
 
-## Shema
-
-| Polje | Opis |
-|------|------|
-| **Šifra** | Tehnični identifikator tipa dokumenta. Uporablja se interno v sistemu in v temeljnicah. |
-| **Ime** | Berljivo ime, ki opisuje namen tipa dokumenta. |
-| **Aktiven** | Označuje, ali je tip dokumenta na voljo pri ustvarjanju novih dokumentov. |
-
 ## Seznamski pogled
 
 Seznamski pogled prikazuje vse definirane tipe dokumentov.
@@ -30,6 +22,14 @@ Vsaka vrstica vsebuje:
 Neaktivni tipi dokumentov so ohranjeni zaradi zgodovinske sledljivosti, vendar jih ni mogoče uporabljati za nove knjižbe.
 
 ![Tipi dokumentov – seznam](../../Images/DocumentTypesListSL.png "Tipi dokumentov – seznam")
+## Polja
+
+| Polje | Opis |
+|------|------|
+| **Šifra** | Tehnični identifikator tipa dokumenta. Uporablja se interno v sistemu in v temeljnicah. |
+| **Ime** | Berljivo ime, ki opisuje namen tipa dokumenta. |
+| **Aktiven** | Označuje, ali je tip dokumenta na voljo pri ustvarjanju novih dokumentov. |
+
 ## Dejanja
 
 ### Ustvariti tip dokumenta

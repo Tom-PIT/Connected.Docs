@@ -13,13 +13,6 @@ To access this page, go to **Production / Management / Downtime tags** in the [n
 > For a full demonstration, see the **[Downtime tags](https://www.youtube.com/watch?v=pgYdfZoKnOA)** video tutorial.
 
 
-## Schema
-
-| Field | Description |
-|-------|-------------|
-| **Name** | The name of the downtime reason (for example, Machine failure, Cleaning) (mandatory).|
-| **Planned** | Indicates whether the downtime is scheduled (planned). Unchecked items appear in red to highlight unplanned downtime. |
-
 ## List view
 
 The list displays all downtime tags defined in the system. The **Search** bar filters tags by name.
@@ -27,6 +20,13 @@ The list displays all downtime tags defined in the system. The **Search** bar fi
 - **Unplanned** downtime tags appear with a **red indicator** in the list.
 
 ![Downtime tags list](../Images/DowntimeTagsList.png)
+
+## Fields
+
+| Field | Description |
+|-------|-------------|
+| **Name** | The name of the downtime reason (for example, Machine failure, Cleaning) (mandatory).|
+| **Planned** | Indicates whether the downtime is scheduled (planned). Unchecked items appear in red to highlight unplanned downtime. |
 
 ## Create a new downtime tag
 

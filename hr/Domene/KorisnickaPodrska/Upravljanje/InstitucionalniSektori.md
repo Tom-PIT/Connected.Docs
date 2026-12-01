@@ -11,13 +11,6 @@
 
 Do ovog ekrana dolazite tako da u [navigaciji](../../../Zajednicko/UI/Navigacija.md) odaberete **Korisnička podrška / Upravljanje / Institucionalni sektori**.
 
-## Shema
-
-| Polje | Opis |
-|------|------------|
-| [**Oznaka**](../../../Zajednicko/UI/OznakeDokumenata.md) | Kratak, jedinstven identifikator institucionalnog sektora. |
-| **Naziv** | Opisni naziv institucionalnog sektora. |
-
 ## Popis institucionalnih sektora
 
 Prikaz popisa prikazuje sve definirane institucionalne sektore.
@@ -28,6 +21,13 @@ Značajke prikaza popisa:
 - klik na redak otvara sektor za uređivanje
 
 ![Popis institucionalnih sektora](../Images/InstitutionalSectorsListHR.png "Popis institucionalnih sektora")
+
+## Polja
+
+| Polje | Opis |
+|------|------------|
+| [**Oznaka**](../../../Zajednicko/UI/OznakeDokumenata.md) | Kratak, jedinstven identifikator institucionalnog sektora. |
+| **Naziv** | Opisni naziv institucionalnog sektora. |
 
 ## Radnje
 

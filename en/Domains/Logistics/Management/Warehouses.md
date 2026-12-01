@@ -12,16 +12,6 @@ To access this code list, go to **Logistics / Management / Warehouses** in the [
 > [!TIP]
 > For a full demonstration, see the **[Warehouses and warehouse locations](https://www.youtube.com/watch?v=3sEE9Mrtx6M)** video tutorial.
 
-## Schema
-
-| Field | Description |
-|-------|-------------|
-| **Code** | Unique identifier of the warehouse. The code must be unique within the entire list. |
-| **Name** | Name of the warehouse. |
-| **Description** | Optional short description of the warehouse. |
-| **External key** | Optional identifier of the warehouse in an external system, used to connect it with other systems. |
-| **Active** | Indicates whether the warehouse is active. Inactive warehouses cannot be used in new entries, but they remain visible in history. |
-
 ## Management
 
 ### List of warehouses
@@ -31,6 +21,16 @@ The interface contains a list of warehouses. If no record exists yet, the list i
 ![Warehouses List](../Images/Warehouses.png "Warehouses List")
 
 The list displays the basic warehouse details, including the warehouse code and name.
+
+## Fields
+
+| Field | Description |
+|-------|-------------|
+| **Code** | Unique identifier of the warehouse. The code must be unique within the entire list. |
+| **Name** | Name of the warehouse. |
+| **Description** | Optional short description of the warehouse. |
+| **External key** | Optional identifier of the warehouse in an external system, used to connect it with other systems. |
+| **Active** | Indicates whether the warehouse is active. Inactive warehouses cannot be used in new entries, but they remain visible in history. |
 
 ## Actions
 

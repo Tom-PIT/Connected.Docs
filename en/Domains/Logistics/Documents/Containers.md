@@ -12,7 +12,17 @@ A container groups one or more items under a single serial code (often an SSCC â
 
 To access this page, go to **Logistics / Documents / Containers** in the [navigation](../../../Common/UI/Navigation.md).
 
-## Schema
+## List of container documents
+
+![Containers list](../Images/ContainersList.png "Containers list")
+
+The Containers page shows all container documents. Use filters such as:
+- **Document dates**
+- **View** (Open, Packaged)
+- **Warehouse**
+- **Author**
+
+## Fields
 
 <details open markdown="1">
 <summary><strong>Document</strong></summary>
@@ -39,16 +49,6 @@ To access this page, go to **Logistics / Documents / Containers** in the [naviga
 | **Quantity (pc)** | Quantity of the packed line. |
 
 </details>
-
-## List of container documents
-
-![Containers list](../Images/ContainersList.png "Containers list")
-
-The Containers page shows all container documents. Use filters such as:
-- **Document dates**
-- **View** (Open, Packaged)
-- **Warehouse**
-- **Author**
 
 ## Actions
 

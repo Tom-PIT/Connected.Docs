@@ -9,12 +9,6 @@ Tipi bolniških odsotnosti določajo **razloge za bolniško odsotnost**, ki jih 
 
 Za dostop do **Tipov bolniških odsotnosti** pojdite na **Viri / Upravljanje / Tipi bolniških odsotnosti** v [navigaciji](../../../Skupno/UI/Navigacija.md).
 
-## Shema
-
-| Polje | Opis |
-|------|------|
-| **Ime** | Ime razloga za bolniško odsotnost, ki je prikazano uporabnikom pri beleženju bolniške odsotnosti (na primer: *Poškodba pri delu*, *Gripa*, *Nega otroka*). |
-
 ## Upravljanje
 
 ## Seznam tipov bolniških odsotnosti
@@ -28,6 +22,12 @@ Seznam prikazuje vse definirane tipe bolniških odsotnosti.
 ![Seznam tipov bolniških odsotnosti](../Images/SickLeaveTypesListSL.png "Seznam tipov bolniških odsotnosti")
 
 Ta seznam običajno vzdržujejo administratorji ali kadrovski skrbniki.
+
+## Polja
+
+| Polje | Opis |
+|------|------|
+| **Ime** | Ime razloga za bolniško odsotnost, ki je prikazano uporabnikom pri beleženju bolniške odsotnosti (na primer: *Poškodba pri delu*, *Gripa*, *Nega otroka*). |
 
 ## Dejanja
 

@@ -17,18 +17,6 @@ Za pristup ovoj stranici otvorite **Proizvodnja / Upravljanje / [Procesi](Proces
 > [!TIP]
 > Za detaljan prikaz rada pogledajte video **[Inputs & Outputs](https://www.youtube.com/watch?v=647sT70tNZc)**.
 
-## Shema
-
-| Polje | Opis |
-|-------|------|
-| **Entitet** | Odaberite odnosi li se unos na **Materijal** ili **Oznaku materijala**. |
-| **Tip** | Vrsta materijala. Dostupne vrijednosti ovise o odabranom entitetu. |
-| **Materijal** | Materijal koji će se koristiti u operaciji. Dostupni materijali ovise o odabranom tipu. |
-| **Tip kalkulacije** | Određuje način izračuna količine: **Dinamično** ili **Statično**. |
-| **Količina** | Potrebna količina materijala. Mjerna jedinica preuzima se s odabranog materijala. |
-| **Redoslijed** | Određuje redoslijed prikaza unosa (počevši od 0). |
-| **Oznake** | Opcionalne oznake za grupiranje i filtriranje unosa. |
-
 ## Popis
 
 Popis prikazuje sve unose povezane s odabranom operacijom.
@@ -49,6 +37,18 @@ Za pronalaženje unosa koristite **Pretraživanje**.
 Izbornik u gornjem desnom kutu omogućuje sljedeću radnju:
 
 - **Izbriši sve unose** – Briše sve unose povezane s operacijom.
+
+## Polja
+
+| Polje | Opis |
+|-------|------|
+| **Entitet** | Odaberite odnosi li se unos na **Materijal** ili **Oznaku materijala**. |
+| **Tip** | Vrsta materijala. Dostupne vrijednosti ovise o odabranom entitetu. |
+| **Materijal** | Materijal koji će se koristiti u operaciji. Dostupni materijali ovise o odabranom tipu. |
+| **Tip kalkulacije** | Određuje način izračuna količine: **Dinamično** ili **Statično**. |
+| **Količina** | Potrebna količina materijala. Mjerna jedinica preuzima se s odabranog materijala. |
+| **Redoslijed** | Određuje redoslijed prikaza unosa (počevši od 0). |
+| **Oznake** | Opcionalne oznake za grupiranje i filtriranje unosa. |
 
 ## Dodavanje unosa
 

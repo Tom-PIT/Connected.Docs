@@ -9,13 +9,6 @@
 
 Za pristup ovom šifrarniku idite na **Korisnička podrška / Upravljanje / Nazivi radnih mjesta** u [navigaciji](../UI/Navigacija.md). :contentReference[oaicite:0]{index=0}
 
-## Shema
-
-| Polje | Opis |
-|-------|------|
-| **Ime** | Naziv radnog mjesta ili funkcije (npr. *Account Manager*, *Director*) (obavezno). |
-| **Aktivan** | Označava je li naziv radnog mjesta dostupan za odabir prilikom stvaranja ili uređivanja kontakata. |
-
 ## Upravljanje
 
 ### Popis naziva radnih mjesta
@@ -25,6 +18,13 @@ Popis prikazuje sve nazive radnih mjesta definirane u sustavu.
 ![Popis naziva radnih mjesta](../Images/JobTitlesListHR.png)
 
 Za prikaz aktivnih ili neaktivnih naziva radnih mjesta koristite filtre **Aktivan** i **Neaktivan** na lijevoj strani.
+
+## Polja
+
+| Polje | Opis |
+|-------|------|
+| **Ime** | Naziv radnog mjesta ili funkcije (npr. *Account Manager*, *Director*) (obavezno). |
+| **Aktivan** | Označava je li naziv radnog mjesta dostupan za odabir prilikom stvaranja ili uređivanja kontakata. |
 
 ## Radnje
 
@@ -37,7 +37,7 @@ Za dodavanje novog naziva radnog mjesta:
 3. Kliknite **Dodaj** za spremanje novog naziva radnog mjesta ili **Poništi** za odustajanje.
 
 > [!NOTE]
-> Više informacija o pojedinim poljima nalazi se u odjeljku [**Shema**](#shema).
+> Više informacija o pojedinim poljima nalazi se u odjeljku [**Polja**](#polja).
 
 ![Dodavanje naziva radnog mjesta](../Images/JobTitlesNewHR.png)
 

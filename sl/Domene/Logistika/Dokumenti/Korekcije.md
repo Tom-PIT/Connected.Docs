@@ -17,7 +17,13 @@ Korekcije uporabite za:
 
 Za dostop do **Korekcij** pojdite na **Logistika / Dokumenti / Korekcije** v [navigaciji](../../../Skupno/UI/Navigacija.md).
 
-## Shema
+## Seznam korekcij
+
+Seznam prikazuje obstoječe dokumente **Korekcij** z možnostjo filtriranja po datumu, skladišču in stanju (*Osnutek / Objavljeno*). Uporabite iskanje po kodi ali materialu.
+
+![Seznam korekcij](../Images/CorrectionsListSL.png)
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Dokument</strong></summary>
@@ -43,12 +49,6 @@ Za dostop do **Korekcij** pojdite na **Logistika / Dokumenti / Korekcije** v [na
 | **Količina** | Količina za korekcijo (vnesite končno količino ali razliko, odvisno od konfiguracije). |
 
 </details>
-
-## Seznam korekcij
-
-Seznam prikazuje obstoječe dokumente **Korekcij** z možnostjo filtriranja po datumu, skladišču in stanju (*Osnutek / Objavljeno*). Uporabite iskanje po kodi ali materialu.
-
-![Seznam korekcij](../Images/CorrectionsListSL.png)
 
 ## Dejanja
 

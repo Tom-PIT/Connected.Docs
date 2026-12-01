@@ -14,7 +14,27 @@ During the issuing process, you scan or search for the items being delivered, co
 
 To access Issues, go to **Logistics / Documents / Issues** in the [navigation](../../../Common/UI/Navigation.md).
 
-## Schema
+## List of issue documents
+
+The Issues page displays all issue documents. You can search for a specific document using the search bar, or filter the list using the left sidebar, which includes:
+
+- **Document dates**
+- **View:**  
+  - *Drafts* — documents not yet published  
+  - *Committed* — published and finalized documents
+- **Author**
+- **Warehouse**
+
+A color indicator next to each document shows its status:
+
+- **Green** — committed  
+- **Gray** — draft
+
+You can click any document to open and review its details.
+
+![Issues](../Images/Issues.png "Issues list")
+
+## Fields
 
 <details open markdown="1">
 <summary><strong>Document</strong></summary>
@@ -41,26 +61,6 @@ To access Issues, go to **Logistics / Documents / Issues** in the [navigation](.
 | **Quantity (pc)** | Quantity being issued. |
 
 </details>
-
-## List of issue documents
-
-The Issues page displays all issue documents. You can search for a specific document using the search bar, or filter the list using the left sidebar, which includes:
-
-- **Document dates**
-- **View:**  
-  - *Drafts* — documents not yet published  
-  - *Committed* — published and finalized documents
-- **Author**
-- **Warehouse**
-
-A color indicator next to each document shows its status:
-
-- **Green** — committed  
-- **Gray** — draft
-
-You can click any document to open and review its details.
-
-![Issues](../Images/Issues.png "Issues list")
 
 ## Actions
 

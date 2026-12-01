@@ -24,13 +24,6 @@ Lokacija:
 
 Lokacije se obično koriste za opis mjesta na kojima su osnovna sredstva ili zalihe, kao što su proizvodna područja, skladišta ili uredi.
 
-## Shema
-
-| Polje | Opis |
-|------|-------------|
-| **Oznaka** | Kratki tehnički identifikator lokacije. |
-| **Ime** | Opisni naziv lokacije. |
-
 ## Popis
 
 Popis prikazuje sve definirane lokacije.
@@ -43,6 +36,13 @@ Svaki redak prikazuje:
 * **Ime**
 
 Kliknite lokaciju na popisu da je otvorite u načinu uređivanja.
+
+## Polja
+
+| Polje | Opis |
+|------|-------------|
+| **Oznaka** | Kratki tehnički identifikator lokacije. |
+| **Ime** | Opisni naziv lokacije. |
 
 ## Radnje
 

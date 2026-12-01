@@ -14,7 +14,32 @@ Tijekom prijenosa odabirete polazno i odredišno skladište, zatim skeniranjem i
 
 Za pristup dokumentu **Međuskladišni promet** idite na **Logistika / Dokumenti / Međuskladišni promet** u [navigaciji](../../../Zajednicko/UI/Navigacija.md).
 
-## Shema
+## Pregled međuskladišnih prijenosa
+
+Na stranici **Međuskladišni promet** prikazani su svi dokumenti prijenosa između skladišta. Dokument možete pronaći pomoću pretraživanja ili filtriranjem pomoću lijevog panela.
+
+Dostupni su sljedeći filtri:
+
+- **Datumi dokumenata**
+- **Pogled**
+    - **Nacrti** — dokumenti koji još nisu objavljeni.
+    - **Obrađeni** — objavljeni dokumenti.
+- **Autor**
+- **Polazno skladište**
+- **Odredišno skladište**
+
+Pokraj svakog dokumenta prikazan je indikator statusa:
+
+- **Zelena** — obrađen dokument.
+- **Siva** — nacrt.
+
+Za svaki dokument prikazana su polazno i odredišno skladište.
+
+Kliknite dokument za pregled njegovih pojedinosti.
+
+![Međuskladišni promet](../Images/InterWarehouseHR.png "Međuskladišni promet")
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Dokument</strong></summary>
@@ -42,31 +67,6 @@ Za pristup dokumentu **Međuskladišni promet** idite na **Logistika / Dokumenti
 | **Količina (kom)** | Količina koja se premješta. |
 
 </details>
-
-## Pregled međuskladišnih prijenosa
-
-Na stranici **Međuskladišni promet** prikazani su svi dokumenti prijenosa između skladišta. Dokument možete pronaći pomoću pretraživanja ili filtriranjem pomoću lijevog panela.
-
-Dostupni su sljedeći filtri:
-
-- **Datumi dokumenata**
-- **Pogled**
-    - **Nacrti** — dokumenti koji još nisu objavljeni.
-    - **Obrađeni** — objavljeni dokumenti.
-- **Autor**
-- **Polazno skladište**
-- **Odredišno skladište**
-
-Pokraj svakog dokumenta prikazan je indikator statusa:
-
-- **Zelena** — obrađen dokument.
-- **Siva** — nacrt.
-
-Za svaki dokument prikazana su polazno i odredišno skladište.
-
-Kliknite dokument za pregled njegovih pojedinosti.
-
-![Međuskladišni promet](../Images/InterWarehouseHR.png "Međuskladišni promet")
 
 ## Akcije
 

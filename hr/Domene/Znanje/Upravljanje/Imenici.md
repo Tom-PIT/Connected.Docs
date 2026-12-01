@@ -11,16 +11,6 @@ Imenici se koriste za organiziranje sadržaja znanja i određuju kako se članci
 
 Do ovog ekrana dolazite tako da u [navigaciji](../../../Zajednicko/UI/Navigacija.md) odaberete **Znanje / Upravljanje / Imenici**.
 
-## Shema
-
-| Polje | Opis |
-|------|------|
-| **Naziv** | Prikazani naziv imenika (obavezno). |
-| **Ključ** | Kratki jedinstveni identifikator imenika (obavezno). |
-| **Opis** | Neobavezan opis koji objašnjava namjenu imenika. |
-| **Slika** | Neobavezna slika kojom se imenik vizualno predstavlja (preporučeni omjer 1:1). |
-| **Omogućen** | Pokazuje je li imenik vidljiv i dostupan u [**bazi znanja**](../BazaZnanja/BazaZnanja.md). |
-
 ## Upravljanje
 
 ### Popis imenika
@@ -42,6 +32,16 @@ S lijeve strane naziva svakog imenika prikazuje se oznaka statusa:
 Imenici se mogu pretraživati pomoću polja **Pretraživanje** u gornjem desnom kutu.
 
 Klik na naziv imenika otvara ga za uređivanje.
+
+## Polja
+
+| Polje | Opis |
+|------|------|
+| **Naziv** | Prikazani naziv imenika (obavezno). |
+| **Ključ** | Kratki jedinstveni identifikator imenika (obavezno). |
+| **Opis** | Neobavezan opis koji objašnjava namjenu imenika. |
+| **Slika** | Neobavezna slika kojom se imenik vizualno predstavlja (preporučeni omjer 1:1). |
+| **Omogućen** | Pokazuje je li imenik vidljiv i dostupan u [**bazi znanja**](../BazaZnanja/BazaZnanja.md). |
 
 ## Radnje
 

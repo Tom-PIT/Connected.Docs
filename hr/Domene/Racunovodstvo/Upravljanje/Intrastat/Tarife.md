@@ -9,15 +9,6 @@ Tarife definiraju **šifre klasifikacije robe** koje se koriste za **Intrastat i
 
 Ovom ekranu pristupate odabirom **Računovodstvo / Upravljanje / Intrastat / Tarife** u [navigaciji](../../../../Zajednicko/UI/Navigacija.md).
 
-## Shema
-
-| Polje | Opis |
-|------|------------|
-| **Oznaka** | Šifra tarife koja se koristi za klasifikaciju (obično brojčana). |
-| **Ime** | Opis robe obuhvaćene tarifom. |
-| **Pomoćna jedinica** | Dodatna jedinica izvještavanja potrebna za Intrastat (na primjer `piece`, `m2`). |
-| **Odjel** | Funkcionalno područje u kojem se tarifa primarno koristi (na primjer Prodaja, Logistika, Proizvodnja). |
-
 ## Popis
 
 Popis prikazuje sve definirane tarife sa stupcima:
@@ -33,6 +24,15 @@ Tarife se mogu pretraživati pomoću polja za pretraživanje u gornjem desnom ku
 
 > [!NOTE]
 > Nazivi tarifa i odjeli na slici podaci su aplikacije i prikazuju se na engleskom jeziku.
+
+## Polja
+
+| Polje | Opis |
+|------|------------|
+| **Oznaka** | Šifra tarife koja se koristi za klasifikaciju (obično brojčana). |
+| **Ime** | Opis robe obuhvaćene tarifom. |
+| **Pomoćna jedinica** | Dodatna jedinica izvještavanja potrebna za Intrastat (na primjer `piece`, `m2`). |
+| **Odjel** | Funkcionalno područje u kojem se tarifa primarno koristi (na primjer Prodaja, Logistika, Proizvodnja). |
 
 ## Dodavanje tarife
 

@@ -15,7 +15,11 @@ This document describes how to add many processes at once, with their versions, 
 
 To access the import, open the **Processes** list, click the [action button](../../../Common/UI/ActionButton.md) and select **Import**.
 
-## Schema
+## File type
+
+The import accepts only the **xlsx** format. Click **Download** next to **Example of file for import** to get the template. The template contains the required sheets and columns in the correct order.
+
+## Fields
 
 The import list shows every import you have uploaded.
 
@@ -25,10 +29,6 @@ The import list shows every import you have uploaded.
 | **Status** | The number of items in the file. A green tick means the import completed. A red cross shows the number of items that failed. |
 | **File type** | The format of the uploaded file. Only **xlsx** is supported. |
 | **Applied changes** | Ticked when the changes were written to Connected. Not ticked for a test import or a failed import. |
-
-## File type
-
-The import accepts only the **xlsx** format. Click **Download** next to **Example of file for import** to get the template. The template contains the required sheets and columns in the correct order.
 
 ## Upload the file
 

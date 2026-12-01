@@ -27,7 +27,28 @@ Debit notes are used after an invoice has already been issued:
 
 Debit notes affect accounting only and do not impact inventory.
 
-## Schema
+## Management
+
+Debit notes can have **Draft** and **Committed** states.
+
+### List view
+
+The debit notes list can be filtered by:
+- **Document dates**
+- **View** (Draft / Committed)
+- **Customer**
+
+Each row displays:
+- Customer
+- Document code
+- Document date
+- Debit amount
+
+Drafts can be edited; committed debit notes are final unless reversed.
+
+![Debit notes list](../Images/DebitNotesList.png)
+
+## Fields
 
 <details open markdown="1">
 <summary><strong>Document</strong></summary>
@@ -108,27 +129,6 @@ Debit notes affect accounting only and do not impact inventory.
 | **Intrastat – Statistical value** | Declared statistical value of goods for Intrastat reporting. |
 
 </details>
-
-## Management
-
-Debit notes can have **Draft** and **Committed** states.
-
-### List view
-
-The debit notes list can be filtered by:
-- **Document dates**
-- **View** (Draft / Committed)
-- **Customer**
-
-Each row displays:
-- Customer
-- Document code
-- Document date
-- Debit amount
-
-Drafts can be edited; committed debit notes are final unless reversed.
-
-![Debit notes list](../Images/DebitNotesList.png)
 
 ## Actions
 

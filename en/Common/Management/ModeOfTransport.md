@@ -14,13 +14,6 @@ To open the list, go to **Management / Mode of transport** in one of the followi
 - **Logistics**
 - **Sales**
 
-## Schema
-
-| Field | Description |
-|------|-------------|
-| **Code** | Numeric identifier of the transport mode. |
-| **Description** | Human-readable description of the transport mode. |
-
 ## List of transport modes
 
 The screen displays a list of all defined transport modes.
@@ -35,6 +28,13 @@ If no records exist, the list is empty.
 
 Clicking on a row opens the record in edit mode.
 
+## Fields
+
+| Field | Description |
+|------|-------------|
+| **Code** | Numeric identifier of the transport mode. |
+| **Description** | Human-readable description of the transport mode. |
+
 ## Actions
 
 ### Add a new transport mode
@@ -46,7 +46,7 @@ To create a new transport mode, follow these steps:
 3. Click **Add** to create the record or **Cancel** to return to the list without saving.
 
 > [!NOTE]
-> For more details on the fields, see the [**Schema**](#schema) section above. 
+> For more details on the fields, see the [**Fields**](#fields) section. 
 
 ![New mode of transport](../Images/TransportModesNew.png "New mode of transport")
 

@@ -11,14 +11,13 @@ To access this screen, go to **Customers / Management / Notification settings** 
 
 ![Notification settings](../Images/NotificationSettings.png "Notification settings")
 
-## Schema
+## Fields
 
 | Field | Description |
 |------|-------------|
 | **Desk** | Selects the desk for which notification settings are being configured. Each desk has its own independent settings. |
 | **Notification frequency** | Defines how frequently notifications are sent for ticket changes. |
 | **Subscribe to** | Determines which tickets the user is subscribed to for notifications. |
-
 ## Desk-specific behavior
 
 Notification settings are **scoped to the selected desk**:

@@ -12,17 +12,17 @@ To access this page, go to **Production / Management / Loss classification tags*
 > [!TIP]
 > For a full demonstration, see the **[Loss classification tags](https://www.youtube.com/watch?v=pC8TELowUgA)** video tutorial.
 
-## Schema
-
-| Field | Description |
-|-------|-------------|
-| **Name** | The name of the loss category (for example, Cosmetic defect, Damage handling) (mandatory). |
-
 ## List view
 
 The list displays all loss classification tags defined in the system. Use the **Search** bar to quickly filter by name.
 
 ![Loss classification tags list](../Images/LossClassificationTags.png)
+
+## Fields
+
+| Field | Description |
+|-------|-------------|
+| **Name** | The name of the loss category (for example, Cosmetic defect, Damage handling) (mandatory). |
 
 ## Create a new loss classification tag
 

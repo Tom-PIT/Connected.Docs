@@ -9,7 +9,20 @@ Travel Orders are used to record and manage employee business trips. They consol
 
 To access this page, go to **Resources / Documents / Travel Orders** in the [navigation](../../../Common/UI/Navigation.md).
 
-## Schema
+## List view
+
+The list shows all travel orders and provides an overview of total travel expenses.
+
+![Travel orders list](../Images/TravelOrdersList.png "Travel orders list")
+
+### Filters
+
+- **Document dates**
+- **View** — Draft / Committed
+- **Company** — filter by company
+- **Employee** — filter by employee
+
+## Fields
 
 | Field | Description |
 |------|-------------|
@@ -62,22 +75,9 @@ Allowance values (reduced, half, full) are calculated automatically based on dur
 | **Description** | Optional description. |
 | **Attachment** | Uploaded receipt or supporting document. |
 
-## List view
-
-The list shows all travel orders and provides an overview of total travel expenses.
-
-![Travel orders list](../Images/TravelOrdersList.png "Travel orders list")
-
-### Filters
-
-- **Document dates**
-- **View** — Draft / Committed
-- **Company** — filter by company
-- **Employee** — filter by employee
-
 ## Actions
 
-When creating or editing a travel order, the fields described in the [**Schema**](#schema) section above are available.
+When creating or editing a travel order, the fields described in the [**Fields**](#fields) section are available.
 
 ### Create a new travel order
 

@@ -11,7 +11,19 @@ Za vnos proizvedenih količin na proizvodni strani glejte **[Izvajanje](../../Pr
 
 Za dostop do **Proizvodnje** pojdite na **Logistika / Dokumenti / Proizvodnje** v [navigaciji](../../../Skupno/UI/Navigacija.md).
 
-## Shema
+## Seznam dokumentov proizvodnje
+
+Stran **Proizvodnje** prikazuje vse dokumente proizvodnje, ustvarjene prek izvajanja. Seznam lahko filtrirate z:
+
+- **Datumi dokumentov**
+- **Pogled**
+  - *Osnutki* — proizvodnja v teku (še se beleži v izvajanju)
+  - *Potrjeni* — zaključen dokument proizvodnje
+- **Skladišče**
+
+![Seznam proizvodnje](../Images/ProductionsListSL.png "Seznam proizvodnje")
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Dokument</strong></summary>
@@ -33,18 +45,6 @@ Za dostop do **Proizvodnje** pojdite na **Logistika / Dokumenti / Proizvodnje** 
 | **Količina** | Zabeležena proizvedena količina za posamezno postavko. |
 
 </details>
-
-## Seznam dokumentov proizvodnje
-
-Stran **Proizvodnje** prikazuje vse dokumente proizvodnje, ustvarjene prek izvajanja. Seznam lahko filtrirate z:
-
-- **Datumi dokumentov**
-- **Pogled**
-  - *Osnutki* — proizvodnja v teku (še se beleži v izvajanju)
-  - *Potrjeni* — zaključen dokument proizvodnje
-- **Skladišče**
-
-![Seznam proizvodnje](../Images/ProductionsListSL.png "Seznam proizvodnje")
 
 ## Dejanja
 

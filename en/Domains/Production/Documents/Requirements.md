@@ -19,14 +19,6 @@ The Requirements page helps planners:
 
 To access this page, go to **Production / Requirements** in the [navigation](../../../Common/UI/Navigation.md).
 
-## Schema
-
-| Column | Description |
-|--------|-------------|
-| **Requirement** | The material name and code. You can expand each material to see which operations consume it. |
-| **Quantity** | Shows two values:<br>• **Interval quantity** — required quantity within the selected date range (upper value)<br>• **Total quantity** — full planned consumption for all operations using that material (lower value) |
-| **Stock** | Current available stock. If a warehouse or warehouse location is selected in the filters, only the stock in that warehouse or location (including its child locations) is shown. <br>• If stock is lower than required, it appears in **orange**, and in **red** if stock is **0** (see [Color code](#color-code)). <br>• Clicking the **+** icon opens a window to create a **new supply order**. |
-
 ## Requirements list
 
 Each line represents a **material requirement** based on inputs defined in processes and production orders.
@@ -66,6 +58,14 @@ The number appears in:
 - **black** if stock is sufficient to cover the requirements.
 - **orange** if stock is less than the requirements.
 - **red** if stock is **0**.
+
+## Fields
+
+| Column | Description |
+|--------|-------------|
+| **Requirement** | The material name and code. You can expand each material to see which operations consume it. |
+| **Quantity** | Shows two values:<br>• **Interval quantity** — required quantity within the selected date range (upper value)<br>• **Total quantity** — full planned consumption for all operations using that material (lower value) |
+| **Stock** | Current available stock. If a warehouse or warehouse location is selected in the filters, only the stock in that warehouse or location (including its child locations) is shown. <br>• If stock is lower than required, it appears in **orange**, and in **red** if stock is **0** (see [Color code](#color-code)). <br>• Clicking the **+** icon opens a window to create a **new supply order**. |
 
 ## Create a supply order
 

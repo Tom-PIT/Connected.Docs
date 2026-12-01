@@ -11,12 +11,6 @@ Do ovog popisa dolazite tako da u [navigaciji](../../../Zajednicko/UI/Navigacija
 
 Ti se unosi obično koriste za standardizaciju načina na koji se rad razvrstava pri evidentiranju vremena, što omogućuje dosljedno izvještavanje i analizu.
 
-## Shema
-
-| Polje | Opis |
-|------|-------------|
-| **Naziv** | Naziv kategorije radnog lista. Korisnicima se prikazuje pri odabiru kategorije u kojoj se evidentira njihovo vrijeme (na primjer: *Machine maintenance*, *Packaging*, *Warehouse operations*). |
-
 ## Upravljanje
 
 ### Popis
@@ -34,6 +28,12 @@ Radni listovi služe kao **referentne kategorije** i koriste se u različitim to
 - grupiranje i izvještavanje o radnim satima prema vrsti aktivnosti
 
 Definiranjem radnih listova na jednom mjestu osigurava se dosljedno nazivlje i razvrstavanje radnih aktivnosti u svim timovima.
+
+## Polja
+
+| Polje | Opis |
+|------|-------------|
+| **Naziv** | Naziv kategorije radnog lista. Korisnicima se prikazuje pri odabiru kategorije u kojoj se evidentira njihovo vrijeme (na primjer: *Machine maintenance*, *Packaging*, *Warehouse operations*). |
 
 ## Radnje
 

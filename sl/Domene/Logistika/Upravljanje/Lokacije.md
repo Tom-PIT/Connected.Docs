@@ -13,15 +13,6 @@ Za dostop do tega šifranta pojdite na **Logistika / Upravljanje / Lokacije** v 
 > Za celovit prikaz si oglejte video vodič  
 > **[Skladišča in skladiščne lokacije](https://www.youtube.com/watch?v=3sEE9Mrtx6M)**.
 
-## Shema
-
-| Polje | Opis |
-|-------|------|
-| [**Šifra**](../../../Skupno/UI/SifreDokumentov.md) | Enolična koda, ki identificira lokacijo. Pogosto je strukturirana tako, da odraža hierarhijo skladišča. |
-| **Naziv** | Ime ali oznaka lokacije, na primer **Regal 1** ali **Polica 2**. |
-| **Nadrejena lokacija** | Določa drugo lokacijo, znotraj katere je ta lokacija umeščena. Na primer: polica lahko pripada določenemu regalu. |
-| **Opis** | Neobvezen opis z dodatnimi informacijami o lokaciji. |
-
 ## Upravljanje
 
 ### Seznam lokacij
@@ -33,6 +24,15 @@ Uporabniški vmesnik prikazuje seznam vseh lokacij za izbrano skladišče. Upora
 Vsak zapis vsebuje oznako **Zaloga**, ki odpre vmesnik za upravljanje zaloge, povezane z izbrano lokacijo.
 
 Za več podrobnosti glejte **[Pogled zaloge po lokacijah](../Pregledi/PogledZalogePoLokacijah.md)**.
+
+## Polja
+
+| Polje | Opis |
+|-------|------|
+| [**Šifra**](../../../Skupno/UI/SifreDokumentov.md) | Enolična koda, ki identificira lokacijo. Pogosto je strukturirana tako, da odraža hierarhijo skladišča. |
+| **Naziv** | Ime ali oznaka lokacije, na primer **Regal 1** ali **Polica 2**. |
+| **Nadrejena lokacija** | Določa drugo lokacijo, znotraj katere je ta lokacija umeščena. Na primer: polica lahko pripada določenemu regalu. |
+| **Opis** | Neobvezen opis z dodatnimi informacijami o lokaciji. |
 
 ## Dejanja
 

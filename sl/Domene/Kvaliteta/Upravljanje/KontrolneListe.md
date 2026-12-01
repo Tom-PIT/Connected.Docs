@@ -15,17 +15,6 @@ Za dostop do tega zaslona pojdite v modul **Proizvodnja** ali **Vzdrževanje**, 
 > - Za celovit prikaz si oglejte video vodič **[Kontrolne liste kakovosti](https://www.youtube.com/watch?v=EB7WktBCFC4)**.
 > - Za praktičen primer ustvarjanja kontrolne liste in različnih tipov kontrolnih točk si oglejte [**Kako ustvariti kontrolno listo kakovosti**](KontrolniListUstvarjanje.md).
 
-## Shema
-
-| Polje | Opis |
-|------|------|
-| [**Šifra**](../../../Skupno/UI/SifreDokumentov.md) | Sistemsko generirana šifra kontrolne liste (samo za branje). |
-| **Naziv** | Naziv kontrolne liste (obvezno). |
-| **Opis** | Kratek opis namena kontrolne liste. |
-| **Oznake** | Neobvezne oznake za razvrščanje ali združevanje kontrolnih list (npr. Proizvodnja, Vzdrževanje). |
-| **Izvajalne vloge** | Neobvezne vloge, ki določajo, katera delovna mesta lahko izvajajo kontrolno listo (npr. operaterji, vzdrževalci). |
-| **Priponke** | Možnost dodajanja relevantnih dokumentov ali slik, povezanih s kontrolno listo (ta razdelek se prikaže **šele po** ustvarjanju kontrolne liste). |
-
 ## Seznam
 
 Seznam prikazuje vse kontrolne liste, definirane v sistemu. Vsaka vrstica prikazuje šifro, naziv in opis kontrolne liste. Z uporabo polja **Iskanje** lahko filtrirate po nazivu ali šifri.
@@ -37,6 +26,17 @@ Vsaka kontrolna lista vsebuje gumb **Kontrolne točke**, s katerim upravljate po
 ## Filtri
 
 Na levi strani je na voljo filter **Oznake**, ki omogoča prikaz samo tistih kontrolnih list, ki so povezane z izbranimi oznakami.
+
+## Polja
+
+| Polje | Opis |
+|------|------|
+| [**Šifra**](../../../Skupno/UI/SifreDokumentov.md) | Sistemsko generirana šifra kontrolne liste (samo za branje). |
+| **Naziv** | Naziv kontrolne liste (obvezno). |
+| **Opis** | Kratek opis namena kontrolne liste. |
+| **Oznake** | Neobvezne oznake za razvrščanje ali združevanje kontrolnih list (npr. Proizvodnja, Vzdrževanje). |
+| **Izvajalne vloge** | Neobvezne vloge, ki določajo, katera delovna mesta lahko izvajajo kontrolno listo (npr. operaterji, vzdrževalci). |
+| **Priponke** | Možnost dodajanja relevantnih dokumentov ali slik, povezanih s kontrolno listo (ta razdelek se prikaže **šele po** ustvarjanju kontrolne liste). |
 
 ## Ustvariti novo kontrolno listo
 

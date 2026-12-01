@@ -10,16 +10,6 @@ Shranjujejo začetni in ciljni naslov skupaj s podatki o razdalji, kar omogoča 
 
 Za dostop do **Relacij** pojdite na **Viri / Upravljanje / Relacije** v [navigaciji](../../../Skupno/UI/Navigacija.md).
 
-## Shema
-
-| Polje | Opis |
-|------|------|
-| **Ime** | Opisni naziv relacije (na primer: *Glavna pisarna – Alpine Timber Supply d.o.o.*). |
-| **Začetek** | Začetni naslov poti, običajno glavna lokacija podjetja. |
-| **Relacija** | Ciljni naslov poti. |
-| **Razdalja** | Razdalja med začetkom in ciljem. |
-| [**Merska enota**](../../../Skupno/Upravljanje/MerskeEnote.md) | Enota, uporabljena za razdaljo (na primer kilometri). |
-
 ## Upravljanje
 
 ### Seznam relacij
@@ -35,12 +25,22 @@ Vsaka vrstica prikazuje:
 
 Klik na relacijo jo odpre za urejanje.
 
+## Polja
+
+| Polje | Opis |
+|------|------|
+| **Ime** | Opisni naziv relacije (na primer: *Glavna pisarna – Alpine Timber Supply d.o.o.*). |
+| **Začetek** | Začetni naslov poti, običajno glavna lokacija podjetja. |
+| **Relacija** | Ciljni naslov poti. |
+| **Razdalja** | Razdalja med začetkom in ciljem. |
+| [**Merska enota**](../../../Skupno/Upravljanje/MerskeEnote.md) | Enota, uporabljena za razdaljo (na primer kilometri). |
+
 ## Dejanja
 
 ### Ustvariti novo relacijo
 
 1. Kliknite [akcijski gumb](../../../Skupno/UI/AkcijskiGumb.md) za ustvarjanje nove relacije.
-2. Izpolnite polja, opisana v razdelku [**Shema**](#shema).
+2. Izpolnite polja, opisana v razdelku [**Polja**](#polja).
 3. Kliknite **Dodaj** za shranjevanje.
 
 ![Dodaj relacijo](../Images/TravelDestinationsNewSL.png "Dodaj relacijo")

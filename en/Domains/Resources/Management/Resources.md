@@ -12,7 +12,43 @@ To access this page, navigate to the **Production**, **Resources**, or **Mainten
 > [!TIP]
 > For a full demonstration, see the **[Resources](https://www.youtube.com/watch?v=Kr5WkGMQj48)** video tutorial.
 
-## Schema
+## Toolbar actions
+
+![Resources toolbar](../Images/ResourcesListAddNewButtons.png "Resources toolbar")
+
+- **Add folder** – Creates a folder to organize resources.
+- **Add human resource** – Creates an individual human resource (for example, operator, maintenance technician).
+- **Add non-human resource** – Creates a machine, workstation, equipment, or tool.
+- **Add team** – Creates a human resource group.
+
+## Structure
+
+Resources are displayed in a **tree view**. Items may or may not be inside folders:
+
+Examples:
+- **Assembly stations** (folder)  
+  • Assembly station 1 (non-human)  
+  • Assembly station 2 (non-human)
+- **Vehicles** (folder)  
+  • Personal vehicle - Janez Novak (non-human)  
+- **Janez Novak** (human resource)
+- **Peter Mlakar** (human resource)
+- **Spray booth + spray guns** (non-human resource not in any folder)
+- **Calibration tools** (non-human)  
+- **Maintenance team A** (team)
+
+![Resources Detail](../Images/ResourcesDetailV2.png "Resources list detail")
+
+> [!NOTE]
+> Folders are optional; standalone resources can exist without belonging to one.
+
+## List view
+
+Selecting an item shows its details and the Edit form.
+
+![Resources list](../Images/ResourcesListEditV4.png "Resources list")
+
+## Fields
 
 <details open markdown="1">
 <summary><strong>General</strong></summary>
@@ -52,42 +88,6 @@ This table lists the fields used in the **Basic details** section of the resourc
 
 </details>
 
-## Toolbar actions
-
-![Resources toolbar](../Images/ResourcesListAddNewButtons.png "Resources toolbar")
-
-- **Add folder** – Creates a folder to organize resources.
-- **Add human resource** – Creates an individual human resource (for example, operator, maintenance technician).
-- **Add non-human resource** – Creates a machine, workstation, equipment, or tool.
-- **Add team** – Creates a human resource group.
-
-## Structure
-
-Resources are displayed in a **tree view**. Items may or may not be inside folders:
-
-Examples:
-- **Assembly stations** (folder)  
-  • Assembly station 1 (non-human)  
-  • Assembly station 2 (non-human)
-- **Vehicles** (folder)  
-  • Personal vehicle - Janez Novak (non-human)  
-- **Janez Novak** (human resource)
-- **Peter Mlakar** (human resource)
-- **Spray booth + spray guns** (non-human resource not in any folder)
-- **Calibration tools** (non-human)  
-- **Maintenance team A** (team)
-
-![Resources Detail](../Images/ResourcesDetailV2.png "Resources list detail")
-
-> [!NOTE]
-> Folders are optional; standalone resources can exist without belonging to one.
-
-## List view
-
-Selecting an item shows its details and the Edit form.
-
-![Resources list](../Images/ResourcesListEditV4.png "Resources list")
-
 ## Create a new resource
 
 1. Choose from the toolbar:
@@ -95,7 +95,7 @@ Selecting an item shows its details and the Edit form.
    - **Add human resource**
    - **Add non-human resource**
    - **Add team**
-2. Complete the fields described in the appropriate schema section.
+2. Complete the fields for the appropriate resource type.
 3. Click **Add** or **Save** to confirm.
 
 > [!WARNING]

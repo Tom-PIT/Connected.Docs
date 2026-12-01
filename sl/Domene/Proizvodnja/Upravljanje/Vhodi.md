@@ -16,18 +16,6 @@ Za dostop do te strani odprite verzijo procesa prek **Proizvodnja / Upravljanje 
 > [!TIP]
 > Za celovit prikaz si oglejte video vodič **[Inputs & Outputs](https://www.youtube.com/watch?v=647sT70tNZc)**.
 
-## Shema
-
-| Polje | Opis |
-|------|------|
-| **Entiteta** | Določa vrsto vhoda. Trenutno je podprt **[Material](../../Sredstva/Materiali/README.md)**. |
-| **Tip materiala** | Kategorija materiala: <br>• **[Izdelki](../../Sredstva/Materiali/Izdelki.md)**<br>• **[Surovine](../../Sredstva/Materiali/Surovine.md)**<br>• **[Repro materiali](../../Sredstva/Materiali/ReproMateriali.md)**<br>• **[Polizdelki](../../Sredstva/Materiali/Polizdelki.md)** |
-| **Material** | Konkreten material, ki se porabi v operaciji. Nabor je odvisen od izbranega **tipa materiala**. |
-| **Tip kalkulacije** | Določa način izračuna količine: <br>• **Dinamično** – količina se izračuna glede na količine v proizvodnem nalogu. <br>• **Statično** – količina je fiksna in neodvisna od naloga. |
-| **Količina** | Zahtevana količina vhoda. **[Merska enota](../../../Skupno/Upravljanje/MerskeEnote.md)** je določena z izbranim materialom. |
-| **Vrstni red** | Zaporedje vhoda znotraj operacije. Uporablja se za urejanje prikaza. |
-| **Oznake** | Neobvezne oznake za dodatno razvrščanje, filtriranje ali analitiko. |
-
 ## Seznam
 
 Seznam prikazuje vse vhode, povezane z izbrano operacijo, vključno z materialom, tipom entitete, količino in vrstnim redom. Za filtriranje po nazivu materiala uporabite polje **Iskanje**.
@@ -39,6 +27,18 @@ Seznam prikazuje vse vhode, povezane z izbrano operacijo, vključno z materialom
 Meni v zgornjem desnem kotu zaslona omogoča hiter dostop do naslednjih dejanj:
 
 - **Izbriši vse vhode** – Izbriše vse vhode, povezane z operacijo.
+
+## Polja
+
+| Polje | Opis |
+|------|------|
+| **Entiteta** | Določa vrsto vhoda. Trenutno je podprt **[Material](../../Sredstva/Materiali/README.md)**. |
+| **Tip materiala** | Kategorija materiala: <br>• **[Izdelki](../../Sredstva/Materiali/Izdelki.md)**<br>• **[Surovine](../../Sredstva/Materiali/Surovine.md)**<br>• **[Repro materiali](../../Sredstva/Materiali/ReproMateriali.md)**<br>• **[Polizdelki](../../Sredstva/Materiali/Polizdelki.md)** |
+| **Material** | Konkreten material, ki se porabi v operaciji. Nabor je odvisen od izbranega **tipa materiala**. |
+| **Tip kalkulacije** | Določa način izračuna količine: <br>• **Dinamično** – količina se izračuna glede na količine v proizvodnem nalogu. <br>• **Statično** – količina je fiksna in neodvisna od naloga. |
+| **Količina** | Zahtevana količina vhoda. **[Merska enota](../../../Skupno/Upravljanje/MerskeEnote.md)** je določena z izbranim materialom. |
+| **Vrstni red** | Zaporedje vhoda znotraj operacije. Uporablja se za urejanje prikaza. |
+| **Oznake** | Neobvezne oznake za dodatno razvrščanje, filtriranje ali analitiko. |
 
 ## Dodati novi vhod
 

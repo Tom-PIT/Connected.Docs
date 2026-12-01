@@ -11,12 +11,6 @@ To access **Timesheets**, go to **Resources / Management / Timesheets** in the [
 
 These entries are typically used to standardize how work is categorized when logging time, enabling consistent reporting and analysis.
 
-## Schema
-
-| Field | Description |
-|------|-------------|
-| **Name** | The name of the timesheet category. This is shown to users when selecting how their time is categorized (for example: *Machine maintenance*, *Packaging*, *Warehouse operations*). |
-
 ## Management
 
 ### List view
@@ -34,6 +28,12 @@ Timesheets act as **reference categories** and are used in various time and effo
 - Grouping and reporting working hours by activity type
 
 By defining timesheets centrally, organizations ensure consistent naming and classification of work activities across teams.
+
+## Fields
+
+| Field | Description |
+|------|-------------|
+| **Name** | The name of the timesheet category. This is shown to users when selecting how their time is categorized (for example: *Machine maintenance*, *Packaging*, *Warehouse operations*). |
 
 ## Actions
 

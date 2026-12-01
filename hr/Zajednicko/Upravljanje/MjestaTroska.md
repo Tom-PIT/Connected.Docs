@@ -9,13 +9,6 @@
 
 Ovaj šifrarnik dostupan je u domenama **Prodaja** i **Nabava**. Za pristup idite na **Upravljanje / Mjesta troška** u [navigaciji](../../Zajednicko/UI/Navigacija.md).
 
-## Shema
-
-| Polje | Opis |
-|-------|------|
-| **Oznaka** | Kratka interna oznaka mjesta troška (obavezno), primjerice **HR** za ljudske resurse. |
-| **Ime** | Puni naziv mjesta troška (obavezno). |
-
 ## Upravljanje
 
 ### Popis mjesta troška
@@ -25,6 +18,13 @@ Popis prikazuje sva evidentirana **mjesta troška** zajedno s njihovim **nazivom
 ![Mjesta troška](../Images/CostCentersHR.png "Popis mjesta troška")
 
 Polje **Pretraživanje** omogućuje filtriranje mjesta troška prema nazivu ili oznaci.
+
+## Polja
+
+| Polje | Opis |
+|-------|------|
+| **Oznaka** | Kratka interna oznaka mjesta troška (obavezno), primjerice **HR** za ljudske resurse. |
+| **Ime** | Puni naziv mjesta troška (obavezno). |
 
 ## Radnje
 
@@ -37,7 +37,7 @@ Za dodavanje novog mjesta troška:
 3. Kliknite **Dodaj** za spremanje novog mjesta troška ili **Poništi** za povratak na popis bez spremanja.
 
 > [!NOTE]
-> Više informacija o pojedinim poljima nalazi se u odjeljku [**Shema**](#shema).
+> Više informacija o pojedinim poljima nalazi se u odjeljku [**Polja**](#polja).
 
 ![Novo mjesto troška](../Images/CostCentersNewHR.png "Dodavanje novog mjesta troška")
 

@@ -9,13 +9,6 @@ Kategorije opomnikov določajo **klasifikacijske oznake**, ki jih je mogoče dod
 
 Za dostop do **Kategorij opomnikov** pojdite na **Viri / Upravljanje / Kategorije opomnikov** v [navigaciji](../../../Skupno/UI/Navigacija.md).
 
-## Shema
-
-| Polje | Opis |
-|------|------|
-| **Naziv** | Naziv kategorije opomnika, ki je prikazan pri izbiri kategorije med ustvarjanjem ali urejanjem opomnika. |
-| **Status** | Določa, ali je kategorija aktivna in na voljo za izbiro. Onemogočene kategorije ni mogoče uporabiti za nove opomnike. |
-
 ## Upravljanje
 
 ## Seznam kategorij opomnikov
@@ -27,6 +20,13 @@ Seznamski pogled kategorij opomnikov prikazuje vse definirane kategorije.
 Vsaka vrstica predstavlja eno kategorijo opomnika. Klik na kategorijo jo odpre za urejanje.
 
 Aktivne kategorije so označene z modro ikono stanja, neaktivne pa s sivo ikono.
+
+## Polja
+
+| Polje | Opis |
+|------|------|
+| **Naziv** | Naziv kategorije opomnika, ki je prikazan pri izbiri kategorije med ustvarjanjem ali urejanjem opomnika. |
+| **Status** | Določa, ali je kategorija aktivna in na voljo za izbiro. Onemogočene kategorije ni mogoče uporabiti za nove opomnike. |
 
 ## Dejanja
 

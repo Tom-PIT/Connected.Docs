@@ -14,7 +14,21 @@ Privzeti konti se uporabljajo vedno, ko se računovodske postavke ustvarijo **sa
 
 Za dostop do tega zaslona pojdite na **Računovodstvo / Glavna knjiga / Upravljanje / Privzeti konti** v [navigaciji](../../../../Skupno/UI/Navigacija.md).
 
-## Shema
+## Seznam
+
+Seznam prikazuje vse definirane privzete konte.
+
+Vsaka vrstica vsebuje:
+
+- **Šifro**
+- **Ime**
+- **Konto**
+
+Seznam je mogoče preiskovati z iskalnim poljem v zgornjem desnem kotu.
+
+![Privzeti konti – seznam](../../Images/AccountDefaultsListSL.png "Privzeti konti – seznam")
+
+## Polja
 
 | Polje | Opis |
 |------|------|
@@ -31,20 +45,6 @@ Polje **Smer knjiženja** določa, kako se izbrani konto uporabi, ko se privzeti
 - **Kredit** – Konto se odobri s sistemsko ustvarjeno knjižbo.
 
 Smer knjiženja je fiksna za vsak privzeti konto, kar zagotavlja enotno računovodsko obnašanje v samodejnih procesih.
-
-## Seznam
-
-Seznam prikazuje vse definirane privzete konte.
-
-Vsaka vrstica vsebuje:
-
-- **Šifro**
-- **Ime**
-- **Konto**
-
-Seznam je mogoče preiskovati z iskalnim poljem v zgornjem desnem kotu.
-
-![Privzeti konti – seznam](../../Images/AccountDefaultsListSL.png "Privzeti konti – seznam")
 
 ## Dejanja
 

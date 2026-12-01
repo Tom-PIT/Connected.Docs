@@ -14,13 +14,6 @@ Ovom ekranu pristupate odabirom **Računovodstvo / Glavna knjiga / Statistička 
 > - Podaci se automatski izvode iz proknjiženih računovodstvenih zapisa.
 > - Ako se temeljni računovodstveni podaci promijene, mora se generirati **novo statističko izvješće** kako bi se prikazale ažurirane vrijednosti.
 
-## Shema
-
-| Polje | Opis |
-|------|-------------|
-| **Vrsta statističkog izvješća** | Odaberite vrstu izvješća: **Bilanca stanja** ili **Račun dobiti i gubitka**. |
-| **Datum** | Odaberite raspone datuma tekuće i prošle godine za prikaz vrijednosti. |
-
 ## Popis statističkih izvješća
 
 Popis prikazuje sva generirana statistička izvješća.
@@ -34,6 +27,13 @@ Svaki zapis prikazuje:
 - **Datum izvješća**
 
 Kliknite izvješće na popisu da otvorite njegov pregled.
+
+## Polja
+
+| Polje | Opis |
+|------|-------------|
+| **Vrsta statističkog izvješća** | Odaberite vrstu izvješća: **Bilanca stanja** ili **Račun dobiti i gubitka**. |
+| **Datum** | Odaberite raspone datuma tekuće i prošle godine za prikaz vrijednosti. |
 
 ## Dodavanje statističkog izvješća
 

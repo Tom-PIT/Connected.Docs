@@ -15,15 +15,6 @@ Za pristup šifrarniku otvorite odjeljak **Upravljanje** u jednom od sljedećih 
 - **Prodaja**
 - **Nabava**
 
-## Shema
-
-| Polje | Opis |
-|-------|------|
-| **Naziv** | Opisni naziv porezne stope, npr. *Standardna porezna stopa 22%* ili *Snižena porezna stopa 9,5%*. |
-| **Stopa poreza (%)** | Postotak poreza koji se primjenjuje, npr. **22** ili **9,5**. |
-| **Aktivan** | Označava je li porezna stopa dostupna za korištenje. Neaktivne porezne stope nije moguće odabrati u novim dokumentima, ali ostaju vidljive u postojećim zapisima. |
-| **Glavna knjiga – Duguje / Na teret** | Konta glavne knjige odabrana iz šifrarnika [**Kontni plan**](../../Domene/Racunovodstvo/Upravljanje/GlavnaKnjiga/KontniPlan.md) koja se koriste za knjiženje iznosa poreza. |
-
 ## Upravljanje
 
 ### Popis poreznih stopa
@@ -39,6 +30,15 @@ Svaki zapis ima oznaku statusa s lijeve strane:
 
 Popis prikazuje naziv i pripadajuću stopu poreza. Za pretraživanje zapisa koristite polje **Pretraživanje** u gornjem desnom kutu.
 
+## Polja
+
+| Polje | Opis |
+|-------|------|
+| **Naziv** | Opisni naziv porezne stope, npr. *Standardna porezna stopa 22%* ili *Snižena porezna stopa 9,5%*. |
+| **Stopa poreza (%)** | Postotak poreza koji se primjenjuje, npr. **22** ili **9,5**. |
+| **Aktivan** | Označava je li porezna stopa dostupna za korištenje. Neaktivne porezne stope nije moguće odabrati u novim dokumentima, ali ostaju vidljive u postojećim zapisima. |
+| **Glavna knjiga – Duguje / Na teret** | Konta glavne knjige odabrana iz šifrarnika [**Kontni plan**](../../Domene/Racunovodstvo/Upravljanje/GlavnaKnjiga/KontniPlan.md) koja se koriste za knjiženje iznosa poreza. |
+
 ## Radnje
 
 ### Dodati poreznu stopu
@@ -50,7 +50,7 @@ Za dodavanje nove porezne stope:
 3. Kliknite **Dodaj** za spremanje nove porezne stope ili **Poništi** za odustajanje.
 
 > [!NOTE]
-> Više informacija o pojedinim poljima nalazi se u odjeljku [**Shema**](#shema).
+> Više informacija o pojedinim poljima nalazi se u odjeljku [**Polja**](#polja).
 
 ![Dodavanje porezne stope](../Images/TaxRatesNewHR.png)
 

@@ -12,23 +12,6 @@ Zadaci uvijek pripadaju **projektu** i ne mogu postojati samostalno.
 
 Za pristup zaslonu Zadaci u [navigaciji](../../../Zajednicko/UI/Navigacija.md) idite na **Projekti / Zadaci**.
 
-## Shema
-
-| Polje | Opis |
-|-----------------|------------------------------------------------------------------|
-| **Naziv** | Naslov zadatka prikazan na popisima i u prikazima projekta (obavezno) |
-| **Opis** | Detaljno objašnjenje posla koji treba obaviti |
-| **Status** | Trenutno stanje zadatka prema **Kanban stupcima** definiranima za [projekt](../Upravljanje/UpravljanjeProjektima.md) |
-| **Broj zadatka** | Automatski dodijeljen jedinstveni identifikator |
-| **Datum objave** | Datum i vrijeme kad je zadatak izrađen |
-| **Autor** | Korisnik koji je izradio zadatak |
-| **Odgovoran** | Korisnik dodijeljen za izvođenje zadatka |
-| **Procijenjeno vrijeme** | Procijenjeni rad ili trajanje zadatka |
-| **Datum početka** | Planirani datum početka |
-| **Datum završetka** | Planirani datum završetka |
-| **Privici** | Datoteke priložene za podršku izvođenju zadatka (dokumenti, slike i sl.) |
-| **Nadređeni zadatak** | (Neobavezno) Poveznica na drugi zadatak radi hijerarhijske strukture |
-
 ## Popis zadataka
 
 Popis prikazuje zadatke svih projekata koji odgovaraju odabranim filtrima.
@@ -62,6 +45,23 @@ Lijevi panel omogućuje filtriranje zadataka po:
 - **Voditelj projekta**
 
 Filtre možete kombinirati kako biste brzo suzili popis na relevantne zadatke.
+
+## Polja
+
+| Polje | Opis |
+|-----------------|------------------------------------------------------------------|
+| **Naziv** | Naslov zadatka prikazan na popisima i u prikazima projekta (obavezno) |
+| **Opis** | Detaljno objašnjenje posla koji treba obaviti |
+| **Status** | Trenutno stanje zadatka prema **Kanban stupcima** definiranima za [projekt](../Upravljanje/UpravljanjeProjektima.md) |
+| **Broj zadatka** | Automatski dodijeljen jedinstveni identifikator |
+| **Datum objave** | Datum i vrijeme kad je zadatak izrađen |
+| **Autor** | Korisnik koji je izradio zadatak |
+| **Odgovoran** | Korisnik dodijeljen za izvođenje zadatka |
+| **Procijenjeno vrijeme** | Procijenjeni rad ili trajanje zadatka |
+| **Datum početka** | Planirani datum početka |
+| **Datum završetka** | Planirani datum završetka |
+| **Privici** | Datoteke priložene za podršku izvođenju zadatka (dokumenti, slike i sl.) |
+| **Nadređeni zadatak** | (Neobavezno) Poveznica na drugi zadatak radi hijerarhijske strukture |
 
 ## Uređivanje zadatka
 

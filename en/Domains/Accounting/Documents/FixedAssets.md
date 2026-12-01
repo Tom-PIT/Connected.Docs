@@ -11,7 +11,31 @@ To access this screen, go to **Accounting / Ledger / Fixed assets** in the [navi
 > [!NOTE]
 > Fixed assets are closely linked to [**depreciation groups**](../Management/Ledger/DepreciationGroups.md) and [**ledger accounts**](../Management/Ledger/ChartOfAccounts.md). Posting behavior and depreciation calculations depend on the configuration of depreciation groups and ledger settings.
 
-## Schema
+## Management
+### Document states
+Fixed assets move through the following states:
+
+* **Draft** – The asset is being defined and can be freely edited.
+* **Not yet in use** – The asset has been published but is not yet active.
+* **Activated** – The asset is in use and eligible for depreciation.
+* **Depreciated** – The asset has reached the end of its depreciation lifecycle.
+
+### List view
+The list view displays all fixed assets.
+
+![Fixed Assets List](../Images/FixedAssetsList.png)
+
+Available filters:
+
+* **View**
+  * Draft
+  * Not yet in use
+  * Activated
+  * Depreciated
+
+The current state of each asset reflects its lifecycle stage.
+
+## Fields
 <details open markdown="1">
 <summary><strong>Document</strong></summary>
 
@@ -45,30 +69,6 @@ To access this screen, go to **Accounting / Ledger / Fixed assets** in the [navi
 | **Amount** | Monetary value associated with the transaction. |
 
 </details>
-
-## Management
-### Document states
-Fixed assets move through the following states:
-
-* **Draft** – The asset is being defined and can be freely edited.
-* **Not yet in use** – The asset has been published but is not yet active.
-* **Activated** – The asset is in use and eligible for depreciation.
-* **Depreciated** – The asset has reached the end of its depreciation lifecycle.
-
-### List view
-The list view displays all fixed assets.
-
-![Fixed Assets List](../Images/FixedAssetsList.png)
-
-Available filters:
-
-* **View**
-  * Draft
-  * Not yet in use
-  * Activated
-  * Depreciated
-
-The current state of each asset reflects its lifecycle stage.
 
 ## Actions
 

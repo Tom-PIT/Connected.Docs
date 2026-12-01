@@ -27,7 +27,47 @@ Kad od dobavljača primimo račun, on prolazi sljedeći tijek:
 7. U pozadini se stvara [**temeljnica**](DvojnoKnjigovodstvo.md).
 8. Iz ulaznog računa može se stvoriti [**platni nalog**](PlatniNalozi.md).
 
-## Shema
+## Popis
+
+### Prikaz popisa
+
+Prikaz popisa prikazuje sve ulazne račune i zbrojene pokazatelje. Stupci su **oznaka dokumenta**, **datum dospijeća** i **iznos**, a mogu se sortirati klikom na zaglavlje stupca. Polje za pretraživanje omogućuje filtriranje prema nazivu dobavljača ili datumu.
+
+![Ulazni računi – popis](../Images/UlazniRacuniDovrsenHR.png "Ulazni računi – popis")
+
+Dostupni filtri:
+
+* **Datum izdavanja**
+* **Datum isporuke**
+* **Pogled**
+  * Nacrt
+  * Dostupno
+  * Dovršen
+* **Tvrtka**
+* **Način plaćanja**
+
+Popis također prikazuje zbrojene pokazatelje, kao što su broj dokumenata i ukupni iznos za aktivni filter: **Broj**, **Ukupni iznos**, **Iznos bez PDV-a** i **Porez**.
+
+### Stanja dokumenta
+
+Ulazni računi prolaze kroz sljedeća stanja:
+
+* **Nacrt** – Dokument se može uređivati i još nije proknjižen.
+* **Dostupno** – Dokument je objavljen, ali sadrži neslaganja iznosa.
+* **Dovršen** – Dokument je objavljen i svi se iznosi podudaraju.
+
+Stanje dokumenta određuje dostupne radnje i naknadne dokumente.
+
+#### Neslaganja iznosa
+
+Neslaganje obično znači da iznos zaglavlja nije jednak zbroju stavki (neto i/ili porez). To se može dogoditi kad je porez trebao biti uključen, a nije (ili obrnuto), ili kad su zaglavlje ili stavke unesene previsoko ili prenisko.
+
+Za ispravak:
+
+* Upotrijebite izbornik i **Vrati** dokument u nacrt, pa prilagodite iznos zaglavlja ili stavke (preporučeno).
+* U dokumentu u statusu Dostupno može se uređivati samo odjeljak **Pojedinosti** radi ispravka neslaganja.
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Dokument</strong></summary>
@@ -69,46 +109,6 @@ Kad od dobavljača primimo račun, on prolazi sljedeći tijek:
 | **Opis** | Slobodni tekst za opis stavke. |
 
 </details>
-
-## Popis
-
-### Prikaz popisa
-
-Prikaz popisa prikazuje sve ulazne račune i zbrojene pokazatelje. Stupci su **oznaka dokumenta**, **datum dospijeća** i **iznos**, a mogu se sortirati klikom na zaglavlje stupca. Polje za pretraživanje omogućuje filtriranje prema nazivu dobavljača ili datumu.
-
-![Ulazni računi – popis](../Images/UlazniRacuniDovrsenHR.png "Ulazni računi – popis")
-
-Dostupni filtri:
-
-* **Datum izdavanja**
-* **Datum isporuke**
-* **Pogled**
-  * Nacrt
-  * Dostupno
-  * Dovršen
-* **Tvrtka**
-* **Način plaćanja**
-
-Popis također prikazuje zbrojene pokazatelje, kao što su broj dokumenata i ukupni iznos za aktivni filter: **Broj**, **Ukupni iznos**, **Iznos bez PDV-a** i **Porez**.
-
-### Stanja dokumenta
-
-Ulazni računi prolaze kroz sljedeća stanja:
-
-* **Nacrt** – Dokument se može uređivati i još nije proknjižen.
-* **Dostupno** – Dokument je objavljen, ali sadrži neslaganja iznosa.
-* **Dovršen** – Dokument je objavljen i svi se iznosi podudaraju.
-
-Stanje dokumenta određuje dostupne radnje i naknadne dokumente.
-
-#### Neslaganja iznosa
-
-Neslaganje obično znači da iznos zaglavlja nije jednak zbroju stavki (neto i/ili porez). To se može dogoditi kad je porez trebao biti uključen, a nije (ili obrnuto), ili kad su zaglavlje ili stavke unesene previsoko ili prenisko.
-
-Za ispravak:
-
-* Upotrijebite izbornik i **Vrati** dokument u nacrt, pa prilagodite iznos zaglavlja ili stavke (preporučeno).
-* U dokumentu u statusu Dostupno može se uređivati samo odjeljak **Pojedinosti** radi ispravka neslaganja.
 
 ## Radnje
 

@@ -17,13 +17,6 @@ Svaki spremnik predstavlja korijensku strukturu u kojoj se dokumenti mogu grupir
 
 Za pristup ovom zaslonu otvorite **Dokumenti / Spremnici** u [navigaciji](../../../Zajednicko/UI/Navigacija.md).
 
-## Shema
-
-| Polje | Opis |
-|-------|------|
-| **Naziv** | Naziv spremnika (obavezno). |
-| **Omogućeno** | Označava je li spremnik aktivan i dostupan. |
-
 ## Pregled popisa
 
 ![Popis spremnika](../Images/DocumentsContainersHR.png "Popis spremnika")
@@ -44,6 +37,13 @@ Svaki zapis ima indikator statusa lijevo od naziva:
 
 > [!NOTE]
 > Spremnici definiraju **najvišu razinu strukture** za organizaciju dokumenata.
+
+## Polja
+
+| Polje | Opis |
+|-------|------|
+| **Naziv** | Naziv spremnika (obavezno). |
+| **Omogućeno** | Označava je li spremnik aktivan i dostupan. |
 
 ## Akcije
 

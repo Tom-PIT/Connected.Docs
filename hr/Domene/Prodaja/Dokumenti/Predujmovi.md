@@ -22,7 +22,30 @@ Predujmovi se koriste kada kupac unaprijed plati dio dogovorenog iznosa. U stand
 
 Predujmovi evidentiraju primljena sredstva i ne utječu na stanje zaliha.
 
-## Shema
+## Upravljanje
+
+Predujmovi mogu biti u stanjima **Nacrt** i **Potvrđeno**.
+
+### Pregled popisa
+
+![Pregled predujmova](../Images/PrepaymentsListHR.png "Pregled predujmova")
+
+Popis predujmova može se filtrirati prema:
+
+- **Datumima dokumenta**
+- **Pogledu** (Nacrt / Potvrđeno)
+- **Kupcu**
+
+Svaki red prikazuje:
+
+- Naziv kupca
+- Oznaku dokumenta
+- Datum dokumenta
+- Iznos predujma
+
+Dokumenti u stanju **Nacrt** mogu se uređivati, dok su **Potvrđeni** predujmovi konačni osim ako nisu stornirani.
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Dokument</strong></summary>
@@ -104,29 +127,6 @@ Predujmovi evidentiraju primljena sredstva i ne utječu na stanje zaliha.
 | **Intrastat – Statistička vrijednost** | Statistička vrijednost robe za Intrastat izvještavanje. |
 
 </details>
-
-## Upravljanje
-
-Predujmovi mogu biti u stanjima **Nacrt** i **Potvrđeno**.
-
-### Pregled popisa
-
-![Pregled predujmova](../Images/PrepaymentsListHR.png "Pregled predujmova")
-
-Popis predujmova može se filtrirati prema:
-
-- **Datumima dokumenta**
-- **Pogledu** (Nacrt / Potvrđeno)
-- **Kupcu**
-
-Svaki red prikazuje:
-
-- Naziv kupca
-- Oznaku dokumenta
-- Datum dokumenta
-- Iznos predujma
-
-Dokumenti u stanju **Nacrt** mogu se uređivati, dok su **Potvrđeni** predujmovi konačni osim ako nisu stornirani.
 
 ## Radnje
 

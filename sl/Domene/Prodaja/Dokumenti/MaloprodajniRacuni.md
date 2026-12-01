@@ -42,7 +42,48 @@ Ko so ti pogoji izpolnjeni, se lahko maloprodajni izdani račun ob objavi davčn
 > [!NOTE]
 > Tom PIT Connected trenutno omogoča davčno potrjevanje maloprodajnih izdanih računov v **Sloveniji** in **Hrvaški**. Davčno potrjevanje je proces sprotnega poročanja prodajnih transakcij davčnemu organu, kar zagotavlja skladnost z lokalnimi davčnimi predpisi za maloprodajo.
 
-## Shema
+## Upravljanje
+
+Maloprodajni računi prehajajo skozi naslednja stanja:
+
+- **Osnutek**
+- **Neplačani**
+- **Delno plačani**
+- **V celoti plačani**
+
+### Seznam
+
+![Seznam maloprodajnih računov](../Images/RetailIssuedInvoiceListSL.png "Seznam maloprodajnih računov")
+
+Seznam je mogoče filtrirati po:
+- **Datumih dokumentov**
+- **Pogledu** (Osnutki, Obdelan, Neplačani, Delno plačani, Plačani)
+- **Stranki**
+- **Načinu plačila**
+
+Vsaka vrstica prikazuje:
+- Ime stranke  
+- Šifro dokumenta  
+- Datum dokumenta  
+- Plačan znesek in skupni znesek  
+
+Pri delnem plačilu se dokument prikaže v pogledu **Delno plačani**, vrstica pa je označena z **modro** barvo.
+
+![Delno plačan maloprodajni račun](../Images/RetailInvoicePartiallyPaidSL.png "Delno plačan maloprodajni račun")
+
+Pri celotnem plačilu se dokument prikaže v pogledu **V celoti plačani**, vrstica pa je označena z **zeleno** barvo.
+
+![V celoti plačan maloprodajni račun](../Images/RetailInvoiceFullyPaidSL.png "V celoti plačan maloprodajni račun")
+
+#### Meni seznama
+
+V pogledu seznama meni v zgornjem desnem kotu ponuja dodatne možnosti:
+
+- **Izvoz** – Izvozi v CSV. Na voljo sta dve možnosti poročila:
+    - **Dokument** – Izvozi celoten seznam računov na seznamu.
+    - **Postavke** – Izvozi vse podrobnosti postavk za vse račune na seznamu.
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Dokument</strong></summary>
@@ -113,47 +154,6 @@ Ko so ti pogoji izpolnjeni, se lahko maloprodajni izdani račun ob objavi davčn
 | **Intrastat – Statistična vrednost** | Prijavljena statistična vrednost blaga za poročanje Intrastat. |
 
 </details>
-
-## Upravljanje
-
-Maloprodajni računi prehajajo skozi naslednja stanja:
-
-- **Osnutek**
-- **Neplačani**
-- **Delno plačani**
-- **V celoti plačani**
-
-### Seznam
-
-![Seznam maloprodajnih računov](../Images/RetailIssuedInvoiceListSL.png "Seznam maloprodajnih računov")
-
-Seznam je mogoče filtrirati po:
-- **Datumih dokumentov**
-- **Pogledu** (Osnutki, Obdelan, Neplačani, Delno plačani, Plačani)
-- **Stranki**
-- **Načinu plačila**
-
-Vsaka vrstica prikazuje:
-- Ime stranke  
-- Šifro dokumenta  
-- Datum dokumenta  
-- Plačan znesek in skupni znesek  
-
-Pri delnem plačilu se dokument prikaže v pogledu **Delno plačani**, vrstica pa je označena z **modro** barvo.
-
-![Delno plačan maloprodajni račun](../Images/RetailInvoicePartiallyPaidSL.png "Delno plačan maloprodajni račun")
-
-Pri celotnem plačilu se dokument prikaže v pogledu **V celoti plačani**, vrstica pa je označena z **zeleno** barvo.
-
-![V celoti plačan maloprodajni račun](../Images/RetailInvoiceFullyPaidSL.png "V celoti plačan maloprodajni račun")
-
-#### Meni seznama
-
-V pogledu seznama meni v zgornjem desnem kotu ponuja dodatne možnosti:
-
-- **Izvoz** – Izvozi v CSV. Na voljo sta dve možnosti poročila:
-    - **Dokument** – Izvozi celoten seznam računov na seznamu.
-    - **Postavke** – Izvozi vse podrobnosti postavk za vse račune na seznamu.
 
 ## Dejanja
 

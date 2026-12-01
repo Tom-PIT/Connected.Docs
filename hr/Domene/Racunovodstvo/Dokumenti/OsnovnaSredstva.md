@@ -12,7 +12,34 @@ Ovom ekranu pristupate odabirom **Računovodstvo / Glavna knjiga / Osnovna sreds
 > [!NOTE]
 > Osnovna sredstva usko su povezana s [**grupama amortizacije**](../Upravljanje/GlavnaKnjiga/GrupeAmortizacije.md) i [**kontima glavne knjige**](../Upravljanje/GlavnaKnjiga/KontniPlan.md). Način knjiženja i izračun amortizacije ovise o konfiguraciji grupa amortizacije i postavkama glavne knjige.
 
-## Shema
+## Upravljanje
+
+### Stanja dokumenta
+
+Osnovna sredstva prolaze kroz sljedeća stanja:
+
+* **Nacrt** – Sredstvo se definira i može se slobodno uređivati.
+* **Još nije u upotrebi** – Sredstvo je objavljeno, ali još nije aktivno.
+* **Aktiviran** – Sredstvo je u upotrebi i podliježe amortizaciji.
+* **Amortiziran** – Sredstvo je dosegnulo kraj svog vijeka amortizacije.
+
+### Prikaz popisa
+
+Prikaz popisa prikazuje sva osnovna sredstva.
+
+![Osnovna sredstva – popis](../Images/OsnovnaSredstvaListaHR.png "Osnovna sredstva – popis")
+
+Dostupni filtri:
+
+* **Pogled**
+  * Nacrt
+  * Još nije u upotrebi
+  * Aktiviran
+  * Amortiziran
+
+Trenutno stanje svakog sredstva odražava njegovu fazu u životnom ciklusu.
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Dokument</strong></summary>
@@ -47,33 +74,6 @@ Ovom ekranu pristupate odabirom **Računovodstvo / Glavna knjiga / Osnovna sreds
 | **Iznos** | Novčana vrijednost povezana s transakcijom. |
 
 </details>
-
-## Upravljanje
-
-### Stanja dokumenta
-
-Osnovna sredstva prolaze kroz sljedeća stanja:
-
-* **Nacrt** – Sredstvo se definira i može se slobodno uređivati.
-* **Još nije u upotrebi** – Sredstvo je objavljeno, ali još nije aktivno.
-* **Aktiviran** – Sredstvo je u upotrebi i podliježe amortizaciji.
-* **Amortiziran** – Sredstvo je dosegnulo kraj svog vijeka amortizacije.
-
-### Prikaz popisa
-
-Prikaz popisa prikazuje sva osnovna sredstva.
-
-![Osnovna sredstva – popis](../Images/OsnovnaSredstvaListaHR.png "Osnovna sredstva – popis")
-
-Dostupni filtri:
-
-* **Pogled**
-  * Nacrt
-  * Još nije u upotrebi
-  * Aktiviran
-  * Amortiziran
-
-Trenutno stanje svakog sredstva odražava njegovu fazu u životnom ciklusu.
 
 ## Radnje
 

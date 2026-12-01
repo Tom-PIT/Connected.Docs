@@ -11,14 +11,6 @@ Tipovi dokumenata obvezna su konfiguracija glavne knjige. Na njih se pozivaju te
 
 Ovom ekranu pristupate odabirom **Računovodstvo / Glavna knjiga / Upravljanje / Tipovi dokumenata** u [navigaciji](../../../../Zajednicko/UI/Navigacija.md).
 
-## Shema
-
-| Polje | Opis |
-|------|-------------|
-| **Oznaka** | Tehnički identifikator tipa dokumenta. Sustav ga interno koristi, a na njega se pozivaju temeljnice. |
-| **Ime** | Čitljiv naziv koji opisuje namjenu tipa dokumenta. |
-| **Aktivan** | Pokazuje može li se tip dokumenta odabrati pri stvaranju novih dokumenata. |
-
 ## Popis
 
 Popis prikazuje sve definirane tipove dokumenata.
@@ -34,6 +26,14 @@ Neaktivni tipovi dokumenata čuvaju se radi dosljednosti povijesnih podataka, al
 
 > [!NOTE]
 > Nazivi tipova na slici (npr. *General journal*, *Sales document*) podaci su aplikacije i prikazuju se na engleskom jeziku.
+
+## Polja
+
+| Polje | Opis |
+|------|-------------|
+| **Oznaka** | Tehnički identifikator tipa dokumenta. Sustav ga interno koristi, a na njega se pozivaju temeljnice. |
+| **Ime** | Čitljiv naziv koji opisuje namjenu tipa dokumenta. |
+| **Aktivan** | Pokazuje može li se tip dokumenta odabrati pri stvaranju novih dokumenata. |
 
 ## Radnje
 

@@ -16,7 +16,30 @@ To open the list, go to **Management / Business directory** in one of the follow
 - **Sales**
 - **Supply**
 
-## Schema
+## Management
+
+### List of business directory entries
+
+The user interface contains a list of entries in the business directory. Each entry shows its number, name, and address.
+
+![Business Directory](../Images/BusinessDirectoryV2.png "Business Directory")
+
+The card  displays the total number of entries in the business directory.
+
+Each record displays multiple tags representing **associated data**. Use these pages to add related data to each customer:
+- [**Contacts**](Contacts.md)
+- [**Bank accounts**](BankAccounts.md)
+- [**Business units**](BusinessUnits.md)
+- [**Company cards**](../../Domains/Sales/Views/CompanyCards.md)
+
+Filters on the left side allow you to narrow results by **View**, **Relation**, **Type**, and **Country**.
+
+The **Type** field determines the tax status of the entity. The available values are:
+- **Liable for tax** – The entity is a VAT-registered business. VAT handling applies on sales/purchase documents according to configured tax rules.
+- **Not liable for tax** – The entity does not charge or reclaim VAT (for example, small taxpayers or exempt entities). Documents typically use non-VAT tax rates or exemptions.
+- **Final customer** – A non-business end customer. VAT is typically included in prices and reported accordingly; business-to-consumer rules apply.
+
+## Fields
 
 | Field | Description |
 |-------|--------------|
@@ -42,29 +65,6 @@ To open the list, go to **Management / Business directory** in one of the follow
 | **Phone** | Phone number of the primary contact. |
 | **Email** | Email address of the primary contact. |
 | **Use partner currency on documents** | Checkbox defining whether the entity’s [currency](Currencies.md) is used in documents. |
-
-## Management
-
-### List of business directory entries
-
-The user interface contains a list of entries in the business directory. Each entry shows its number, name, and address.
-
-![Business Directory](../Images/BusinessDirectoryV2.png "Business Directory")
-
-The card  displays the total number of entries in the business directory.
-
-Each record displays multiple tags representing **associated data**. Use these pages to add related data to each customer:
-- [**Contacts**](Contacts.md)
-- [**Bank accounts**](BankAccounts.md)
-- [**Business units**](BusinessUnits.md)
-- [**Company cards**](../../Domains/Sales/Views/CompanyCards.md)
-
-Filters on the left side allow you to narrow results by **View**, **Relation**, **Type**, and **Country**.
-
-The **Type** field determines the tax status of the entity. The available values are:
-- **Liable for tax** – The entity is a VAT-registered business. VAT handling applies on sales/purchase documents according to configured tax rules.
-- **Not liable for tax** – The entity does not charge or reclaim VAT (for example, small taxpayers or exempt entities). Documents typically use non-VAT tax rates or exemptions.
-- **Final customer** – A non-business end customer. VAT is typically included in prices and reported accordingly; business-to-consumer rules apply.
 
 ## Actions
 

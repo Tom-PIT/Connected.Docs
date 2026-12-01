@@ -34,7 +34,22 @@ Za pristup ovoj stranici otvorite **Proizvodnja / Upravljanje / Procesi** u [nav
 > [!TIP]
 > Za cjeloviti prikaz rada pogledajte video vodič **[Processes and versions](https://www.youtube.com/watch?v=4svpFCm7rkk)**.
 
-## Shema
+## Popis
+
+Popis procesa prikazuje sve konfigurirane procese. Svaki red sadrži oznaku procesa, naziv, opis i oznake. Za pronalaženje procesa prema oznaci ili nazivu koristite **Pretraživanje**.
+
+![Popis procesa](../Images/ProcessesListHR.png "Popis procesa")
+
+Na lijevoj strani dostupni su sljedeći filtri:
+
+- **Pogled** – Omogućeno / Neaktivno
+- **Oznake procesa** (npr. Proizvodnja, Održavanje)
+- **Vrsta ulaza**
+- **Ulaz**
+- **Vrsta izlaza**
+- **Izlazi**
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Proces</strong></summary>
@@ -59,21 +74,6 @@ Za pristup ovoj stranici otvorite **Proizvodnja / Upravljanje / Procesi** u [nav
 | **Članak** | Poveznica na članak iz [**Baze znanja**](../../Znanje/BazaZnanja/BazaZnanja.md) koji opisuje verziju procesa. |
 
 </details>
-
-## Popis
-
-Popis procesa prikazuje sve konfigurirane procese. Svaki red sadrži oznaku procesa, naziv, opis i oznake. Za pronalaženje procesa prema oznaci ili nazivu koristite **Pretraživanje**.
-
-![Popis procesa](../Images/ProcessesListHR.png "Popis procesa")
-
-Na lijevoj strani dostupni su sljedeći filtri:
-
-- **Pogled** – Omogućeno / Neaktivno
-- **Oznake procesa** (npr. Proizvodnja, Održavanje)
-- **Vrsta ulaza**
-- **Ulaz**
-- **Vrsta izlaza**
-- **Izlazi**
 
 ## Dodavanje procesa
 

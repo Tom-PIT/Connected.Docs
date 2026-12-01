@@ -18,24 +18,6 @@ Za dostop do operacij:
 > [!TIP]
 > Za celovit prikaz si oglejte video vodič **[Operacije](https://www.youtube.com/watch?v=rPyLL6pSZA0)**.
 
-## Shema
-
-| Polje | Opis |
-|------|------|
-| [**Šifra**](../../../Skupno/UI/SifreDokumentov.md) | Sistemsko generirana šifra operacije. |
-| **Naziv** | Naziv operacije (obvezno). |
-| **Opis** | Neobvezen opis operacije. |
-| **Vrstni red** | Določa zaporedje izvajanja znotraj verzije procesa. |
-| **Pogoj za začetek** | Določa, kdaj se lahko operacija začne:<br>• Nedoločeno<br>• Predhodnik aktiviran<br>• Predhodnik zaključen<br>• Kadarkoli |
-| **Pod-status ob aktivaciji** | Začetno stanje operacije: **Se izvaja** ali **Ustavljen**. |
-| **Pogoj za samodejno zaključitev** | Določa, ali se operacija zaključi samodejno (npr. *Po času izvajanja*). |
-| **Vpliv časa** | Določa, ali trajanje operacije vpliva na skupno trajanje procesa:<br>• Nedoločeno<br>• Vključi<br>• Izloči |
-| **Nadrejen** | Omogoča gnezdenje operacije pod drugo operacijo. |
-| **Privzeta organizacijska enota** | Določi organizacijsko enoto, odgovorno za operacijo. |
-| **Članek** | Doda članek iz [Baze znanja](../../Znanje/BazaZnanja/BazaZnanja.md) k verziji za podrobnejša navodila, opise ali slike. Vnesite naslov članka ali ga izberite s spustnega seznama (neobvezno). |
-| **Oznake** | Neobvezne oznake za združevanje ali kategorizacijo operacij. |
-| [**Strošek**](../../Nabava/Upravljanje/Stroski.md) | Stroškovna kategorija, povezana z operacijo. |
-
 ## Seznam operacij
 
 Seznam prikazuje vse operacije, definirane znotraj izbrane verzije procesa. Vsaka vrstica vključuje:
@@ -62,6 +44,24 @@ Meni v zgornjem desnem kotu seznama omogoča dejanja za vse operacije v različi
 - **Izbriši vse izhode** – Izbriše izhode vseh operacij v različici.
 
 ![Meni operacij](../Images/OperacijeMenuBrisanjeSvihSL.png "Meni operacij")
+
+## Polja
+
+| Polje | Opis |
+|------|------|
+| [**Šifra**](../../../Skupno/UI/SifreDokumentov.md) | Sistemsko generirana šifra operacije. |
+| **Naziv** | Naziv operacije (obvezno). |
+| **Opis** | Neobvezen opis operacije. |
+| **Vrstni red** | Določa zaporedje izvajanja znotraj verzije procesa. |
+| **Pogoj za začetek** | Določa, kdaj se lahko operacija začne:<br>• Nedoločeno<br>• Predhodnik aktiviran<br>• Predhodnik zaključen<br>• Kadarkoli |
+| **Pod-status ob aktivaciji** | Začetno stanje operacije: **Se izvaja** ali **Ustavljen**. |
+| **Pogoj za samodejno zaključitev** | Določa, ali se operacija zaključi samodejno (npr. *Po času izvajanja*). |
+| **Vpliv časa** | Določa, ali trajanje operacije vpliva na skupno trajanje procesa:<br>• Nedoločeno<br>• Vključi<br>• Izloči |
+| **Nadrejen** | Omogoča gnezdenje operacije pod drugo operacijo. |
+| **Privzeta organizacijska enota** | Določi organizacijsko enoto, odgovorno za operacijo. |
+| **Članek** | Doda članek iz [Baze znanja](../../Znanje/BazaZnanja/BazaZnanja.md) k verziji za podrobnejša navodila, opise ali slike. Vnesite naslov članka ali ga izberite s spustnega seznama (neobvezno). |
+| **Oznake** | Neobvezne oznake za združevanje ali kategorizacijo operacij. |
+| [**Strošek**](../../Nabava/Upravljanje/Stroski.md) | Stroškovna kategorija, povezana z operacijo. |
 
 ## Ustvariti novo operacijo
 

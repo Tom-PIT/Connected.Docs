@@ -12,16 +12,6 @@ Za dostop do tega šifranta pojdite na **Logistika / Upravljanje / Skladišča**
 > [!TIP]
 > Za celovit prikaz si oglejte video vodič **[Skladišča in skladiščne lokacije](https://www.youtube.com/watch?v=3sEE9Mrtx6M)**.
 
-## Shema
-
-| Polje | Opis |
-|-------|------|
-| [**Šifra**](../../../Skupno/UI/SifreDokumentov.md) | Enolični identifikator skladišča. Koda mora biti enolična v celotnem seznamu. |
-| **Naziv** | Ime skladišča. |
-| **Opis** | Neobvezen kratek opis skladišča. |
-| **Zunanji ključ** | Identifikator skladišča v zunanjem sistemu, za povezavo z drugimi sistemi. Neobvezno polje. |
-| **Aktiven** | Določa, ali je skladišče aktivno. Neaktivnih skladišč ni mogoče uporabljati v novih vnosih, ostanejo pa vidna v zgodovini. |
-
 ## Upravljanje
 
 ### Seznam skladišč
@@ -31,6 +21,16 @@ Uporabniški vmesnik vsebuje seznam skladišč. Če zapisi še ne obstajajo, je 
 ![Seznam skladišč](../Images/WarehousesSL.png "Seznam skladišč")
 
 Seznam prikazuje osnovne podatke o skladiščih, vključno s **šifro** in **imenom** skladišča.
+
+## Polja
+
+| Polje | Opis |
+|-------|------|
+| [**Šifra**](../../../Skupno/UI/SifreDokumentov.md) | Enolični identifikator skladišča. Koda mora biti enolična v celotnem seznamu. |
+| **Naziv** | Ime skladišča. |
+| **Opis** | Neobvezen kratek opis skladišča. |
+| **Zunanji ključ** | Identifikator skladišča v zunanjem sistemu, za povezavo z drugimi sistemi. Neobvezno polje. |
+| **Aktiven** | Določa, ali je skladišče aktivno. Neaktivnih skladišč ni mogoče uporabljati v novih vnosih, ostanejo pa vidna v zgodovini. |
 
 ## Dejanja
 

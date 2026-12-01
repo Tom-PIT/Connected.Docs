@@ -29,7 +29,55 @@ flowchart LR
 
 Invoices can also be created manually as stand-alone documents when required.
 
-## Schema
+## Management
+
+### Document states
+
+Issued invoices use payment-based workflow states:
+
+- **Draft** – The invoice is not yet published. All fields can be edited freely.
+
+- **Committed** – The invoice has been published and is now an official financial document. Once Committed, only limited fields can be changed, and the document cannot be deleted.
+
+    - **Unpaid invoices** – The invoice has been issued but no payments have been recorded.  
+    - **Partially paid invoices** – One or more payments have been recorded, but an outstanding amount remains.  
+    - **Fully paid invoices** – The invoice has been completely settled; no outstanding amount remains.
+    - **Reversed** – A reversal document has been created to correct or cancel the invoice.
+
+These states determine what actions are available (payment recording, reversal, exporting, etc.) and how the invoice appears in the list views.
+
+### List view
+
+The list view shows all invoices that match the selected filters and date ranges.
+
+![Issued invoices list](../Images/IssuedInvoicesListPartiallyPaid.png "Issued invoices list")
+
+**Indicators**
+
+At the top of the list, the system displays key indicators that summarize the currently filtered data. The following indicators are shown:
+
+- **Unpaid overdue** (interactive) – Number and value of invoices that are past their due date and still unpaid. Click it to display exclusively these invoices on the list.  
+- **Total amount** – Total gross amount of invoices in the current view.  
+
+These indicators update based on the filters on the left:
+
+- **Document dates**
+- **Delivery date**
+- **Due date**
+- **View**  
+  - **Drafts**  
+  - **Committed**  
+  - **Unpaid invoices**  
+  - **Partially paid invoices**  
+  - **Fully paid invoices**  
+  - **All**
+- **Reversal state** (for reversed invoices)  
+- **Customer**  
+- **Payment method**
+
+Use the **Search** bar to quickly find invoices by code, customer, or other visible values.
+
+## Fields
 
 <details open markdown="1">
 <summary><strong>Document</strong></summary>
@@ -110,54 +158,6 @@ Invoices can also be created manually as stand-alone documents when required.
 | **Intrastat – Statistical value** | Declared statistical value of goods for Intrastat reporting. |
 
 </details>
-
-## Management
-
-### Document states
-
-Issued invoices use payment-based workflow states:
-
-- **Draft** – The invoice is not yet published. All fields can be edited freely.
-
-- **Committed** – The invoice has been published and is now an official financial document. Once Committed, only limited fields can be changed, and the document cannot be deleted.
-
-    - **Unpaid invoices** – The invoice has been issued but no payments have been recorded.  
-    - **Partially paid invoices** – One or more payments have been recorded, but an outstanding amount remains.  
-    - **Fully paid invoices** – The invoice has been completely settled; no outstanding amount remains.
-    - **Reversed** – A reversal document has been created to correct or cancel the invoice.
-
-These states determine what actions are available (payment recording, reversal, exporting, etc.) and how the invoice appears in the list views.
-
-### List view
-
-The list view shows all invoices that match the selected filters and date ranges.
-
-![Issued invoices list](../Images/IssuedInvoicesListPartiallyPaid.png "Issued invoices list")
-
-**Indicators**
-
-At the top of the list, the system displays key indicators that summarize the currently filtered data. The following indicators are shown:
-
-- **Unpaid overdue** (interactive) – Number and value of invoices that are past their due date and still unpaid. Click it to display exclusively these invoices on the list.  
-- **Total amount** – Total gross amount of invoices in the current view.  
-
-These indicators update based on the filters on the left:
-
-- **Document dates**
-- **Delivery date**
-- **Due date**
-- **View**  
-  - **Drafts**  
-  - **Committed**  
-  - **Unpaid invoices**  
-  - **Partially paid invoices**  
-  - **Fully paid invoices**  
-  - **All**
-- **Reversal state** (for reversed invoices)  
-- **Customer**  
-- **Payment method**
-
-Use the **Search** bar to quickly find invoices by code, customer, or other visible values.
 
 ## Actions
 

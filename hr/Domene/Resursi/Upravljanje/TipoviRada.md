@@ -11,14 +11,6 @@ Do ovog pogleda dolazite tako da u [navigaciji](../../../Zajednicko/UI/Navigacij
 
 ![Popis tipova rada](../Images/EffortTypesListHR.png "Popis tipova rada")
 
-## Shema
-
-| Polje | Opis |
-|------|------------|
-| **Naziv tipa rada** | Naziv tipa rada koji se korisnicima prikazuje pri evidentiranju truda (na primjer: *Assembling*, *Painting*, *Maintenance work*). |
-| **Opis** | Neobavezno objašnjenje onoga što tip rada predstavlja. Namijenjeno je uglavnom internom pojašnjenju i administraciji. |
-| **Omogućeno** | Određuje je li tip rada aktivan i dostupan za odabir u obrascima za unos truda. |
-
 ## Upravljanje
 
 ### Popis
@@ -28,6 +20,14 @@ Popis prikazuje sve definirane tipove rada u sustavu.
 - Omogućeni tipovi rada dostupni su za odabir pri evidentiranju truda.
 - Onemogućeni tipovi rada ostaju spremljeni, ali ih nije moguće odabrati.
 - Klik na tip rada otvara ga za uređivanje.
+
+## Polja
+
+| Polje | Opis |
+|------|------------|
+| **Naziv tipa rada** | Naziv tipa rada koji se korisnicima prikazuje pri evidentiranju truda (na primjer: *Assembling*, *Painting*, *Maintenance work*). |
+| **Opis** | Neobavezno objašnjenje onoga što tip rada predstavlja. Namijenjeno je uglavnom internom pojašnjenju i administraciji. |
+| **Omogućeno** | Određuje je li tip rada aktivan i dostupan za odabir u obrascima za unos truda. |
 
 ## Radnje
 

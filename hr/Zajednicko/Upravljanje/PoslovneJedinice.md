@@ -12,7 +12,15 @@
 
 ![Kartica Poslovne jedinice](../Images/BusinessUnitsButtonHR.png "Kartica Poslovne jedinice")
 
-## Shema
+## Popis
+
+Popis **Poslovnih jedinica** prikazuje sve poslovne jedinice povezane s odabranim zapisom u **Poslovnom imeniku**.
+
+![Popis poslovnih jedinica](../Images/BusinessUnitsListHR.png "Popis poslovnih jedinica")
+
+Pomoću filtara na lijevoj strani (**Omogućeno / Onemogućeno**) možete prikazati samo aktivne ili neaktivne poslovne jedinice.
+
+## Polja
 
 | Polje | Opis |
 |-------|------|
@@ -21,14 +29,6 @@
 | [**Država**](Drzave.md) | Odabire se iz šifrarnika **Države**. |
 | [**Pošta**](PostanskiBrojevi.md) | Odabire se iz šifrarnika **Pošte** za odabranu državu. |
 | **Aktivan** | Označava može li se poslovna jedinica koristiti u dokumentima. |
-
-## Popis
-
-Popis **Poslovnih jedinica** prikazuje sve poslovne jedinice povezane s odabranim zapisom u **Poslovnom imeniku**.
-
-![Popis poslovnih jedinica](../Images/BusinessUnitsListHR.png "Popis poslovnih jedinica")
-
-Pomoću filtara na lijevoj strani (**Omogućeno / Onemogućeno**) možete prikazati samo aktivne ili neaktivne poslovne jedinice.
 
 ## Radnje
 
@@ -41,7 +41,7 @@ Za dodavanje nove poslovne jedinice:
 3. Kliknite **Dodaj** za spremanje nove poslovne jedinice ili **Poništi** za povratak na popis bez spremanja.
 
 > [!NOTE]
-> Više informacija o pojedinim poljima nalazi se u odjeljku [**Shema**](#shema).
+> Više informacija o pojedinim poljima nalazi se u odjeljku [**Polja**](#polja).
 
 ![Dodavanje poslovne jedinice](../Images/BusinessUnitsNewHR.png "Dodavanje poslovne jedinice")
 
