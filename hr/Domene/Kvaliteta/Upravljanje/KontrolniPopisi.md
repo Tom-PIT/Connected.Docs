@@ -15,22 +15,6 @@ Za pristup ovoj stranici otvorite domenu **Proizvodnja** ili **Održavanje**, a 
 > - Za potpuni prikaz funkcionalnosti pogledajte video vodič **[Quality checklists](https://www.youtube.com/watch?v=EB7WktBCFC4)**.
 > - Za upute o izradi potpunog kontrolnog popisa s različitim vrstama kontrolnih točaka pogledajte **[Izrada kontrolnih popisa](KontrolniPopisiIzrada.md)**.
 
-## Shema
-
-<details open markdown="1">
-<summary><strong>Dokument</strong></summary>
-
-| Polje | Opis |
-|-------|------|
-| [**Oznaka**](../../../Zajednicko/UI/OznakeDokumenata.md) | Automatski generirana oznaka kontrolnog popisa (samo za čitanje). |
-| **Naziv** | Naziv kontrolnog popisa (obavezno). |
-| **Opis** | Kratki opis namjene kontrolnog popisa. |
-| **Oznake** | Oznake za kategorizaciju ili grupiranje kontrolnih popisa (npr. Proizvodnja, Održavanje). |
-| **Izvršne uloge** | Uloge koje određuju koja radna mjesta mogu izvršavati kontrolni popis (npr. operateri, tehničari održavanja). |
-| **Privitci** | Dokumenti ili slike povezani s kontrolnim popisom. Ovaj odjeljak prikazuje se tek nakon izrade kontrolnog popisa. |
-
-</details>
-
 ## Pregled popisa
 
 Popis prikazuje sve kontrolne popise definirane u sustavu. Svaki redak prikazuje oznaku, naziv i opis kontrolnog popisa. Za pretraživanje po oznaci ili nazivu koristite polje **Pretraživanje**.
@@ -74,6 +58,22 @@ Za upravljanje kontrolnim točkama:
 Otvara se stranica **Kontrolne točke** na kojoj možete dodavati, uređivati, brisati i mijenjati redoslijed kontrolnih točaka.
 
 Više informacija potražite u dokumentima **[Kontrolne točke](KontrolneTocke.md)** i **[Izrada kontrolnih popisa](KontrolniPopisiIzrada.md)**.
+
+## Polja
+
+<details open markdown="1">
+<summary><strong>Dokument</strong></summary>
+
+| Polje | Opis |
+|-------|------|
+| [**Oznaka**](../../../Zajednicko/UI/OznakeDokumenata.md) | Automatski generirana oznaka kontrolnog popisa (samo za čitanje). |
+| **Naziv** | Naziv kontrolnog popisa (obavezno). |
+| **Opis** | Kratki opis namjene kontrolnog popisa. |
+| **Oznake** | Oznake za kategorizaciju ili grupiranje kontrolnih popisa (npr. Proizvodnja, Održavanje). |
+| **Izvršne uloge** | Uloge koje određuju koja radna mjesta mogu izvršavati kontrolni popis (npr. operateri, tehničari održavanja). |
+| **Privitci** | Dokumenti ili slike povezani s kontrolnim popisom. Ovaj odjeljak prikazuje se tek nakon izrade kontrolnog popisa. |
+
+</details>
 
 ## Uređivanje kontrolnog popisa
 

@@ -15,16 +15,6 @@ Dokumenti **Analize materijala** sadrže materijale koji su zaprimljeni i zahtij
 
 Za pristup dokumentu **Analiza materijala** idite na **Logistika / Dokumenti / Analiza materijala** u [navigaciji](../../../Zajednicko/UI/Navigacija.md).
 
-## Shema
-
-| Polje | Opis |
-|-------|------|
-| [**Oznaka**](../../../Zajednicko/UI/OznakeDokumenata.md) | Sistemski generirana oznaka dokumenta analize materijala. |
-| **Datum dokumenta** | Datum kreiranja dokumenta analize materijala. |
-| [**Materijal**](../../RobaIUsluge/Materijali/README.md) | Materijal koji se analizira. |
-| **Izvor** | Serijski broj zaprimljenog materijala. |
-| **Status analize** | Status analize: **Nije postavljeno**, **Uspješno** ili **Neuspješno**. |
-
 ## Popis dokumenata analize materijala
 
 Popis prikazuje sve dokumente analize materijala koji su automatski kreirani prilikom zaprimanja materijala za koje je definirana analiza. Za pronalaženje pojedinog dokumenta koristite pretraživanje ili filtre.
@@ -71,6 +61,16 @@ Zatim se prikaže **Status analize** s rezultatom. Za pregled kontrolne liste kl
 Odjeljak **Privici** služi za dodavanje i upravljanje datotekama povezanim s dokumentom, poput fotografija, PDF-ova, certifikata ili drugih priloga.
 
 Za više informacija pogledajte [**Privici**](../../../Zajednicko/Koncepti/Privici.md).
+
+## Polja
+
+| Polje | Opis |
+|-------|------|
+| [**Oznaka**](../../../Zajednicko/UI/OznakeDokumenata.md) | Sistemski generirana oznaka dokumenta analize materijala. |
+| **Datum dokumenta** | Datum kreiranja dokumenta analize materijala. |
+| [**Materijal**](../../RobaIUsluge/Materijali/README.md) | Materijal koji se analizira. |
+| **Izvor** | Serijski broj zaprimljenog materijala. |
+| **Status analize** | Status analize: **Nije postavljeno**, **Uspješno** ili **Neuspješno**. |
 
 ## Izbrisati analizu materijala
 

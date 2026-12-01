@@ -11,7 +11,21 @@ Početna stanja zaliha su **dokumenti** koji su izravno povezani s računovodstv
 
 Ovom ekranu pristupate odabirom **Računovodstvo / Glavna knjiga / Upravljanje / Početna stanja zalihe** u [navigaciji](../../../../Zajednicko/UI/Navigacija.md).
 
-## Shema
+## Popis
+
+Popis prikazuje jedan nacrt ili potvrđeno početno stanje po skladištu. Popis podržava pretraživanje i filtriranje.
+
+![Početna stanja zalihe – popis](../../Images/PocetnaStanjaZaliheListaHR.png "Početna stanja zalihe – popis")
+
+Svaki redak prikazuje:
+
+- **Oznaku**
+- **Skladište**
+- **Datum nastanka**
+
+Popis se može filtrirati prema statusu dokumenta (**Nacrt** ili **Potvrđeno**).
+
+## Polja
 
 | Polje | Opis |
 |------|-------------|
@@ -30,20 +44,6 @@ Ovom ekranu pristupate odabirom **Računovodstvo / Glavna knjiga / Upravljanje /
 - **Stvarni iznos (po jedinici)** služi za ručni unos početne vrijednosti zaliha (vrijednost po jedinici). Za materijale s više serijskih brojeva obično se za sve serijske brojeve istog materijala unosi ista vrijednost po jedinici.
 
 ![Dokument početnog stanja zaliha – uređivanje vrijednosti](../../Images/StockInitialStatesDocumentDraftEdit.png "Dokument početnog stanja zaliha – uređivanje vrijednosti")
-
-## Popis
-
-Popis prikazuje jedan nacrt ili potvrđeno početno stanje po skladištu. Popis podržava pretraživanje i filtriranje.
-
-![Početna stanja zalihe – popis](../../Images/PocetnaStanjaZaliheListaHR.png "Početna stanja zalihe – popis")
-
-Svaki redak prikazuje:
-
-- **Oznaku**
-- **Skladište**
-- **Datum nastanka**
-
-Popis se može filtrirati prema statusu dokumenta (**Nacrt** ili **Potvrđeno**).
 
 ## Radnje
 

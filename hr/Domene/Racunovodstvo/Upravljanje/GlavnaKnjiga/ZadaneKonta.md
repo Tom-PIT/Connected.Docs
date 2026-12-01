@@ -14,7 +14,21 @@ Zadana konta koriste se kad se računovodstveni zapisi stvaraju **automatski**, 
 
 Ovom ekranu pristupate odabirom **Računovodstvo / Glavna knjiga / Upravljanje / Zadana konta** u [navigaciji](../../../../Zajednicko/UI/Navigacija.md).
 
-## Shema
+## Popis
+
+Popis prikazuje sve definirane zadane vrijednosti.
+
+Svaki redak prikazuje:
+
+* **Oznaku**
+* **Ime**
+* **Konto**
+
+Popis se može pretraživati pomoću polja za pretraživanje u gornjem desnom kutu.
+
+![Zadana konta – popis](../../Images/ZadanaKontaListaHR.png "Zadana konta – popis")
+
+## Polja
 
 | Polje | Opis |
 |------|-------------|
@@ -31,20 +45,6 @@ Ovom ekranu pristupate odabirom **Računovodstvo / Glavna knjiga / Upravljanje /
 * **Potražuje** – Konto se knjiži na strani potražuje sustavnim knjiženjem.
 
 Smjer knjiženja fiksno je određen za svaku zadanu vrijednost kako bi se osiguralo dosljedno ponašanje računovodstva u automatiziranim tokovima.
-
-## Popis
-
-Popis prikazuje sve definirane zadane vrijednosti.
-
-Svaki redak prikazuje:
-
-* **Oznaku**
-* **Ime**
-* **Konto**
-
-Popis se može pretraživati pomoću polja za pretraživanje u gornjem desnom kutu.
-
-![Zadana konta – popis](../../Images/ZadanaKontaListaHR.png "Zadana konta – popis")
 
 ## Radnje
 

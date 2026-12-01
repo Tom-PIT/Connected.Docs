@@ -15,17 +15,6 @@ Za pristup ovoj stranici otvorite **Proizvodnja / Upravljanje / [Procesi](Proces
 > [!TIP]
 > Za detaljan prikaz rada pogledajte video **[Human and Non-human resources](https://www.youtube.com/watch?v=iq7fQiPh_i4)**.
 
-## Shema
-
-| Polje | Opis |
-|-------|------|
-| **Tip** | Određuje vrstu ljudskog resursa: **Kompentencija**, **Radno mjesto** ili **Resurs**. |
-| **Resurs** | Konkretna kompetencija, radno mjesto ili resurs, ovisno o odabranom tipu. |
-| **Tip kalkulacije** | Određuje način izračuna planiranog vremena: **Dinamično** ili **Statično**. |
-| **Količina** | Planirano trajanje rada izraženo u danima, satima, minutama, sekundama i milisekundama. |
-| **Oznake** | Opcionalne oznake za grupiranje i filtriranje ljudskih resursa. |
-| **Neobvezno** | Kada je uključeno, resurs nije obvezan za izvođenje operacije. |
-
 ## Popis
 
 Popis prikazuje sve ljudske resurse povezane s odabranom operacijom.
@@ -40,6 +29,17 @@ Za svaki ljudski resurs prikazani su:
 Za pronalaženje ljudskih resursa koristite **Pretraživanje**.
 
 ![Popis ljudskih resursa](../Images/HumanResourcesListHR.png "Popis ljudskih resursa")
+
+## Polja
+
+| Polje | Opis |
+|-------|------|
+| **Tip** | Određuje vrstu ljudskog resursa: **Kompentencija**, **Radno mjesto** ili **Resurs**. |
+| **Resurs** | Konkretna kompetencija, radno mjesto ili resurs, ovisno o odabranom tipu. |
+| **Tip kalkulacije** | Određuje način izračuna planiranog vremena: **Dinamično** ili **Statično**. |
+| **Količina** | Planirano trajanje rada izraženo u danima, satima, minutama, sekundama i milisekundama. |
+| **Oznake** | Opcionalne oznake za grupiranje i filtriranje ljudskih resursa. |
+| **Neobvezno** | Kada je uključeno, resurs nije obvezan za izvođenje operacije. |
 
 ## Dodavanje ljudskog resursa
 

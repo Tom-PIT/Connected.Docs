@@ -9,15 +9,6 @@
 
 Za pristup ovom dokumentu idite na **Prodaja / Upravljanje / Načini plaćanja** u [navigaciji](../../../Zajednicko/UI/Navigacija.md).
 
-## Shema
-
-| Polje | Opis |
-|-------|------|
-| **Oznaka** | Kratka oznaka načina plaćanja (obavezno). |
-| **Naziv** | Puni naziv načina plaćanja (obavezno). |
-| **Oznake** | Neobavezne oznake za kategorizaciju (npr. *kreditna kartica*, *internetsko plaćanje*). |
-| **Slika / Ikona** | Neobavezan logotip ili ikona koja vizualno predstavlja način plaćanja. |
-
 ## Upravljanje
 
 ### Popis načina plaćanja
@@ -27,6 +18,15 @@ Na zaslonu je prikazan popis svih načina plaćanja, uključujući njihovu **ozn
 ![Načini plaćanja](../Images/PaymentMethodsHR.png "Popis načina plaćanja")
 
 Pomoću polja **Pretraživanje** možete brzo pronaći način plaćanja prema oznaci ili nazivu.
+
+## Polja
+
+| Polje | Opis |
+|-------|------|
+| **Oznaka** | Kratka oznaka načina plaćanja (obavezno). |
+| **Naziv** | Puni naziv načina plaćanja (obavezno). |
+| **Oznake** | Neobavezne oznake za kategorizaciju (npr. *kreditna kartica*, *internetsko plaćanje*). |
+| **Slika / Ikona** | Neobavezan logotip ili ikona koja vizualno predstavlja način plaćanja. |
 
 ## Radnje
 

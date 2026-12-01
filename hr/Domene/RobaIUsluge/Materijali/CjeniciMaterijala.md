@@ -14,7 +14,30 @@ Koristite ovaj ekran za izradu i održavanje cjenika po vrsti materijala, za pos
 
 Do ovog ekrana dolazite tako da u [navigaciji](../../../Zajednicko/UI/Navigacija.md) odaberete **Roba i Usluge / Materijali / Cjenici materijala**.
 
-## Shema
+## Upravljanje
+
+### Pregled popisa
+
+Do popisa cjenika materijala dolazite na sljedeći način:
+
+**Roba i Usluge / Materijali / Cjenici materijala**
+
+Popis prikazuje:
+- Sve postojeće cjenike materijala
+- Njihova **razdoblja valjanosti**
+- Gumb **Pojedinosti** za upravljanje cijenama materijala
+
+Popis možete filtrirati prema:
+- **Vrsta**
+- **Vrijednost**
+
+![Cjenici materijala](../Images/MaterialsPriceListsListHR.png "Cjenici materijala")
+
+Klikom na gumb **Pojedinosti** otvara se stranica s pojedinostima cijena.
+
+![Pojedinosti cjenika materijala](../Images/MaterialsPriceListsDetailsListHR.png "Pojedinosti cjenika materijala")
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Cjenik</strong></summary>
@@ -41,29 +64,6 @@ Do ovog ekrana dolazite tako da u [navigaciji](../../../Zajednicko/UI/Navigacija
 | **Neto cijena (jedinična)** | Izračunata neto cijena za određeni raspon. |
 
 </details>
-
-## Upravljanje
-
-### Pregled popisa
-
-Do popisa cjenika materijala dolazite na sljedeći način:
-
-**Roba i Usluge / Materijali / Cjenici materijala**
-
-Popis prikazuje:
-- Sve postojeće cjenike materijala
-- Njihova **razdoblja valjanosti**
-- Gumb **Pojedinosti** za upravljanje cijenama materijala
-
-Popis možete filtrirati prema:
-- **Vrsta**
-- **Vrijednost**
-
-![Cjenici materijala](../Images/MaterialsPriceListsListHR.png "Cjenici materijala")
-
-Klikom na gumb **Pojedinosti** otvara se stranica s pojedinostima cijena.
-
-![Pojedinosti cjenika materijala](../Images/MaterialsPriceListsDetailsListHR.png "Pojedinosti cjenika materijala")
 
 ## Radnje
 

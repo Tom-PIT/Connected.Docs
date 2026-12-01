@@ -9,13 +9,6 @@
 
 Ovom ekranu pristupate odabirom **Računovodstvo / Upravljanje / Intrastat / Mjesto isporuke** u [navigaciji](../../../../Zajednicko/UI/Navigacija.md).
 
-## Shema
-
-| Polje | Opis |
-|------|-------------|
-| **Oznaka** | Numerički identifikator mjesta isporuke. |
-| **Opis** | Objašnjenje kategorije mjesta isporuke. |
-
 ## Popis
 
 Popis prikazuje sve definirane šifre mjesta isporuke. Popis se može pretraživati pomoću polja za pretraživanje u gornjem desnom kutu.
@@ -35,6 +28,13 @@ Primjeri vrijednosti uključuju:
 
 > [!NOTE]
 > Opisi na slici podaci su aplikacije i prikazuju se na engleskom jeziku. Prvi opis odnosi se na Sloveniju, kako je unesen u demo podatke.
+
+## Polja
+
+| Polje | Opis |
+|------|-------------|
+| **Oznaka** | Numerički identifikator mjesta isporuke. |
+| **Opis** | Objašnjenje kategorije mjesta isporuke. |
 
 ## Radnje
 

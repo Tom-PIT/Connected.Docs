@@ -42,7 +42,42 @@ Kada su svi uvjeti ispunjeni, maloprodajni račun može se fiskalizirati priliko
 > [!NOTE]
 > Tom PIT Connected trenutačno podržava fiskalizaciju maloprodajnih računa u **Sloveniji** i **Hrvatskoj**. Fiskalizacija je postupak prijave prodajnih transakcija poreznoj upravi u stvarnom vremenu radi usklađenosti s lokalnim poreznim propisima.
 
-## Shema
+## Upravljanje
+
+Maloprodajni računi prolaze kroz sljedeće statuse:
+
+- **Nacrti**
+- **Neplaćeni računi**
+- **Djelomično plaćeni**
+- **Računi plaćeni u cijelosti**
+
+### Pregled
+
+![Pregled maloprodajnih računa](../Images/RetailIssuedInvoiceListHR.png)
+
+Popis je moguće filtrirati prema:
+
+- **Datumima dokumenta**
+- **Pogledu** (Nacrti, Obrađeni, Neplaćeni računi, Djelomično plaćeni, Računi plaćeni u cijelosti)
+- **Kupcu**
+- **Načinu plaćanja**
+
+Svaki red prikazuje:
+
+- Naziv kupca
+- Oznaku dokumenta
+- Datum dokumenta
+- Plaćeni iznos i ukupni iznos
+
+Ako je evidentirana djelomična uplata, dokument prelazi u status **Djelomično plaćeni**. Na popisu se prikazuju ukupni iznos i već plaćeni iznos. Zapis je označen **plavom** bojom s lijeve strane.
+
+![Djelomično plaćeni maloprodajni račun](../Images/RetailInvoicePartiallyPaidHR.png)
+
+Kada je račun u cijelosti plaćen, prelazi u status **Računi plaćeni u cijelosti**. Na popisu se prikazuje plaćeni iznos, a zapis je označen **zelenom** bojom s lijeve strane.
+
+![U cijelosti plaćeni maloprodajni račun](../Images/RetailInvoiceFullyPaidHR.png)
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Dokument</strong></summary>
@@ -112,41 +147,6 @@ Kada su svi uvjeti ispunjeni, maloprodajni račun može se fiskalizirati priliko
 | **Intrastat – Statistička vrijednost** | Statistička vrijednost robe za Intrastat izvještavanje. |
 
 </details>
-
-## Upravljanje
-
-Maloprodajni računi prolaze kroz sljedeće statuse:
-
-- **Nacrti**
-- **Neplaćeni računi**
-- **Djelomično plaćeni**
-- **Računi plaćeni u cijelosti**
-
-### Pregled
-
-![Pregled maloprodajnih računa](../Images/RetailIssuedInvoiceListHR.png)
-
-Popis je moguće filtrirati prema:
-
-- **Datumima dokumenta**
-- **Pogledu** (Nacrti, Obrađeni, Neplaćeni računi, Djelomično plaćeni, Računi plaćeni u cijelosti)
-- **Kupcu**
-- **Načinu plaćanja**
-
-Svaki red prikazuje:
-
-- Naziv kupca
-- Oznaku dokumenta
-- Datum dokumenta
-- Plaćeni iznos i ukupni iznos
-
-Ako je evidentirana djelomična uplata, dokument prelazi u status **Djelomično plaćeni**. Na popisu se prikazuju ukupni iznos i već plaćeni iznos. Zapis je označen **plavom** bojom s lijeve strane.
-
-![Djelomično plaćeni maloprodajni račun](../Images/RetailInvoicePartiallyPaidHR.png)
-
-Kada je račun u cijelosti plaćen, prelazi u status **Računi plaćeni u cijelosti**. Na popisu se prikazuje plaćeni iznos, a zapis je označen **zelenom** bojom s lijeve strane.
-
-![U cijelosti plaćeni maloprodajni račun](../Images/RetailInvoiceFullyPaidHR.png)
 
 ## Radnje
 

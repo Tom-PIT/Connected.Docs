@@ -9,7 +9,22 @@
 
 Do ovog ekrana dolazite tako da u [navigaciji](../../../Zajednicko/UI/Navigacija.md) odaberete **Resursi / Dokumenti / Putni nalozi**.
 
-## Shema
+## Upravljanje
+
+### Popis putnih naloga
+
+Popis prikazuje sve putne naloge i pruža pregled ukupnih putnih troškova.
+
+![Popis putnih naloga](../Images/TravelOrdersListHR.png "Popis putnih naloga")
+
+#### Filtri
+
+- **Datumi dokumenata**
+- **Pogled** – Nacrt / Potvrđen
+- **Tvrtka** – filtriranje po tvrtki
+- **Zaposlenik** – filtriranje po zaposleniku
+
+## Polja
 
 | Polje | Opis |
 |------|------|
@@ -62,24 +77,9 @@ Iznosi dnevnica (smanjeni, polovični i puni) izračunavaju se automatski prema 
 | **Description** | Neobavezni opis. |
 | **Attachment** | Učitani račun ili prateći dokument. |
 
-## Upravljanje
-
-### Popis putnih naloga
-
-Popis prikazuje sve putne naloge i pruža pregled ukupnih putnih troškova.
-
-![Popis putnih naloga](../Images/TravelOrdersListHR.png "Popis putnih naloga")
-
-#### Filtri
-
-- **Datumi dokumenata**
-- **Pogled** – Nacrt / Potvrđen
-- **Tvrtka** – filtriranje po tvrtki
-- **Zaposlenik** – filtriranje po zaposleniku
-
 ## Radnje
 
-Pri stvaranju ili uređivanju putnog naloga dostupna su polja opisana u odjeljku [**Shema**](#shema) iznad.
+Pri stvaranju ili uređivanju putnog naloga dostupna su polja opisana u odjeljku [**Polja**](#polja) iznad.
 
 ### Stvaranje novog putnog naloga
 

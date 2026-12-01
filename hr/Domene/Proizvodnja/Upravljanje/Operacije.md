@@ -20,24 +20,6 @@ Za pristup operacijama:
 > [!TIP]
 > Za detaljan prikaz rada pogledajte video vodič **[Operations](https://www.youtube.com/watch?v=rPyLL6pSZA0)**.
 
-## Shema
-
-| Polje | Opis |
-|-------|------|
-| [**Oznaka**](../../../Zajednicko/UI/OznakeDokumenata.md) | Automatski generirana oznaka operacije (nije moguće uređivati). |
-| **Naziv** | Naziv operacije (obavezno). |
-| **Opis** | Dodatni opis operacije (nije obavezno). |
-| **Redoslijed** | Određuje redoslijed izvršavanja operacije unutar verzije procesa. |
-| **Uvjet za početak** | Određuje kada se operacija može pokrenuti:<br>• Nedefinirano<br>• Prethodnik aktiviran<br>• Prethodnik dovršen<br>• Bilo kada |
-| **Podstatus aktivacije** | Početno stanje operacije: **Pokrenut** ili **Zaustavljen**. |
-| **Uvjet za automatsko dovršavanje** | Određuje hoće li se operacija automatski završiti (npr. nakon isteka vremena izvršavanja). |
-| **Utjecaj vremena** | Određuje utječe li trajanje operacije na ukupno trajanje procesa:<br>• Nedefinirano<br>• Uključi<br>• Isključi |
-| **Nadređen** | Omogućuje postavljanje operacije kao podređene drugoj operaciji. |
-| **Zadana organizacijska jedinica** | Organizacijska jedinica odgovorna za izvođenje operacije. |
-| **Članak** | Poveznica na članak iz [**Baze znanja**](../../Znanje/BazaZnanja/BazaZnanja.md) s dodatnim uputama, opisima ili slikama (nije obavezno). |
-| **Oznake** | Oznake za grupiranje ili kategorizaciju operacija (nije obavezno). |
-| [**Trošak**](../../Nabava/Upravljanje/Troskovi.md) | Kategorija troška povezana s operacijom. |
-
 ## Popis
 
 Popis prikazuje sve operacije definirane unutar odabrane verzije procesa.
@@ -67,6 +49,24 @@ Izbornik u gornjem desnom kutu popisa pruža radnje za sve operacije u verziji o
 - **Izbriši sve izlaze** – Briše izlaze svih operacija u verziji.
 
 ![Izbornik operacija](../Images/OperacijeMenuBrisanjeSvih.png "Izbornik operacija")
+
+## Polja
+
+| Polje | Opis |
+|-------|------|
+| [**Oznaka**](../../../Zajednicko/UI/OznakeDokumenata.md) | Automatski generirana oznaka operacije (nije moguće uređivati). |
+| **Naziv** | Naziv operacije (obavezno). |
+| **Opis** | Dodatni opis operacije (nije obavezno). |
+| **Redoslijed** | Određuje redoslijed izvršavanja operacije unutar verzije procesa. |
+| **Uvjet za početak** | Određuje kada se operacija može pokrenuti:<br>• Nedefinirano<br>• Prethodnik aktiviran<br>• Prethodnik dovršen<br>• Bilo kada |
+| **Podstatus aktivacije** | Početno stanje operacije: **Pokrenut** ili **Zaustavljen**. |
+| **Uvjet za automatsko dovršavanje** | Određuje hoće li se operacija automatski završiti (npr. nakon isteka vremena izvršavanja). |
+| **Utjecaj vremena** | Određuje utječe li trajanje operacije na ukupno trajanje procesa:<br>• Nedefinirano<br>• Uključi<br>• Isključi |
+| **Nadređen** | Omogućuje postavljanje operacije kao podređene drugoj operaciji. |
+| **Zadana organizacijska jedinica** | Organizacijska jedinica odgovorna za izvođenje operacije. |
+| **Članak** | Poveznica na članak iz [**Baze znanja**](../../Znanje/BazaZnanja/BazaZnanja.md) s dodatnim uputama, opisima ili slikama (nije obavezno). |
+| **Oznake** | Oznake za grupiranje ili kategorizaciju operacija (nije obavezno). |
+| [**Trošak**](../../Nabava/Upravljanje/Troskovi.md) | Kategorija troška povezana s operacijom. |
 
 ## Dodavanje operacije
 

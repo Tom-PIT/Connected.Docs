@@ -9,7 +9,15 @@ Planovi dostupnosti pružaju pregled dostupnosti resursa za rad prikazan u kalen
 
 Do ovog pogleda dolazite tako da u [navigaciji](../../../Zajednicko/UI/Navigacija.md) odaberete **Resursi / Pogledi / Planovi dostupnosti**.
 
-## Shema
+## Kalendarski prikaz
+
+Glavni ekran prikazuje kalendar u prikazu **Dan**, **Tjedan** ili **Mjesec**. S lijeve strane odaberite jedan ili više **resursa** da biste prikazali njihove planove u kalendaru.
+
+![Kalendar planova dostupnosti](../Images/AvailabilityPlansCalendarHR.png "Kalendar planova dostupnosti")
+
+Svaki unos predstavlja planirano razdoblje dostupnosti ili nedostupnosti resursa.
+
+## Polja
 
 | Polje | Opis |
 |------|------|
@@ -21,19 +29,11 @@ Do ovog pogleda dolazite tako da u [navigaciji](../../../Zajednicko/UI/Navigacij
 | **Početak** | Početno vrijeme razdoblja dostupnosti (ako nije čitav dan). |
 | **Dovršetak** | Završno vrijeme razdoblja dostupnosti (ako nije čitav dan). |
 
-## Kalendarski prikaz
-
-Glavni ekran prikazuje kalendar u prikazu **Dan**, **Tjedan** ili **Mjesec**. S lijeve strane odaberite jedan ili više **resursa** da biste prikazali njihove planove u kalendaru.
-
-![Kalendar planova dostupnosti](../Images/AvailabilityPlansCalendarHR.png "Kalendar planova dostupnosti")
-
-Svaki unos predstavlja planirano razdoblje dostupnosti ili nedostupnosti resursa.
-
 ## Radnje
 
 Kliknite [gumb radnji](../../../Zajednicko/UI/AkcijskiGumb.md) da biste stvorili novi plan dostupnosti.
 
-Pri stvaranju ili uređivanju plana dostupna su polja opisana u odjeljku [**Shema**](#shema) iznad.
+Pri stvaranju ili uređivanju plana dostupna su polja opisana u odjeljku [**Polja**](#polja) iznad.
 
 ### Dodavanje plana dostupnosti
 

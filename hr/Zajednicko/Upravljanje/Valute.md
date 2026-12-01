@@ -14,17 +14,6 @@ Ova stranica dostupna je u domenama **Prodaja** i **Nabava**. Za pristup idite n
 >
 > Valuta mora biti konfigurirana prije nego što se može koristiti u cjenicima, dokumentima ili financijskim izračunima.
 
-## Shema
-
-| Polje | Opis |
-|-------|------|
-| **Ime** | Puni naziv valute, primjerice **Euro** ili **United States Dollar** (obavezno). |
-| **Oznaka** | Međunarodna troslovna oznaka valute, primjerice **EUR** ili **USD** (obavezno). |
-| **Simbol** | Simbol valute koji se koristi pri prikazu cijena i ukupnih iznosa, primjerice **€** ili **$** (obavezno). |
-| **Pozicija simbola** | Određuje prikazuje li se simbol **prije** ili **poslije** iznosa (obavezno). |
-| **LCID** | Identifikator lokalizacije koji određuje standardni način prikaza brojeva i valuta. |
-| **Aktivan** | Označava može li se valuta koristiti u sustavu. |
-
 ## Upravljanje
 
 ### Popis valuta
@@ -40,6 +29,17 @@ Svaki zapis sadrži indikator statusa lijevo od naziva:
 
 Polje **Pretraživanje** omogućuje brzo filtriranje valuta prema nazivu ili oznaci.
 
+## Polja
+
+| Polje | Opis |
+|-------|------|
+| **Ime** | Puni naziv valute, primjerice **Euro** ili **United States Dollar** (obavezno). |
+| **Oznaka** | Međunarodna troslovna oznaka valute, primjerice **EUR** ili **USD** (obavezno). |
+| **Simbol** | Simbol valute koji se koristi pri prikazu cijena i ukupnih iznosa, primjerice **€** ili **$** (obavezno). |
+| **Pozicija simbola** | Određuje prikazuje li se simbol **prije** ili **poslije** iznosa (obavezno). |
+| **LCID** | Identifikator lokalizacije koji određuje standardni način prikaza brojeva i valuta. |
+| **Aktivan** | Označava može li se valuta koristiti u sustavu. |
+
 ## Radnje
 
 ### Dodati novu valutu
@@ -51,7 +51,7 @@ Za dodavanje nove valute:
 3. Kliknite **Dodaj** za spremanje nove valute ili **Poništi** za povratak na popis bez spremanja.
 
 > [!NOTE]
-> Više informacija o pojedinim poljima nalazi se u odjeljku [**Shema**](#shema).
+> Više informacija o pojedinim poljima nalazi se u odjeljku [**Polja**](#polja).
 
 ![Nova valuta](../Images/CurrenciesNewHR.png "Nova valuta")
 

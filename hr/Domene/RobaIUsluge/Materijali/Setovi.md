@@ -9,16 +9,6 @@ Setovi omogućuju definiranje složenih stavki sastavljenih od postojećih mater
 
 Do ove stranice dolazite tako da u [navigaciji](../../../Zajednicko/UI/Navigacija.md) odaberete **Roba i Usluge / Materijali / Setovi (garniture)**.
 
-## Shema
-
-### Odjeljak dokumenta
-
-| Polje | Opis |
-|---|---|
-| **Tip materijala** | Kategorija nadređenog seta (na primjer Proizvod, Poluproizvod). |
-| **Entitet** | Nadređeni materijal koji predstavlja set (na primjer Garnitura namještaja). |
-| **Količina** | Količina svake komponente u setu. |
-
 ## Upravljanje
 
 ### Preduvjeti
@@ -29,6 +19,16 @@ Do ove stranice dolazite tako da u [navigaciji](../../../Zajednicko/UI/Navigacij
 Lijeva bočna traka prikazuje nadređene materijale grupirane prema [**Tipu materijala**](../README.md) (na primjer [**Proizvodi**](Proizvodi.md), [**Poluproizvodi**](Poluproizvodi.md)). Odaberite nadređeni materijal da biste u glavnom popisu vidjeli njegove komponente. Glavni popis prikazuje komponente odabranog seta s njihovim količinama.
 
 ![Popis setova](../Images/SetsListHR.png "Popis setova")
+
+## Polja
+
+### Odjeljak dokumenta
+
+| Polje | Opis |
+|---|---|
+| **Tip materijala** | Kategorija nadređenog seta (na primjer Proizvod, Poluproizvod). |
+| **Entitet** | Nadređeni materijal koji predstavlja set (na primjer Garnitura namještaja). |
+| **Količina** | Količina svake komponente u setu. |
 
 ## Radnje
 

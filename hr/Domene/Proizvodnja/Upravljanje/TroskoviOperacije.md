@@ -12,14 +12,6 @@ Za pristup ovoj stranici otvorite **Proizvodnja / Upravljanje / [Procesi](Proces
 
 ![Gumb Troškovi](../Images/OperationExpensesButtonHR.png "Gumb Troškovi")
 
-## Shema
-
-| Polje | Opis |
-|-------|------|
-| **Trošak** | Vrsta troška koja se primjenjuje na operaciju (npr. električna energija, prijevoz i sl.). |
-| **Tip kalkulacije** | Određuje način izračuna troška: **Dinamično** ili **Statično**. |
-| **Iznos** | Novčani iznos troška. |
-
 ## Popis
 
 Popis prikazuje sve troškove povezane s odabranom operacijom.
@@ -33,6 +25,14 @@ Za svaki trošak prikazani su:
 ![Popis troškova operacije](../Images/OperationExpensesListHR.png "Popis troškova operacije")
 
 Za pronalaženje troškova koristite **Pretraživanje**.
+
+## Polja
+
+| Polje | Opis |
+|-------|------|
+| **Trošak** | Vrsta troška koja se primjenjuje na operaciju (npr. električna energija, prijevoz i sl.). |
+| **Tip kalkulacije** | Određuje način izračuna troška: **Dinamično** ili **Statično**. |
+| **Iznos** | Novčani iznos troška. |
 
 ## Dodavanje troška operaciji
 

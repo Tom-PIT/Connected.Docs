@@ -14,13 +14,6 @@ Za otvaranje šifrarnika idite na **Upravljanje / Vrsta transporta** u jednoj od
 - **Logistika**
 - **Prodaja**
 
-## Shema
-
-| Polje | Opis |
-|-------|------|
-| **Oznaka** | Brojčana oznaka vrste transporta. |
-| **Opis** | Opis vrste transporta. |
-
 ## Upravljanje
 
 ### Popis vrsta transporta
@@ -38,6 +31,13 @@ Ako ne postoji nijedan zapis, popis je prazan.
 
 Klikom na zapis otvara se zaslon za uređivanje.
 
+## Polja
+
+| Polje | Opis |
+|-------|------|
+| **Oznaka** | Brojčana oznaka vrste transporta. |
+| **Opis** | Opis vrste transporta. |
+
 ## Radnje
 
 ### Dodati novu vrstu transporta
@@ -49,7 +49,7 @@ Za dodavanje nove vrste transporta:
 3. Kliknite **Dodaj** za spremanje nove vrste transporta ili **Poništi** za povratak na popis bez spremanja.
 
 > [!NOTE]
-> Više informacija o pojedinim poljima nalazi se u odjeljku [**Shema**](#shema).
+> Više informacija o pojedinim poljima nalazi se u odjeljku [**Polja**](#polja).
 
 ![Nova vrsta transporta](../Images/TransportModesNewHR.png "Nova vrsta transporta")
 

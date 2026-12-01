@@ -12,7 +12,30 @@ Ovom ekranu pristupate odabirom **Računovodstvo / Glavna knjiga / Bankovni izvo
 > [!NOTE]
 > Kada se bankovni izvod objavi, sustav automatski stvara odgovarajuću temeljnicu. Tu temeljnicu možete pogledati pod **Povezani dokumenti** na bankovnom izvodu.
 
-## Shema
+## Popis
+
+### Prikaz popisa
+
+Prikaz popisa prikazuje sve bankovne izvode.
+
+![Bankovni izvodi – popis](../Images/BankovniIzvodiListaHR.png "Bankovni izvodi – popis")
+
+Dostupni filtri:
+
+* **Pogled**
+  * Nacrt
+  * Potvrđeno
+
+Potvrđeni bankovni izvodi vizualno su označeni kako bi se vidjelo da su proknjiženi u glavnu knjigu.
+
+### Stanja dokumenta
+
+Bankovni izvodi mogu biti u jednom od sljedećih stanja:
+
+* **Nacrt** – Izvod se može uređivati, a bankovna kretanja mogu se dodavati ili mijenjati.
+* **Potvrđeno** – Izvod je objavljen i pripadajuća temeljnica je stvorena.
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Dokument</strong></summary>
@@ -37,29 +60,6 @@ Ovom ekranu pristupate odabirom **Računovodstvo / Glavna knjiga / Bankovni izvo
 | **Opis**              | Opis bankovne transakcije.                                    |
 
 </details>
-
-## Popis
-
-### Prikaz popisa
-
-Prikaz popisa prikazuje sve bankovne izvode.
-
-![Bankovni izvodi – popis](../Images/BankovniIzvodiListaHR.png "Bankovni izvodi – popis")
-
-Dostupni filtri:
-
-* **Pogled**
-  * Nacrt
-  * Potvrđeno
-
-Potvrđeni bankovni izvodi vizualno su označeni kako bi se vidjelo da su proknjiženi u glavnu knjigu.
-
-### Stanja dokumenta
-
-Bankovni izvodi mogu biti u jednom od sljedećih stanja:
-
-* **Nacrt** – Izvod se može uređivati, a bankovna kretanja mogu se dodavati ili mijenjati.
-* **Potvrđeno** – Izvod je objavljen i pripadajuća temeljnica je stvorena.
 
 ## Radnje
 

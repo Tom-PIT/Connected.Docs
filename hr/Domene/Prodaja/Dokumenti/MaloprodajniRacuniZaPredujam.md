@@ -37,7 +37,38 @@ Za ažuriranje zaliha:
 - Kreirajte [**Izdatnicu**](../../Logistika/Dokumenti/Izdatnica.md), ili
 - Kreirajte [**Otpremnicu**](Otpremnice.md), a zatim [**Izdatnicu**](../../Logistika/Dokumenti/Izdatnica.md).
 
-## Shema
+## Upravljanje
+
+Maloprodajni računi za predujam podržavaju sljedeće statuse:
+
+- **Nacrt**
+- **Neplaćeni računi**
+- **Djelomično plaćeni**
+- **Računi plaćeni u cijelosti**
+
+Nakon objave dokumenta postaje dostupan gumb **Plaćanje** za evidentiranje uplata.
+
+### Pregled
+
+Popis je moguće filtrirati prema:
+
+- **Datumima dokumenata**
+- **Pogledu**
+    - Nacrti
+    - Neplaćeni računi
+    - Djelomično plaćeni
+    - Računi plaćeni u cijelosti
+- **Kupcu**
+
+Svaki red prikazuje:
+
+- Kupca
+- Oznaku dokumenta
+- Datum dokumenta
+- Plaćeni iznos
+- Ukupni iznos
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Dokument</strong></summary>
@@ -107,37 +138,6 @@ Za ažuriranje zaliha:
 | **Intrastat – Statistička vrijednost** | Statistička vrijednost robe za Intrastat izvještavanje. |
 
 </details>
-
-## Upravljanje
-
-Maloprodajni računi za predujam podržavaju sljedeće statuse:
-
-- **Nacrt**
-- **Neplaćeni računi**
-- **Djelomično plaćeni**
-- **Računi plaćeni u cijelosti**
-
-Nakon objave dokumenta postaje dostupan gumb **Plaćanje** za evidentiranje uplata.
-
-### Pregled
-
-Popis je moguće filtrirati prema:
-
-- **Datumima dokumenata**
-- **Pogledu**
-    - Nacrti
-    - Neplaćeni računi
-    - Djelomično plaćeni
-    - Računi plaćeni u cijelosti
-- **Kupcu**
-
-Svaki red prikazuje:
-
-- Kupca
-- Oznaku dokumenta
-- Datum dokumenta
-- Plaćeni iznos
-- Ukupni iznos
 
 ## Radnje
 

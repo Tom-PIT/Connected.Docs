@@ -9,7 +9,17 @@
 
 Do ovog pogleda dolazite tako da u [navigaciji](../../../Zajednicko/UI/Navigacija.md) odaberete **Resursi / Upravljanje / Matrice kompetencija**.
 
-## Shema
+## Upravljanje
+
+### Pregled
+
+Lijeva strana ekrana prikazuje **stablo** svih matrica kompetencija. Kompetencije se mogu organizirati u kategorije i podkompetencije.
+
+![Popis matrica kompetencija](../Images/CompetenceMatrixesListHR.png "Popis matrica kompetencija")
+
+Odabirom kompetencije s desne strane prikazuje se pogled **Korisnici**, na kojem se korisnici mogu dodijeliti toj kompetenciji.
+
+## Polja
 
 | Polje | Opis |
 |------|------------|
@@ -26,16 +36,6 @@ Do ovog pogleda dolazite tako da u [navigaciji](../../../Zajednicko/UI/Navigacij
 |------|------------|
 | **Naziv** | Naziv razine stručnosti (na primjer: *Basic*, *Independent*, *Advanced*, *Certified operator*). |
 | **Razina** | Brojčani redoslijed sloja. Niži brojevi obično predstavljaju nižu razinu stručnosti. |
-
-## Upravljanje
-
-### Pregled
-
-Lijeva strana ekrana prikazuje **stablo** svih matrica kompetencija. Kompetencije se mogu organizirati u kategorije i podkompetencije.
-
-![Popis matrica kompetencija](../Images/CompetenceMatrixesListHR.png "Popis matrica kompetencija")
-
-Odabirom kompetencije s desne strane prikazuje se pogled **Korisnici**, na kojem se korisnici mogu dodijeliti toj kompetenciji.
 
 ## Radnje
 

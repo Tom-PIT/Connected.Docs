@@ -9,14 +9,6 @@ Pomoćne jedinice su standardizirane mjerne jedinice koje se koriste za Intrasta
 
 Ovom ekranu pristupate odabirom **Računovodstvo / Upravljanje / Intrastat / Pomoćne jedinice** u [navigaciji](../../../../Zajednicko/UI/Navigacija.md).
 
-## Shema
-
-| Polje | Opis |
-|------|-------------|
-| **Oznaka** | Numerička šifra koja identificira pomoćnu jedinicu (Intrastat standard). |
-| **Ime** | Kratki naziv ili oznaka jedinice (npr. `piece`, `m2`, `l`). |
-| **Opis** | Čitljivo objašnjenje jedinice. |
-
 ## Popis
 
 Popis prikazuje sve dostupne pomoćne jedinice s njihovim oznakama, nazivima i opisima.
@@ -31,6 +23,14 @@ Možete:
 
 > [!NOTE]
 > Nazivi i opisi jedinica na slici podaci su aplikacije, koji su dijelom na engleskom, a dijelom na slovenskom jeziku. Ne mijenjaju se u ovom dokumentu.
+
+## Polja
+
+| Polje | Opis |
+|------|-------------|
+| **Oznaka** | Numerička šifra koja identificira pomoćnu jedinicu (Intrastat standard). |
+| **Ime** | Kratki naziv ili oznaka jedinice (npr. `piece`, `m2`, `l`). |
+| **Opis** | Čitljivo objašnjenje jedinice. |
 
 ## Dodavanje pomoćne jedinice
 

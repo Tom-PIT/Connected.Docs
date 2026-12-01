@@ -19,7 +19,21 @@ Poveznice robe/usluge i konta:
 
 Te poveznice ne stvaraju knjiženja same po sebi. Predstavljaju pravila knjiženja koja se primjenjuju pri obradi računa koji se odnose na robu ili uslugu.
 
-## Shema
+## Popis
+
+Popis prikazuje sve definirane poveznice robe/usluge i konta.
+
+![Poveznice robe/usluge i konta – popis](../../Images/PoveznicaRobeKontaListaHR.png "Poveznice robe/usluge i konta – popis")
+
+Svaki redak prikazuje:
+
+* **Roba/usluga**
+* **Konto**
+* **Tip knjiženja**
+
+Nazivi roba (npr. *Cherry Wood Table*) i konti na slici podaci su aplikacije.
+
+## Polja
 
 | Polje | Opis |
 |------|-------------|
@@ -37,20 +51,6 @@ Te poveznice ne stvaraju knjiženja same po sebi. Predstavljaju pravila knjižen
 
 > [!NOTE]
 > Svaki tip knjiženja predstavlja drugačiji računovodstveni scenarij. Za istu robu ili uslugu može se definirati više poveznica, po jedna za svaki tip knjiženja.
-
-## Popis
-
-Popis prikazuje sve definirane poveznice robe/usluge i konta.
-
-![Poveznice robe/usluge i konta – popis](../../Images/PoveznicaRobeKontaListaHR.png "Poveznice robe/usluge i konta – popis")
-
-Svaki redak prikazuje:
-
-* **Roba/usluga**
-* **Konto**
-* **Tip knjiženja**
-
-Nazivi roba (npr. *Cherry Wood Table*) i konti na slici podaci su aplikacije.
 
 ## Radnje
 

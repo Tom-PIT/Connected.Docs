@@ -38,7 +38,45 @@ flowchart LR
 > [!NOTE]
 > Vaša tvrtka može koristiti sve ili samo pojedine korake ovog procesa, ovisno o vrsti poslovanja (primjerice, uslužne tvrtke možda neće koristiti otpremnice).
 
-## Shema
+## Upravljanje
+
+### Statusi dokumenata
+
+Dokumenti tijekom svog životnog ciklusa prolaze kroz nekoliko mogućih stanja:
+
+- **Nacrti** – Dokument još nije objavljen. Sva polja mogu se slobodno uređivati.
+- **Obrađen** – Dokument je objavljen. Više ga nije moguće obrisati niti slobodno uređivati.
+    - **Dostupno** – Dokument je spreman za daljnju obradu.
+    - **U tijeku je dovršavanje** – Dokument je djelomično obrađen.
+    - **Dovršen** – Sve radnje povezane s dokumentom su završene.
+
+### Pregled popisa
+
+Popis prikazuje sve narudžbe kupca zajedno s njihovim trenutnim statusom i planiranim datumima isporuke.
+
+Na vrhu popisa prikazani su pokazatelji koji se izračunavaju prema trenutno primijenjenim filtrima:
+
+- **Zakašnjele narudžbe** – Narudžbe kojima je prošao planirani datum isporuke, a još nisu dovršene.
+- **Ukupni iznos** – Ukupna vrijednost svih narudžbi obuhvaćenih aktivnim filtrima.
+
+**Nacrti:**
+
+![Narudžbe kupca – Nacrti](../Images/SalesOrdersListDraftsHR.png)
+
+**Dostupno (objavljene):**
+
+![Narudžbe kupca – Dostupno](../Images/SalesOrdersListAvailableHR.png)
+
+Filtri uključuju:
+
+- **Datumi dokumenata**
+- **Nacrti**
+- **Obrađen:** Dostupno, U tijeku je dovršavanje, Dovršen
+- **Kupac**
+- **Zapis**
+- **Tražilicu**
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Dokument</strong></summary>
@@ -97,44 +135,6 @@ flowchart LR
 | **Vrijednost** | Ukupna vrijednost stavke (količina × jedinična cijena, umanjena za popuste). |
 
 </details>
-
-## Upravljanje
-
-### Statusi dokumenata
-
-Dokumenti tijekom svog životnog ciklusa prolaze kroz nekoliko mogućih stanja:
-
-- **Nacrti** – Dokument još nije objavljen. Sva polja mogu se slobodno uređivati.
-- **Obrađen** – Dokument je objavljen. Više ga nije moguće obrisati niti slobodno uređivati.
-    - **Dostupno** – Dokument je spreman za daljnju obradu.
-    - **U tijeku je dovršavanje** – Dokument je djelomično obrađen.
-    - **Dovršen** – Sve radnje povezane s dokumentom su završene.
-
-### Pregled popisa
-
-Popis prikazuje sve narudžbe kupca zajedno s njihovim trenutnim statusom i planiranim datumima isporuke.
-
-Na vrhu popisa prikazani su pokazatelji koji se izračunavaju prema trenutno primijenjenim filtrima:
-
-- **Zakašnjele narudžbe** – Narudžbe kojima je prošao planirani datum isporuke, a još nisu dovršene.
-- **Ukupni iznos** – Ukupna vrijednost svih narudžbi obuhvaćenih aktivnim filtrima.
-
-**Nacrti:**
-
-![Narudžbe kupca – Nacrti](../Images/SalesOrdersListDraftsHR.png)
-
-**Dostupno (objavljene):**
-
-![Narudžbe kupca – Dostupno](../Images/SalesOrdersListAvailableHR.png)
-
-Filtri uključuju:
-
-- **Datumi dokumenata**
-- **Nacrti**
-- **Obrađen:** Dostupno, U tijeku je dovršavanje, Dovršen
-- **Kupac**
-- **Zapis**
-- **Tražilicu**
 
 ## Radnje
 

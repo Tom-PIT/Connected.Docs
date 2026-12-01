@@ -29,44 +29,6 @@ flowchart LR
   class SU current
 ```
 
-## Shema
-
-<details open markdown="1">
-<summary><strong>Dokument</strong></summary>
-
-| Polje | Opis |
-|-------|------|
-| [**Oznaka**](../../../Zajednicko/UI/OznakeDokumenata.md) | Oznaka narudžbenice koju generira sustav. |
-| **Dobavljač** | Dobavljač koji isporučuje materijale ili usluge, odabran iz [Poslovnog imenika](../../../Zajednicko/Upravljanje/PoslovniImenik.md). |
-| **Datum dokumenta** | Datum izrade narudžbenice. |
-| **Datum nabave** | Planirani datum nabave odnosno isporuke naručenih materijala (obavezno). |
-| **Rabat** | Neobvezni popust koji se primjenjuje na cijelu narudžbenicu. |
-| **[Mjesto troška](../../../Zajednicko/Upravljanje/MjestaTroska.md)** | Interno mjesto troška povezano s ovom nabavom. |
-| **Broj ponude** | Neobvezna referenca na ponudu dobavljača ili vanjski dokument. |
-| **Dostava – Tvrtka / Adresa** | Podaci o mjestu dostave, preuzeti iz Poslovnog imenika ili po potrebi ručno prilagođeni. |
-| **Sadržaj gore** | Unaprijed pripremljeni uvodni tekst iz šifrarnika [Unaprijed pripremljeni tekstovi](../../../Zajednicko/Upravljanje/UnaprijedPripremljeniTekstovi.md) (entitet: *Narudžbenica*). |
-| **Sadržaj dolje** | Zaključne ili pravne napomene iz unaprijed pripremljenih tekstova. |
-| **Stavke** | Popis naručenih materijala ili troškova, uključujući količine, cijene, poreze i podatke o isporuci. |
-
-</details>
-
-<details markdown="1">
-<summary><strong>Stavke</strong></summary>
-
-| Polje | Opis |
-|-------|------|
-| **[Materijal](../../RobaIUsluge/Materijali/README.md)** | Materijal koji se nabavlja. |
-| **EAN** | Crtični kod materijala (nije obavezno). |
-| **Količina** | Naručena količina. |
-| **Datum nabave** | Datum nabave za ovu stavku. |
-| **Neto cijena (jedinična)** | Jedinična cijena preuzeta iz zapisa o materijalima dobavljača ili unesena ručno. |
-| **Popust (%)** | Neobvezni popust koji se primjenjuje na ovu stavku. |
-| **[Porezna stopa](../../../Zajednicko/Upravljanje/PorezneStope.md)** | Primijenjeno porezno pravilo. Ako je definirana porezna stopa od **0 %**, ona se automatski primjenjuje pri naručivanju od dobavljača sa sjedištem izvan matične zemlje. |
-| **Oznaka dobavljača** | Interna oznaka ili referenca dobavljača za odabrani materijal. |
-| **Ukupna cijena** | Ukupan iznos stavke (količina × neto cijena − popust + porez). |
-
-</details>
-
 ## Upravljanje
 
 ### Stanja dokumenta
@@ -105,6 +67,44 @@ Na vrhu popisa narudžbenica sustav prikazuje dva ključna pokazatelja koji saž
 - **Status storna: Storniran**  
 - **Dobavljač**  
 - traka za pretraživanje  
+
+## Polja
+
+<details open markdown="1">
+<summary><strong>Dokument</strong></summary>
+
+| Polje | Opis |
+|-------|------|
+| [**Oznaka**](../../../Zajednicko/UI/OznakeDokumenata.md) | Oznaka narudžbenice koju generira sustav. |
+| **Dobavljač** | Dobavljač koji isporučuje materijale ili usluge, odabran iz [Poslovnog imenika](../../../Zajednicko/Upravljanje/PoslovniImenik.md). |
+| **Datum dokumenta** | Datum izrade narudžbenice. |
+| **Datum nabave** | Planirani datum nabave odnosno isporuke naručenih materijala (obavezno). |
+| **Rabat** | Neobvezni popust koji se primjenjuje na cijelu narudžbenicu. |
+| **[Mjesto troška](../../../Zajednicko/Upravljanje/MjestaTroska.md)** | Interno mjesto troška povezano s ovom nabavom. |
+| **Broj ponude** | Neobvezna referenca na ponudu dobavljača ili vanjski dokument. |
+| **Dostava – Tvrtka / Adresa** | Podaci o mjestu dostave, preuzeti iz Poslovnog imenika ili po potrebi ručno prilagođeni. |
+| **Sadržaj gore** | Unaprijed pripremljeni uvodni tekst iz šifrarnika [Unaprijed pripremljeni tekstovi](../../../Zajednicko/Upravljanje/UnaprijedPripremljeniTekstovi.md) (entitet: *Narudžbenica*). |
+| **Sadržaj dolje** | Zaključne ili pravne napomene iz unaprijed pripremljenih tekstova. |
+| **Stavke** | Popis naručenih materijala ili troškova, uključujući količine, cijene, poreze i podatke o isporuci. |
+
+</details>
+
+<details markdown="1">
+<summary><strong>Stavke</strong></summary>
+
+| Polje | Opis |
+|-------|------|
+| **[Materijal](../../RobaIUsluge/Materijali/README.md)** | Materijal koji se nabavlja. |
+| **EAN** | Crtični kod materijala (nije obavezno). |
+| **Količina** | Naručena količina. |
+| **Datum nabave** | Datum nabave za ovu stavku. |
+| **Neto cijena (jedinična)** | Jedinična cijena preuzeta iz zapisa o materijalima dobavljača ili unesena ručno. |
+| **Popust (%)** | Neobvezni popust koji se primjenjuje na ovu stavku. |
+| **[Porezna stopa](../../../Zajednicko/Upravljanje/PorezneStope.md)** | Primijenjeno porezno pravilo. Ako je definirana porezna stopa od **0 %**, ona se automatski primjenjuje pri naručivanju od dobavljača sa sjedištem izvan matične zemlje. |
+| **Oznaka dobavljača** | Interna oznaka ili referenca dobavljača za odabrani materijal. |
+| **Ukupna cijena** | Ukupan iznos stavke (količina × neto cijena − popust + porez). |
+
+</details>
 
 ## Akcije
 

@@ -9,12 +9,6 @@
 
 Do ovog popisa dolazite tako da u [navigaciji](../../../Zajednicko/UI/Navigacija.md) odaberete **Resursi / Upravljanje / Razlozi putovanja**.
 
-## Shema
-
-| Polje | Opis |
-|------|------------|
-| **Ime** | Naziv razloga putovanja koji se korisnicima prikazuje pri stvaranju putnog naloga (na primjer: *Supplier visit*, *Customer meeting*). |
-
 ## Upravljanje
 
 ### Popis razloga putovanja
@@ -26,6 +20,12 @@ Popis prikazuje sve konfigurirane razloge putovanja.
 - Svaki redak predstavlja jedan razlog.
 - Klik na razlog otvara ga za uređivanje.
 - Polje za pretraživanje služi za brzo pronalaženje određenih razloga.
+
+## Polja
+
+| Polje | Opis |
+|------|------------|
+| **Ime** | Naziv razloga putovanja koji se korisnicima prikazuje pri stvaranju putnog naloga (na primjer: *Supplier visit*, *Customer meeting*). |
 
 ## Radnje
 

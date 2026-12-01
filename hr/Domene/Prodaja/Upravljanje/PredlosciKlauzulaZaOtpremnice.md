@@ -17,22 +17,6 @@ Za pristup ovom dokumentu idite na **Prodaja / Upravljanje / Predlošci klauzula
 > - Tvrtka postoji u [**Poslovnom imeniku**](../../../Zajednicko/Upravljanje/PoslovniImenik.md).
 > - Tekst klauzule postoji u šifrarniku [**Unaprijed definirani tekstovi**](../../../Zajednicko/Upravljanje/UnaprijedPripremljeniTekstovi.md) (entitet: **Otpremnica**).
 
-## Shema
-
-### Polja predloška
-
-| Polje | Opis |
-|-------|------|
-| [**Tvrtka**](../../../Zajednicko/Upravljanje/PoslovniImenik.md) | Tvrtka na koju se predložak klauzula primjenjuje (obavezno). |
-
-### Polja klauzule
-
-| Polje | Opis |
-|-------|------|
-| **Lokacija** | Određuje prikazuje li se klauzula na vrhu ili dnu otpremnice. |
-| **Redoslijed** | Numerički redoslijed prikaza klauzule (npr. 1, 2, 3...). |
-| [**Klauzula**](../../../Zajednicko/Upravljanje/UnaprijedPripremljeniTekstovi.md) | Unaprijed definirani tekst za entitet **Otpremnica**. |
-
 ## Upravljanje
 
 ### Popis predložaka
@@ -52,6 +36,22 @@ Prikazane su sve klauzule dodijeljene odabranom predlošku prema definiranom red
 ![Popis klauzula](../Images/ClauseTemplatesDeliveryNotesClausesListHR.png "Popis klauzula")
 
 Redoslijed klauzula možete promijeniti uređivanjem vrijednosti **Redoslijed**.
+
+## Polja
+
+### Polja predloška
+
+| Polje | Opis |
+|-------|------|
+| [**Tvrtka**](../../../Zajednicko/Upravljanje/PoslovniImenik.md) | Tvrtka na koju se predložak klauzula primjenjuje (obavezno). |
+
+### Polja klauzule
+
+| Polje | Opis |
+|-------|------|
+| **Lokacija** | Određuje prikazuje li se klauzula na vrhu ili dnu otpremnice. |
+| **Redoslijed** | Numerički redoslijed prikaza klauzule (npr. 1, 2, 3...). |
+| [**Klauzula**](../../../Zajednicko/Upravljanje/UnaprijedPripremljeniTekstovi.md) | Unaprijed definirani tekst za entitet **Otpremnica**. |
 
 ## Radnje
 

@@ -9,7 +9,18 @@
 
 Stranici Korisnici pristupate na način da idete na **Sustav / Korisnici** u [navigaciji](../../../Zajednicko/UI/Navigacija.md).
 
-## Shema
+## Upravljanje
+
+Šifrarniku **Korisnici** pristupate na način da idete na **Sustav / Korisnici** u [navigaciji](../../../Zajednicko/UI/Navigacija.md). Popis prikazuje sve korisnike sustava s pokazateljima statusa:
+
+- **Zeleno** — Aktivan
+- **Sivo** — Neaktivan ili Zaključan
+
+Možete **pretraživati**, **sortirati** ili otvoriti korisnika radi uređivanja pojedinosti.
+
+![Popis korisnika](../Images/UserListHR.png "Popis korisnika")
+
+## Polja
 
 | Polje | Opis |
 |-------|-------------|
@@ -23,17 +34,6 @@ Stranici Korisnici pristupate na način da idete na **Sustav / Korisnici** u [na
 | **Status** | Status korisnika: *Aktivan*, *Neaktivan* ili *Zaključan*. |
 | **Vremenska zona** | Određuje zadanu vremensku zonu korisnika za sve operacije vezane uz datum i vrijeme. |
 | **Jezik** | Jezik korisničkog sučelja (zadani, slovenski, engleski). |
-
-## Upravljanje
-
-Šifrarniku **Korisnici** pristupate na način da idete na **Sustav / Korisnici** u [navigaciji](../../../Zajednicko/UI/Navigacija.md). Popis prikazuje sve korisnike sustava s pokazateljima statusa:
-
-- **Zeleno** — Aktivan
-- **Sivo** — Neaktivan ili Zaključan
-
-Možete **pretraživati**, **sortirati** ili otvoriti korisnika radi uređivanja pojedinosti.
-
-![Popis korisnika](../Images/UserListHR.png "Popis korisnika")
 
 ## Radnje
 

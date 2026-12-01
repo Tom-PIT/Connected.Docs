@@ -18,19 +18,6 @@ Uobičajeni tijek rada:
 3. Pošaljite opomenu kupcu i evidentirajte daljnje aktivnosti.
 4. Nakon podmirenja izlaznog računa više nije potrebno slati dodatne opomene.
 
-## Shema
-
-| Polje | Opis |
-| ------ | ---- |
-| [**Oznaka**](../../../Zajednicko/UI/OznakeDokumenata.md) | Sistemski generirana oznaka opomene. |
-| **Naziv** | Naziv dokumenta. Zadana vrijednost je **Opomena**. |
-| **Kupac** | Kupac kojem se šalje opomena, odabire se iz [Poslovnog imenika](../../../Zajednicko/Upravljanje/PoslovniImenik.md) (obavezno). |
-| **Datum dokumenta** | Datum izrade opomene. |
-| **Trošak opomene** | Fiksni trošak slanja opomene (npr. administrativna naknada). Može se primijeniti po dokumentu ili po stavci. |
-| **Stavke** | Popis dospjelih stavki povezanih s **[Izlaznim računima](IzlazniRacuni.md)**, s pripadajućim iznosima i opcionalnim kamatama. |
-| [**Izlazni račun**](IzlazniRacuni.md) | Izlazni račun za koji se šalje opomena. Nakon odabira sustav automatski učitava nepodmireni iznos. |
-| **Kamate** | Iznos kamata za razdoblje kašnjenja. Unosi se ručno. |
-
 ## Upravljanje
 
 ### Pregled
@@ -50,6 +37,19 @@ Filtri s lijeve strane omogućuju filtriranje prema:
 - **Datumima dokumenta**
 - **Statusu**
 - **Kupcu**
+
+## Polja
+
+| Polje | Opis |
+| ------ | ---- |
+| [**Oznaka**](../../../Zajednicko/UI/OznakeDokumenata.md) | Sistemski generirana oznaka opomene. |
+| **Naziv** | Naziv dokumenta. Zadana vrijednost je **Opomena**. |
+| **Kupac** | Kupac kojem se šalje opomena, odabire se iz [Poslovnog imenika](../../../Zajednicko/Upravljanje/PoslovniImenik.md) (obavezno). |
+| **Datum dokumenta** | Datum izrade opomene. |
+| **Trošak opomene** | Fiksni trošak slanja opomene (npr. administrativna naknada). Može se primijeniti po dokumentu ili po stavci. |
+| **Stavke** | Popis dospjelih stavki povezanih s **[Izlaznim računima](IzlazniRacuni.md)**, s pripadajućim iznosima i opcionalnim kamatama. |
+| [**Izlazni račun**](IzlazniRacuni.md) | Izlazni račun za koji se šalje opomena. Nakon odabira sustav automatski učitava nepodmireni iznos. |
+| **Kamate** | Iznos kamata za razdoblje kašnjenja. Unosi se ručno. |
 
 ## Radnje
 

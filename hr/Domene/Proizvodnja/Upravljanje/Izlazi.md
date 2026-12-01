@@ -17,19 +17,6 @@ Za pristup ovoj stranici otvorite **Proizvodnja / Upravljanje / [Procesi](Proces
 > [!TIP]
 > Za detaljan prikaz rada pogledajte video **[Inputs & Outputs](https://www.youtube.com/watch?v=647sT70tNZc)**.
 
-## Shema
-
-| Polje | Opis |
-|-------|------|
-| **Entitet** | Odaberite odnosi li se izlaz na **Materijal** ili **Oznaku materijala**. |
-| **Tip** | Vrsta materijala. Dostupne vrijednosti ovise o odabranom entitetu. |
-| **Materijal** | Materijal ili proizvod koji nastaje izvođenjem operacije. |
-| **Tip kalkulacije** | Određuje način izračuna količine: **Dinamično** ili **Statično**. |
-| **Količina** | Proizvedena količina. Mjerna jedinica preuzima se s odabranog materijala. |
-| **Vrsta izlaza** | Dodatna klasifikacija izlaza. |
-| **Oznake** | Opcionalne oznake za grupiranje i filtriranje izlaza. |
-| **Redoslijed** | Određuje redoslijed prikaza izlaza (počevši od 0). |
-
 ## Popis
 
 Popis prikazuje sve izlaze povezane s odabranom operacijom.
@@ -49,6 +36,19 @@ Za pronalaženje izlaza koristite **Pretraživanje**.
 Izbornik u gornjem desnom kutu omogućuje sljedeću radnju:
 
 - **Izbriši sve izlaze** – Briše sve izlaze povezane s operacijom.
+
+## Polja
+
+| Polje | Opis |
+|-------|------|
+| **Entitet** | Odaberite odnosi li se izlaz na **Materijal** ili **Oznaku materijala**. |
+| **Tip** | Vrsta materijala. Dostupne vrijednosti ovise o odabranom entitetu. |
+| **Materijal** | Materijal ili proizvod koji nastaje izvođenjem operacije. |
+| **Tip kalkulacije** | Određuje način izračuna količine: **Dinamično** ili **Statično**. |
+| **Količina** | Proizvedena količina. Mjerna jedinica preuzima se s odabranog materijala. |
+| **Vrsta izlaza** | Dodatna klasifikacija izlaza. |
+| **Oznake** | Opcionalne oznake za grupiranje i filtriranje izlaza. |
+| **Redoslijed** | Određuje redoslijed prikaza izlaza (počevši od 0). |
 
 ## Dodavanje izlaza
 

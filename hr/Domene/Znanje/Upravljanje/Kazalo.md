@@ -26,7 +26,7 @@ Stavke se poredaju prema **rednom broju**.
 > [!TIP]
 > Redoslijed stavki mijenja se u polju **Redoslijed**. Povlačenje i ispuštanje nije podržano.
 
-## Shema
+## Polja
 
 | Polje | Opis |
 |------|------|

@@ -20,7 +20,27 @@ Ovaj popis šifara služi kao registar svih sirovina unutar strukture materijala
 
 Do popisa šifara **Sirovine** dolazite tako da u [navigaciji](../../../Zajednicko/UI/Navigacija.md) odaberete **Roba i Usluge / Materijali / Sirovine**.
 
-## Shema
+## Upravljanje
+
+### Popis sirovina
+
+Korisničko sučelje sadrži popis sirovina.
+
+![Popis sirovina](../Images/RawMaterialsListHR.png "Popis sirovina")
+
+Popis prikazuje naziv sirovine (**Materijal**) i njezinu **Oznaku**.
+
+S lijeve strane ekrana dostupan je filtar **Oznaka**. U gornjem desnom kutu nalazi se polje za pretraživanje.
+
+### Izbornik
+
+Izbornik nudi dodatne radnje dostupne na ekranu popisa.
+
+Dostupne radnje:
+
+- **Preuzmi CSV** – Preuzmite popis materijala kao CSV datoteku. Datoteku možete pregledati, urediti i kasnije uvesti za ažuriranje popisa materijala.
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Sirovina</strong></summary>
@@ -83,26 +103,6 @@ Definicija pakiranja opisuje fizička svojstva materijala i zamjenske jedinice k
 | **Konverter mjerne jedinice** | Faktor za pretvorbu osnovne mjerne jedinice materijala u drugu mjernu jedinicu, na primjer iz kilograma u funte, ako se količina u dokumentima ili izvještajima bilježi u drugoj jedinici. |
 
 </details>
-
-## Upravljanje
-
-### Popis sirovina
-
-Korisničko sučelje sadrži popis sirovina.
-
-![Popis sirovina](../Images/RawMaterialsListHR.png "Popis sirovina")
-
-Popis prikazuje naziv sirovine (**Materijal**) i njezinu **Oznaku**.
-
-S lijeve strane ekrana dostupan je filtar **Oznaka**. U gornjem desnom kutu nalazi se polje za pretraživanje.
-
-### Izbornik
-
-Izbornik nudi dodatne radnje dostupne na ekranu popisa.
-
-Dostupne radnje:
-
-- **Preuzmi CSV** – Preuzmite popis materijala kao CSV datoteku. Datoteku možete pregledati, urediti i kasnije uvesti za ažuriranje popisa materijala.
 
 ## Radnje
 

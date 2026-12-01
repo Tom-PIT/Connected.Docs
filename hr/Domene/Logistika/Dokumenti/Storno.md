@@ -43,42 +43,6 @@ Primjeri:
 - financijski dokumenti poništavaju financijske vrijednosti
 - odobrenja poništavaju učinak izvorne financijske transakcije.
 
-## Shema
-
-<details open markdown="1">
-<summary><strong>Stornirani dokument</strong></summary>
-
-| Polje | Opis |
-|-------|------|
-| **Tip dokumenta** | Vrsta dokumenta koji se stornira ([Primka](Primke.md), [Izdatnica](Izdatnica.md), [Otpis](Otpisi.md) ili [Međuskladišni promet](MeduskladisniPromet.md)). |
-| [**Oznaka**](../../../Zajednicko/UI/OznakeDokumenata.md) | Oznaka storniranog dokumenta (poveznica). |
-| [**Skladište**](../Upravljanje/Skladista.md) | Skladište u kojem je izvršen izvorni dokument. |
-| **Datum dokumenta** | Datum izvornog dokumenta. |
-
-</details>
-
-<details markdown="1">
-<summary><strong>Dokument</strong></summary>
-
-| Polje | Opis |
-|-------|------|
-| [**Oznaka**](../../../Zajednicko/UI/OznakeDokumenata.md) | Sistemski generirana oznaka dokumenta storna. |
-| **Datum dokumenta** | Datum dokumenta storna. |
-
-</details>
-
-<details markdown="1">
-<summary><strong>Stavke</strong></summary>
-
-| Polje | Opis |
-|-------|------|
-| [**Materijal**](../../RobaIUsluge/Materijali/README.md) | Materijal koji se stornira ([**Proizvodi**](../../RobaIUsluge/Materijali/Proizvodi.md), [**Poluproizvodi**](../../RobaIUsluge/Materijali/Poluproizvodi.md), [**Sirovine**](../../RobaIUsluge/Materijali/Sirovine.md) ili [**Pomoćni proizvodi**](../../RobaIUsluge/Materijali/PomocniProizvodi.md)). |
-| [**Lokacija**](../Upravljanje/Lokacije.md) | Lokacija na kojoj se nalazi materijal koji se stornira. |
-| **Količina na lokaciji** | Trenutna količina materijala na odabranoj lokaciji. |
-| **Količina** | Količina koja će biti stornirana. Za potpuni storno unesite izvornu količinu, a za djelomični storno manju količinu. |
-
-</details>
-
 ## Popis dokumenata storna
 
 Zaslon **Storno** prikazuje sve dokumente storna.
@@ -171,6 +135,42 @@ Prikazuje oznaku i datum dokumenta storna.
 Prikazuje materijale, njihove lokacije, količine na lokaciji i količine koje će biti stornirane.
 
 ![Stavke storna](../Images/ReversalsDetailsSectionHR.png)
+
+## Polja
+
+<details open markdown="1">
+<summary><strong>Stornirani dokument</strong></summary>
+
+| Polje | Opis |
+|-------|------|
+| **Tip dokumenta** | Vrsta dokumenta koji se stornira ([Primka](Primke.md), [Izdatnica](Izdatnica.md), [Otpis](Otpisi.md) ili [Međuskladišni promet](MeduskladisniPromet.md)). |
+| [**Oznaka**](../../../Zajednicko/UI/OznakeDokumenata.md) | Oznaka storniranog dokumenta (poveznica). |
+| [**Skladište**](../Upravljanje/Skladista.md) | Skladište u kojem je izvršen izvorni dokument. |
+| **Datum dokumenta** | Datum izvornog dokumenta. |
+
+</details>
+
+<details markdown="1">
+<summary><strong>Dokument</strong></summary>
+
+| Polje | Opis |
+|-------|------|
+| [**Oznaka**](../../../Zajednicko/UI/OznakeDokumenata.md) | Sistemski generirana oznaka dokumenta storna. |
+| **Datum dokumenta** | Datum dokumenta storna. |
+
+</details>
+
+<details markdown="1">
+<summary><strong>Stavke</strong></summary>
+
+| Polje | Opis |
+|-------|------|
+| [**Materijal**](../../RobaIUsluge/Materijali/README.md) | Materijal koji se stornira ([**Proizvodi**](../../RobaIUsluge/Materijali/Proizvodi.md), [**Poluproizvodi**](../../RobaIUsluge/Materijali/Poluproizvodi.md), [**Sirovine**](../../RobaIUsluge/Materijali/Sirovine.md) ili [**Pomoćni proizvodi**](../../RobaIUsluge/Materijali/PomocniProizvodi.md)). |
+| [**Lokacija**](../Upravljanje/Lokacije.md) | Lokacija na kojoj se nalazi materijal koji se stornira. |
+| **Količina na lokaciji** | Trenutna količina materijala na odabranoj lokaciji. |
+| **Količina** | Količina koja će biti stornirana. Za potpuni storno unesite izvornu količinu, a za djelomični storno manju količinu. |
+
+</details>
 
 ## Izbrisati storno
 

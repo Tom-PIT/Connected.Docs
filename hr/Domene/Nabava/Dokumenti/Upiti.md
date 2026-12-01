@@ -29,25 +29,6 @@ flowchart LR
 > Upiti nisu obavezni — narudžbenice se mogu izraditi i izravno, bez prethodnog upita. Vaša organizacija može provoditi sve korake ili samo neke od njih, ovisno o postupku nabave.
 
 
-## Shema
-
-| Polje | Opis |
-|-------|------|
-| [**Oznaka**](../../../Zajednicko/UI/OznakeDokumenata.md) | Oznaka upita koju generira sustav. |
-| **Dobavljač** | Dobavljač kojem se šalje upit, odabran iz [**Poslovnog imenika**](../../../Zajednicko/Upravljanje/PoslovniImenik.md) (obavezno). |
-| **Datum dokumenta** | Datum izrade upita. |
-| **Datum isporuke** | Rok do kojeg upit vrijedi (slično datumu isteka). |
-| **Stavke** | Popis traženih materijala ili usluga (obavezno). |
-
-### Polja stavke
-
-| Polje | Opis |
-|-------|------|
-| **[Materijal](../../RobaIUsluge/Materijali/README.md)** | Materijal za koji se traže podaci. |
-| **Datum isporuke** | Očekivani ili predloženi datum isporuke. |
-| **Količina** | Tražena količina odabranog materijala. |
-| **Oznaka dobavljača** | Interna oznaka materijala kod dobavljača (nije obavezno). |
-
 ## Upravljanje
 
 ### Stanja dokumenta
@@ -88,6 +69,25 @@ Filtri na lijevoj strani pomažu suziti rezultate prema:
 - traci za pretraživanje  
 
 Ti filtri omogućuju brzo kretanje kroz upite dobavljačima u različitim statusima i razdobljima.
+
+## Polja
+
+| Polje | Opis |
+|-------|------|
+| [**Oznaka**](../../../Zajednicko/UI/OznakeDokumenata.md) | Oznaka upita koju generira sustav. |
+| **Dobavljač** | Dobavljač kojem se šalje upit, odabran iz [**Poslovnog imenika**](../../../Zajednicko/Upravljanje/PoslovniImenik.md) (obavezno). |
+| **Datum dokumenta** | Datum izrade upita. |
+| **Datum isporuke** | Rok do kojeg upit vrijedi (slično datumu isteka). |
+| **Stavke** | Popis traženih materijala ili usluga (obavezno). |
+
+### Polja stavke
+
+| Polje | Opis |
+|-------|------|
+| **[Materijal](../../RobaIUsluge/Materijali/README.md)** | Materijal za koji se traže podaci. |
+| **Datum isporuke** | Očekivani ili predloženi datum isporuke. |
+| **Količina** | Tražena količina odabranog materijala. |
+| **Oznaka dobavljača** | Interna oznaka materijala kod dobavljača (nije obavezno). |
 
 ## Akcije
 

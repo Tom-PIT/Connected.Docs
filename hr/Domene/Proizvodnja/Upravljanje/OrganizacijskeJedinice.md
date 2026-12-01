@@ -14,19 +14,6 @@ Za pristup ovoj stranici otvorite **Proizvodnja / Upravljanje / Organizacijske j
 > [!TIP]
 > Za detaljan prikaz rada pogledajte video **[Organization units](https://www.youtube.com/watch?v=qGkHEuOEWT4)**.
 
-## Shema
-
-| Polje | Opis |
-|-------|------|
-| [**Oznaka**](../../../Zajednicko/UI/OznakeDokumenata.md) | Jedinstvena oznaka organizacijske jedinice koju generira sustav. |
-| **Naziv** | Naziv organizacijske jedinice. |
-| **Opis** | Kratak opis organizacijske jedinice. |
-| **Redoslijed** | Redoslijed prikaza organizacijske jedinice u popisima. |
-| **Oznake** | Opcionalne oznake za grupiranje i filtriranje organizacijskih jedinica. |
-| **Nadređeni** | Nadređena organizacijska jedinica u hijerarhiji. |
-| **Članak** | Članak iz [Baze znanja](../../Znanje/BazaZnanja/BazaZnanja.md) povezan s organizacijskom jedinicom. |
-| **Omogućeno** | Određuje je li organizacijska jedinica dostupna za korištenje. |
-
 ## Popis
 
 Popis prikazuje sve organizacijske jedinice.
@@ -51,6 +38,19 @@ Gumbi na kartici omogućuju upravljanje:
 - [Ljudskim resursima](LjudskiResursi.md)
 - [Fizičkim resursima](FizickiResursi.md)
 - Kvalitetom
+
+## Polja
+
+| Polje | Opis |
+|-------|------|
+| [**Oznaka**](../../../Zajednicko/UI/OznakeDokumenata.md) | Jedinstvena oznaka organizacijske jedinice koju generira sustav. |
+| **Naziv** | Naziv organizacijske jedinice. |
+| **Opis** | Kratak opis organizacijske jedinice. |
+| **Redoslijed** | Redoslijed prikaza organizacijske jedinice u popisima. |
+| **Oznake** | Opcionalne oznake za grupiranje i filtriranje organizacijskih jedinica. |
+| **Nadređeni** | Nadređena organizacijska jedinica u hijerarhiji. |
+| **Članak** | Članak iz [Baze znanja](../../Znanje/BazaZnanja/BazaZnanja.md) povezan s organizacijskom jedinicom. |
+| **Omogućeno** | Određuje je li organizacijska jedinica dostupna za korištenje. |
 
 ## Dodavanje organizacijske jedinice
 

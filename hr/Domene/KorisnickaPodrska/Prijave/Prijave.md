@@ -11,24 +11,6 @@ Prijave su razvrstane po **području** (na primjer Održavanje, Prodajna podršk
 
 Do ovog ekrana dolazite tako da u [navigaciji](../../../Zajednicko/UI/Navigacija.md) odaberete **Korisnička podrška / Prijave**.
 
-## Shema
-
-| Polje | Opis |
-|-----|------------|
-| **Predmet** | Kratki naslov koji opisuje problem |
-| **Opis** | Detaljan opis prijave |
-| **[Područje](../Upravljanje/Podrucja.md)** | Područje podrške kojem prijava pripada |
-| **Kanal** | Izvor prijave (**Internet**, **Telefon**, **E-mail**) |
-| **Autor** | Korisnik koji je stvorio prijavu |
-| **Dodijeljeno** | Korisnik odgovoran za rješavanje prijave |
-| **Oznake** | Oznake za razvrstavanje |
-| **Prioritet** | Razina prioriteta prijave (**Nizak**, **Uobičajen** ili **Visok**) |
-| **Procjena** | Procijenjeni napor |
-| **Kreirano** | Vremenska oznaka stvaranja prijave |
-| **Aktiviran** | Vremenska oznaka kada prijava postaje aktivna |
-| **Riješeno** | Vremenska oznaka kada je prijava riješena |
-| **Prilog** | Datoteke priložene prijavi |
-
 ## Popis prijava
 
 Popis prikazuje prijave sa statusom **Novo** i **Aktivno**. Na vrhu popisa nalaze se sažete kartice:
@@ -67,6 +49,24 @@ Prijave prolaze kroz sljedeće glavne statuse:
 - **Novo** – prijava je stvorena, ali još nije aktivirana
 - **Aktivno** – prijava se obrađuje
 - **Riješeno** – prijava je završena i premještena u [**Riješene prijave**](RijesenePrijave.md)
+
+## Polja
+
+| Polje | Opis |
+|-----|------------|
+| **Predmet** | Kratki naslov koji opisuje problem |
+| **Opis** | Detaljan opis prijave |
+| **[Područje](../Upravljanje/Podrucja.md)** | Područje podrške kojem prijava pripada |
+| **Kanal** | Izvor prijave (**Internet**, **Telefon**, **E-mail**) |
+| **Autor** | Korisnik koji je stvorio prijavu |
+| **Dodijeljeno** | Korisnik odgovoran za rješavanje prijave |
+| **Oznake** | Oznake za razvrstavanje |
+| **Prioritet** | Razina prioriteta prijave (**Nizak**, **Uobičajen** ili **Visok**) |
+| **Procjena** | Procijenjeni napor |
+| **Kreirano** | Vremenska oznaka stvaranja prijave |
+| **Aktiviran** | Vremenska oznaka kada prijava postaje aktivna |
+| **Riješeno** | Vremenska oznaka kada je prijava riješena |
+| **Prilog** | Datoteke priložene prijavi |
 
 ## Stvaranje nove prijave
 

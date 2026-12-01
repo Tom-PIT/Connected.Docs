@@ -9,15 +9,6 @@ Definirajte **satne troškove resursa** (ljudskih i neljudskih). Ti se troškovi
 
 Do ove stranice dolazite tako da u [navigaciji](../../../Zajednicko/UI/Navigacija.md) odaberete **Resursi / Upravljanje / Trošak resursa**.
 
-## Shema
-
-| Polje | Opis |
-|------|-------------|
-| **Resurs** | Resurs za koji je trošak definiran. |
-| **Trošak (€/h)** | Satni trošak dodijeljen resursu. |
-| **Valjano od** | Datum i vrijeme od kojih trošak vrijedi. |
-| **Valjano do** | Datum i vrijeme do kojih trošak vrijedi. Ako polje nije popunjeno, trošak vrijedi neograničeno. |
-
 ## Upravljanje
 
 ### Popis
@@ -34,6 +25,15 @@ Proširite resurs da biste vidjeli njegovu **povijest troškova** i brze radnje.
 
 Filterima s lijeve strane suzite popis resursa:
 - **Tip** – Ljudski resurs / Resurs koji nije ljudski
+
+## Polja
+
+| Polje | Opis |
+|------|-------------|
+| **Resurs** | Resurs za koji je trošak definiran. |
+| **Trošak (€/h)** | Satni trošak dodijeljen resursu. |
+| **Valjano od** | Datum i vrijeme od kojih trošak vrijedi. |
+| **Valjano do** | Datum i vrijeme do kojih trošak vrijedi. Ako polje nije popunjeno, trošak vrijedi neograničeno. |
 
 ## Radnje
 
@@ -52,7 +52,7 @@ Pomoću [gumba radnji](../../../Zajednicko/UI/AkcijskiGumb.md) dodajte novi unos
 ### Dodavanje novog troška postojećem resursu
 
 1. Proširite resurs koji već postoji i kliknite **Dodaj trošak**.
-2. Ispunite polja opisana u odjeljku [**Shema**](#shema).
+2. Ispunite polja opisana u odjeljku [**Polja**](#polja).
 3. Kliknite **Dodaj** da biste spremili.
 
 ![Dodavanje troška resursa](../Images/ResourcesCostsAddCostHR.png "Dodavanje troška resursa")

@@ -17,16 +17,6 @@ Dnevnice se prvenstveno koriste u:
 
 Tako se osigurava dosljedno i centralizirano upravljanje pravilima za naknade za putovanja u cijelom sustavu.
 
-## Shema
-
-| Polje | Opis |
-|------|------------|
-| **Država** | Država na koju se dnevnica odnosi. |
-| **Poštanski broj** | Neobavezni poštanski broj ili referenca grada (na primjer: *1010 – Beč*). |
-| **Iznos** | Puni dnevni iznos dnevnice. |
-| **Polovičan iznos** | Umanjeni iznos, obično za putovanja koja traju dio dana. |
-| **Umanjen iznos** | Dodatno umanjena dnevnica, ovisno o pravilima tvrtke ili zakona. |
-
 ## Upravljanje
 
 ### Popis
@@ -38,6 +28,16 @@ Popis prikazuje sve definirane dnevnice. Svaki unos predstavlja državu (i neoba
 Popis podržava pretraživanje i brzu navigaciju.
 
 Klik na unos otvara ga za uređivanje.
+
+## Polja
+
+| Polje | Opis |
+|------|------------|
+| **Država** | Država na koju se dnevnica odnosi. |
+| **Poštanski broj** | Neobavezni poštanski broj ili referenca grada (na primjer: *1010 – Beč*). |
+| **Iznos** | Puni dnevni iznos dnevnice. |
+| **Polovičan iznos** | Umanjeni iznos, obično za putovanja koja traju dio dana. |
+| **Umanjen iznos** | Dodatno umanjena dnevnica, ovisno o pravilima tvrtke ili zakona. |
 
 ## Radnje
 

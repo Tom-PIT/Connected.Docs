@@ -11,20 +11,6 @@
 
 Za upravljanje člancima idite na **Znanje / Upravljanje / Imenici** u [navigaciji](../../../Zajednicko/UI/Navigacija.md) i kliknite **Članci** kod željenog imenika (vidi [**Imenici**](Imenici.md)).
 
-## Shema
-
-| Polje | Opis |
-|------|------|
-| **Adresa** | Prikazani naslov članka (obavezno). |
-| **Ključ** | Kratki jedinstveni identifikator članka (obavezno). |
-| **Sadržaj** | Glavni tekst članka, uređuje se u uređivaču teksta. |
-| **Prilog** | Neobavezne datoteke priložene članku. |
-| **Oznake** | Oznake kojima se članak kategorizira i filtrira. |
-| **Datum objave** | Datum od kojeg je članak vidljiv. |
-| **Datum valjanosti** | Datum nakon kojeg članak više nije vidljiv. |
-| **Suradnja** | Omogućuje ili onemogućuje komentare na članku. |
-| **Automatsko spremanje** | Automatski sprema promjene dok uređujete. |
-
 ## Upravljanje
 
 ### Popis članaka
@@ -41,13 +27,27 @@ Svaki redak prikazuje:
 
 Klik na članak otvara ga za uređivanje.
 
+## Polja
+
+| Polje | Opis |
+|------|------|
+| **Adresa** | Prikazani naslov članka (obavezno). |
+| **Ključ** | Kratki jedinstveni identifikator članka (obavezno). |
+| **Sadržaj** | Glavni tekst članka, uređuje se u uređivaču teksta. |
+| **Prilog** | Neobavezne datoteke priložene članku. |
+| **Oznake** | Oznake kojima se članak kategorizira i filtrira. |
+| **Datum objave** | Datum od kojeg je članak vidljiv. |
+| **Datum valjanosti** | Datum nakon kojeg članak više nije vidljiv. |
+| **Suradnja** | Omogućuje ili onemogućuje komentare na članku. |
+| **Automatsko spremanje** | Automatski sprema promjene dok uređujete. |
+
 ## Radnje
 
 Kliknite gumb radnji da biste stvorili novi članak.
 
 ### Dodavanje novog članka
 
-Pri stvaranju ili uređivanju članka dostupna su polja opisana u odjeljku [Shema](#shema) iznad.
+Pri stvaranju ili uređivanju članka dostupna su polja opisana u odjeljku [Polja](#polja) iznad.
 
 ![Uređivanje članka](../Images/ArticlesEditHR.png "Uređivanje članka")
 

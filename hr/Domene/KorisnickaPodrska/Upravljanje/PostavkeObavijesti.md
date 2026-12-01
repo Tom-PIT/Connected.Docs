@@ -11,14 +11,13 @@ Do ovog ekrana dolazite tako da u [navigaciji](../../../Zajednicko/UI/Navigacija
 
 ![Postavke obavijesti](../Images/NotificationSettingsHR.png "Postavke obavijesti")
 
-## Shema
+## Polja
 
 | Polje | Opis |
 |------|------------|
 | **Područje** | Odabire područje za koje se konfiguriraju postavke obavijesti. Svako područje ima vlastite, neovisne postavke. |
 | **Učestalost obavijesti** | Određuje koliko se često šalju obavijesti o promjenama prijava. |
 | **Pretplati se** | Određuje za koje se prijave korisnik pretplaćuje na obavijesti. |
-
 ## Ponašanje po području
 
 Postavke obavijesti vezane su uz **odabrano područje**:

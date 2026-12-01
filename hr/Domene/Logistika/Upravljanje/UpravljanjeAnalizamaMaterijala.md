@@ -15,17 +15,6 @@ Definirajte analize ili provjere koje se mogu provoditi nad materijalima (npr. k
 
 Za pristup ovom dokumentu idite na **Logistika / Upravljanje / Analiza materijala** u [navigaciji](../../../Zajednicko/UI/Navigacija.md).
 
-## Shema
-
-| Polje | Opis |
-|-------|------|
-| **Tip** | Vrsta materijala na koju se analiza odnosi (proizvod, poluproizvod, sirovina ili repro materijal) (obavezno). |
-| **[Materijali](../../RobaIUsluge/Materijali/README.md)** | Materijal za koji se definira analiza (obavezno). |
-| **Vrsta provjere** | Način provođenja analize: **Zadana provjera** ili **Kontrolna lista** (obavezno). |
-| **Upute** | Opis postupka izvođenja analize i kriterija prihvatljivosti. Prikazuje se kada je vrsta provjere **Zadana provjera** (obavezno za tu vrstu). |
-| **Kontrolna lista** | Kontrolna lista koja se koristi za provođenje analize. Prikazuje se umjesto polja **Upute** kada je vrsta provjere **Kontrolna lista** (obavezno za tu vrstu). |
-| **Omogućeno** | Određuje je li analiza dostupna za odabir. Prema zadanim postavkama je uključeno. |
-
 ## Popis analiza
 
 Popis prikazuje sve definirane analize s pripadajućim tipom materijala. Za analize s vrstom provjere **Kontrolna lista** popis prikazuje i kontrolnu listu koja se koristi.
@@ -62,6 +51,17 @@ Status zapisa prikazan je bojom s lijeve strane:
 ## Urediti analizu materijala
 
 Otvorite analizu iz popisa, izmijenite potrebne podatke i kliknite **Spremi**.
+
+## Polja
+
+| Polje | Opis |
+|-------|------|
+| **Tip** | Vrsta materijala na koju se analiza odnosi (proizvod, poluproizvod, sirovina ili repro materijal) (obavezno). |
+| **[Materijali](../../RobaIUsluge/Materijali/README.md)** | Materijal za koji se definira analiza (obavezno). |
+| **Vrsta provjere** | Način provođenja analize: **Zadana provjera** ili **Kontrolna lista** (obavezno). |
+| **Upute** | Opis postupka izvođenja analize i kriterija prihvatljivosti. Prikazuje se kada je vrsta provjere **Zadana provjera** (obavezno za tu vrstu). |
+| **Kontrolna lista** | Kontrolna lista koja se koristi za provođenje analize. Prikazuje se umjesto polja **Upute** kada je vrsta provjere **Kontrolna lista** (obavezno za tu vrstu). |
+| **Omogućeno** | Određuje je li analiza dostupna za odabir. Prema zadanim postavkama je uključeno. |
 
 ## Izbrisati analizu materijala
 

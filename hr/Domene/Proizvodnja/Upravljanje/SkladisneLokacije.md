@@ -12,15 +12,6 @@ Za pristup ovoj stranici otvorite **Proizvodnja / Upravljanje / Skladišne lokac
 > [!TIP]
 > Za detaljan prikaz rada pogledajte video **[Warehouse locations](https://www.youtube.com/watch?v=qR3o0CpIGpo)**.
 
-## Shema
-
-| Polje | Opis |
-|-------|------|
-| [**Organizacijska jedinica**](OrganizacijskeJedinice.md) | Organizacijska jedinica kojoj se dodjeljuje skladišna lokacija. |
-| [**Skladište**](../../Logistika/Upravljanje/Skladista.md) | Skladište u kojem se nalazi odabrana skladišna lokacija. |
-| [**Skladišna lokacija**](../../Logistika/Upravljanje/Lokacije.md) | Skladišna lokacija koja se koristi za ulaz ili izlaz. |
-| **Vrsta veze** | Određuje koristi li se lokacija za **Ulaz** ili **Izlaz**. |
-
 ## Popis
 
 Popis prikazuje sve dodijeljene skladišne lokacije.
@@ -36,6 +27,15 @@ Za pronalaženje zapisa koristite **Pretraživanje**.
 ![Popis skladišnih lokacija](../Images/WarehouseLocationsListHR.png "Popis skladišnih lokacija")
 
 Kliknite naziv organizacijske jedinice za otvaranje podataka o zapisu.
+
+## Polja
+
+| Polje | Opis |
+|-------|------|
+| [**Organizacijska jedinica**](OrganizacijskeJedinice.md) | Organizacijska jedinica kojoj se dodjeljuje skladišna lokacija. |
+| [**Skladište**](../../Logistika/Upravljanje/Skladista.md) | Skladište u kojem se nalazi odabrana skladišna lokacija. |
+| [**Skladišna lokacija**](../../Logistika/Upravljanje/Lokacije.md) | Skladišna lokacija koja se koristi za ulaz ili izlaz. |
+| **Vrsta veze** | Određuje koristi li se lokacija za **Ulaz** ili **Izlaz**. |
 
 ## Radnje
 

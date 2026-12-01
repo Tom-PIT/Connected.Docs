@@ -9,14 +9,6 @@
 
 Do ovog pogleda dolazite tako da u [navigaciji](../../../Zajednicko/UI/Navigacija.md) odaberete **Resursi / Upravljanje / Tipovi raspoloživosti**.
 
-## Shema
-
-| Polje | Opis |
-|------|------|
-| **Tip** | Određuje opću kategoriju plana dostupnosti. Uobičajene vrijednosti su **Rad**, **Bolovanje**, **Slobodan dan / Osobni razlozi** i **Praznik**. |
-| **Naziv** | Opisni naziv koji se korisnicima prikazuje pri odabiru vrste dostupnosti (na primjer *Child sickness*, *Work accident*). |
-| **Omogućeno** | Pokazuje je li tip plana dostupnosti aktivan i može li se odabrati u drugim dijelovima sustava. |
-
 ## Upravljanje
 
 ### Popis
@@ -31,6 +23,14 @@ Za svaku stavku vidljivi su:
 - **oznaka statusa**
 
 Klik na stavku na popisu otvara njezin **ekran za uređivanje**.
+
+## Polja
+
+| Polje | Opis |
+|------|------|
+| **Tip** | Određuje opću kategoriju plana dostupnosti. Uobičajene vrijednosti su **Rad**, **Bolovanje**, **Slobodan dan / Osobni razlozi** i **Praznik**. |
+| **Naziv** | Opisni naziv koji se korisnicima prikazuje pri odabiru vrste dostupnosti (na primjer *Child sickness*, *Work accident*). |
+| **Omogućeno** | Pokazuje je li tip plana dostupnosti aktivan i može li se odabrati u drugim dijelovima sustava. |
 
 ## Radnje
 

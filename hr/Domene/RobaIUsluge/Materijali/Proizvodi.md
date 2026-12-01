@@ -20,7 +20,27 @@ Svaki proizvod sadrži važne podatke, poput [mjernih jedinica](../../../Zajedni
 
 Do popisa šifara **Proizvodi** dolazite tako da u [navigaciji](../../../Zajednicko/UI/Navigacija.md) odaberete **Roba i Usluge / Materijali / Proizvodi**.
 
-## Shema
+## Upravljanje
+
+### Popis proizvoda
+
+Korisničko sučelje sadrži popis proizvoda. Ako još nema zapisa, popis je prazan.
+
+![Popis proizvoda](../Images/ProductsListHR.png "Popis proizvoda")
+
+Popis prikazuje naziv proizvoda (**Proizvod**) i njegovu **Oznaku**.
+
+S lijeve strane ekrana dostupan je filtar **Oznaka**. U gornjem desnom kutu nalazi se polje za pretraživanje kojim brzo pronalazite određene proizvode.
+
+### Izbornik
+
+Izbornik nudi dodatne radnje dostupne na ekranu popisa.
+
+Dostupne radnje:
+
+- **Preuzmi CSV** – Preuzmite popis materijala kao CSV datoteku. Datoteku možete pregledati, urediti i kasnije uvesti za ažuriranje popisa materijala.
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Proizvod</strong></summary>
@@ -82,26 +102,6 @@ Definicija pakiranja opisuje fizička svojstva materijala i zamjenske jedinice k
 | **Konverter mjerne jedinice** | Faktor za pretvorbu osnovne mjerne jedinice materijala u drugu mjernu jedinicu, na primjer iz kilograma u funte, ako se količina u dokumentima ili izvještajima bilježi u drugoj jedinici. |
 
 </details>
-
-## Upravljanje
-
-### Popis proizvoda
-
-Korisničko sučelje sadrži popis proizvoda. Ako još nema zapisa, popis je prazan.
-
-![Popis proizvoda](../Images/ProductsListHR.png "Popis proizvoda")
-
-Popis prikazuje naziv proizvoda (**Proizvod**) i njegovu **Oznaku**.
-
-S lijeve strane ekrana dostupan je filtar **Oznaka**. U gornjem desnom kutu nalazi se polje za pretraživanje kojim brzo pronalazite određene proizvode.
-
-### Izbornik
-
-Izbornik nudi dodatne radnje dostupne na ekranu popisa.
-
-Dostupne radnje:
-
-- **Preuzmi CSV** – Preuzmite popis materijala kao CSV datoteku. Datoteku možete pregledati, urediti i kasnije uvesti za ažuriranje popisa materijala.
 
 ## Radnje
 

@@ -9,15 +9,6 @@ Stranica **Sistematizacija radnih mjesta** služi za upravljanje radnim mjestima
 
 Za pristup ovoj stranici otvorite **Proizvodnja / Upravljanje / Sistematizacija radnih mjesta** u [navigaciji](../../../Zajednicko/UI/Navigacija.md).
 
-## Shema
-
-| Polje | Opis |
-|-------|------|
-| **Oznaka** | Jedinstvena oznaka radnog mjesta. |
-| **Naziv** | Naziv radnog mjesta. |
-| **Opis** | Opis odgovornosti ili namjene radnog mjesta. |
-| **Aktivan** | Označava može li se radno mjesto dodjeljivati korisnicima. |
-
 ## Popis
 
 Popis prikazuje sva definirana radna mjesta.
@@ -41,6 +32,15 @@ Kliknite strelicu lijevo od zapisa kako biste proširili njegove podatke.
 Unutar proširenog prikaza kliknite **Dodaj korisnički resurs** za dodjelu jednog ili više korisnika tom radnom mjestu.
 
 ![Dodavanje korisničkog resursa](../Images/JobPositionsListAddUserResourceHR.png "Dodavanje korisničkog resursa")
+
+## Polja
+
+| Polje | Opis |
+|-------|------|
+| **Oznaka** | Jedinstvena oznaka radnog mjesta. |
+| **Naziv** | Naziv radnog mjesta. |
+| **Opis** | Opis odgovornosti ili namjene radnog mjesta. |
+| **Aktivan** | Označava može li se radno mjesto dodjeljivati korisnicima. |
 
 ## Radnje
 

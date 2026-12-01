@@ -12,17 +12,6 @@ Za pristup ovoj šifrarnici idite na **Logistika / Upravljanje / Lokacije** u [n
 > [!TIP]
 > Za potpuni prikaz rada pogledajte video **[Warehouses and warehouse locations](https://www.youtube.com/watch?v=3sEE9Mrtx6M)**.
 
-## Shema
-
-| Polje | Opis |
-|-------|------|
-| **Šifra** | Jedinstvena šifra lokacije. Šifra se obično definira tako da odražava hijerarhiju skladišta. |
-| **Naziv** | Naziv lokacije, primjerice **Regal 1** ili **Polica 2**. |
-| **Nadređena lokacija** | Definira lokaciju unutar koje se nalazi trenutna lokacija. Na primjer, polica može pripadati određenom regalu. |
-| **Opis** | Kratak opis lokacije. Ovo polje nije obavezno. |
-| **Duguje** | Konto glavne knjige koje se koristi za knjiženje dugovne strane. |
-| **Na teret** | Konto glavne knjige koje se koristi za knjiženje potražne strane. |
-
 ## Upravljanje
 
 ### Popis lokacija
@@ -34,6 +23,17 @@ Sučelje prikazuje popis svih lokacija za odabrano skladište. Za promjenu sklad
 Svaka lokacija prikazuje oznaku **Zaliha**, koja otvara pregled zalihe za odabranu lokaciju.
 
 Više informacija potražite u dokumentu [Pregled zalihe po lokaciji](../Pogledi/PogledNaZalihePremaLokacijama.md).
+
+## Polja
+
+| Polje | Opis |
+|-------|------|
+| **Šifra** | Jedinstvena šifra lokacije. Šifra se obično definira tako da odražava hijerarhiju skladišta. |
+| **Naziv** | Naziv lokacije, primjerice **Regal 1** ili **Polica 2**. |
+| **Nadređena lokacija** | Definira lokaciju unutar koje se nalazi trenutna lokacija. Na primjer, polica može pripadati određenom regalu. |
+| **Opis** | Kratak opis lokacije. Ovo polje nije obavezno. |
+| **Duguje** | Konto glavne knjige koje se koristi za knjiženje dugovne strane. |
+| **Na teret** | Konto glavne knjige koje se koristi za knjiženje potražne strane. |
 
 ## Akcije
 
