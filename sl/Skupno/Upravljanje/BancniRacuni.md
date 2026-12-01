@@ -40,7 +40,7 @@ Za ustvarjanje novega bančnega računa:
 3. Kliknite **Dodaj**, da shranite nov račun.
 
 > [!NOTE]
-> Za več podrobnosti o poljih si oglejte zgoraj omenjeno razdelitev [**Polja**](#polja).
+> Za več podrobnosti o poljih si oglejte razdelek [**Polja**](#polja).
 
 ### Urediti bančni račun
 

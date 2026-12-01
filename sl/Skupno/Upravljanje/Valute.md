@@ -46,7 +46,7 @@ Za ustvarjanje nove valute:
 3. Kliknite **Dodaj**, da shranite novo valuto.
 
 > [!NOTE]
-> Za več podrobnosti o poljih si oglejte zgoraj omenjeno razdelitev [**Polja**](#polja).
+> Za več podrobnosti o poljih si oglejte razdelek [**Polja**](#polja).
 
 ![Dodaj novo valuto](../Images/CurrenciesNewSL.png)
 

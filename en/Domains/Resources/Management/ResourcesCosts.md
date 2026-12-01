@@ -52,7 +52,7 @@ Use the [action button](../../../Common/UI/ActionButton.md) to add a new cost en
 ### Add a new cost to an existing resource
 
 1. Expand a already existing resource and click **Add cost**.
-2. Fill in the fields described in the [**Fields**](#fields).
+2. Fill in the fields described in the [**Fields**](#fields) section.
 3. Click **Add** to save.
 
 ![Add resource cost](../Images/ResourcesCostsAddCost.png "Add resource cost")

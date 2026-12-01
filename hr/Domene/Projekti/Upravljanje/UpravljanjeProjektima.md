@@ -51,7 +51,7 @@ Polje za pretraživanje omogućuje filtriranje po šifri ili nazivu projekta.
 
 Kliknite [akcijski gumb](../../../Zajednicko/UI/AkcijskiGumb.md) da izradite novi projekt.
 
-Pri izradi ili uređivanju projekta dostupna su polja opisana u odjeljku [**Polja**](#polja) iznad.
+Pri izradi ili uređivanju projekta dostupna su polja opisana u odjeljku [**Polja**](#polja).
 
 ![Dodaj projekt](../Images/ProjectsManagementNewHR.png "Dodaj projekt")
 

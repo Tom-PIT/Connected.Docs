@@ -75,7 +75,7 @@ Za ustvarjanje nove države sledite tem korakom:
 3. Kliknite **Dodaj** za ustvarjanje zapisa ali **Prekliči** za vrnitev na seznam brez shranjevanja.
 
 > [!NOTE]
-> Za več podrobnosti o poljih si oglejte zgoraj omenjeno razdelitev [**Polja**](#polja).
+> Za več podrobnosti o poljih si oglejte razdelek [**Polja**](#polja).
 
 ![Nova država](../Images/NewCountrySL.png "Nova država")
 

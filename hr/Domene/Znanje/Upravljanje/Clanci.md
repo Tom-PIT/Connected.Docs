@@ -47,7 +47,7 @@ Kliknite gumb radnji da biste stvorili novi članak.
 
 ### Dodavanje novog članka
 
-Pri stvaranju ili uređivanju članka dostupna su polja opisana u odjeljku [Polja](#polja) iznad.
+Pri stvaranju ili uređivanju članka dostupna su polja opisana u odjeljku [Polja](#polja).
 
 ![Uređivanje članka](../Images/ArticlesEditHR.png "Uređivanje članka")
 

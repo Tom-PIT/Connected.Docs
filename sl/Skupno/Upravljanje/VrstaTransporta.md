@@ -45,7 +45,7 @@ Za ustvarjanje nove vrste transporta:
 3. Kliknite **Dodaj**, da ustvarite zapis, ali **Prekliči**, da se vrnete na seznam brez shranjevanja.
 
 > [!NOTE]
-> Za več podrobnosti o poljih si oglejte zgoraj omenjeno razdelitev [**Polja**](#polja).
+> Za več podrobnosti o poljih si oglejte razdelek [**Polja**](#polja).
 
 ![Dodaj vrsto transporta](../Images/TransportModesNewSL.png "Dodaj vrsto transporta")
 

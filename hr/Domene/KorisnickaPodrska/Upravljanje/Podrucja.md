@@ -58,7 +58,7 @@ Određuje osnovna svojstva područja. Nazive polja i opise potražite u odjeljku
 
 #### Obavijest
 
-Određuje adresu pošiljatelja koja se koristi za sve obavijesti vezane uz prijave kojima upravlja područje. Pogledajte [**Shemu**](#polja).
+Određuje adresu pošiljatelja koja se koristi za sve obavijesti vezane uz prijave kojima upravlja područje. Pogledajte [**Polja**](#polja).
 
 #### IMAP
 

@@ -40,7 +40,7 @@ Clicking a destination opens it for editing.
 ### Add a new travel destination
 
 1. Click the [action button](../../../Common/UI/ActionButton.md) to create a new travel destination.
-2. Fill in the fields described in the [**Fields**](#fields).
+2. Fill in the fields described in the [**Fields**](#fields) section.
 3. Click **Add** to save.
 
 ![Add travel destination](../Images/TravelDestinationsNew.png "Add travel destination")

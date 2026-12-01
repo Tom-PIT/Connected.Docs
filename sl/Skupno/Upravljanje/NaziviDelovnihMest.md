@@ -32,7 +32,7 @@ Za ustvarjanje novega naziva delovnega mesta:
 3. Kliknite **Dodaj**, da shranite nov naziv delovnega mesta.
 
 > [!NOTE]
-> Za več podrobnosti o poljih si oglejte zgoraj omenjeno razdelitev [**Polja**](#polja).
+> Za več podrobnosti o poljih si oglejte razdelek [**Polja**](#polja).
 
 ![Dodaj nov naziv delovnega mesta](../Images/JobTitlesNewSL.png "Dodaj nov naziv delovnega mesta")
 

@@ -79,7 +79,7 @@ Iznosi dnevnica (smanjeni, polovični i puni) izračunavaju se automatski prema 
 
 ## Radnje
 
-Pri stvaranju ili uređivanju putnog naloga dostupna su polja opisana u odjeljku [**Polja**](#polja) iznad.
+Pri stvaranju ili uređivanju putnog naloga dostupna su polja opisana u odjeljku [**Polja**](#polja).
 
 ### Stvaranje novog putnog naloga
 

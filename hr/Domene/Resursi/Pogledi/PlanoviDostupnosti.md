@@ -33,7 +33,7 @@ Svaki unos predstavlja planirano razdoblje dostupnosti ili nedostupnosti resursa
 
 Kliknite [gumb radnji](../../../Zajednicko/UI/AkcijskiGumb.md) da biste stvorili novi plan dostupnosti.
 
-Pri stvaranju ili uređivanju plana dostupna su polja opisana u odjeljku [**Polja**](#polja) iznad.
+Pri stvaranju ili uređivanju plana dostupna su polja opisana u odjeljku [**Polja**](#polja).
 
 ### Dodavanje plana dostupnosti
 

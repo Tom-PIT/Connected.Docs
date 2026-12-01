@@ -47,7 +47,7 @@ Each desk includes:
 ### Add a new desk
 Click the [action button](../../../Common/UI/ActionButton.md) to add a new desk.
 
-The desk form is divided into multiple sections that define how the desk behaves. When adding or editing, use the fields described in the [**Fields**](#fields).
+The desk form is divided into multiple sections that define how the desk behaves. When adding or editing, use the fields described in the [**Fields**](#fields) section.
 
 ![Add desk](../Images/DesksNew.png "Add desk")
 

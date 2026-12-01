@@ -40,7 +40,7 @@ Za ustvarjanje novega prednastavljenega besedila:
 3. Kliknite **Dodaj**, da shranite novo prednastavljeno besedilo.
 
 > [!NOTE]
-> Za več podrobnosti o poljih si oglejte zgoraj omenjeno razdelitev [**Polja**](#polja).
+> Za več podrobnosti o poljih si oglejte razdelek [**Polja**](#polja).
 
 ![Dodaj prednastavljeno besedilo](../Images/PredefinedTextsNewSL.png "Dodaj prednastavljeno besedilo")
 

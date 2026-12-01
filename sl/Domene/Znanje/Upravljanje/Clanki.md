@@ -47,7 +47,7 @@ Kliknite akcijski gumb, da ustvarite nov članek.
 
 ### Ustvariti nov članek
 
-Pri ustvarjanju ali urejanju članka so na voljo polja, ki so opisana v razdelku [**Polja**](#polja) zgoraj.
+Pri ustvarjanju ali urejanju članka so na voljo polja, ki so opisana v razdelku [**Polja**](#polja).
 
 ![Urejanje članka](../Images/ArticlesEditSL.png "Urejanje članka")
 

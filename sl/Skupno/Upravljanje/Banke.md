@@ -45,7 +45,7 @@ Za vstvarjanje nove banke:
 3. Kliknite **Dodaj** za shranjevanje ali **Prekliči** za vrnitev na seznam.
 
 > [!NOTE]
-> Za več podrobnosti o poljih si oglejte zgoraj omenjeno razdelitev [**Polja**](#polja).
+> Za več podrobnosti o poljih si oglejte razdelek [**Polja**](#polja).
 
 ![Banke – nova](../Images/BanksNewSL.png "Dodaj novo banko")
 

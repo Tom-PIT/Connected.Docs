@@ -56,7 +56,7 @@ Za dodajanje nove merske enote:
 3. Po vnosu zahtevanih podatkov kliknite **Dodaj** za shranjevanje merske enote ali **Prekliči** za vrnitev na seznam.
 
 > [!NOTE]
-> Za več podrobnosti o poljih si oglejte zgoraj omenjeno razdelitev [**Polja**](#polja).
+> Za več podrobnosti o poljih si oglejte razdelek [**Polja**](#polja).
 
 ![Dodaj mersko enoto](../Images/NewMeasureUnitSL.png "Dodaj mersko enoto")
 

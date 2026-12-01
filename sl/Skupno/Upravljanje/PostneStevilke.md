@@ -53,7 +53,7 @@ Za dodajanje nove poštne številke:
 ![Dodaj poštno številko](../Images/PostalCodesNewSL.png)
 
 > [!NOTE]
-> Za več podrobnosti o poljih si oglejte zgoraj omenjeno razdelitev [**Polja**](#polja).
+> Za več podrobnosti o poljih si oglejte razdelek [**Polja**](#polja).
 
 ### Urediti poštno številko
 
