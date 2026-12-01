@@ -12,19 +12,19 @@ To access this page, open a process version from **Production / Management / [Pr
 
 ![Expenses Button](../Images/OperationExpensesButton.png "Expenses Button")
 
-## Schema
+## List view
+
+The list displays all expenses linked to the selected operation. Each row shows the expense name, calculation type, and amount.
+
+![Expenses list](../Images/OperationExpensesList.png "Expenses list")
+
+## Fields
 
 | Field | Description |
 |-------|-------------|
 | **Expense** | The type of cost applied (for example electricity, transport, etc.). |
 | **Calculation type** | Defines how the cost is calculated: **Dynamic** or **Static**. |
 | **Amount** | The monetary value of the expense. |
-
-## List view
-
-The list displays all expenses linked to the selected operation. Each row shows the expense name, calculation type, and amount.
-
-![Expenses list](../Images/OperationExpensesList.png "Expenses list")
 
 ## Add a new expense
 

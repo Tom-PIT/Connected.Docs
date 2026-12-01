@@ -11,7 +11,20 @@ For the production-side entry of consumed materials, see **[Consumed](../../Prod
 
 To access this page, go to **Logistics / Documents / Consumptions** in the [navigation](../../../Common/UI/Navigation.md).
 
-## Schema
+## List of consumption documents
+
+The **Consumptions** page displays all consumption documents created through production execution. You can filter the list using:
+
+- **Document dates**
+- **View**
+  - *Draft* — consumption in progress (still being recorded in execution)
+  - *Committed* — finalized consumption document
+- **Author**
+- **Warehouse**
+
+![Consumptions list](../Images/ConsumptionsList.png "Consumptions list")
+
+## Fields
 
 <details open markdown="1">
 <summary><strong>Document</strong></summary>
@@ -34,19 +47,6 @@ To access this page, go to **Logistics / Documents / Consumptions** in the [navi
 | **Quantity** | Consumed quantity recorded for the material line. |
 
 </details>
-
-## List of consumption documents
-
-The **Consumptions** page displays all consumption documents created through production execution. You can filter the list using:
-
-- **Document dates**
-- **View**
-  - *Draft* — consumption in progress (still being recorded in execution)
-  - *Committed* — finalized consumption document
-- **Author**
-- **Warehouse**
-
-![Consumptions list](../Images/ConsumptionsList.png "Consumptions list")
 
 ## Actions
 

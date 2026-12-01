@@ -9,15 +9,6 @@ Define **hourly cost rates for resources** (human and non-human). These costs ar
 
 To access this page, go to **Resources / Management / Resources costs** in the [navigation](../../../Common/UI/Navigation.md).
 
-## Schema
-
-| Field | Description |
-|------|-------------|
-| **Resource** | Resource for which the cost is defined. |
-| **Cost (€/h)** | Hourly cost assigned to the resource. |
-| **Valid from** | Date and time from which the cost becomes effective. |
-| **Valid to** | Date and time until which the cost is valid. If empty, the cost is valid indefinitely. |
-
 ## Management
 
 ### List view
@@ -34,6 +25,15 @@ Expand a resource to view its **cost history** and quick actions.
 
 Use filters on the left to narrow down resources:
 - **Resource type** — Human resource / Non-human resource
+
+## Fields
+
+| Field | Description |
+|------|-------------|
+| **Resource** | Resource for which the cost is defined. |
+| **Cost (€/h)** | Hourly cost assigned to the resource. |
+| **Valid from** | Date and time from which the cost becomes effective. |
+| **Valid to** | Date and time until which the cost is valid. If empty, the cost is valid indefinitely. |
 
 ## Actions
 
@@ -52,7 +52,7 @@ Use the [action button](../../../Common/UI/ActionButton.md) to add a new cost en
 ### Add a new cost to an existing resource
 
 1. Expand a already existing resource and click **Add cost**.
-2. Fill in the fields described in the [**Schema**](#schema).
+2. Fill in the fields described in the [**Fields**](#fields).
 3. Click **Add** to save.
 
 ![Add resource cost](../Images/ResourcesCostsAddCost.png "Add resource cost")

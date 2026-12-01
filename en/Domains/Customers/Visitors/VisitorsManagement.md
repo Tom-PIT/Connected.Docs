@@ -11,22 +11,6 @@ Each visit follows a clear lifecycle, from announcement to completion or cancell
 
 To access Visitors management, navigate to **Customer Support / Visitors / Visitors management** in the [navigation](../../../Common/UI/Navigation.md).
 
-## Schema
-
-| Field | Description |
-|------|-------------|
-| **Status** | Current visit status: Announced, On location, Completed, or Cancelled |
-| **Author** | User who created the visit record |
-| **Scheduled arrival time** | Planned date and time of the visit |
-| **Actual arrival time** | Actual date and time when the visitor arrived |
-| **Visitor** | Name of the visitor (mandatory) |
-| **Email** | Visitor email address |
-| **Phone** | Visitor phone number |
-| **Company** | Company the visitor represents |
-| **Locations** | Target locations for the visit, taken from the [**Organization units**](../../Production/Management/OrganizationUnits.md) code list. |
-| **Guide**| Internal person responsible for the visitor |
-| **Signature** | Visitor declaration, confirmation, and signature, available in edit mode. The declaration text can be configured in the system settings. |
-
 ## List view and filters
 
 The list view displays all recorded visits and supports filtering to quickly locate relevant entries.
@@ -61,6 +45,22 @@ A visit progresses through the following statuses:
 - **On location** – the visitor has arrived at the location
 - **Completed** – the visit has ended
 - **Cancelled** – the visit was cancelled and did not take place
+
+## Fields
+
+| Field | Description |
+|------|-------------|
+| **Status** | Current visit status: Announced, On location, Completed, or Cancelled |
+| **Author** | User who created the visit record |
+| **Scheduled arrival time** | Planned date and time of the visit |
+| **Actual arrival time** | Actual date and time when the visitor arrived |
+| **Visitor** | Name of the visitor (mandatory) |
+| **Email** | Visitor email address |
+| **Phone** | Visitor phone number |
+| **Company** | Company the visitor represents |
+| **Locations** | Target locations for the visit, taken from the [**Organization units**](../../Production/Management/OrganizationUnits.md) code list. |
+| **Guide**| Internal person responsible for the visitor |
+| **Signature** | Visitor declaration, confirmation, and signature, available in edit mode. The declaration text can be configured in the system settings. |
 
 ## Add a new visit
 

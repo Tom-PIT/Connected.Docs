@@ -12,23 +12,6 @@ Tasks always belong to a **project** and cannot exist independently.
 
 To access the Tasks screen, navigate to **Projects / Tasks** in the [navigation](../../../Common/UI/Navigation.md).
 
-## Schema
-
-| Field           | Description                                                      |
-|-----------------|------------------------------------------------------------------|
-| **Name**        | Task title shown in lists and project views (required)            |
-| **Description** | Detailed explanation of the work to be done                       |
-| **Status**      | Current state of the task based on the **Kanban columns** defined for the [project](../Management/ProjectsManagement.md) |
-| **Task number** | Automatically assigned unique identifier                          |
-| **Publish date**| Date and time when the task was created                           |
-| **Owner**       | User responsible for the task                                     |
-| **Assignee**    | User assigned to execute the task                                 |
-| **Estimated time** | Estimated effort or duration for the task                      |
-| **Start date**  | Planned start date                                                |
-| **End date**    | Planned end date                                                  |
-| **Attachments** | Files uploaded to support task execution (documents, images, etc.)|
-| **Parent task** | (Optional) Link to another task for hierarchical structure        |
-
 ## Tasks list
 
 The list shows tasks across all projects that match the selected filters.
@@ -62,6 +45,23 @@ The left panel allows filtering tasks by:
 - **Project manager**
 
 Filters can be combined to quickly narrow down relevant tasks.
+
+## Fields
+
+| Field           | Description                                                      |
+|-----------------|------------------------------------------------------------------|
+| **Name**        | Task title shown in lists and project views (required)            |
+| **Description** | Detailed explanation of the work to be done                       |
+| **Status**      | Current state of the task based on the **Kanban columns** defined for the [project](../Management/ProjectsManagement.md) |
+| **Task number** | Automatically assigned unique identifier                          |
+| **Publish date**| Date and time when the task was created                           |
+| **Owner**       | User responsible for the task                                     |
+| **Assignee**    | User assigned to execute the task                                 |
+| **Estimated time** | Estimated effort or duration for the task                      |
+| **Start date**  | Planned start date                                                |
+| **End date**    | Planned end date                                                  |
+| **Attachments** | Files uploaded to support task execution (documents, images, etc.)|
+| **Parent task** | (Optional) Link to another task for hierarchical structure        |
 
 ## Edit a task
 

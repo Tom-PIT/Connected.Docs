@@ -26,15 +26,6 @@ To open the list, go to **Management / Measure units** in one of the following d
 - **Sales**
 - **Supply**
 
-## Schema
-
-| Field | Description |
-|-------|-------------|
-| **Name** | Name of the measure unit used in lists and documents. For example **Kilogram** or **Meter** (mandatory). |
-| **Abbreviation** | Short form of the measure unit displayed throughout the system. For example **kg** or **m** (mandatory). |
-| **Precision** | Default number of decimal places used for values in this measure unit. For example **3** for **1.255**, or **1** for **2.5**. |
-| **Active** | Indicates whether the measure unit is available for use in new documents. Inactive units cannot be selected in new entries, but remain visible in history. |
-
 ## Management
 
 ### List of measure units
@@ -49,6 +40,15 @@ Each record includes a status indicator to the left of its name:
 
 The list displays each measure unit’s name, abbreviation, and precision.
 
+## Fields
+
+| Field | Description |
+|-------|-------------|
+| **Name** | Name of the measure unit used in lists and documents. For example **Kilogram** or **Meter** (mandatory). |
+| **Abbreviation** | Short form of the measure unit displayed throughout the system. For example **kg** or **m** (mandatory). |
+| **Precision** | Default number of decimal places used for values in this measure unit. For example **3** for **1.255**, or **1** for **2.5**. |
+| **Active** | Indicates whether the measure unit is available for use in new documents. Inactive units cannot be selected in new entries, but remain visible in history. |
+
 ## Actions
 
 ### Add a new measure unit
@@ -60,7 +60,7 @@ To create a new measure unit, follow these steps:
 3. Click **Add** to save the measure unit or **Cancel** to return to the list view.
 
 > [!NOTE]
-> For more details on the fields, see the [**Schema**](#schema) section above. 
+> For more details on the fields, see the [**Fields**](#fields) section. 
 
 ![Add measure unit](../Images/NewMeasureUnit.png "Add measure unit")
 

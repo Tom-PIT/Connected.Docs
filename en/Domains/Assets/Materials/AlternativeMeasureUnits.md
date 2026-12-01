@@ -13,17 +13,6 @@ To access this page, go to **Assets / Materials / Alternative measure units**.
 > [!TIP]
 > For a full demonstration, see the **[Alternative measure units](https://www.youtube.com/watch?v=wPmLquFm8fY)** video tutorial.
 
-## Schema
-
-| Field | Description |
-|------|-------------|
-| **Material type** | Type of material (for example, raw material or finished product). |
-| **Entity** | Specific material for which the alternative measure unit is defined. |
-| **Base unit** | Default unit of measure defined on the material (read-only). |
-| **Measure unit** | Alternative unit of measure (for example, piece). |
-| **Denominator** | Quantity expressed in the **base unit**. |
-| **Numerator** | Quantity expressed in the **alternative measure unit**. |
-
 ## Management
 
 Alternative measure units are defined **per material**.
@@ -42,6 +31,17 @@ The list shows:
 - **Numerator**
 
 ![Alternative measure units list](../Images/AlternativeMeasureUnitsList.png)
+
+## Fields
+
+| Field | Description |
+|------|-------------|
+| **Material type** | Type of material (for example, raw material or finished product). |
+| **Entity** | Specific material for which the alternative measure unit is defined. |
+| **Base unit** | Default unit of measure defined on the material (read-only). |
+| **Measure unit** | Alternative unit of measure (for example, piece). |
+| **Denominator** | Quantity expressed in the **base unit**. |
+| **Numerator** | Quantity expressed in the **alternative measure unit**. |
 
 ## Actions
 

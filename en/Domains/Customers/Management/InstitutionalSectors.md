@@ -11,13 +11,6 @@ Institutional sectors are a **code list** used to classify customers according t
 
 To access this screen, go to **Customers / Management / Institutional sectors** in the [navigation](../../../Common/UI/Navigation.md).
 
-## Schema
-
-| Field | Description |
-|------|------------|
-| [**Code**](../../../Common/UI/DocumentCodes.md) | Short, unique identifier for the institutional sector. |
-| **Name** | Descriptive name of the institutional sector. |
-
 ## Institutional sectors list
 
 The list view displays all defined institutional sectors.
@@ -28,6 +21,13 @@ Features of the list view:
 - Clicking a row opens the sector in edit mode
 
 ![Institutional sectors list](../Images/InstitutionalSectorsList.png)
+
+## Fields
+
+| Field | Description |
+|------|------------|
+| [**Code**](../../../Common/UI/DocumentCodes.md) | Short, unique identifier for the institutional sector. |
+| **Name** | Descriptive name of the institutional sector. |
 
 ## Actions
 

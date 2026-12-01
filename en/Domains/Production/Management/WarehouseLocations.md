@@ -15,15 +15,6 @@ To access Warehouse locations, go to **Production / Management / Warehouse locat
 > [!TIP]
 > For a full demonstration, see the **[Warehouse locations](https://www.youtube.com/watch?v=qR3o0CpIGpo)** video tutorial.
 
-## Schema
-
-| Field | Description |
-|-------|-------------|
-| [**Organization unit**](OrganizationUnits.md) | Reference to the Production organization unit (mandatory). |
-| [**Warehouse**](../../Logistics/Management/Warehouses.md) | Warehouse where the physical location exists (mandatory). |
-| [**Warehouse location**](../../Logistics/Management/Locations.md) | Physical location (aisle / rack / level / bin) (mandatory). |
-| **Connection type** | Type of connection: **Input** or **Output** (mandatory). Determines how Production uses the location. |
-
 ## Management
 
 Open this screen to view, add, edit and delete Production-specific warehouse locations for organization units.
@@ -36,6 +27,15 @@ search box in the header to find records.
 ![Warehouse locations list](../Images/WarehouseLocationsList.png "Warehouse locations list")
 
 Click an **Organization unit** name to open the edit form for that record. 
+
+## Fields
+
+| Field | Description |
+|-------|-------------|
+| [**Organization unit**](OrganizationUnits.md) | Reference to the Production organization unit (mandatory). |
+| [**Warehouse**](../../Logistics/Management/Warehouses.md) | Warehouse where the physical location exists (mandatory). |
+| [**Warehouse location**](../../Logistics/Management/Locations.md) | Physical location (aisle / rack / level / bin) (mandatory). |
+| **Connection type** | Type of connection: **Input** or **Output** (mandatory). Determines how Production uses the location. |
 
 ## Actions
 

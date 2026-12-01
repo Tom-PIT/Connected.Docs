@@ -9,21 +9,6 @@ Project management is used to **create, configure, and maintain projects** in To
 
 To access project management, go to **Projects / Management / Projects** in the [navigation](../../../Common/UI/Navigation.md).
 
-## Schema
-
-| Field             | Description                                 |
-|-------------------|---------------------------------------------|
-| **Name**          | Project name (required)                     |
-| **Description**   | Short description of the project             |
-| **Status**        | Current project status (Pending, Active, Closed)       |
-| **Project manager** | Responsible person                        |
-| **Priority**      | Project priority                            |
-| **Start date**    | Planned start date                          |
-| **End date**      | Planned end date                            |
-| **Group members** | Users involved in the project               |
-| **Tag**           | Optional classification                     |
-| **Customer**      | Customer associated with the project        |
-
 ## List view
 
 ![Projects Management Overview](../Images/ProjectsManagementList.png "Projects management overview")
@@ -45,13 +30,28 @@ On the left side of the list, you can filter projects by:
 
 The search field allows filtering by project code or name.
 
+## Fields
+
+| Field             | Description                                 |
+|-------------------|---------------------------------------------|
+| **Name**          | Project name (required)                     |
+| **Description**   | Short description of the project             |
+| **Status**        | Current project status (Pending, Active, Closed)       |
+| **Project manager** | Responsible person                        |
+| **Priority**      | Project priority                            |
+| **Start date**    | Planned start date                          |
+| **End date**      | Planned end date                            |
+| **Group members** | Users involved in the project               |
+| **Tag**           | Optional classification                     |
+| **Customer**      | Customer associated with the project        |
+
 ## Actions
 
 ### Create a new project
 
 Click the [action button](../../../Common/UI/ActionButton.md) to create a new project.
 
-When creating or editing a project, the fields described in the [**Schema**](#schema) section above are available.
+When creating or editing a project, the fields described in the [**Fields**](#fields) section are available.
 
 ![Add Project](../Images/ProjectsManagementNew.png "Add project")
 

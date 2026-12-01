@@ -12,37 +12,6 @@ To access this screen, go to **Accounting / Ledger / Double-entry accountancy** 
 > [!NOTE]
 > Journal entries are usually created automatically from other documents (such as received invoices, sales documents, inventory movements, or stock adjustments). Manual creation and editing is also possible for adjustments and corrections.
 
-## Schema
-
-<details open markdown="1">
-<summary><strong>Document</strong></summary>
-
-| Field               | Description                                                                     |
-| ------------------- | ------------------------------------------------------------------------------- |
-| [**Code**](../../../Common/UI/DocumentCodes.md)            | System-generated identifier of the journal entry.                               |
-| **Accounting date** | Date on which the entry is posted to the ledger.                                |
-| **Description**     | Optional description of the journal entry.                                      |
-| [**Document type**](../Management/Ledger/DocumentTypes.md)   | Classification of the journal entry (for example General journal, Inventory movement). |
-| [**Template**](../Management/Ledger/JournalEntryTemplates.md)        | Optional journal entry template used to prefill detail lines.                   |
-
-</details>
-
-<details markdown="1">
-<summary><strong>Details</strong></summary>
-
-| Field                 | Description                                      |
-| --------------------- | ------------------------------------------------ |
-| [**Account**](../Management/Ledger/ChartOfAccounts.md)        | Ledger account used for the posting line.        |
-| **Posting direction** | Indicates whether the line is a Debit or Credit. |
-| **Amount**            | Monetary value of the posting line.              |
-| **Posting date**      | Date applied to the posting line.                |
-| **Description**       | Line-level description or reference.             |
-
-</details>
-
-> [!NOTE]
-> Every journal entry must contain at least one debit and one credit line, and the total debit amount must equal the total credit amount.
-
 ## Management
 
 ### List view
@@ -82,6 +51,37 @@ Journal entries can be in one of the following states:
 * **Committed** – The entry is published and posted to the ledger.
 
 Draft entries with mismatched debit and credit totals cannot be published. Validation: totals must match before Publish.
+
+## Fields
+
+<details open markdown="1">
+<summary><strong>Document</strong></summary>
+
+| Field               | Description                                                                     |
+| ------------------- | ------------------------------------------------------------------------------- |
+| [**Code**](../../../Common/UI/DocumentCodes.md)            | System-generated identifier of the journal entry.                               |
+| **Accounting date** | Date on which the entry is posted to the ledger.                                |
+| **Description**     | Optional description of the journal entry.                                      |
+| [**Document type**](../Management/Ledger/DocumentTypes.md)   | Classification of the journal entry (for example General journal, Inventory movement). |
+| [**Template**](../Management/Ledger/JournalEntryTemplates.md)        | Optional journal entry template used to prefill detail lines.                   |
+
+</details>
+
+<details markdown="1">
+<summary><strong>Details</strong></summary>
+
+| Field                 | Description                                      |
+| --------------------- | ------------------------------------------------ |
+| [**Account**](../Management/Ledger/ChartOfAccounts.md)        | Ledger account used for the posting line.        |
+| **Posting direction** | Indicates whether the line is a Debit or Credit. |
+| **Amount**            | Monetary value of the posting line.              |
+| **Posting date**      | Date applied to the posting line.                |
+| **Description**       | Line-level description or reference.             |
+
+</details>
+
+> [!NOTE]
+> Every journal entry must contain at least one debit and one credit line, and the total debit amount must equal the total credit amount.
 
 ## Actions
 

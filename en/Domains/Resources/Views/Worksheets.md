@@ -10,7 +10,16 @@ They represent *planned work* and allow users to schedule activities over time.
 
 To access **Worksheets**, go to **Resources / Worksheets** in the [navigation](../../../Common/UI/Navigation.md).
 
-## Schema
+## Worksheets calendar
+
+The calendar displays all worksheets for the selected **Timesheet**. Worksheets can be displayed in **day**, **week**, or **month** view.
+
+![Worksheets calendar](../Images/WorksheetsCalendar.png "Worksheets calendar")
+
+On the left side, a filter allows selecting which **Timesheet** is shown in the calendar.  
+Only worksheets belonging to the selected timesheet are displayed.
+
+## Fields
 
 ### Worksheet fields
 
@@ -23,15 +32,6 @@ To access **Worksheets**, go to **Resources / Worksheets** in the [navigation](.
 | **All day** | Marks the worksheet as covering the entire day. |
 | **Date** | Date of execution. When **Multiple** is selected, this defines the date range in which the worksheet repeats. |
 | **Description** | Optional additional information about the planned work. |
-
-## Worksheets calendar
-
-The calendar displays all worksheets for the selected **Timesheet**. Worksheets can be displayed in **day**, **week**, or **month** view.
-
-![Worksheets calendar](../Images/WorksheetsCalendar.png "Worksheets calendar")
-
-On the left side, a filter allows selecting which **Timesheet** is shown in the calendar.  
-Only worksheets belonging to the selected timesheet are displayed.
 
 ## Actions
 

@@ -11,23 +11,6 @@ Desks help ensure that incoming requests are routed correctly and processed cons
 
 To access this screen, go to **Customers / Management / Desks** in the [navigation](../../../Common/UI/Navigation.md).
 
-## Schema
-
-| Field | Description |
-|------|-------------|
-| **Desk name** | Name of the desk shown in lists and ticket views (mandatory). |
-| **Description** | Short explanation of the desk’s purpose (optional). |
-| **Enabled** | Indicates whether the desk is active and can receive tickets. |
-| **Built-in tags** | Optional tags automatically applied to tickets created under this desk. |
-| **Sender email (Notification)** | Email address used as the sender for desk-related notifications. |
-| **IMAP enabled** | Enables creating tickets from incoming emails. |
-| **IMAP email** | Email address used to receive incoming requests. |
-| **IMAP credentials** | Authentication details for the IMAP inbox. |
-| **IMAP server** | IMAP server host. |
-| **IMAP port** | IMAP server port. |
-| **IMAP restrictions** | Rules that limit who may create tickets via email. |
-
-
 ## Management
 
 You can access the **Desks** code list from the **Management** section of the system. All desks are managed centrally and can be used across ticketing and support-related workflows.
@@ -43,26 +26,42 @@ Each desk includes:
 
 ![Desks list](../Images/DesksList.png "Desks list")
 
+## Fields
+
+| Field | Description |
+|------|-------------|
+| **Desk name** | Name of the desk shown in lists and ticket views (mandatory). |
+| **Description** | Short explanation of the desk’s purpose (optional). |
+| **Enabled** | Indicates whether the desk is active and can receive tickets. |
+| **Built-in tags** | Optional tags automatically applied to tickets created under this desk. |
+| **Sender email (Notification)** | Email address used as the sender for desk-related notifications. |
+| **IMAP enabled** | Enables creating tickets from incoming emails. |
+| **IMAP email** | Email address used to receive incoming requests. |
+| **IMAP credentials** | Authentication details for the IMAP inbox. |
+| **IMAP server** | IMAP server host. |
+| **IMAP port** | IMAP server port. |
+| **IMAP restrictions** | Rules that limit who may create tickets via email. |
+
 ## Actions
 
 ### Add a new desk
 Click the [action button](../../../Common/UI/ActionButton.md) to add a new desk.
 
-The desk form is divided into multiple sections that define how the desk behaves. When adding or editing, use the fields described in the [**Schema**](#schema).
+The desk form is divided into multiple sections that define how the desk behaves. When adding or editing, use the fields described in the [**Fields**](#fields).
 
 ![Add desk](../Images/DesksNew.png "Add desk")
 
 #### General
 
-Defines the core properties of the desk. See the [**Schema**](#schema) for field names and descriptions.
+Defines the core properties of the desk. See the [**Fields**](#fields) for field names and descriptions.
 
 #### Notification
 
-Defines the sender email address used for all notifications related to tickets handled by the desk. See the [**Schema**](#schema).
+Defines the sender email address used for all notifications related to tickets handled by the desk. See the [**Fields**](#fields).
 
 #### IMAP
 
-Allows a desk to be connected to an email inbox. When enabled, incoming emails are automatically converted into support tickets. See the [**Schema**](#schema) for configuration fields.
+Allows a desk to be connected to an email inbox. When enabled, incoming emails are automatically converted into support tickets. See the [**Fields**](#fields) for configuration fields.
 
 ![Desk notification settings](../Images/DesksNewBottom.png "Desk notification settings")
 

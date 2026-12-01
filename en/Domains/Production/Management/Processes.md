@@ -33,7 +33,22 @@ To access this page, go to **Production / Management / Processes** in the [navig
 > [!TIP]
 > For a full demonstration, see the **[Processes and versions](https://www.youtube.com/watch?v=4svpFCm7rkk)** video tutorial.
 
-## Schema
+## List view
+
+The Processes list displays all configured processes. Each row includes the process code, name, description, and tags. Use the **Search** bar to find processes by name or code.
+
+![Processes list](../Images/ProcessesList1.png "Processes list")
+
+The left-side panel provides filters for:
+
+- **View**: Enabled / Disabled  
+- **Process tags** (for example, Production, Maintenance)  
+- **Input type**  
+- **Input**  
+- **Output type**  
+- **Outputs**
+
+## Fields
 
 ### Process fields
 
@@ -52,21 +67,6 @@ To access this page, go to **Production / Management / Processes** in the [navig
 | **Name** | Version name (mandatory). |
 | **Description** | Optional additional details about the version. |
 | **Article** | Optional link to a specific instruction article from the [**Knowledge base**](../../Knowledge/KnowledgeBase/KnowledgeBase.md). |
-
-## List view
-
-The Processes list displays all configured processes. Each row includes the process code, name, description, and tags. Use the **Search** bar to find processes by name or code.
-
-![Processes list](../Images/ProcessesList1.png "Processes list")
-
-The left-side panel provides filters for:
-
-- **View**: Enabled / Disabled  
-- **Process tags** (for example, Production, Maintenance)  
-- **Input type**  
-- **Input**  
-- **Output type**  
-- **Outputs**
 
 ## Create a new process
 

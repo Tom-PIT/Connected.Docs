@@ -55,7 +55,7 @@ To access these settings, go to **System / Organization**.
 
 ![Organization Details](../Images/ConfigurationSystemOrganization1.png "Organization Details")
 
-### Schema
+### Fields
 
 | Field | Description |
 |---|---|

@@ -18,16 +18,6 @@ Subsistence allowances are primarily used in:
 
 This ensures consistent and centralized management of travel compensation rules across the system.
 
-## Schema
-
-| Field | Description |
-|------|-------------|
-| **Country** | Country where the allowance applies. |
-| **Postal code** | Optional postal code or city reference (for example: *1010 – Vienna*). |
-| **Amount** | Full daily subsistence allowance amount. |
-| **Half amount** | Reduced amount, typically used for partial-day travel. |
-| **Reduced amount** | Further reduced allowance, depending on company or legal rules. |
-
 ## Management
 
 ### List view
@@ -39,6 +29,16 @@ The list supports search and quick navigation.
 Clicking on an entry opens it for editing.
 
 ![Subsistence allowances list](../Images/SubsistenceAllowancesList.png "Subsistence allowances list")
+
+## Fields
+
+| Field | Description |
+|------|-------------|
+| **Country** | Country where the allowance applies. |
+| **Postal code** | Optional postal code or city reference (for example: *1010 – Vienna*). |
+| **Amount** | Full daily subsistence allowance amount. |
+| **Half amount** | Reduced amount, typically used for partial-day travel. |
+| **Reduced amount** | Further reduced allowance, depending on company or legal rules. |
 
 ## Actions
 

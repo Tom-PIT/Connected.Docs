@@ -11,17 +11,6 @@ This code list ensures that procurement processes can correctly identify which m
 
 To access this code list, go to **Supply / Management / Supplier materials** in the [navigation](../../../Common/UI/Navigation.md).
 
-## Schema
-
-| Field | Description |
-|-------|-------------|
-| **Vendor** | Vendor providing the material. Must exist in the [**Business directory**](../../../Common/Management/BusinessDirectory.md) (mandatory). |
-| **[Material type](../../Assets/Materials/README.md)** | Type of material ([**Raw material**](../../Assets/Materials/RawMaterials.md), [**Semi-product**](../../Assets/Materials/SemiProducts.md), [**Product**](../../Assets/Materials/Products.md), [**Repro material**](../../Assets/Materials/ReproMaterials.md)). Must match an existing material type (mandatory). |
-| **[Material](../../Assets/Materials/README.md)** | Material supplied by the vendor. Must already exist in the **Materials** domain (mandatory). |
-| **Supplier code** | The vendor’s internal code for this material. |
-| **Price** | Net price at which the vendor supplies the material. |
-| **Delivery date** | Delivery time expressed in days. |
-
 ## Management
 
 ### List of supplier materials
@@ -45,6 +34,17 @@ The left sidebar contains the following filters:
 - **Entity**
 
 These filters allow narrowing the results based on supplier and material category.
+
+## Fields
+
+| Field | Description |
+|-------|-------------|
+| **Vendor** | Vendor providing the material. Must exist in the [**Business directory**](../../../Common/Management/BusinessDirectory.md) (mandatory). |
+| **[Material type](../../Assets/Materials/README.md)** | Type of material ([**Raw material**](../../Assets/Materials/RawMaterials.md), [**Semi-product**](../../Assets/Materials/SemiProducts.md), [**Product**](../../Assets/Materials/Products.md), [**Repro material**](../../Assets/Materials/ReproMaterials.md)). Must match an existing material type (mandatory). |
+| **[Material](../../Assets/Materials/README.md)** | Material supplied by the vendor. Must already exist in the **Materials** domain (mandatory). |
+| **Supplier code** | The vendor’s internal code for this material. |
+| **Price** | Net price at which the vendor supplies the material. |
+| **Delivery date** | Delivery time expressed in days. |
 
 ## Actions
 

@@ -23,7 +23,7 @@ To access **Disassemblies**, go to **Logistics / Documents / Disassemblies** in 
 You receive furniture sets, for example a dining set (one table and four chairs) packaged as a single set. To use or sell the items individually, create a Disassembly for the dining set and publish it. The set quantity decreases, and the component parts (table and chairs) appear in stock, ready for picking.
 
 
-## Schema
+## Fields
 
 <details open markdown="1">
 <summary><strong>Document</strong></summary>

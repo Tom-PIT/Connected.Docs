@@ -12,14 +12,6 @@ To access **Effort types**, go to **Resources / Management / Effort types** in t
 
 ![Effort types list](../Images/EffortTypesList.png "Effort types list")
 
-## Schema
-
-| Field | Description |
-|------|------------|
-| **Effort type name** | Name of the effort type as shown to users when recording effort (for example: *Assembling*, *Painting*, *Maintenance work*). |
-| **Description** | Optional explanation of what the effort type represents. This is mainly for internal clarification and administration. |
-| **Enabled** | Determines whether the effort type is active and available for selection in effort entry forms. |
-
 ## Management
 
 ### List view
@@ -31,6 +23,14 @@ The list shows all defined effort types in the system.
 - Clicking an effort type opens it in edit mode.
 
 ![Effort types list](../Images/EffortTypesList.png "Effort types list")
+
+## Fields
+
+| Field | Description |
+|------|------------|
+| **Effort type name** | Name of the effort type as shown to users when recording effort (for example: *Assembling*, *Painting*, *Maintenance work*). |
+| **Description** | Optional explanation of what the effort type represents. This is mainly for internal clarification and administration. |
+| **Enabled** | Determines whether the effort type is active and available for selection in effort entry forms. |
 
 ## Actions
 

@@ -15,17 +15,6 @@ Define the analyses or tests that can be performed on materials (for example, ch
 
 To access **Material analysis management**, go to **Logistics / Management / Material analysis** in the [navigation](../../../Common/UI/Navigation.md).
 
-## Schema
-
-| Field | Description |
-|-------|-------------|
-| **Type** | Type of material (product, semi product, raw or repro material) (mandatory). |
-| **[Materials](../../Assets/Materials/README.md)** | The specific material that the analysis applies to (mandatory). |
-| **Check type** | How the analysis is performed: **Default check** or **Checklist** (mandatory). |
-| **Instructions** | Procedure and acceptance criteria for performing the analysis. Shown when the check type is **Default check** (mandatory for that check type). |
-| **Checklist** | The checklist used to perform the analysis. Shown instead of **Instructions** when the check type is **Checklist** (mandatory for that check type). |
-| **Enabled** | Whether the analysis is available for selection. Checked by default. |
-
 ## List view
 
 The list shows all defined analyses with their Type, Material, and Enabled status. For analyses with the **Checklist** check type, the list also shows the checklist that is used. Use the search to filter by type or material.
@@ -35,6 +24,17 @@ The list shows all defined analyses with their Type, Material, and Enabled statu
 Each record includes a status indicator to the left of its name:
 - **Blue** indicates the analysis is active
 - **Gray** indicates the analysis is inactive
+
+## Fields
+
+| Field | Description |
+|-------|-------------|
+| **Type** | Type of material (product, semi product, raw or repro material) (mandatory). |
+| **[Materials](../../Assets/Materials/README.md)** | The specific material that the analysis applies to (mandatory). |
+| **Check type** | How the analysis is performed: **Default check** or **Checklist** (mandatory). |
+| **Instructions** | Procedure and acceptance criteria for performing the analysis. Shown when the check type is **Default check** (mandatory for that check type). |
+| **Checklist** | The checklist used to perform the analysis. Shown instead of **Instructions** when the check type is **Checklist** (mandatory for that check type). |
+| **Enabled** | Whether the analysis is available for selection. Checked by default. |
 
 ## Actions
 

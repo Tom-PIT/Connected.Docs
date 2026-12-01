@@ -27,15 +27,6 @@ The screen also provides a downloadable example file, which shows the required s
 To access the **Import materials** code list, go to **Assets / Materials /
 Import materials** in the [navigation](../../../Common/UI/Navigation.md).
 
-## Schema
-
-| Field | Description |
-|--------|-------------|
-| **Created** | The date and time when the spreadsheet file was uploaded. |
-| **Status** | Indicates the result of the validation or import, showing the number of valid rows and rows with errors. |
-| **File type** | The format of the uploaded file, either CSV or XLSX. |
-| **Applied changes** | Indicates whether the changes were actually imported (checked) or if this was only a test import (not checked). |
-
 ## File type
 
 The system accepts imports in the **CSV** or **XLSX** format. The dropdown menu is used to select the format of the **example file** that you can download. Click the **Download** button to obtain the example import file in the selected format. This sample file contains all required columns in the correct order.
@@ -79,6 +70,15 @@ The header and the first row of the example file:
 Type;Code;Name;MeasureUnitAbbreviation;Tags;Description;Ean;DefaultExpirationInDays;ImageUrl;InfoUrl;Precision;TaxRateName;TaxRateValue;ExternalKey;Tolerance
 Proizvod;C0000001;Acme product 1;Kg;ACME;Acme product 1;C000EAN1;0;https://google.com;https://google.com;0;DDV;22;EXT01;0,56
 ```
+
+## Fields
+
+| Field | Description |
+|--------|-------------|
+| **Created** | The date and time when the spreadsheet file was uploaded. |
+| **Status** | Indicates the result of the validation or import, showing the number of valid rows and rows with errors. |
+| **File type** | The format of the uploaded file, either CSV or XLSX. |
+| **Applied changes** | Indicates whether the changes were actually imported (checked) or if this was only a test import (not checked). |
 
 ## Edit the file
 

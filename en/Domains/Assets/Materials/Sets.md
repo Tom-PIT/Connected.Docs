@@ -9,18 +9,6 @@ Sets let you define composite items made of existing materials (products, semi p
 
 To access this page, go to **Assets / Materials / Sets** in the [navigation](../../../Common/UI/Navigation.md).
 
-## Schema
-
-### Document section
-
-| Field | Description |
-|---|---|
-| **Material type** | Category of the parent set (for example, Product, Semi product). |
-| **Entity** | The parent material that represents the set (for example, Furniture set). |
-| **Quantity** | Quantity of each component in the set. |
-
-
-
 ## Management
 
 ### Prerequisites
@@ -31,6 +19,16 @@ To access this page, go to **Assets / Materials / Sets** in the [navigation](../
 The left sidebar lists parent materials grouped by [**Material type**](../README.md) (for example, [**Products**](Products.md), [**Semi products**](SemiProducts.md)). Select a parent to view its components in the main list. The main list shows the components of the selected set with their quantities.
 
 ![Sets list](../Images/SetsList.png "Sets list")
+
+## Fields
+
+### Document section
+
+| Field | Description |
+|---|---|
+| **Material type** | Category of the parent set (for example, Product, Semi product). |
+| **Entity** | The parent material that represents the set (for example, Furniture set). |
+| **Quantity** | Quantity of each component in the set. |
 
 ## Actions
 

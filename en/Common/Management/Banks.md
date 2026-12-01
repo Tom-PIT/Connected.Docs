@@ -13,15 +13,6 @@ To access this screen, go to **Sales / Management / Banks** in the [navigation](
 > **Prerequisites**  
 > Before managing bank records, ensure that the [**Countries**](../../Common/Management/Countries.md) code list is properly configured.  
 
-## Schema
-
-| Field | Description |
-|-------|-------------|
-| **Name** | Full name of the bank (mandatory). |
-| **BIC** | Bank Identifier Code used for international transactions (mandatory). |
-| [**Country**](../../Common/Management/Countries.md) | Country where the bank is registered (mandatory). |
-| **Active** | Indicates whether the bank is available for use in documents (selected by default). |
-
 ## Management
 
 In this screen you can view, add, and edit banks that are used throughout the system.
@@ -39,6 +30,15 @@ Each record includes a status indicator to the left of its name:
 You can use the **Search** bar to quickly filter payment methods by their code or name.
 
 
+## Fields
+
+| Field | Description |
+|-------|-------------|
+| **Name** | Full name of the bank (mandatory). |
+| **BIC** | Bank Identifier Code used for international transactions (mandatory). |
+| [**Country**](../../Common/Management/Countries.md) | Country where the bank is registered (mandatory). |
+| **Active** | Indicates whether the bank is available for use in documents (selected by default). |
+
 ## Actions
 
 ### Add a new bank
@@ -51,7 +51,7 @@ To create a new bank entry, follow these steps:
 3. Click **Add** to save the bank or **Cancel** to return to the list view.
 
 > [!NOTE]
-> For more details on the fields, see the [**Schema**](#schema) section above.
+> For more details on the fields, see the [**Fields**](#fields) section.
 
 ![Banks – New](../Images/BanksNew.png "Add new bank")
 

@@ -20,7 +20,27 @@ Each repro material includes important attributes—such as [measure units](../.
 
 To access the **Repro materials** code list, go to: **Assets / Materials / Repro materials** in the [navigation](../../../Common/UI/Navigation.md).
 
-## Schema
+## Management
+
+### List of repro materials
+
+The user interface contains a list of repro materials.
+
+![Repro Materials](../Images/ReproMaterialsList.png "Repro Materials")
+
+The list displays each repro material’s name, code, and serial number generation method.
+
+A filter for **Tags** is available on the left side. A search field is available on the right for quickly finding specific materials.
+
+### Menu
+
+The menu provides additional actions available on the list screen.
+
+Available actions:
+
+- **Download CSV** – Download the material list as a CSV file. The file can be reviewed, edited, and later imported to update the material list.
+
+## Fields
 
 <details open markdown="1">
 <summary><strong>Repro materials</strong></summary>
@@ -83,26 +103,6 @@ A packaging definition describes the physical properties of a material and the a
 | **Measure unit converter** | Factor for converting the base measure unit of the material to another unit, for example from kilograms to pounds, when quantities are recorded in another unit in documents or reports. |
 
 </details>
-
-## Management
-
-### List of repro materials
-
-The user interface contains a list of repro materials.
-
-![Repro Materials](../Images/ReproMaterialsList.png "Repro Materials")
-
-The list displays each repro material’s name, code, and serial number generation method.
-
-A filter for **Tags** is available on the left side. A search field is available on the right for quickly finding specific materials.
-
-### Menu
-
-The menu provides additional actions available on the list screen.
-
-Available actions:
-
-- **Download CSV** – Download the material list as a CSV file. The file can be reviewed, edited, and later imported to update the material list.
 
 ## Actions
 

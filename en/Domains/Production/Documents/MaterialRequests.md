@@ -24,7 +24,26 @@ flowchart LR
   class MR current
 ```
 
-## Schema
+## Management
+
+### Document states
+
+A material request is in one of four states:
+
+- **Drafts** – the request is being prepared. Drafts can be edited and deleted.
+- **Available** – the request is published, and the warehouse can act on it.
+- **In completion** – the request is partly moved. An inter warehouse document has moved some, but not all, of the materials. The remaining quantity stays on the request.
+- **Completed** – the request is complete. Select **Complete** to set the request to this state, even if some materials are still not moved.
+
+![Material request in completion](../Images/MaterialRequestInCompletion.png "Material request in completion")
+
+### List view
+
+The Material requests list shows all requests, separated by the states in the left sidebar: **Drafts**, **Available**, **In completion** and **Completed**. The last three are listed together under **Commited**, the spelling the app uses. Use the search bar to find a document, or filter the list with the left sidebar. The filters work the same way as on the [**Receives**](../../Logistics/Documents/Receives.md) page. There is no warehouse filter yet.
+
+![Material requests list](../Images/MaterialRequestsList.png "Material requests list")
+
+## Fields
 
 <details open markdown="1">
 <summary><strong>Document</strong></summary>
@@ -53,25 +72,6 @@ flowchart LR
 
 > [!NOTE]
 > The details do not include prices or taxes. A material request is a request for stock, not a financial document.
-
-## Management
-
-### Document states
-
-A material request is in one of four states:
-
-- **Drafts** – the request is being prepared. Drafts can be edited and deleted.
-- **Available** – the request is published, and the warehouse can act on it.
-- **In completion** – the request is partly moved. An inter warehouse document has moved some, but not all, of the materials. The remaining quantity stays on the request.
-- **Completed** – the request is complete. Select **Complete** to set the request to this state, even if some materials are still not moved.
-
-![Material request in completion](../Images/MaterialRequestInCompletion.png "Material request in completion")
-
-### List view
-
-The Material requests list shows all requests, separated by the states in the left sidebar: **Drafts**, **Available**, **In completion** and **Completed**. The last three are listed together under **Commited**, the spelling the app uses. Use the search bar to find a document, or filter the list with the left sidebar. The filters work the same way as on the [**Receives**](../../Logistics/Documents/Receives.md) page. There is no warehouse filter yet.
-
-![Material requests list](../Images/MaterialRequestsList.png "Material requests list")
 
 ## Actions
 

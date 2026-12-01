@@ -14,15 +14,6 @@ To open Bank accounts, click the tag under each Business directory entry. This w
 
 ![Bank accounts tag](../Images/BankAccountsButton.png)
 
-## Schema
-
-| Field | Description |
-|-------|-------------|
-| [**Bank**](Banks.md) | The financial institution providing the account. Selected from the **Banks** code list (mandatory). |
-| **IBAN** | Full international bank account number (mandatory). |
-| **Active** | Indicates whether the account can be used on documents. |
-| **Use mask** | Formats the IBAN visually (spaces and grouping) without changing its value. |
-
 ## List view
 
 The Bank accounts list displays all accounts linked to the selected Business directory entry.
@@ -30,6 +21,15 @@ The Bank accounts list displays all accounts linked to the selected Business dir
 ![Bank accounts list](../Images/BankAccountsList.png)
 
 Use the filters on the left (Enabled / Disabled) to show only active or inactive accounts.
+
+## Fields
+
+| Field | Description |
+|-------|-------------|
+| [**Bank**](Banks.md) | The financial institution providing the account. Selected from the **Banks** code list (mandatory). |
+| **IBAN** | Full international bank account number (mandatory). |
+| **Active** | Indicates whether the account can be used on documents. |
+| **Use mask** | Formats the IBAN visually (spaces and grouping) without changing its value. |
 
 ## Actions
 
@@ -46,7 +46,7 @@ To create a new bank account, follow these steps:
 3. Click **Add** to save the new account, or **Cancel** to return to the list view.
 
 > [!NOTE]
-> For more details on the fields, see the [**Schema**](#schema) section above.
+> For more details on the fields, see the [**Fields**](#fields) section.
 
 ### Edit an existing bank account
 

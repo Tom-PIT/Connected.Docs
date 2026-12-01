@@ -27,7 +27,28 @@ Credit notes are used after an invoice has already been issued:
 
 Credit notes affect accounting only and do not impact inventory.
 
-## Schema
+## Management
+
+Credit notes can have **Draft** and **Committed** states.
+
+### List view
+
+The credit notes list can be filtered by:
+- **Document dates**
+- **View** (Draft / Committed)
+- **Customer**
+
+Each row displays:
+- Customer
+- Document code
+- Document date
+- Credit amount (negative value)
+
+Drafts can be edited; committed credit notes are final unless reversed.
+
+![Credit notes list](../Images/CreditNotesList.png)
+
+## Fields
 
 <details open markdown="1">
 <summary><strong>Document</strong></summary>
@@ -108,27 +129,6 @@ Credit notes affect accounting only and do not impact inventory.
 | **Intrastat – Statistical value** | Declared statistical value of goods for Intrastat reporting. |
 
 </details>
-
-## Management
-
-Credit notes can have **Draft** and **Committed** states.
-
-### List view
-
-The credit notes list can be filtered by:
-- **Document dates**
-- **View** (Draft / Committed)
-- **Customer**
-
-Each row displays:
-- Customer
-- Document code
-- Document date
-- Credit amount (negative value)
-
-Drafts can be edited; committed credit notes are final unless reversed.
-
-![Credit notes list](../Images/CreditNotesList.png)
 
 ## Actions
 

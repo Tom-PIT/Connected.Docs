@@ -15,17 +15,6 @@ To access this page, navigate to the **Production** or **Maintenance** domains, 
 > - For a full demonstration, see the **[Quality checklists](https://www.youtube.com/watch?v=EB7WktBCFC4)** video tutorial.
 > - To learn how to create a complete checklist with different types of check points, see [**How to create a quality checklist**](ChecklistCreate.md).
 
-## Schema
-
-| Field | Description |
-|-------|-------------|
-| [**Code**](../../../Common/UI/DocumentCodes.md) | Automatically generated checklist code (read-only). |
-| **Name** | The name of the checklist (mandatory). |
-| **Description** | A short explanation of the checklist’s purpose. |
-| **Tags** | Optional tags used to categorize or group checklists (for example, Production, Maintenance). |
-| **Execution roles** | Optional roles defining which job positions may execute the checklist (for example, operators, maintenance technicians). |
-| **Attachments** | Optionally attach relevant documents or images related to the checklist (This section is only shown **after** creating the checklist). |
-
 ## List view
 
 The list displays all checklists defined in the system. Each row shows the checklist code, name, and description. Use the **Search** bar to filter by name or code.
@@ -37,6 +26,17 @@ Each checklist entry includes a **Check points** button used to manage the steps
 ## Filters
 
 The list includes a **Tags** filter on the left, allowing you to show only checklists associated with specific tags.
+
+## Fields
+
+| Field | Description |
+|-------|-------------|
+| [**Code**](../../../Common/UI/DocumentCodes.md) | Automatically generated checklist code (read-only). |
+| **Name** | The name of the checklist (mandatory). |
+| **Description** | A short explanation of the checklist’s purpose. |
+| **Tags** | Optional tags used to categorize or group checklists (for example, Production, Maintenance). |
+| **Execution roles** | Optional roles defining which job positions may execute the checklist (for example, operators, maintenance technicians). |
+| **Attachments** | Optionally attach relevant documents or images related to the checklist (This section is only shown **after** creating the checklist). |
 
 ## Create a new checklist
 

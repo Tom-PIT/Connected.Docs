@@ -18,24 +18,6 @@ To access operations:
 > [!TIP]
 > For a full demonstration, see the **[Operations](https://www.youtube.com/watch?v=rPyLL6pSZA0)** video tutorial.
 
-## Schema
-
-| Field | Description |
-|-------|-------------|
-| [**Code**](../../../Common/UI/DocumentCodes.md) | Automatically generated operation code. |
-| **Name** | The operation name (mandatory). |
-| **Description** | Optional description of the operation. |
-| **Ordinal** | Defines the order of execution within the process version. |
-| **Start condition** | Determines when the operation can start:<br>• Undefined<br>• Predecessor activated<br>• Predecessor completed<br>• Anytime |
-| **Activation sub-status** | Initial state of the operation: **Running** or **Stopped**. |
-| **Automatic completion condition** | Defines if the operation completes automatically (for example, *After execution time*). |
-| **Time impact** | Indicates whether the operation’s duration affects the total process duration:<br>• Undefined<br>• Include<br>• Exclude |
-| **Parent** | Allows nesting an operation under another one. |
-| **Default organization unit** | Assigns the organizational unit responsible for the operation. |
-| **Article** | Adds an article from the [Knowledge base](../../Knowledge/KnowledgeBase/KnowledgeBase.md) to the version and provide more detailed instructions, descriptions, or images. Enter the article title or select it from the dropdown menu. (optional). |
-| **Tags** | Optional tags for grouping or categorizing operations. |
-| **[**Expense**](../../Supply/Management/Expenses.md)** | Expense category linked to this operation. |
-
 ## List view
 
 The list displays all operations defined inside the selected process version. Each row includes:
@@ -62,6 +44,24 @@ The menu in the top-right corner of the list provides actions for all operations
 - **Delete all outputs** – Deletes the outputs of all operations in the version.
 
 ![Operations menu](../Images/OperationsMenuDeleteAll.png "Operations menu")
+
+## Fields
+
+| Field | Description |
+|-------|-------------|
+| [**Code**](../../../Common/UI/DocumentCodes.md) | Automatically generated operation code. |
+| **Name** | The operation name (mandatory). |
+| **Description** | Optional description of the operation. |
+| **Ordinal** | Defines the order of execution within the process version. |
+| **Start condition** | Determines when the operation can start:<br>• Undefined<br>• Predecessor activated<br>• Predecessor completed<br>• Anytime |
+| **Activation sub-status** | Initial state of the operation: **Running** or **Stopped**. |
+| **Automatic completion condition** | Defines if the operation completes automatically (for example, *After execution time*). |
+| **Time impact** | Indicates whether the operation’s duration affects the total process duration:<br>• Undefined<br>• Include<br>• Exclude |
+| **Parent** | Allows nesting an operation under another one. |
+| **Default organization unit** | Assigns the organizational unit responsible for the operation. |
+| **Article** | Adds an article from the [Knowledge base](../../Knowledge/KnowledgeBase/KnowledgeBase.md) to the version and provide more detailed instructions, descriptions, or images. Enter the article title or select it from the dropdown menu. (optional). |
+| **Tags** | Optional tags for grouping or categorizing operations. |
+| **[**Expense**](../../Supply/Management/Expenses.md)** | Expense category linked to this operation. |
 
 ## Create a new operation
 

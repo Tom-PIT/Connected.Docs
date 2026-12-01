@@ -27,7 +27,46 @@ When we receive an invoice from a vendor, it follows this flow:
 7. A **Journal entry** is created in the background (see [**Double-entry accountancy**](DoubleEntryAccountancy.md)).
 8. A [**Payment order**](../../Accounting/Documents/PaymentOrders.md) can be created from the received invoice.
 
-## Schema
+## Management
+
+### List view
+
+The list view shows all received invoices and summary indicators. There are columns for **document code**, **due date**, and **amount**, which can be sorted by clicking the column header. The search field allows filtering by vendor name or date.
+
+![Received Invoices List](../Images/ReceivedInvoicesListV2.png "Received Invoices List")
+
+Available filters:
+
+* **Issue date**
+* **Delivery date**
+* **View**
+  * Draft
+  * Available
+  * Completed
+* **Company**
+* **Payment type**
+
+The list also displays aggregated indicators such as document count and total amount for the current filter.
+
+### Document states
+
+Received invoices move through the following states:
+
+* **Draft** – The document is editable and not yet posted.
+* **Available** – The document is published but contains amount mismatches.
+* **Completed** – The document is published and all amounts match.
+
+The document state determines available actions and follow-up documents.
+
+#### Amount mismatches
+
+Mismatches typically mean the header amount does not equal the sum of detail lines (net and/or tax). This can happen when tax was intended to be included but isn’t (or vice versa), or header/lines were entered too high/low.
+  
+To resolve: 
+- Use the menu to **Revert** the document to Draft and adjust the header amount or detail lines accordingly (preferred). 
+- In an Available document, only the **Details** section can be edited to fix the mismatch.
+
+## Fields
 
 <details open markdown="1">
 <summary><strong>Document</strong></summary>
@@ -69,45 +108,6 @@ When we receive an invoice from a vendor, it follows this flow:
 | **Ignore for financial stock** | Indicates whether the line is ignored for financial stock. |
 
 </details>
-
-## Management
-
-### List view
-
-The list view shows all received invoices and summary indicators. There are columns for **document code**, **due date**, and **amount**, which can be sorted by clicking the column header. The search field allows filtering by vendor name or date.
-
-![Received Invoices List](../Images/ReceivedInvoicesListV2.png "Received Invoices List")
-
-Available filters:
-
-* **Issue date**
-* **Delivery date**
-* **View**
-  * Draft
-  * Available
-  * Completed
-* **Company**
-* **Payment type**
-
-The list also displays aggregated indicators such as document count and total amount for the current filter.
-
-### Document states
-
-Received invoices move through the following states:
-
-* **Draft** – The document is editable and not yet posted.
-* **Available** – The document is published but contains amount mismatches.
-* **Completed** – The document is published and all amounts match.
-
-The document state determines available actions and follow-up documents.
-
-#### Amount mismatches
-
-Mismatches typically mean the header amount does not equal the sum of detail lines (net and/or tax). This can happen when tax was intended to be included but isn’t (or vice versa), or header/lines were entered too high/low.
-  
-To resolve: 
-- Use the menu to **Revert** the document to Draft and adjust the header amount or detail lines accordingly (preferred). 
-- In an Available document, only the **Details** section can be edited to fix the mismatch.
 
 ## Actions
 

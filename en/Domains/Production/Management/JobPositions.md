@@ -9,15 +9,6 @@ The **Job positions** code list defines the roles that employees can perform acr
 
 To access Job positions, navigate to the **Production** or **Maintenance** domains, then go to **Management / Job positions** in the [navigation](../../../Common/UI/Navigation.md).
 
-## Schema
-
-| Field | Description |
-|-------|-------------|
-| **Code** | Unique identifier of the job position (mandatory). |
-| **Name** | Human-readable name of the role (mandatory). |
-| **Description** | Optional explanation of the responsibilities associated with this position. |
-| **Active** | Indicates whether the position can be assigned to users. |
-
 ## Management
 
 From this screen, you can view, add, and edit job positions used across Production and Maintenance.
@@ -37,6 +28,15 @@ To view or assign workers to a position, first expand the record by clicking the
 Clicking **Add user resource** opens a dialog where you can select one or more existing system users to assign to the job position.
 
 ![Add user resource](../Images/JobPositionsListAddUserResource.png)
+
+## Fields
+
+| Field | Description |
+|-------|-------------|
+| **Code** | Unique identifier of the job position (mandatory). |
+| **Name** | Human-readable name of the role (mandatory). |
+| **Description** | Optional explanation of the responsibilities associated with this position. |
+| **Active** | Indicates whether the position can be assigned to users. |
 
 ## Actions
 

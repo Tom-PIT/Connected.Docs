@@ -17,7 +17,21 @@ Journal entry templates simplify data entry, promote consistency, and reduce the
 
 To access this screen, go to **Accounting / Ledger / Management / Journal entry templates** in the navigation.
 
-## Schema
+## List view
+
+The list view displays all defined journal entry templates.
+
+![Journal entry templates list](../../Images/JournalEntryTemplatesList.png "Journal entry templates list")
+
+Each row shows:
+
+* **Code**
+* **Name**
+* **Document type**
+
+Each template provides access to its **Details**, where individual journal entry lines are defined.
+
+## Fields
 
 <details open markdown="1">
 <summary><strong>Document</strong></summary>
@@ -42,20 +56,6 @@ To access this screen, go to **Accounting / Ledger / Management / Journal entry 
 | Description       | Default description used for the journal entry line.                                    |
 
 </details>
-
-## List view
-
-The list view displays all defined journal entry templates.
-
-![Journal entry templates list](../../Images/JournalEntryTemplatesList.png "Journal entry templates list")
-
-Each row shows:
-
-* **Code**
-* **Name**
-* **Document type**
-
-Each template provides access to its **Details**, where individual journal entry lines are defined.
 
 ## Actions
 

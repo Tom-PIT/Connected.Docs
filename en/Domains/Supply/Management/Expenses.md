@@ -11,7 +11,28 @@ This list helps maintain consistency by storing all expenses in one place, makin
 
 To access this code list, go to **Supply / Management / Expenses** in the [navigation](../../../Common/UI/Navigation.md).
 
-## Schema
+## Management
+
+### List of expenses
+
+The list displays all defined expenses along with their default net item price.
+
+![Expenses list](../Images/ExpensesListV3.png "Expenses list")
+
+Each record includes a status indicator to the left of its name:  
+- **Blue** indicates the expense is **enabled**  
+- **Gray** indicates the expense is **disabled**
+
+### Filters
+
+The left sidebar contains two filters:
+
+- **Enabled**  
+- **Disabled**
+
+These filters control whether the list shows active or inactive expense entries.
+
+## Fields
 
 <details open markdown="1">
 <summary><strong>General</strong></summary>
@@ -53,27 +74,6 @@ To access this code list, go to **Supply / Management / Expenses** in the [navig
 | **Ignore for financial stock** | The expense is recorded but not included in the financial value of stock when processing invoices. |
 
 </details>
-
-## Management
-
-### List of expenses
-
-The list displays all defined expenses along with their default net item price.
-
-![Expenses list](../Images/ExpensesListV3.png "Expenses list")
-
-Each record includes a status indicator to the left of its name:  
-- **Blue** indicates the expense is **enabled**  
-- **Gray** indicates the expense is **disabled**
-
-### Filters
-
-The left sidebar contains two filters:
-
-- **Enabled**  
-- **Disabled**
-
-These filters control whether the list shows active or inactive expense entries.
 
 ## Actions
 

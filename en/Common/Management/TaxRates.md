@@ -16,15 +16,6 @@ To open the list, go to the **Management** section of the following domains:
 - **Sales**
 - **Supply**
 
-## Schema
-
-| Field | Description |
-|-------|-------------|
-| **Name** | Descriptive name of the tax rate. For example, Standard tax rate 22 or Reduced tax rate 9.5. |
-| **Tax rate (%)** | Numeric tax percentage applied, for example **22** or **9.5**. |
-| **Active** | Indicates whether the tax rate is currently in use. Inactive tax rates cannot be selected in new entries, but remain visible in history. |
-| **Ledger – Debit/Credit** | General ledger account selected from the [**Chart of accounts**](../../Domains/Accounting/Management/Ledger/ChartOfAccounts.md) that is debited/credited when a tax amount is posted using this tax rate. |
-
 ## Management
 
 ### List of tax rates
@@ -39,6 +30,15 @@ Each record includes a status indicator to the left of its name:
 
 The list displays each tax rate’s name and the applicable percentage. A search field is available in the upper-right corner to help filter the list.
 
+## Fields
+
+| Field | Description |
+|-------|-------------|
+| **Name** | Descriptive name of the tax rate. For example, Standard tax rate 22 or Reduced tax rate 9.5. |
+| **Tax rate (%)** | Numeric tax percentage applied, for example **22** or **9.5**. |
+| **Active** | Indicates whether the tax rate is currently in use. Inactive tax rates cannot be selected in new entries, but remain visible in history. |
+| **Ledger – Debit/Credit** | General ledger account selected from the [**Chart of accounts**](../../Domains/Accounting/Management/Ledger/ChartOfAccounts.md) that is debited/credited when a tax amount is posted using this tax rate. |
+
 ## Actions
 
 ### Add a new tax rate
@@ -50,7 +50,7 @@ To create a new tax rate, follow these steps:
 3. Click **Add** to save the new tax rate or **Cancel** to return to the list view.
 
 > [!NOTE]
-> For more details on the fields, see the [**Schema**](#schema) section above.
+> For more details on the fields, see the [**Fields**](#fields) section.
 
 ![Add new tax rate](../Images/TaxRatesNew.png "Add new tax rate")
 

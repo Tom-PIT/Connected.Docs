@@ -14,7 +14,15 @@ Each contact includes a **Job title**, selected from the predefined [**Job title
 
 ![Contacts button](../Images/ContactsButton.png "Contacts button") 
 
-## Schema
+## List view
+
+The Contacts list displays all contacts linked to the selected Business directory entry.
+
+![Contacts list](../Images/ContactsList.png "Contacts list")
+
+Use the filters on the left (**Enabled / Disabled**) to show only active or inactive contacts.
+
+## Fields
 
 | Field | Description |
 |-------|-------------|
@@ -28,14 +36,6 @@ Each contact includes a **Job title**, selected from the predefined [**Job title
 | **Tags** | Classification tags used to group or filter contacts. |
 | **Active** | Indicates whether the contact can be selected in documents. |
 
-## List view
-
-The Contacts list displays all contacts linked to the selected Business directory entry.
-
-![Contacts list](../Images/ContactsList.png "Contacts list")
-
-Use the filters on the left (**Enabled / Disabled**) to show only active or inactive contacts.
-
 ## Actions
 
 ### Add a new contact
@@ -48,7 +48,7 @@ To create a new contact, follow these steps:
 3. Click **Add** to create the new contact or **Cancel** to return to the list view.
 
 > [!NOTE]
-> For more details on the fields, see the [**Schema**](#schema) section above.
+> For more details on the fields, see the [**Fields**](#fields) section.
 
 ![New contact](../Images/ContactsNew.png "New contact")
 

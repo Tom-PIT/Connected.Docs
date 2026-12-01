@@ -12,13 +12,6 @@ To access this screen, go to **Sales / Management / External code sets** in the 
 > [!NOTE]
 > External code sets do not enforce a specific meaning by themselves. Their interpretation depends on how they are referenced in other documents or integrations.
 
-## Schema
-
-| Field | Description |
-|------|------------|
-| Code | Unique identifier of the external code set. Used for references and integrations. |
-| Name | Human-readable description explaining the purpose of the code set. |
-
 ## Management
 
 ### List view
@@ -32,6 +25,13 @@ Each row shows:
 The list supports searching by code or name.
 
 ![External code sets list](../Images/ExternalCodeSetsList.png)
+
+## Fields
+
+| Field | Description |
+|------|------------|
+| Code | Unique identifier of the external code set. Used for references and integrations. |
+| Name | Human-readable description explaining the purpose of the code set. |
 
 ## Actions
 
