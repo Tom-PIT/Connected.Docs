@@ -13,7 +13,28 @@ Ko so materiali posojeni, postanejo **rezervirani** in niso na voljo za druge op
 
 Za dostop do **Posoj** pojdite na **Logistika / Dokumenti / Posoje** v [navigaciji](../../../Skupno/UI/Navigacija.md).
 
-## Shema
+## Seznam dokumentov posoje
+
+Stran **Posoje** prikazuje vse dokumente posoje. 
+
+![Seznam posoj](../Images/LoansListSL.png "Seznam posoj")
+
+Seznam lahko filtrirate z iskalnikom ali z levim stranskim menijem:
+
+- **Datumi dokumentov**
+- **Pogled**
+  - *Osnutki* — dokumenti, ki še niso objavljeni  
+  - *Potrjeni* — potrjeni in zaključeni dokumenti
+- **Avtor**
+- **Skladišče**
+
+Barvni indikator ob dokumentu prikazuje njegovo stanje:
+- **Zelena** — objavljeno  
+- **Siva** — osnutek
+
+S klikom na dokument odprete njegov podroben pregled.
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Dokument</strong></summary>
@@ -40,27 +61,6 @@ Za dostop do **Posoj** pojdite na **Logistika / Dokumenti / Posoje** v [navigaci
 | **Količina** | Količina, ki se posodi. Pred shranjevanjem jo je potrebno urediti. |
 
 </details>
-
-## Seznam dokumentov posoje
-
-Stran **Posoje** prikazuje vse dokumente posoje. 
-
-![Seznam posoj](../Images/LoansListSL.png "Seznam posoj")
-
-Seznam lahko filtrirate z iskalnikom ali z levim stranskim menijem:
-
-- **Datumi dokumentov**
-- **Pogled**
-  - *Osnutki* — dokumenti, ki še niso objavljeni  
-  - *Potrjeni* — potrjeni in zaključeni dokumenti
-- **Avtor**
-- **Skladišče**
-
-Barvni indikator ob dokumentu prikazuje njegovo stanje:
-- **Zelena** — objavljeno  
-- **Siva** — osnutek
-
-S klikom na dokument odprete njegov podroben pregled.
 
 ## Dejanja
 

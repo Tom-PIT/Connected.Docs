@@ -16,17 +16,6 @@ Opredelite **analize ali preizkuse**, ki se lahko izvajajo na materialih (npr. k
 
 Za dostop do **Analize materialov** pojdite na **Logistika / Upravljanje / Analiza materialov** v [navigaciji](../../../Skupno/UI/Navigacija.md).
 
-## Shema
-
-| Polje | Opis |
-|-------|------|
-| **Tip** | Tip materiala (izdelek, polizdelek, surovina ali repro material) (obvezno). |
-| **[Material](../../Sredstva/Materiali/README.md)** | Konkreten material, za katerega velja analiza (obvezno). |
-| **Tip preverjanja** | Način izvedbe analize: **Privzeto preverjanje** ali **Kontrolna lista** (obvezno). |
-| **Navodila** | Postopek in kriteriji sprejemljivosti za izvedbo analize. Prikažejo se, ko je tip preverjanja **Privzeto preverjanje** (obvezno za ta tip). |
-| **Kontrolna lista** | Kontrolna lista, ki se uporabi za izvedbo analize. Prikaže se namesto polja **Navodila**, ko je tip preverjanja **Kontrolna lista** (obvezno za ta tip). |
-| **Omogočeno** | Določa, ali je analiza na voljo za izbor. Privzeto označeno. |
-
 ## Seznamski pogled
 
 Seznam prikazuje vse definirane analize skupaj z njihovim **Tipom**, **Materialom** in stanjem **Omogočeno**. Pri analizah s tipom preverjanja **Kontrolna lista** seznam prikaže tudi uporabljeno kontrolno listo.  
@@ -37,6 +26,17 @@ Za filtriranje po tipu ali materialu uporabite iskalno polje.
 Vsak zapis vsebuje indikator stanja na levi strani imena:
 - **Modra** barva označuje, da je analiza aktivna
 - **Siva** barva označuje, da je analiza neaktivna
+
+## Polja
+
+| Polje | Opis |
+|-------|------|
+| **Tip** | Tip materiala (izdelek, polizdelek, surovina ali repro material) (obvezno). |
+| **[Material](../../Sredstva/Materiali/README.md)** | Konkreten material, za katerega velja analiza (obvezno). |
+| **Tip preverjanja** | Način izvedbe analize: **Privzeto preverjanje** ali **Kontrolna lista** (obvezno). |
+| **Navodila** | Postopek in kriteriji sprejemljivosti za izvedbo analize. Prikažejo se, ko je tip preverjanja **Privzeto preverjanje** (obvezno za ta tip). |
+| **Kontrolna lista** | Kontrolna lista, ki se uporabi za izvedbo analize. Prikaže se namesto polja **Navodila**, ko je tip preverjanja **Kontrolna lista** (obvezno za ta tip). |
+| **Omogočeno** | Določa, ali je analiza na voljo za izbor. Privzeto označeno. |
 
 ## Dejanja
 

@@ -1,6 +1,6 @@
 <!-- app_route: /sales/documents/debit-notes -->
 <!-- app_label: Terećenja -->
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/hr/Domene/Prodaja/Dokumenti/Terecenja.md -->
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/Prodaja/Dokumenti/Terecenja/ -->
 <!-- canonical_source_title: Terećenja -->
 
 # Terećenja
@@ -27,7 +27,30 @@ Terećenja se koriste nakon što je izlazni račun već izdan:
 
 Terećenja utječu samo na računovodstvo i ne utječu na stanje zaliha.
 
-## Shema
+## Upravljanje
+
+Terećenja mogu imati statuse **Nacrt** i **Potvrđeno**.
+
+### Pregled
+
+Popis terećenja može se filtrirati prema:
+
+- **Datumima dokumenta**
+- **Pogledu** (Nacrt / Potvrđeno)
+- **Kupcu**
+
+Svaki red prikazuje:
+
+- Kupca
+- Oznaku dokumenta
+- Datum dokumenta
+- Iznos terećenja
+
+Dokumenti u statusu **Nacrt** mogu se uređivati, dok su **Potvrđena** terećenja zaključana osim u slučaju storna.
+
+![Popis terećenja](../Images/DebitNotesListHR.png)
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Dokument</strong></summary>
@@ -88,29 +111,6 @@ Terećenja utječu samo na računovodstvo i ne utječu na stanje zaliha.
 | **Vrijednost** | Ukupna vrijednost stavke, uključujući porezne iznose i konačni iznos s PDV-om. |
 
 </details>
-
-## Upravljanje
-
-Terećenja mogu imati statuse **Nacrt** i **Potvrđeno**.
-
-### Pregled
-
-Popis terećenja može se filtrirati prema:
-
-- **Datumima dokumenta**
-- **Pogledu** (Nacrt / Potvrđeno)
-- **Kupcu**
-
-Svaki red prikazuje:
-
-- Kupca
-- Oznaku dokumenta
-- Datum dokumenta
-- Iznos terećenja
-
-Dokumenti u statusu **Nacrt** mogu se uređivati, dok su **Potvrđena** terećenja zaključana osim u slučaju storna.
-
-![Popis terećenja](../Images/DebitNotesListHR.png)
 
 ## Radnje
 

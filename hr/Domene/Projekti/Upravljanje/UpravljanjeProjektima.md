@@ -1,6 +1,6 @@
 <!-- app_route: /projects/management/projects -->
 <!-- app_label: Upravljanje projektima -->
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/hr/Domene/Projekti/Upravljanje/UpravljanjeProjektima.md -->
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/Projekti/Upravljanje/UpravljanjeProjektima/ -->
 <!-- canonical_source_title: Upravljanje projektima -->
 
 # Upravljanje projektima
@@ -8,21 +8,6 @@
 Upravljanje projektima služi za **izradu, konfiguriranje i održavanje projekata**. Projekti definiraju strukturirani okvir za zadatke, vremenske rokove, odgovornosti i praćenje napretka, a mogu se prikazati i pomoću **Kanban ploča**.
 
 Upravljanju projektima pristupate u [navigaciji](../../../Zajednicko/UI/Navigacija.md) na način da idete na **Projekti / Upravljanje / Projekti**.
-
-## Shema
-
-| Polje | Opis |
-|-------------------|---------------------------------------------|
-| **Ime** | Naziv projekta (obavezno) |
-| **Opis** | Kratki opis projekta |
-| **Status** | Trenutni status projekta (Na čekanju, Aktivan, Zatvoren) |
-| **Voditelj projekta** | Odgovorna osoba |
-| **Prioritet** | Prioritet projekta |
-| **Datum početka** | Planirani datum početka |
-| **Datum završetka** | Planirani datum završetka |
-| **Dodijeljeni članovi** | Korisnici uključeni u projekt |
-| **Oznake** | Neobavezna klasifikacija |
-| **Kupac** | Kupac povezan s projektom |
 
 ## Prikaz popisa
 
@@ -45,13 +30,28 @@ S lijeve strane popisa projekte možete filtrirati po:
 
 Polje za pretraživanje omogućuje filtriranje po šifri ili nazivu projekta.
 
+## Polja
+
+| Polje | Opis |
+|-------------------|---------------------------------------------|
+| **Ime** | Naziv projekta (obavezno) |
+| **Opis** | Kratki opis projekta |
+| **Status** | Trenutni status projekta (Na čekanju, Aktivan, Zatvoren) |
+| **Voditelj projekta** | Odgovorna osoba |
+| **Prioritet** | Prioritet projekta |
+| **Datum početka** | Planirani datum početka |
+| **Datum završetka** | Planirani datum završetka |
+| **Dodijeljeni članovi** | Korisnici uključeni u projekt |
+| **Oznake** | Neobavezna klasifikacija |
+| **Kupac** | Kupac povezan s projektom |
+
 ## Radnje
 
 ### Izrada novog projekta
 
 Kliknite [akcijski gumb](../../../Zajednicko/UI/AkcijskiGumb.md) da izradite novi projekt.
 
-Pri izradi ili uređivanju projekta dostupna su polja opisana u odjeljku [**Shema**](#shema) iznad.
+Pri izradi ili uređivanju projekta dostupna su polja opisana u odjeljku [**Polja**](#polja).
 
 ![Dodaj projekt](../Images/ProjectsManagementNewHR.png "Dodaj projekt")
 

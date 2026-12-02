@@ -1,6 +1,6 @@
 <!-- app_route: /configuration/customer-support/notifications -->
 <!-- app_label: Postavke obavijesti -->
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/hr/Domene/KorisnickaPodrska/Upravljanje/PostavkeObavijesti.md -->
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/KorisnickaPodrska/Upravljanje/PostavkeObavijesti/ -->
 <!-- canonical_source_title: Postavke obavijesti -->
 
 # Postavke obavijesti
@@ -11,14 +11,13 @@ Do ovog ekrana dolazite tako da u [navigaciji](../../../Zajednicko/UI/Navigacija
 
 ![Postavke obavijesti](../Images/NotificationSettingsHR.png "Postavke obavijesti")
 
-## Shema
+## Polja
 
 | Polje | Opis |
 |------|------------|
 | **Područje** | Odabire područje za koje se konfiguriraju postavke obavijesti. Svako područje ima vlastite, neovisne postavke. |
 | **Učestalost obavijesti** | Određuje koliko se često šalju obavijesti o promjenama prijava. |
 | **Pretplati se** | Određuje za koje se prijave korisnik pretplaćuje na obavijesti. |
-
 ## Ponašanje po području
 
 Postavke obavijesti vezane su uz **odabrano područje**:

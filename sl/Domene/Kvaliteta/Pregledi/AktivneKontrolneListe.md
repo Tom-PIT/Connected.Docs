@@ -13,17 +13,6 @@ Za dostop do tega pogleda se pomaknite na **Kvaliteta / Pogledi / Aktivne kontro
 
 Ta pogled ponuja seznam vseh trenutno aktivnih (nedokončanih) kontrolnih list v realnem času. Namenjen je osebju v proizvodnji, vzdrževalnemu osebju in nadzornikom za hiter pregled, katere kontrolne liste zahtevajo pozornost.
 
-## Shema
-
-| Polje | Opis |
-|------|------|
-| **Kontrolna lista** | Šifra in ime kontrolne liste, ki se izvaja; prikazuje trenutno fazo prek statusne oznake (npr. Na začetku). |
-| **Dokument** | Vrsta in koda izvornega dokumenta: [Proizvodni nalog](../../Proizvodnja/Dokumenti/ProizvodniNalogi.md) ali [Vzdrževalni nalog](../../Vzdrzevanje/Dokumenti/VzdrzevalniNalogi.md). |
-| **Operacija** | Šifra in ime operacije, povezane z izvajanjem kontrolne liste. |
-| **Izdelek** | Ime in koda izdelka, povezana z operacijo (v proizvodnih kontekstih). |
-| [**Organizacijska enota**](../../Proizvodnja/Upravljanje/OrganizacijskeEnote.md) | Enota, odgovorna za izvajanje (npr. Montaža, Elektro vzdrževanje). |
-| **Oprema** | Prikazano za kontrolne liste, povezane z vzdrževanjem; oprema, ki se vzdržuje ali preverja. |
-
 ## Seznam aktivnih kontrolnih list
 
 ![Seznam aktivnih kontrolnih list](../Images/ActiveChecklistsListSL.png "Seznam aktivnih kontrolnih list")
@@ -58,6 +47,17 @@ Stran za pregled kontrolne liste prikazuje trenutno **šifro** in **ime** kontro
 ![Urejanje kontrolne liste – aktivne kontrolne liste](../Images/ActiveChecklistsChecklistEditSL.png "Urejanje kontrolne liste")
 
 Tipična postavitev vključuje seznam kontrolnih točk z zahtevanimi vnosi (potrditve, meritve, tolerance).
+
+## Polja
+
+| Polje | Opis |
+|------|------|
+| **Kontrolna lista** | Šifra in ime kontrolne liste, ki se izvaja; prikazuje trenutno fazo prek statusne oznake (npr. Na začetku). |
+| **Dokument** | Vrsta in koda izvornega dokumenta: [Proizvodni nalog](../../Proizvodnja/Dokumenti/ProizvodniNalogi.md) ali [Vzdrževalni nalog](../../Vzdrzevanje/Dokumenti/VzdrzevalniNalogi.md). |
+| **Operacija** | Šifra in ime operacije, povezane z izvajanjem kontrolne liste. |
+| **Izdelek** | Ime in koda izdelka, povezana z operacijo (v proizvodnih kontekstih). |
+| [**Organizacijska enota**](../../Proizvodnja/Upravljanje/OrganizacijskeEnote.md) | Enota, odgovorna za izvajanje (npr. Montaža, Elektro vzdrževanje). |
+| **Oprema** | Prikazano za kontrolne liste, povezane z vzdrževanjem; oprema, ki se vzdržuje ali preverja. |
 
 ## Meni
 

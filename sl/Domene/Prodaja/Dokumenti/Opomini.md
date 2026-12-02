@@ -20,7 +20,23 @@ Tipičen potek:
 
 Opomini so informativni in služijo kot formalno opozorilo, ne pa kot nadomestilo za račun.
 
-## Shema
+## Upravljanje
+
+### Seznam
+
+Seznam opominov omogoča pregled vseh dokumentov, razdeljenih v skupini:
+
+- **Osnutki** – Dokument še ni objavljen; vsa polja so prosto uredljiva.
+- **Obdelan** – Dokument je objavljen; ni ga mogoče izbrisati ali urejati.
+
+![Seznam opominov](../Images/OverdueRemindersListSL.png "Seznam opominov")
+
+Filtri na levi strani omogočajo omejevanje seznama po:
+- **Datumih dokumentov**
+- **Statusu**
+- **Stranki**
+
+## Polja
 <details open markdown="1">
 <summary><strong>Dokument</strong></summary>
 
@@ -48,22 +64,6 @@ Opomini so informativni in služijo kot formalno opozorilo, ne pa kot nadomestil
 | [**Tečaj**](../Upravljanje/MenjalniTecaji.md) | Tečaj alternativne valute glede na privzeto valuto. |
 | **Dobava – Podjetje / Naslov** | Dobavni podatki stranke, povzeti iz [Poslovnega imenika](../../../Skupno/Upravljanje/PoslovniImenik.md). |
 </details>
-
-## Upravljanje
-
-### Seznam
-
-Seznam opominov omogoča pregled vseh dokumentov, razdeljenih v skupini:
-
-- **Osnutki** – Dokument še ni objavljen; vsa polja so prosto uredljiva.
-- **Obdelan** – Dokument je objavljen; ni ga mogoče izbrisati ali urejati.
-
-![Seznam opominov](../Images/OverdueRemindersListSL.png "Seznam opominov")
-
-Filtri na levi strani omogočajo omejevanje seznama po:
-- **Datumih dokumentov**
-- **Statusu**
-- **Stranki**
 
 ## Dejanja
 

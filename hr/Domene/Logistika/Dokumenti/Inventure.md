@@ -1,6 +1,6 @@
 <!-- app_route: /warehouse/documents/inventories --> 
 <!-- app_label: Inventure --> 
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/hr/Domene/Logistika/Dokumenti/Inventure.md --> 
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/Logistika/Dokumenti/Inventure/ --> 
 <!-- canonical_source_title: Inventure -->
 
 # Inventure
@@ -14,7 +14,29 @@ Inventura se provodi za pojedinu skladišnu lokaciju i prikazuje sve materijale 
 
 Za pristup dokumentu **Inventure** idite na **Logistika / Dokumenti / Inventure** u [navigaciji](../../../Zajednicko/UI/Navigacija.md).
 
-## Shema
+## Pregled inventura
+
+Stranica **Inventure** prikazuje sve inventurne dokumente.
+
+Popis možete filtrirati pomoću lijevog panela:
+
+- **Datumi dokumenata**
+- **Pogled**
+    - **Nacrti** — dokumenti koji još nisu objavljeni.
+    - **Obrađeni** — objavljene inventure.
+- **Autor**
+- **Skladište**
+
+Boja indikatora uz dokument označava njegov status:
+
+- **Zelena** — obrađen dokument.
+- **Siva** — nacrt.
+
+Kliknite dokument za pregled njegovih pojedinosti.
+
+![Inventure](../Images/InventoriesHR.png "Inventure")
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Dokument</strong></summary>
@@ -39,28 +61,6 @@ Za pristup dokumentu **Inventure** idite na **Logistika / Dokumenti / Inventure*
 | **Stvarno** | Fizički utvrđena količina. Ovo polje moguće je uređivati. |
 
 </details>
-
-## Pregled inventura
-
-Stranica **Inventure** prikazuje sve inventurne dokumente.
-
-Popis možete filtrirati pomoću lijevog panela:
-
-- **Datumi dokumenata**
-- **Pogled**
-    - **Nacrti** — dokumenti koji još nisu objavljeni.
-    - **Obrađeni** — objavljene inventure.
-- **Autor**
-- **Skladište**
-
-Boja indikatora uz dokument označava njegov status:
-
-- **Zelena** — obrađen dokument.
-- **Siva** — nacrt.
-
-Kliknite dokument za pregled njegovih pojedinosti.
-
-![Inventure](../Images/InventoriesHR.png "Inventure")
 
 ## Akcije
 

@@ -15,15 +15,6 @@ To open the list, go to **Management / Countries** in one of the following domai
 - **Sales**
 - **Supply**
 
-## Schema
-
-| Field | Description |
-|-------|--------------|
-| **Name** | Country name. For example, Slovenia or **Austria** (Mandatory). |
-| **LCID** | Localization identifier used to set the language and regional specifics of the country. |
-| **ISO Alpha-2 code** | International standard country code. For example, **SI** for Slovenia or **AT** for Austria. |
-| **Active** | Indicates whether the country is active. Inactive countries cannot be used for new entries, but they remain visible in the history. |
-
 ## Management
 
 ### List of countries
@@ -41,6 +32,15 @@ Each record displays a tag representing **associated data** — [Postal codes](P
 Clicking this tag opens the interface for managing the related data linked to the selected country.
 
 ![Editing Postal Codes](../Images/PostalCodesButton.png "Editing Postal Codes")
+
+## Fields
+
+| Field | Description |
+|-------|--------------|
+| **Name** | Country name. For example, Slovenia or **Austria** (Mandatory). |
+| **LCID** | Localization identifier used to set the language and regional specifics of the country. |
+| **ISO Alpha-2 code** | International standard country code. For example, **SI** for Slovenia or **AT** for Austria. |
+| **Active** | Indicates whether the country is active. Inactive countries cannot be used for new entries, but they remain visible in the history. |
 
 ## Actions
 
@@ -85,7 +85,7 @@ To create a new country record, follow these steps:
 3. Click **Add** to create the record or **Cancel** to return to the list view without saving.
 
 > [!NOTE]
-> For more details on the fields, see the [**Schema**](#schema) section above. 
+> For more details on the fields, see the [**Fields**](#fields) section. 
 
 ![New Country](../Images/NewCountry.png "New Country")
 
@@ -93,7 +93,7 @@ To create a new country record, follow these steps:
 
 To edit an existing country, follow these steps:
 
-1. Click the country's **Name** in the list. The interface switches to edit mode, displaying the existing values for modification.
+1. Click the country’s **Name** in the list. The interface switches to edit mode, displaying the existing values for modification.
 2. Make the necessary changes.
 3. Click **Save** to confirm changes or **Cancel** to discard them.
 
@@ -101,7 +101,7 @@ To edit an existing country, follow these steps:
 
 To delete a country, follow these steps:
 
-1. Click the country's **Name** in the list. The interface switches to edit mode, displaying the existing values for modification.
+1. Click the country’s **Name** in the list. The interface switches to edit mode, displaying the existing values for modification.
 2. Click **Delete** in the edit screen to open a confirmation dialog. If confirmed, the entry is permanently removed; otherwise, the system keeps the record unchanged.
 
 > [!NOTE]

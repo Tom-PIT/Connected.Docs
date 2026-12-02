@@ -38,7 +38,44 @@ flowchart LR
 >Your company may follow all steps or only some of them, depending on the type of business (for example, service companies may not use Delivery notes).
 
 
-## Schema
+## Management
+
+### Document states
+
+Documents move through several possible states during their lifecycle:
+
+- **Draft** – The document is not yet published. All fields can be edited freely.
+- **Committed** – The document has been published. It cannot be deleted or freely modified.
+    - **Available** – The document is valid and ready for further processing.
+    - **In completion** – The document is partially processed (for example, partially delivered or received).
+    - **Completed** – All actions related to the document have been fully executed.
+
+### List view
+
+The list shows all sales orders with their current status and delivery dates.
+
+At the top of the list, the system displays real-time summary indicators based on the currently applied filters from the left sidebar. The following indicators are available:
+
+- **Late sales orders** – Sales orders whose planned delivery date has passed and are not yet completed.
+- **Total cost** – The aggregated total value of all sales orders included in the active filter.
+
+**Drafts:**
+
+![Sales orders – Drafts](../Images/SalesOrdersListDrafts.png)
+
+**Available (published):**
+
+![Sales orders – Available](../Images/SalesOrdersListAvailable.png)
+
+Filters include:
+
+- **Document dates**
+- **Drafts**
+- **Committed:** Available, In completion, Completed
+- **Customer**
+- **Search bar**
+
+## Fields
 
 <details open markdown="1">
 <summary><strong>Document</strong></summary>
@@ -97,43 +134,6 @@ flowchart LR
 | **Intrastat – Statistical value** | Declared statistical value of goods for Intrastat reporting. |
 
 </details>
-
-## Management
-
-### Document states
-
-Documents move through several possible states during their lifecycle:
-
-- **Draft** – The document is not yet published. All fields can be edited freely.
-- **Committed** – The document has been published. It cannot be deleted or freely modified.
-    - **Available** – The document is valid and ready for further processing.
-    - **In completion** – The document is partially processed (for example, partially delivered or received).
-    - **Completed** – All actions related to the document have been fully executed.
-
-### List view
-
-The list shows all sales orders with their current status and delivery dates.
-
-At the top of the list, the system displays real-time summary indicators based on the currently applied filters from the left sidebar. The following indicators are available:
-
-- **Late sales orders** – Sales orders whose planned delivery date has passed and are not yet completed.
-- **Total cost** – The aggregated total value of all sales orders included in the active filter.
-
-**Drafts:**
-
-![Sales orders – Drafts](../Images/SalesOrdersListDrafts.png)
-
-**Available (published):**
-
-![Sales orders – Available](../Images/SalesOrdersListAvailable.png)
-
-Filters include:
-
-- **Document dates**
-- **Drafts**
-- **Committed:** Available, In completion, Completed
-- **Customer**
-- **Search bar**
 
 ## Actions
 

@@ -1,6 +1,6 @@
 <!-- app_route: /management/contacts/companies -->
 <!-- app_label: Poslovni imenik -->
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/hr/Zajednicko/Upravljanje/PoslovniImenik.md -->
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Zajednicko/Upravljanje/PoslovniImenik/ -->
 <!-- canonical_source_title: Poslovni imenik -->
 
 # Poslovni imenik
@@ -15,33 +15,6 @@ Za otvaranje šifrarnika idite na **Upravljanje / Poslovni imenik** u jednoj od 
 - **Logistika**
 - **Prodaja**
 - **Nabava**
-
-## Shema
-
-| Polje | Opis |
-|-------|------|
-| **Ime** | Puni naziv poslovnog partnera ili fizičke osobe, primjerice **ACME d.o.o.** ili **John Smith** (obavezno). |
-| **Oznaka** | Interna oznaka koja osigurava jedinstvenu identifikaciju zapisa. Na primjer, možete koristiti **COK** za *Coca-Colu* ili **ACM** za *ACME d.o.o.* |
-| **Aktivan** | Označava je li zapis aktivan. Neaktivni zapisi ne mogu se koristiti u novim dokumentima. |
-| **Dobavljač** | Označava da poslovni partner ima ulogu dobavljača. |
-| **Kupac** | Označava da poslovni partner ima ulogu kupca. |
-| **Kooperant** | Označava da poslovni partner ima ulogu kooperanta. |
-| **Fizička osoba** | Označava da zapis predstavlja fizičku osobu. |
-| **Ulica** | Ulica i kućni broj poslovnog partnera. |
-| [**Država**](Drzave.md) | Država u kojoj se nalazi sjedište poslovnog partnera. |
-| [**Pošta**](PostanskiBrojevi.md) | Poštanski broj i mjesto poslovnog partnera. |
-| **Vrsta** | Određuje porezni status poslovnog partnera (pogledajte opis u nastavku). |
-| **OIB/Porezni broj** | Porezni identifikacijski broj, primjerice **HR12345678901**. |
-| **Matični broj** | Matični broj poslovnog partnera. |
-| [**Institucionalni sektor**](../../Domene/KorisnickaPodrska/Upravljanje/InstitucionalniSektori.md) | Institucionalni sektor kojem poslovni partner pripada. |
-| **Oznake** | Oznake koje omogućuju kategorizaciju poslovnih partnera. |
-| **Valuta plaćanja** | Zadana valuta plaćanja koja se koristi u dokumentima. |
-| [**Valuta**](Valute.md) | Valuta povezana s poslovnim partnerom. |
-| **Rabat** | Zadani postotak rabata koji se primjenjuje za poslovnog partnera. |
-| [**Primarni kontakt**](Kontakti.md) | Ime i prezime primarne kontakt osobe. |
-| **Telefon** | Telefonski broj primarne kontakt osobe. |
-| **E-mail** | Adresa e-pošte primarne kontakt osobe. |
-| **Koristi valutu kupca na dokumentima** | Određuje koristi li se valuta poslovnog partnera na dokumentima. |
 
 ## Upravljanje
 
@@ -67,6 +40,33 @@ Polje **Vrsta** određuje porezni status poslovnog partnera. Dostupne vrijednost
 - **Obveznik PDV-a** – Poslovni partner registriran je za PDV te se porezna pravila primjenjuju prema konfiguraciji sustava.
 - **Nije obveznik PDV-a** – Poslovni partner nije obveznik PDV-a te se koriste odgovarajuće porezne stope ili oslobođenja.
 - **Krajnji kupac** – Fizička osoba ili krajnji kupac za kojeg se primjenjuju pravila poslovanja s krajnjim kupcima.
+
+## Polja
+
+| Polje | Opis |
+|-------|------|
+| **Ime** | Puni naziv poslovnog partnera ili fizičke osobe, primjerice **ACME d.o.o.** ili **John Smith** (obavezno). |
+| **Oznaka** | Interna oznaka koja osigurava jedinstvenu identifikaciju zapisa. Na primjer, možete koristiti **COK** za *Coca-Colu* ili **ACM** za *ACME d.o.o.* |
+| **Aktivan** | Označava je li zapis aktivan. Neaktivni zapisi ne mogu se koristiti u novim dokumentima. |
+| **Dobavljač** | Označava da poslovni partner ima ulogu dobavljača. |
+| **Kupac** | Označava da poslovni partner ima ulogu kupca. |
+| **Kooperant** | Označava da poslovni partner ima ulogu kooperanta. |
+| **Fizička osoba** | Označava da zapis predstavlja fizičku osobu. |
+| **Ulica** | Ulica i kućni broj poslovnog partnera. |
+| [**Država**](Drzave.md) | Država u kojoj se nalazi sjedište poslovnog partnera. |
+| [**Pošta**](PostanskiBrojevi.md) | Poštanski broj i mjesto poslovnog partnera. |
+| **Vrsta** | Određuje porezni status poslovnog partnera (pogledajte opis u nastavku). |
+| **OIB/Porezni broj** | Porezni identifikacijski broj, primjerice **HR12345678901**. |
+| **Matični broj** | Matični broj poslovnog partnera. |
+| [**Institucionalni sektor**](../../Domene/KorisnickaPodrska/Upravljanje/InstitucionalniSektori.md) | Institucionalni sektor kojem poslovni partner pripada. |
+| **Oznake** | Oznake koje omogućuju kategorizaciju poslovnih partnera. |
+| **Valuta plaćanja** | Zadana valuta plaćanja koja se koristi u dokumentima. |
+| [**Valuta**](Valute.md) | Valuta povezana s poslovnim partnerom. |
+| **Rabat** | Zadani postotak rabata koji se primjenjuje za poslovnog partnera. |
+| [**Primarni kontakt**](Kontakti.md) | Ime i prezime primarne kontakt osobe. |
+| **Telefon** | Telefonski broj primarne kontakt osobe. |
+| **E-mail** | Adresa e-pošte primarne kontakt osobe. |
+| **Koristi valutu kupca na dokumentima** | Određuje koristi li se valuta poslovnog partnera na dokumentima. |
 
 ## Radnje
 

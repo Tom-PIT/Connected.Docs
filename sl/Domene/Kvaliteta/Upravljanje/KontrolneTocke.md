@@ -17,7 +17,15 @@ Za dostop do kontrolnih točk pojdite na **Kakovost / Upravljanje / Kontrolne li
 > [!TIP]
 > Za praktičen primer ustvarjanja kontrolne liste in različnih tipov kontrolnih točk si oglejte [**Kako ustvariti kontrolno listo kakovosti**](KontrolniListUstvarjanje.md).
 
-## Shema
+## Seznam kontrolnih točk
+
+Seznam prikazuje vse kontrolne točke, povezane z izbranim kontrolnim seznamom, razvrščene po **Vrstnem redu**.
+
+![Seznam kontrolnih točk](../Images/CheckpointsList.png)
+
+Za iskanje uporabite iskalno polje, ki omogoča filtriranje po nazivu ali šifri.
+
+## Polja
 
 | Polje | Opis |
 |------|------|
@@ -29,14 +37,6 @@ Za dostop do kontrolnih točk pojdite na **Kakovost / Upravljanje / Kontrolne li
 | **Neobvezno** | Določa, ali je kontrolno točko dovoljeno preskočiti med izvajanjem. |
 | **Tip** | Določa vrsto vnosa izvajalca:<br>• **Besedilo** – prosti besedilni vnos<br>• **[Označi](#tip-oznaci)** – potrditveno polje (da / ne)<br>• **Priponka** – zahteva nalaganje datoteke (slika, PDF …)<br>• **[Seznam](#tip-seznam)** – izbor ene ali več vrednosti s seznama<br>• **[Številka](#tip-stevilka)** – številčni vnos |
 | **Navodila** | Dodatna navodila, prikazana izvajalcu med izvajanjem kontrole. |
-
-## Seznam kontrolnih točk
-
-Seznam prikazuje vse kontrolne točke, povezane z izbranim kontrolnim seznamom, razvrščene po **Vrstnem redu**.
-
-![Seznam kontrolnih točk](../Images/CheckpointsList.png)
-
-Za iskanje uporabite iskalno polje, ki omogoča filtriranje po nazivu ali šifri.
 
 ## Dodati novo kontrolno točko
 

@@ -1,6 +1,6 @@
 <!-- app_route: /logistics/documents/material-requests -->
 <!-- app_label: Material requests -->
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/hr/Domene/Proizvodnja/Dokumenti/MaterialRequests.md -->
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/Proizvodnja/Dokumenti/MaterialRequests/ -->
 <!-- canonical_source_title: Material requests -->
 
 # Material requests
@@ -24,7 +24,26 @@ flowchart LR
   class MR current
 ```
 
-## Shema
+## Upravljanje
+
+### Stanja dokumenta
+
+Material request je u jednom od četiri stanja:
+
+- **Drafts** – zahtjev se priprema. Nacrte je moguće urediti i izbrisati.
+- **Available** – zahtjev je objavljen, a skladište može postupati po njemu.
+- **In completion** – zahtjev je djelomično premješten. Dokument međuskladišnog prometa premjestio je dio materijala, ali ne sve. Preostala količina ostaje na zahtjevu.
+- **Completed** – zahtjev je dovršen. Pritisnite **COMPLETE** da zahtjev postavite u ovo stanje, čak i ako neki materijali još nisu premješteni.
+
+![Material request u stanju In completion](../Images/ZahtjeviZaMaterijalVZaklucevanju.png "Material request u stanju In completion")
+
+### Pogled popisa
+
+Popis Material requests prikazuje sve zahtjeve, razvrstane po stanjima u lijevom bočnom stupcu: **Drafts**, **Available**, **In completion** i **Completed**. Zadnja tri su zajedno pod skupinom **OBRAĐEN**. Dokument možete potražiti u polju **Pretraživanje** ili filtrirati popis pomoću lijevog bočnog stupca. Filtri rade isto kao na stranici [**Primke**](../../Logistika/Dokumenti/Primke.md). Filtra po skladištu još nema.
+
+![Popis Material requests](../Images/ZahtjeviZaMaterijalSeznam.png "Popis Material requests")
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Document</strong></summary>
@@ -53,25 +72,6 @@ flowchart LR
 
 > [!NOTE]
 > Stavke ne sadrže cijene ni poreze. Material request je zahtjev za zalihom, a ne financijski dokument.
-
-## Upravljanje
-
-### Stanja dokumenta
-
-Material request je u jednom od četiri stanja:
-
-- **Drafts** – zahtjev se priprema. Nacrte je moguće urediti i izbrisati.
-- **Available** – zahtjev je objavljen, a skladište može postupati po njemu.
-- **In completion** – zahtjev je djelomično premješten. Dokument međuskladišnog prometa premjestio je dio materijala, ali ne sve. Preostala količina ostaje na zahtjevu.
-- **Completed** – zahtjev je dovršen. Pritisnite **COMPLETE** da zahtjev postavite u ovo stanje, čak i ako neki materijali još nisu premješteni.
-
-![Material request u stanju In completion](../Images/ZahtjeviZaMaterijalVZaklucevanju.png "Material request u stanju In completion")
-
-### Pogled popisa
-
-Popis Material requests prikazuje sve zahtjeve, razvrstane po stanjima u lijevom bočnom stupcu: **Drafts**, **Available**, **In completion** i **Completed**. Zadnja tri su zajedno pod skupinom **OBRAĐEN**. Dokument možete potražiti u polju **Pretraživanje** ili filtrirati popis pomoću lijevog bočnog stupca. Filtri rade isto kao na stranici [**Primke**](../../Logistika/Dokumenti/Primke.md). Filtra po skladištu još nema.
-
-![Popis Material requests](../Images/ZahtjeviZaMaterijalSeznam.png "Popis Material requests")
 
 ## Akcije
 

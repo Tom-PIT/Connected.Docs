@@ -43,7 +43,7 @@ Ta razdelek omogoča hiter pregled prisotnosti in poteka delovnega dne.
 
 Gumb **Prijava** se uporablja za začetek delovnega časa.
 
-![Time Logs Manage Log In](../Images/TimeLogsManageLogIn.png)
+![Prijava](../Images/TimeLogsManageLogIn.png)
 
 Po kliku se začne beleženje **delovnega časa**, hkrati pa postanejo na voljo dodatne akcije:
 

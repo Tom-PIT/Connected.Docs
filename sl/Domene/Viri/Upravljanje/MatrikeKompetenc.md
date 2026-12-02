@@ -9,7 +9,19 @@ Matrike kompetenc se uporabljajo za definiranje, strukturiranje in spremljanje k
 
 Za dostop do **Matrik kompetenc** pojdite na **Viri / Upravljanje / Matrike kompetenc** v [navigaciji](../../../Skupno/UI/Navigacija.md).
 
-## Shema
+## Upravljanje
+
+### Pregled
+
+Leva stran zaslona prikazuje **drevesno strukturo** vseh matrik kompetenc. Kompetence je mogoče organizirati v kategorije in podkompetence.
+
+![Seznam matrik kompetenc](../Images/CompetenceMatrixesListSL.png "Seznam matrik kompetenc")
+
+Izbira kompetence na desni strani prikaže pogled **Uporabniki**, kjer je mogoče uporabnike dodeliti izbrani kompetenci.
+
+![Uporabniki matrike kompetenc](../Images/CompetenceMatrixesUsersSL.png "Uporabniki matrike kompetenc")
+
+## Polja
 
 | Polje | Opis |
 |------|------|
@@ -26,18 +38,6 @@ Za dostop do **Matrik kompetenc** pojdite na **Viri / Upravljanje / Matrike komp
 |------|------|
 | **Naziv** | Naziv ravni usposobljenosti (na primer: *Osnovno*, *Samostojno*, *Napredno*, *Certificiran upravljavec*). |
 | **Nivo** | Številčni vrstni red plasti. Nižje vrednosti praviloma predstavljajo nižjo raven usposobljenosti. |
-
-## Upravljanje
-
-### Pregled
-
-Leva stran zaslona prikazuje **drevesno strukturo** vseh matrik kompetenc. Kompetence je mogoče organizirati v kategorije in podkompetence.
-
-![Seznam matrik kompetenc](../Images/CompetenceMatrixesListSL.png "Seznam matrik kompetenc")
-
-Izbira kompetence na desni strani prikaže pogled **Uporabniki**, kjer je mogoče uporabnike dodeliti izbrani kompetenci.
-
-![Uporabniki matrike kompetenc](../Images/CompetenceMatrixesUsersSL.png "Uporabniki matrike kompetenc")
 
 ## Ustvariti novo matriko kompetenc
 

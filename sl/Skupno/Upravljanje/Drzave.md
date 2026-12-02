@@ -14,14 +14,6 @@ Za odpiranje seznama pojdite v razdelek **Upravljanje / Države** v naslednjih d
 - **Prodaja**
 - **Nabava**
 - 
-## Shema
-| Polje | Opis |
-|------|------|
-| **Ime** | Ime države, na primer Slovenija ali **Avstrija** (obvezno). |
-| **LCID** | Lokalizacijski identifikator, ki se uporablja za nastavitev jezika in regionalnih posebnosti države. |
-| **ISO šifra (2 znaka)** | Mednarodna standardna koda države (npr. **SI** za Slovenijo ali **AT** za Avstrijo). |
-| **Aktiven** | Označuje, ali je država aktivna. Neaktivnih držav ni mogoče uporabiti za nove vnose, vendar ostanejo vidne v zgodovini. |
-
 ## Upravljanje
 
 ### Seznam držav
@@ -36,6 +28,14 @@ Vsak zapis vključuje indikator stanja levo od imena:
 Vsak zapis prikazuje oznako s **povezanimi podatki** — [Poštne številke](PostneStevilke.md).
 
 Klik na to oznako odpre vmesnik za upravljanje povezanih podatkov za izbrano državo.
+
+## Polja
+| Polje | Opis |
+|------|------|
+| **Ime** | Ime države, na primer Slovenija ali **Avstrija** (obvezno). |
+| **LCID** | Lokalizacijski identifikator, ki se uporablja za nastavitev jezika in regionalnih posebnosti države. |
+| **ISO šifra (2 znaka)** | Mednarodna standardna koda države (npr. **SI** za Slovenijo ali **AT** za Avstrijo). |
+| **Aktiven** | Označuje, ali je država aktivna. Neaktivnih držav ni mogoče uporabiti za nove vnose, vendar ostanejo vidne v zgodovini. |
 
 ## Dejanja
 Kliknite [akcijski gumb](../UI/AkcijskiGumb.md) za prikaz naslednjih dejanj:
@@ -75,7 +75,7 @@ Za ustvarjanje nove države sledite tem korakom:
 3. Kliknite **Dodaj** za ustvarjanje zapisa ali **Prekliči** za vrnitev na seznam brez shranjevanja.
 
 > [!NOTE]
-> Za več podrobnosti o poljih si oglejte zgoraj omenjeno razdelitev [**Shema**](#shema).
+> Za več podrobnosti o poljih si oglejte razdelek [**Polja**](#polja).
 
 ![Nova država](../Images/NewCountrySL.png "Nova država")
 

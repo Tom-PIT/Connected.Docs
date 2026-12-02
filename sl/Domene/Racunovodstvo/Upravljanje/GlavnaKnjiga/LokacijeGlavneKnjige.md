@@ -24,13 +24,6 @@ Lokacija glavne knjige:
 
 Lokacije glavne knjige se običajno uporabljajo za opis, kje se sredstva ali zaloge nahajajo, na primer v proizvodnih prostorih, skladiščih ali pisarnah.
 
-## Shema
-
-| Polje | Opis |
-|------|------|
-| **Šifra** | Kratek tehnični identifikator lokacije glavne knjige. |
-| **Ime** | Opisno ime lokacije glavne knjige. |
-
 ## Seznam
 
 Seznam prikazuje vse definirane lokacije glavne knjige.
@@ -43,6 +36,13 @@ Vsaka vrstica prikazuje:
 - **Ime**
 
 S klikom na lokacijo v seznamu jo odprete v načinu urejanja.
+
+## Polja
+
+| Polje | Opis |
+|------|------|
+| **Šifra** | Kratek tehnični identifikator lokacije glavne knjige. |
+| **Ime** | Opisno ime lokacije glavne knjige. |
 
 ## Dejanja
 

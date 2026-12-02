@@ -1,7 +1,7 @@
 <!-- app_route: /management/common-types/countries -->
 <!-- app_label: Države -->
 <!-- app_navigation_hint: Otvorite **Poslovni imenik**, zatim kliknite na gumb **Poštanski brojevi** za željeni zapis. -->
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/hr/Zajednicko/Upravljanje/PostanskiBrojevi.md -->
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Zajednicko/Upravljanje/PostanskiBrojevi/ -->
 <!-- canonical_source_title: Poštanski brojevi -->
 
 # Poštanski brojevi
@@ -12,14 +12,6 @@ Poštanski brojevi prikazani su kao oznaka uz svaki zapis u šifrarniku **Držav
 
 ![Poštanski brojevi](../Images/PostalCodesButtonHR.png "Poštanski brojevi")
 
-## Shema
-
-| Polje | Opis |
-|-------|------|
-| **Broj** | Vrijednost poštanskog broja (npr. **1000**). |
-| **Ime** | Naziv grada, mjesta ili poštanskog područja. |
-| **Aktivan** | Označava je li poštanski broj dostupan za odabir prilikom unosa adresa. |
-
 ## Upravljanje
 
 ### Popis poštanskih brojeva
@@ -29,6 +21,14 @@ Popis prikazuje sve poštanske brojeve definirane za odabranu državu.
 ![Popis poštanskih brojeva](../Images/PostalCodesListHR.png)
 
 Za prikaz aktivnih ili neaktivnih poštanskih brojeva koristite filtre **Aktivan** i **Neaktivan** na lijevoj strani.
+
+## Polja
+
+| Polje | Opis |
+|-------|------|
+| **Broj** | Vrijednost poštanskog broja (npr. **1000**). |
+| **Ime** | Naziv grada, mjesta ili poštanskog područja. |
+| **Aktivan** | Označava je li poštanski broj dostupan za odabir prilikom unosa adresa. |
 
 ## Radnje
 
@@ -48,7 +48,7 @@ Za dodavanje novog poštanskog broja:
 3. Kliknite **Dodaj** za spremanje ili **Poništi** za odustajanje.
 
 > [!NOTE]
-> Više informacija o pojedinim poljima nalazi se u odjeljku [**Shema**](#shema).
+> Više informacija o pojedinim poljima nalazi se u odjeljku [**Polja**](#polja).
 
 ![Novi poštanski broj](../Images/PostalCodesNewHR.png)
 

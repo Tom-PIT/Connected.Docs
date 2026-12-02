@@ -28,7 +28,31 @@ The amounts shown here represent the **net VAT position** for the selected perio
 - VAT charged on sales  
 - minus VAT deductible on purchases
 
-## Schema
+## List view
+
+The list view displays all created tax returns. Click a row to open the detailed view of a specific tax return.
+
+![Tax returns list](../Images/TaxReturnsList.png)
+
+Published tax returns are marked in green, draft ones in gray.
+
+## Reports and exports
+
+At the top of an open tax return document, quick-access report actions are available.
+
+![Tax return reports](../Images/TaxReturnsReports.png)
+
+Available exports include:
+- **Issued invoices tax book**
+- **Received invoices tax book**
+- **Supply statement** (PDF / XML)
+
+These exports are typically used for:
+- Internal review
+- Archiving
+- Submission to tax authorities
+
+## Fields
 
 <details open markdown="1">
 <summary><strong>Document</strong></summary>
@@ -104,30 +128,6 @@ The amounts shown here represent the **net VAT position** for the selected perio
 | **Excess tax** | VAT surplus that can be refunded or carried forward. |
 
 </details>
-
-## List view
-
-The list view displays all created tax returns. Click a row to open the detailed view of a specific tax return.
-
-![Tax returns list](../Images/TaxReturnsList.png)
-
-Published tax returns are marked in green, draft ones in gray.
-
-## Reports and exports
-
-At the top of an open tax return document, quick-access report actions are available.
-
-![Tax return reports](../Images/TaxReturnsReports.png)
-
-Available exports include:
-- **Issued invoices tax book**
-- **Received invoices tax book**
-- **Supply statement** (PDF / XML)
-
-These exports are typically used for:
-- Internal review
-- Archiving
-- Submission to tax authorities
 
 ## Actions
 

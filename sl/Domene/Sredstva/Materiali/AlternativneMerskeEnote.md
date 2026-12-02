@@ -13,17 +13,6 @@ Za dostop do tega zaslona pojdite na **Sredstva / Materiali / Alternativne mersk
 > [!TIP]
 > Za podrobno predstavitev si oglejte video vodič **[Alternativne merske enote](https://www.youtube.com/watch?v=wPmLquFm8fY)**.
 
-## Shema
-
-| Polje | Opis |
-|------|------|
-| **Tip materiala** | Tip materiala (na primer surovina ali izdelek). |
-| **Entiteta** | Konkreten material, za katerega je definirana alternativna merska enota. |
-| **Osnovna merska enota** | Privzeta merska enota materiala (samo za branje). |
-| **Merska enota** | Alternativna merska enota (na primer kos). |
-| **Delilnik** | Količina, izražena v **osnovni merski enoti**. |
-| **Množilnik** | Količina, izražena v **alternativni merski enoti**. |
-
 ## Upravljanje
 
 Alternativne merske enote se definirajo **na nivoju posameznega materiala**.
@@ -42,6 +31,17 @@ Seznam prikazuje:
 - **Množilnik**
 
 ![Seznam alternativnih merskih enot](../Images/AlternativeMeasureUnitsListSL.png)
+
+## Polja
+
+| Polje | Opis |
+|------|------|
+| **Tip materiala** | Tip materiala (na primer surovina ali izdelek). |
+| **Entiteta** | Konkreten material, za katerega je definirana alternativna merska enota. |
+| **Osnovna merska enota** | Privzeta merska enota materiala (samo za branje). |
+| **Merska enota** | Alternativna merska enota (na primer kos). |
+| **Delilnik** | Količina, izražena v **osnovni merski enoti**. |
+| **Množilnik** | Količina, izražena v **alternativni merski enoti**. |
 
 ## Dejanja
 

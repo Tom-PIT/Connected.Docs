@@ -1,6 +1,6 @@
 <!-- app_route: /management/common-types/external-code-sets -->
 <!-- app_label: Oznake svrha plaćanja -->
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/hr/Domene/Prodaja/Upravljanje/OznakeSvrhaPlacanja.md -->
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/Prodaja/Upravljanje/OznakeSvrhaPlacanja/ -->
 <!-- canonical_source_title: Oznake svrha plaćanja -->
 
 # Oznake svrha plaćanja
@@ -11,13 +11,6 @@ Za pristup ovom dokumentu idite na **Prodaja / Upravljanje / Oznake svrha plaća
 
 > [!NOTE]
 > Značenje pojedine oznake ovisi o načinu na koji se koristi u dokumentima ili integracijama.
-
-## Shema
-
-| Polje | Opis |
-|-------|------|
-| **Oznaka** | Jedinstvena oznaka svrhe plaćanja koja se koristi za identifikaciju. |
-| **Naziv** | Naziv ili opis svrhe plaćanja. |
 
 ## Upravljanje
 
@@ -33,6 +26,13 @@ Svaki zapis prikazuje:
 Pomoću polja **Pretraživanje** možete pretraživati oznake prema oznaci ili nazivu.
 
 ![Oznake svrha plaćanja](../Images/ExternalCodeSetsListHR.png "Oznake svrha plaćanja")
+
+## Polja
+
+| Polje | Opis |
+|-------|------|
+| **Oznaka** | Jedinstvena oznaka svrhe plaćanja koja se koristi za identifikaciju. |
+| **Naziv** | Naziv ili opis svrhe plaćanja. |
 
 ## Radnje
 

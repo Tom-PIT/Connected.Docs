@@ -1,6 +1,6 @@
 <!-- app_route: /management/downtime -->
 <!-- app_label: Oznake zastoja -->
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/hr/Domene/Proizvodnja/Upravljanje/OznakeZastoja.md -->
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/Proizvodnja/Upravljanje/OznakeZastoja/ -->
 <!-- canonical_source_title: Oznake zastoja -->
 
 # Oznake zastoja
@@ -12,14 +12,6 @@ Za pristup ovoj stranici otvorite **Proizvodnja / Upravljanje / Oznake zastoja**
 > [!TIP]
 > Za detaljan prikaz pogledajte video **[Oznake zastoja](https://www.youtube.com/watch?v=pgYdfZoKnOA)**.
 
-## Shema
-
-| Polje | Opis |
-|-------|------|
-| **Naziv** | Naziv razloga zastoja (npr. Kvar stroja, Čišćenje) (obavezno). |
-| **Planiran** | Označava je li zastoj planiran. Neplanirani zastoji prikazani su crvenom oznakom radi lakšeg razlikovanja. |
-
-
 ## Pregled popisa
 
 Popis prikazuje sve oznake zastoja definirane u sustavu. Polje **Pretraživanje** omogućuje filtriranje oznaka prema nazivu.
@@ -27,6 +19,13 @@ Popis prikazuje sve oznake zastoja definirane u sustavu. Polje **Pretraživanje*
 - Neplanirane oznake zastoja prikazane su s **crvenom oznakom**.
 
 ![Popis oznaka zastoja](../Images/DowntimeTagsListHR.png)
+
+## Polja
+
+| Polje | Opis |
+|-------|------|
+| **Naziv** | Naziv razloga zastoja (npr. Kvar stroja, Čišćenje) (obavezno). |
+| **Planiran** | Označava je li zastoj planiran. Neplanirani zastoji prikazani su crvenom oznakom radi lakšeg razlikovanja. |
 
 ## Dodavanje oznake zastoja
 

@@ -12,23 +12,6 @@ Opravila vedno pripadajo **projektu** in ne morejo obstajati samostojno.
 
 Za dostop do zaslona pojdite na **Projekti / Opravila** v [navigaciji](../../../Skupno/UI/Navigacija.md).
 
-## Shema
-
-| Polje | Opis |
-|------|------|
-| **Ime** | Naziv opravila, prikazan v seznamih in pregledih projektov (obvezno) |
-| **Opis** | Podroben opis dela, ki ga je treba opraviti |
-| **Status** | Trenutno stanje opravila glede na **Kanban stolpce**, definirane za [projekt](../Upravljanje/UpravljanjeProjektov.md) |
-| **Številka opravila** | Samodejno dodeljena enolična identifikacijska oznaka |
-| **Datum objave** | Datum in čas nastanka opravila |
-| **Zadolžen** | Uporabnik, odgovoren za izvedbo opravila |
-| **Dodeljeni** | Uporabnik ali uporabniki, ki izvajajo opravilo |
-| **Ocenjen čas** | Ocenjen čas ali trajanje opravila |
-| **Datum začetka** | Načrtovan datum začetka |
-| **Datum zaključka** | Načrtovan datum zaključka |
-| **Priponke** | Datoteke, dodane za podporo izvedbi opravila (dokumenti, slike ipd.) |
-| **Nadrejeno opravilo** | (Neobvezno) Povezava na drugo opravilo za hierarhično strukturo |
-
 ## Seznam opravil
 
 Seznam prikazuje opravila iz vseh projektov, ki ustrezajo izbranim filtrom.
@@ -62,6 +45,23 @@ Levi panel omogoča filtriranje opravil po:
 - **Vodja projekta**
 
 Filtre je mogoče kombinirati za hitrejše iskanje ustreznih opravil.
+
+## Polja
+
+| Polje | Opis |
+|------|------|
+| **Ime** | Naziv opravila, prikazan v seznamih in pregledih projektov (obvezno) |
+| **Opis** | Podroben opis dela, ki ga je treba opraviti |
+| **Status** | Trenutno stanje opravila glede na **Kanban stolpce**, definirane za [projekt](../Upravljanje/UpravljanjeProjektov.md) |
+| **Številka opravila** | Samodejno dodeljena enolična identifikacijska oznaka |
+| **Datum objave** | Datum in čas nastanka opravila |
+| **Zadolžen** | Uporabnik, odgovoren za izvedbo opravila |
+| **Dodeljeni** | Uporabnik ali uporabniki, ki izvajajo opravilo |
+| **Ocenjen čas** | Ocenjen čas ali trajanje opravila |
+| **Datum začetka** | Načrtovan datum začetka |
+| **Datum zaključka** | Načrtovan datum zaključka |
+| **Priponke** | Datoteke, dodane za podporo izvedbi opravila (dokumenti, slike ipd.) |
+| **Nadrejeno opravilo** | (Neobvezno) Povezava na drugo opravilo za hierarhično strukturo |
 
 ## Urediti opravila
 

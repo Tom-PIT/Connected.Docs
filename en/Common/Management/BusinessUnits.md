@@ -12,7 +12,15 @@
 
 ![Business units button](../Images/BusinessUnitsButton.png "Business units button")
 
-## Schema
+## List view
+
+The **Business units** list displays all units linked to the selected business directory entry.
+
+![Business units list](../Images/BusinessUnitsList.png)
+
+Use the **Enabled / Disabled** filters on the left to show active or inactive units.
+
+## Fields
 
 | Field | Description |
 |-------|-------------|
@@ -21,14 +29,6 @@
 | **Country** | Selected from the [**Countries**](../../Common/Management/Countries.md) code list. |
 | **Postal code** | Selected from the country’s [**Postal codes**](PostalCodes.md) list. |
 | **Active** | Indicates whether the business unit is available for selection in documents. |
-
-## List view
-
-The **Business units** list displays all units linked to the selected business directory entry.
-
-![Business units list](../Images/BusinessUnitsList.png)
-
-Use the **Enabled / Disabled** filters on the left to show active or inactive units.
 
 ## Actions
 
@@ -41,7 +41,7 @@ To create a new business unit, follow these steps:
 3. Click **Add** to save the new business unit or **Cancel** to return to the list view.
 
 > [!NOTE]
-> For more details on the fields, see the [**Schema**](#schema) section above. 
+> For more details on the fields, see the [**Fields**](#fields) section. 
 
 ![Add business unit](../Images/BusinessUnitsNew.png "Add business unit")
 

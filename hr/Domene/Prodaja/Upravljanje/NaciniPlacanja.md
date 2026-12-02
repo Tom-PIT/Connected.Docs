@@ -1,6 +1,6 @@
 <!-- app_route: /management/common-types/payment-methods -->
 <!-- app_label: Načini plaćanja -->
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/en/Domains/Sales/Management/NaciniPlacanja.md -->
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/Prodaja/Upravljanje/NaciniPlacanja/ -->
 <!-- canonical_source_title: Načini plaćanja -->
 
 # Načini plaćanja
@@ -8,15 +8,6 @@
 Šifrarnik **Načini plaćanja** definira načine na koje kupci mogu platiti robu ili usluge, kao što su kreditne kartice, internetske usluge plaćanja ili drugi podržani načini. Svaki način plaćanja sadrži **oznaku**, **naziv**, neobavezne **oznake** i učitanu **ikonu** koja predstavlja pružatelja usluge plaćanja. Ovi se zapisi koriste u cijelom sustavu gdje god je potrebno odabrati način plaćanja.
 
 Za pristup ovom dokumentu idite na **Prodaja / Upravljanje / Načini plaćanja** u [navigaciji](../../../Zajednicko/UI/Navigacija.md).
-
-## Shema
-
-| Polje | Opis |
-|-------|------|
-| **Oznaka** | Kratka oznaka načina plaćanja (obavezno). |
-| **Naziv** | Puni naziv načina plaćanja (obavezno). |
-| **Oznake** | Neobavezne oznake za kategorizaciju (npr. *kreditna kartica*, *internetsko plaćanje*). |
-| **Slika / Ikona** | Neobavezan logotip ili ikona koja vizualno predstavlja način plaćanja. |
 
 ## Upravljanje
 
@@ -27,6 +18,15 @@ Na zaslonu je prikazan popis svih načina plaćanja, uključujući njihovu **ozn
 ![Načini plaćanja](../Images/PaymentMethodsHR.png "Popis načina plaćanja")
 
 Pomoću polja **Pretraživanje** možete brzo pronaći način plaćanja prema oznaci ili nazivu.
+
+## Polja
+
+| Polje | Opis |
+|-------|------|
+| **Oznaka** | Kratka oznaka načina plaćanja (obavezno). |
+| **Naziv** | Puni naziv načina plaćanja (obavezno). |
+| **Oznake** | Neobavezne oznake za kategorizaciju (npr. *kreditna kartica*, *internetsko plaćanje*). |
+| **Slika / Ikona** | Neobavezan logotip ili ikona koja vizualno predstavlja način plaćanja. |
 
 ## Radnje
 

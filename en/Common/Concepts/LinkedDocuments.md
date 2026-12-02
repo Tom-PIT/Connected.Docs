@@ -1,3 +1,6 @@
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/en/Common/Concepts/LinkedDocuments/ -->
+<!-- canonical_source_title: Linked documents -->
+
 # Linked documents
 
 The **Linked documents** section displays documents related to the current document and allows creating new documents as part of the same business process.
@@ -52,7 +55,7 @@ When linking an existing document:
 
 - No new document is created
 - The relationship between the documents is recorded
-- Both documents become visible in each other's Linked documents section
+- Both documents become visible in each other’s Linked documents section
 
 This can be useful when related documents were created independently but should still be connected for traceability purposes.
 

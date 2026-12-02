@@ -35,7 +35,34 @@ Za prilagoditev zaloge:
 - ustvarite dokument [**Izdaja**](../../Logistika/Dokumenti/Izdajnice.md), ali  
 - ustvarite [**Dobavnico**](Dobavnice.md) in nato [**Izdajo**](../../Logistika/Dokumenti/Izdajnice.md).
 
-## Shema
+## Upravljanje
+
+Maloprodajni avansni računi podpirajo naslednja stanja:
+
+- **Osnutki**
+- **Neplačani**
+- **Delno plačani**
+- **Plačani**
+
+Po objavi dokumenta postane na voljo gumb **Plačilo**.
+
+### Seznam maloprodajnih avansnih računov
+
+![Seznam maloprodajnih avansnih računov](../Images/RetailProformaInvoicesListSL.png "Seznam maloprodajnih avansnih računov")
+
+Seznam je mogoče filtrirati po:
+- **Datumih dokumentov**
+- **Pogledu** (Osnutki, Neplačani, Delno plačani, Plačani)
+- **Stranki**
+
+Vsaka vrstica prikazuje:
+- Stranko  
+- Kodo dokumenta  
+- Datum dokumenta  
+- Plačan znesek  
+- Skupni znesek  
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Dokument</strong></summary>
@@ -104,33 +131,6 @@ Za prilagoditev zaloge:
 | **Intrastat – Statistična vrednost** | Prijavljena statistična vrednost blaga za poročanje Intrastat. |
 
 </details>
-
-## Upravljanje
-
-Maloprodajni avansni računi podpirajo naslednja stanja:
-
-- **Osnutki**
-- **Neplačani**
-- **Delno plačani**
-- **Plačani**
-
-Po objavi dokumenta postane na voljo gumb **Plačilo**.
-
-### Seznam maloprodajnih avansnih računov
-
-![Seznam maloprodajnih avansnih računov](../Images/RetailProformaInvoicesListSL.png "Seznam maloprodajnih avansnih računov")
-
-Seznam je mogoče filtrirati po:
-- **Datumih dokumentov**
-- **Pogledu** (Osnutki, Neplačani, Delno plačani, Plačani)
-- **Stranki**
-
-Vsaka vrstica prikazuje:
-- Stranko  
-- Kodo dokumenta  
-- Datum dokumenta  
-- Plačan znesek  
-- Skupni znesek  
 
 ## Dejanja
 

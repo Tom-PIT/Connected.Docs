@@ -9,21 +9,6 @@
 
 Za dostop do upravljanja projektov pojdite na **Projekti / Upravljanje / Upravljanje projektov** v [navigaciji](../../../Skupno/UI/Navigacija.md).
 
-## Shema
-
-| Polje | Opis |
-|------|------|
-| **Ime** | Naziv projekta (obvezno). |
-| **Opis** | Kratek opis projekta. |
-| **Status** | Trenutni status projekta (npr. **V obdelavi**). |
-| **Vodja projekta** | Odgovorna oseba za projekt. |
-| **Prioriteta** | Prioriteta projekta. |
-| **Datum začetka** | Načrtovani datum začetka projekta. |
-| **Datum zaključka** | Načrtovani datum zaključka projekta. |
-| **Dodeljeni člani** | Uporabniki, vključeni v projekt. |
-| **Oznake** | Neobvezne oznake za razvrščanje ali filtriranje projektov. |
-| **Stranka** | Stranka, povezana s projektom. |
-
 ## Seznamski prikaz
 
 ![Pregled upravljanja projektov](../Images/ProjectsManagementListSL.png "Pregled upravljanja projektov")
@@ -45,13 +30,28 @@ Na levi strani seznama lahko projekte filtrirate po:
 
 Iskalno polje omogoča filtriranje po imenu projekta.
 
+## Polja
+
+| Polje | Opis |
+|------|------|
+| **Ime** | Naziv projekta (obvezno). |
+| **Opis** | Kratek opis projekta. |
+| **Status** | Trenutni status projekta (npr. **V obdelavi**). |
+| **Vodja projekta** | Odgovorna oseba za projekt. |
+| **Prioriteta** | Prioriteta projekta. |
+| **Datum začetka** | Načrtovani datum začetka projekta. |
+| **Datum zaključka** | Načrtovani datum zaključka projekta. |
+| **Dodeljeni člani** | Uporabniki, vključeni v projekt. |
+| **Oznake** | Neobvezne oznake za razvrščanje ali filtriranje projektov. |
+| **Stranka** | Stranka, povezana s projektom. |
+
 ## Ustvariti projekt
 
 Kliknite [akcijski gumb](../../../Skupno/UI/AkcijskiGumb.md) za dodajanje novega projekta.
 
 ![Dodaj projekt](../Images/ProjectsManagementNewSL.png "Dodaj projekt")
 
-Pri ustvarjanju novega projekta so na voljo polja, opisana v razdelku **Shema**.
+Pri ustvarjanju novega projekta so na voljo polja, opisana v razdelku **Polja**.
 
 Kliknite **Dodaj**, da shranite projekt.
 

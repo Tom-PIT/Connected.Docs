@@ -8,12 +8,6 @@
 
 Ta stran je na voljo v domenah **Prodaja** in **Nabava**. Za dostop pojdite na **Upravljanje / Stroškovna mesta** v [navigaciji](../../Skupno/UI/Navigacija.md).
 
-## Shema
-| Polje | Opis |
-|------|------|
-| **Šifra** | Kratek interni identifikator stroškovnega mesta (obvezno). Na primer **HR** za kadrovsko službo. |
-| **Ime** | Polno opisno ime stroškovnega mesta (obvezno). |
-
 ## Upravljanje
 
 ### Seznamski pogled
@@ -22,6 +16,12 @@ Seznamski pogled prikazuje vsa evidentirana stroškovna mesta skupaj z njihovim 
 ![Stroškovna mesta](../Images/CostCentersSL.png "Seznam stroškovnih mest")
 
 Za filtriranje stroškovnih mest po imenu ali kodi lahko uporabite **iskalno vrstico**.
+
+## Polja
+| Polje | Opis |
+|------|------|
+| **Šifra** | Kratek interni identifikator stroškovnega mesta (obvezno). Na primer **HR** za kadrovsko službo. |
+| **Ime** | Polno opisno ime stroškovnega mesta (obvezno). |
 
 ## Dejanja
 
@@ -34,7 +34,7 @@ Za ustvarjanje novega stroškovnega mesta:
 3. Kliknite **Dodaj**, da shranite novo stroškovno mesto.
 
 > [!NOTE]
-> Za več podrobnosti o poljih si oglejte zgoraj omenjeno razdelitev [**Shema**](#shema).
+> Za več podrobnosti o poljih si oglejte razdelek [**Polja**](#polja).
 
 ![Dodaj novo stroškovno mesto](../Images/CostCentersNewSL.png "Dodaj stroškovno mesto")
 

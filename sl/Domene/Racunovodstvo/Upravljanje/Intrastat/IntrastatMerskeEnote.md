@@ -9,14 +9,6 @@
 
 Za dostop do tega zaslona pojdite na **Računovodstvo / Upravljanje / Intrastat / Intrastat merske enote** v [navigaciji](../../../../Skupno/UI/Navigacija.md).
 
-## Shema
-
-| Polje | Opis |
-|------|------|
-| Šifra | Številčna oznaka merske enote (v skladu s standardom Intrastat). |
-| Ime | Kratko ime ali oznaka merske enote (npr. `kos`, `m2`, `l`). |
-| Opis | Opis merske enote v berljivi obliki. |
-
 ## Seznam
 
 Seznam prikazuje vse razpoložljive Intrastat merske enote skupaj z njihovo **šifro**, **imenom** in **opisom**.
@@ -27,6 +19,14 @@ Omogočeno je:
 - odpiranje vnosa s klikom za urejanje.
 
 ![Intrastat merske enote – seznam](../../Images/SupplementaryUnitsListSL.png)
+
+## Polja
+
+| Polje | Opis |
+|------|------|
+| Šifra | Številčna oznaka merske enote (v skladu s standardom Intrastat). |
+| Ime | Kratko ime ali oznaka merske enote (npr. `kos`, `m2`, `l`). |
+| Opis | Opis merske enote v berljivi obliki. |
 
 ## Ustvariti mersko enoto
 

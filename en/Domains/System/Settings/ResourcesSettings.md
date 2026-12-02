@@ -22,7 +22,7 @@ When this setting is selected, the system closes an open work time at the end of
 
 <!-- TODO: Confirm the exact end time with the developers. A test on 18 November 2026 ended the work time at 10:59 PM. -->
 
-Clear this setting for companies that work 24-hour shifts. For example, a worker can clock in at 22:00 and go to lunch at 00:31. With the setting cleared, the system does not close the previous day's work time when the user clocks in the next day.
+Clear this setting for companies that work 24-hour shifts. For example, a worker can clock in at 22:00 and go to lunch at 00:31. With the setting cleared, the system does not close the previous day’s work time when the user clocks in the next day.
 
 ![Resources settings](../Images/ResourcesSettingsAutoClose.png "Resources settings")
 

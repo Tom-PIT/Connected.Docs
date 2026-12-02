@@ -1,6 +1,6 @@
 <!-- app_route: /management/resources/worksheets -->
 <!-- app_label: Radni listovi -->
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/hr/Domene/Resursi/Pogledi/RadniListovi.md -->
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/Resursi/Pogledi/RadniListovi/ -->
 <!-- canonical_source_title: Radni listovi -->
 
 # Radni listovi
@@ -9,7 +9,17 @@ Pogled **Radni listovi** prikazuje kalendar za planiranje rada na temelju **radn
 
 Do ovog pogleda dolazite tako da u [navigaciji](../../../Zajednicko/UI/Navigacija.md) odaberete **Resursi / Radni listovi**.
 
-## Shema
+## Kalendar radnih listova
+
+Kalendar prikazuje sve radne listove za odabrani **radni list**. Radni listovi mogu se prikazati u prikazu **dan**, **tjedan** ili **mjesec**.
+
+![Kalendar radnih listova](../Images/WorksheetsCalendarHR.png "Kalendar radnih listova")
+
+S lijeve strane filtar omogućuje odabir **radnog lista** koji se prikazuje u kalendaru. Prikazuju se samo radni listovi koji pripadaju odabranom radnom listu.
+
+![Odabir radnog lista](../Images/WorksheetsDropdownHR.png "Odabir radnog lista")
+
+## Polja
 
 ### Polja radnog lista
 
@@ -22,16 +32,6 @@ Do ovog pogleda dolazite tako da u [navigaciji](../../../Zajednicko/UI/Navigacij
 | **Čitav dan** | Označava da radni list obuhvaća cijeli dan. |
 | **Datum** | Datum izvršenja. Kada je odabrano **Više puta**, ovo polje određuje raspon datuma u kojem se radni list ponavlja. |
 | **Opis** | Neobavezne dodatne informacije o planiranom radu. |
-
-## Kalendar radnih listova
-
-Kalendar prikazuje sve radne listove za odabrani **radni list**. Radni listovi mogu se prikazati u prikazu **dan**, **tjedan** ili **mjesec**.
-
-![Kalendar radnih listova](../Images/WorksheetsCalendarHR.png "Kalendar radnih listova")
-
-S lijeve strane filtar omogućuje odabir **radnog lista** koji se prikazuje u kalendaru. Prikazuju se samo radni listovi koji pripadaju odabranom radnom listu.
-
-![Odabir radnog lista](../Images/WorksheetsDropdownHR.png "Odabir radnog lista")
 
 ## Radnje
 

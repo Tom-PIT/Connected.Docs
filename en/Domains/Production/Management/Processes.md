@@ -33,7 +33,22 @@ To access this page, go to **Production / Management / Processes** in the [navig
 > [!TIP]
 > For a full demonstration, see the **[Processes and versions](https://www.youtube.com/watch?v=4svpFCm7rkk)** video tutorial.
 
-## Schema
+## List view
+
+The Processes list displays all configured processes. Each row includes the process code, name, description, and tags. Use the **Search** bar to find processes by name or code.
+
+![Processes list](../Images/ProcessesList1.png "Processes list")
+
+The left-side panel provides filters for:
+
+- **View**: Enabled / Disabled  
+- **Process tags** (for example, Production, Maintenance)  
+- **Input type**  
+- **Input**  
+- **Output type**  
+- **Outputs**
+
+## Fields
 
 ### Process fields
 
@@ -53,33 +68,15 @@ To access this page, go to **Production / Management / Processes** in the [navig
 | **Description** | Optional additional details about the version. |
 | **Article** | Optional link to a specific instruction article from the [**Knowledge base**](../../Knowledge/KnowledgeBase/KnowledgeBase.md). |
 
-## List view
-
-The Processes list displays all configured processes. Each row includes the process code, name, description, and tags. Use the **Search** bar to find processes by name or code.
-
-![Processes list](../Images/ProcessesList1.png "Processes list")
-
-The left-side panel provides filters for:
-
-- **View**: Enabled / Disabled  
-- **Process tags** (for example, Production, Maintenance)  
-- **Input type**  
-- **Input**  
-- **Output type**  
-- **Outputs**
-
 ## Create a new process
 
+For a step-by-step guide, see [How to create a process](ProcessCreate.md).
+
 1. Click the [action button](../../../Common/UI/ActionButton.md) and select **New** or **Copy existing**.
-2. Fill in the following fields:  
-   - **Name** – Required  
-   - **Description** – Optional  
-   - **Tags** – Optional, but **required** to link the process to specific areas. For example:  
-     - Add the **Production** tag to make the process available when creating a new [**Production order**](../Documents/ProductionOrders.md).  
-     - Add the **Maintenance** tag to make the process available when creating a new [**Maintenance order**](../../Maintenance/Documents/MaintenanceOrders.md).
-
-    ![New process](../Images/ProcessesNew1.png "New process")
-
+2. Fill in the following fields:
+   - **Name** – Required
+   - **Description** – Optional
+   - **Tags** – Optional, but **required** to link the process to specific areas. Add the **Production** tag to make the process available when creating a new [**Production order**](../Documents/ProductionOrders.md), or the **Maintenance** tag to make it available when creating a new [**Maintenance order**](../../Maintenance/Documents/MaintenanceOrders.md).
 3. Click **Add** to create the new process.
 
 > [!WARNING]

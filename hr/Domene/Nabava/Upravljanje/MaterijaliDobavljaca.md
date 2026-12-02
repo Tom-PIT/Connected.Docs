@@ -1,6 +1,6 @@
 <!-- app_route: /management/supply/supplier-materials -->
 <!-- app_label: Materijali dobavljača -->
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/hr/Domene/Nabava/Upravljanje/MaterijaliDobavljaca.md -->
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/Nabava/Upravljanje/MaterijaliDobavljaca/ -->
 <!-- canonical_source_title: Materijali dobavljača -->
 
 # Materijali dobavljača
@@ -10,17 +10,6 @@
 Ovaj šifrarnik osigurava da procesi nabave mogu ispravno utvrditi koje materijale pojedini dobavljač nudi i po kojoj cijeni.
 
 Za pristup ovom šifrarniku otvorite **Nabava / Upravljanje / Materijali dobavljača** u [navigaciji](../../../Zajednicko/UI/Navigacija.md).
-
-## Shema
-
-| Polje | Opis |
-|-------|------|
-| **Dobavljač** | Dobavljač koji isporučuje materijal. Mora postojati u [**Poslovnom imeniku**](../../../Zajednicko/Upravljanje/PoslovniImenik.md) (obavezno). |
-| **[Tip materijala](../../RobaIUsluge/Materijali/README.md)** | Vrsta materijala ([**Sirovina**](../../RobaIUsluge/Materijali/Sirovine.md), [**Poluproizvod**](../../RobaIUsluge/Materijali/Poluproizvodi.md), [**Proizvod**](../../RobaIUsluge/Materijali/Proizvodi.md), [**Repromaterijal**](../../RobaIUsluge/Materijali/PomocniProizvodi.md)). Mora odgovarati postojećem tipu materijala (obavezno). |
-| **[Materijal](../../RobaIUsluge/Materijali/README.md)** | Materijal koji isporučuje dobavljač. Mora već postojati u domeni **Materijali** (obavezno). |
-| **Oznaka dobavljača** | Interna oznaka dobavljača za ovaj materijal. |
-| **Cijena** | Neto cijena po kojoj dobavljač isporučuje materijal. |
-| **Datum isporuke** | Rok isporuke izražen u danima. |
 
 ## Upravljanje
 
@@ -45,6 +34,17 @@ Bočna traka na lijevoj strani sadrži sljedeće filtre:
 - **Entitet**
 
 Ti filtri omogućuju sužavanje rezultata prema dobavljaču i kategoriji materijala.
+
+## Polja
+
+| Polje | Opis |
+|-------|------|
+| **Dobavljač** | Dobavljač koji isporučuje materijal. Mora postojati u [**Poslovnom imeniku**](../../../Zajednicko/Upravljanje/PoslovniImenik.md) (obavezno). |
+| **[Tip materijala](../../RobaIUsluge/Materijali/README.md)** | Vrsta materijala ([**Sirovina**](../../RobaIUsluge/Materijali/Sirovine.md), [**Poluproizvod**](../../RobaIUsluge/Materijali/Poluproizvodi.md), [**Proizvod**](../../RobaIUsluge/Materijali/Proizvodi.md), [**Repromaterijal**](../../RobaIUsluge/Materijali/PomocniProizvodi.md)). Mora odgovarati postojećem tipu materijala (obavezno). |
+| **[Materijal](../../RobaIUsluge/Materijali/README.md)** | Materijal koji isporučuje dobavljač. Mora već postojati u domeni **Materijali** (obavezno). |
+| **Oznaka dobavljača** | Interna oznaka dobavljača za ovaj materijal. |
+| **Cijena** | Neto cijena po kojoj dobavljač isporučuje materijal. |
+| **Datum isporuke** | Rok isporuke izražen u danima. |
 
 ## Akcije
 

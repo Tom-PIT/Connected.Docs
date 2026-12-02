@@ -11,17 +11,6 @@ To access **Reminders**, go to **Resources / Reminders** in the [navigation](../
 
 ![Reminders calendar](../Images/RemindersCalendar.png)
 
-## Schema
-
-The following fields are used when creating or editing a reminder:
-
-| Field | Description |
-|------|------------|
-| **Reminder date** | The target date and time the reminder refers to (for example a deadline, expiration date, or planned event). |
-| **Category** | Classification of the reminder, selected from predefined [reminder categories](../Management/ReminderCategories.md). |
-| **Users** | Users who will receive the reminder notification. |
-| **Reminder offset (Months, Days, Hours, Minutes)** | Time offset that defines **how long before the reminder date** the notification should be triggered. |
-
 ## Reminders calendar view
 
 Reminders are displayed in a **monthly calendar view**.
@@ -39,6 +28,17 @@ Hovering over a reminder opens an information tooltip showing:
 - Offset configuration
 
 ![Reminder hover details](../Images/RemindersCalendarHover.png)
+
+## Fields
+
+The following fields are used when creating or editing a reminder:
+
+| Field | Description |
+|------|------------|
+| **Reminder date** | The target date and time the reminder refers to (for example a deadline, expiration date, or planned event). |
+| **Category** | Classification of the reminder, selected from predefined [reminder categories](../Management/ReminderCategories.md). |
+| **Users** | Users who will receive the reminder notification. |
+| **Reminder offset (Months, Days, Hours, Minutes)** | Time offset that defines **how long before the reminder date** the notification should be triggered. |
 
 ## Actions
 

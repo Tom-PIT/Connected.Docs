@@ -18,7 +18,27 @@ Postopek prevzema zajema ključne informacije, kot so material, [pakiranje](../.
 
 Za dostop do **Prevzemov** pojdite na **Logistika / Dokumenti / Prevzemi** v [navigaciji](../../../Skupno/UI/Navigacija.md).
 
-## Shema
+## Seznam prevzemnih dokumentov
+
+Stran **Prevzemi** prikazuje vse prevzemne dokumente. Dokument lahko poiščete z iskalnikom ali uporabite filtre v levem stranskem meniju:
+
+- **Datumi dokumentov**
+- **Pogled:**  
+  - *Osnutki* — dokumenti, ki še niso objavljeni  
+  - *Potrjeni* — dokončni in zaklenjeni dokumenti
+- **Avtor**
+- **Skladišče**
+
+Barvni indikator ob dokumentu prikazuje njegovo stanje:
+
+- **Zelena** — objavljeno  
+- **Siva** — osnutek
+
+S klikom na dokument odprete njegov podroben pregled.
+
+![Seznam prevzemov](../Images/ReceivesSL.png "Seznam prevzemov")
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Dokument</strong></summary>
@@ -80,26 +100,6 @@ Ta razdelek je na voljo, ko je omogočeno poročanje **Intrastat** in je dobavit
 | **Statistična vrednost** | Dodatni statistični znesek, zahtevan po nacionalnih predpisih. |
 
 </details>
-
-## Seznam prevzemnih dokumentov
-
-Stran **Prevzemi** prikazuje vse prevzemne dokumente. Dokument lahko poiščete z iskalnikom ali uporabite filtre v levem stranskem meniju:
-
-- **Datumi dokumentov**
-- **Pogled:**  
-  - *Osnutki* — dokumenti, ki še niso objavljeni  
-  - *Potrjeni* — dokončni in zaklenjeni dokumenti
-- **Avtor**
-- **Skladišče**
-
-Barvni indikator ob dokumentu prikazuje njegovo stanje:
-
-- **Zelena** — objavljeno  
-- **Siva** — osnutek
-
-S klikom na dokument odprete njegov podroben pregled.
-
-![Seznam prevzemov](../Images/ReceivesSL.png "Seznam prevzemov")
 
 ## Dejanja
 

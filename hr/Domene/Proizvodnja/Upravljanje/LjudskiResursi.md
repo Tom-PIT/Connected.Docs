@@ -1,7 +1,7 @@
 <!-- app_route: /management/processes -->
 <!-- app_label: Procesi -->
 <!-- app_navigation_hint: Otvorite proces, odaberite verziju, kliknite Operacije, a zatim otvorite Ljudski resursi za odgovarajuću operaciju. -->
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/hr/Domene/Proizvodnja/Upravljanje/LjudskiResursi.md -->
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/Proizvodnja/Upravljanje/LjudskiResursi/ -->
 <!-- canonical_source_title: Ljudski resursi -->
 
 # Ljudski resursi
@@ -14,17 +14,6 @@ Za pristup ovoj stranici otvorite **Proizvodnja / Upravljanje / [Procesi](Proces
 
 > [!TIP]
 > Za detaljan prikaz rada pogledajte video **[Human and Non-human resources](https://www.youtube.com/watch?v=iq7fQiPh_i4)**.
-
-## Shema
-
-| Polje | Opis |
-|-------|------|
-| **Tip** | Određuje vrstu ljudskog resursa: **Kompentencija**, **Radno mjesto** ili **Resurs**. |
-| **Resurs** | Konkretna kompetencija, radno mjesto ili resurs, ovisno o odabranom tipu. |
-| **Tip kalkulacije** | Određuje način izračuna planiranog vremena: **Dinamično** ili **Statično**. |
-| **Količina** | Planirano trajanje rada izraženo u danima, satima, minutama, sekundama i milisekundama. |
-| **Oznake** | Opcionalne oznake za grupiranje i filtriranje ljudskih resursa. |
-| **Neobvezno** | Kada je uključeno, resurs nije obvezan za izvođenje operacije. |
 
 ## Popis
 
@@ -40,6 +29,17 @@ Za svaki ljudski resurs prikazani su:
 Za pronalaženje ljudskih resursa koristite **Pretraživanje**.
 
 ![Popis ljudskih resursa](../Images/HumanResourcesListHR.png "Popis ljudskih resursa")
+
+## Polja
+
+| Polje | Opis |
+|-------|------|
+| **Tip** | Određuje vrstu ljudskog resursa: **Kompentencija**, **Radno mjesto** ili **Resurs**. |
+| **Resurs** | Konkretna kompetencija, radno mjesto ili resurs, ovisno o odabranom tipu. |
+| **Tip kalkulacije** | Određuje način izračuna planiranog vremena: **Dinamično** ili **Statično**. |
+| **Količina** | Planirano trajanje rada izraženo u danima, satima, minutama, sekundama i milisekundama. |
+| **Oznake** | Opcionalne oznake za grupiranje i filtriranje ljudskih resursa. |
+| **Neobvezno** | Kada je uključeno, resurs nije obvezan za izvođenje operacije. |
 
 ## Dodavanje ljudskog resursa
 

@@ -75,7 +75,7 @@ After selecting an option, the standard flow continues through:
 
 Once the material is issued, the operation is removed from the For issue list.
 
-> [!EXAMPLE]
+> [!NOTE]
 > **Example:** 
 >
 > You use the services of an outside company to varnish your tables. In **For issue**, select the varnishing operation for the Pine table, choose your cooperator, create a **Delivery note**, then create a full **Issue**. The tables are shipped out and the operation moves to the **For receive** list.
@@ -96,7 +96,7 @@ From here, the workflow is reversed:
 
 After the material is received, the operation is no longer pending.
 
-> [!EXAMPLE]
+> [!NOTE]
 > **Example:**
 > 
 > The varnished Pine tables are ready to be returned from the cooperator. You create a **Supply order** for the varnishing service, then a **Receive** to bring the tables into stock. The operation disappears from **For receive**.

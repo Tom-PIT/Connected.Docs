@@ -22,7 +22,28 @@ Prepayments are used when a customer pays part of the amount in advance. They in
 
 Prepayments track received funds and do not affect inventory.
 
-## Schema
+## Management
+
+Prepayments can have **Draft** and **Committed** states.
+
+### List view
+
+![Prepayments list](../Images/PrepaymentsList.png "Prepayments list")
+
+The prepayments list can be filtered by:
+- **Document dates**
+- **View** (Draft / Committed)
+- **Customer**
+
+Each row displays:
+- Customer name  
+- Document code  
+- Document date  
+- Prepayment amount  
+
+Drafts can be edited; committed prepayments are final unless reversed.
+
+## Fields
 
 <details open markdown="1">
 <summary><strong>Document</strong></summary>
@@ -30,7 +51,7 @@ Prepayments track received funds and do not affect inventory.
 | Field | Description |
 |-------|-------------|
 | [**Code**](../../../Common/UI/DocumentCodes.md) | System-generated identifier of the prepayment. |
-| **Purchase order code** | Optional reference to the customer's purchase order. |
+| **Purchase order code** | Optional reference to the customer’s purchase order. |
 | **Customer** | Customer making the payment, selected from the [**Business directory**](../../../Common/Management/BusinessDirectory.md) (mandatory). |
 | **Issue date** | Date when the prepayment document is issued. |
 | **Delivery date** | Estimated delivery date related to the sale. |
@@ -103,27 +124,6 @@ Prepayments track received funds and do not affect inventory.
 | **Intrastat – Statistical value** | Declared statistical value of goods for Intrastat reporting. |
 
 </details>
-
-## Management
-
-Prepayments can have **Draft** and **Committed** states.
-
-### List view
-
-![Prepayments list](../Images/PrepaymentsList.png "Prepayments list")
-
-The prepayments list can be filtered by:
-- **Document dates**
-- **View** (Draft / Committed)
-- **Customer**
-
-Each row displays:
-- Customer name  
-- Document code  
-- Document date  
-- Prepayment amount  
-
-Drafts can be edited; committed prepayments are final unless reversed.
 
 ## Actions
 

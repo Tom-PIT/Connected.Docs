@@ -28,7 +28,37 @@ flowchart LR
   class OF current
 ```
 
-## Schema
+## Management
+
+### Document states
+
+Documents move through several possible states during their lifecycle:
+
+- **Draft** – The document is not yet published. All fields can be edited freely.
+- **Committed** – The document has been published. It cannot be deleted or freely modified.
+    - **Available** – The document is valid and ready for further processing.
+    - **In completion** – The document is partially processed (for example, partially delivered or received).
+    - **Completed** – All actions related to the document have been fully executed.
+
+### List view
+
+The Offers list provides an overview of all quotations, separated into **Drafts**, **Available**, **In completion**, and **Completed**.  
+
+At the top of the Offers list, the system displays key indicators that summarize the currently filtered data. The following indicators are shown:
+
+- **Late offers** – Offers whose expiration date has passed and have not been accepted or completed.
+- **Paid offers** (interactive) – Offers for which full payment has been recorded. Click it to display exclusively the offers that have been paid.
+- **Total cost** – The combined total value of all offers included in the active filter. 
+
+Filters on the left help narrow down results by **document dates**, **status**, and **customer**.
+
+![Offers list](../Images/OffersListDrafts.png)
+
+An example of a list with **Completed** offers:
+
+![Offers completed](../Images/OffersListCompleted.png)
+
+## Fields
 
 <details open markdown="1">
 <summary><strong>Document</strong></summary>
@@ -88,36 +118,6 @@ flowchart LR
 | **Value** | Total line value (quantity × net price, after discounts). |
 
 </details>
-
-## Management
-
-### Document states
-
-Documents move through several possible states during their lifecycle:
-
-- **Draft** – The document is not yet published. All fields can be edited freely.
-- **Committed** – The document has been published. It cannot be deleted or freely modified.
-    - **Available** – The document is valid and ready for further processing.
-    - **In completion** – The document is partially processed (for example, partially delivered or received).
-    - **Completed** – All actions related to the document have been fully executed.
-
-### List view
-
-The Offers list provides an overview of all quotations, separated into **Drafts**, **Available**, **In completion**, and **Completed**.  
-
-At the top of the Offers list, the system displays key indicators that summarize the currently filtered data. The following indicators are shown:
-
-- **Late offers** – Offers whose expiration date has passed and have not been accepted or completed.
-- **Paid offers** (interactive) – Offers for which full payment has been recorded. Click it to display exclusively the offers that have been paid.
-- **Total cost** – The combined total value of all offers included in the active filter. 
-
-Filters on the left help narrow down results by **document dates**, **status**, and **customer**.
-
-![Offers list](../Images/OffersListDrafts.png)
-
-An example of a list with **Completed** offers:
-
-![Offers completed](../Images/OffersListCompleted.png)
 
 ## Actions
 

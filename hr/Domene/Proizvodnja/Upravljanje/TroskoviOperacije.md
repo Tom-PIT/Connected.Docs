@@ -1,7 +1,7 @@
 <!-- app_route: /management/processes -->
 <!-- app_label: Procesi -->
 <!-- app_navigation_hint: Otvorite proces, odaberite verziju, kliknite Operacije, a zatim otvorite Troškovi za odgovarajuću operaciju. -->
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/hr/Domene/Proizvodnja/Upravljanje/TroskoviOperacije.md -->
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/Proizvodnja/Upravljanje/TroskoviOperacije/ -->
 <!-- canonical_source_title: Troškovi operacije -->
 
 # Troškovi operacije
@@ -11,14 +11,6 @@ Troškovi operacije predstavljaju dodatne **troškove** povezane s pojedinom **o
 Za pristup ovoj stranici otvorite **Proizvodnja / Upravljanje / [Procesi](Procesi.md)** u [navigaciji](../../../Zajednicko/UI/Navigacija.md), odaberite verziju procesa, kliknite [**Operacije**](Operacije.md), a zatim **Troškovi** za željenu operaciju.
 
 ![Gumb Troškovi](../Images/OperationExpensesButtonHR.png "Gumb Troškovi")
-
-## Shema
-
-| Polje | Opis |
-|-------|------|
-| **Trošak** | Vrsta troška koja se primjenjuje na operaciju (npr. električna energija, prijevoz i sl.). |
-| **Tip kalkulacije** | Određuje način izračuna troška: **Dinamično** ili **Statično**. |
-| **Iznos** | Novčani iznos troška. |
 
 ## Popis
 
@@ -33,6 +25,14 @@ Za svaki trošak prikazani su:
 ![Popis troškova operacije](../Images/OperationExpensesListHR.png "Popis troškova operacije")
 
 Za pronalaženje troškova koristite **Pretraživanje**.
+
+## Polja
+
+| Polje | Opis |
+|-------|------|
+| **Trošak** | Vrsta troška koja se primjenjuje na operaciju (npr. električna energija, prijevoz i sl.). |
+| **Tip kalkulacije** | Određuje način izračuna troška: **Dinamično** ili **Statično**. |
+| **Iznos** | Novčani iznos troška. |
 
 ## Dodavanje troška operaciji
 

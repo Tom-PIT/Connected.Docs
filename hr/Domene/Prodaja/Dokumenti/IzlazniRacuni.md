@@ -1,6 +1,6 @@
 <!-- app_route: /sales/documents/issued-invoices -->
 <!-- app_label: Izlazni računi -->
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/hr/Domene/Prodaja/Dokumenti/IzlaniRacuni.md -->
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/Prodaja/Dokumenti/IzlazniRacuni/ -->
 <!-- canonical_source_title: Izlazni računi -->
 
 # Izlazni računi
@@ -29,7 +29,55 @@ flowchart LR
 
 Izlazni računi mogu se po potrebi kreirati i ručno kao samostalni dokumenti.
 
-## Shema
+## Upravljanje
+
+### Statusi dokumenta
+
+Izlazni računi koriste statuse temeljene na plaćanju:
+
+- **Nacrt** – Račun još nije objavljen i svi podaci mogu se slobodno uređivati.
+
+- **Obrađen** – Račun je objavljen i postaje službeni financijski dokument. Nakon objave moguće je mijenjati samo ograničen broj podataka, a dokument više nije moguće obrisati.
+
+    - **Neplaćeni računi** – Račun je izdan, ali nije evidentirano nijedno plaćanje.
+    - **Djelomično plaćeni računi** – Evidentirano je jedno ili više plaćanja, ali dio iznosa još nije podmiren.
+    - **Računi plaćeni u cijelosti** – Račun je u potpunosti podmiren i nema preostalog iznosa.
+    - **Written off** – Račun je otpisan.
+
+Status dokumenta određuje koje su radnje dostupne (evidencija plaćanja, storno, izvoz i slično) te način prikaza dokumenta na popisu.
+
+### Popis
+
+Na popisu se prikazuju svi izlazni računi koji odgovaraju odabranim filtrima i datumskom rasponu.
+
+![Popis izlaznih računa](../Images/IssuedInvoicesListPartiallyPaidHR.png "Popis izlaznih računa")
+
+**Pokazatelji**
+
+Na vrhu popisa sustav prikazuje ključne pokazatelje koji sažimaju trenutno filtrirane podatke. Prikazuju se sljedeći pokazatelji:
+
+- **Neplaćeni i dospjeli** (interaktivno) – Broj i ukupna vrijednost računa kojima je istekao rok plaćanja i koji još nisu plaćeni. Klikom na pokazatelj prikazuju se samo ti računi.
+- **Ukupni iznos** – Ukupni bruto iznos svih računa u trenutnom prikazu.
+
+Pokazatelji se ažuriraju prema filtrima na lijevoj strani:
+
+- **Datumi dokumenta**
+- **Datum isporuke**
+- **Datum dospijeća**
+- **Datum plaćanja**
+- **Pogled**
+    - **Nacrti**
+    - **Obrađen**
+    - **Neplaćeni računi**
+    - **Djelomično plaćeni**
+    - **Računi plaćeni u cijelosti**
+    - **Written off**
+- **Kupac**
+- **Način plaćanja**
+
+Koristite polje **Pretraživanje** za brzo pronalaženje računa prema oznaci, kupcu ili drugim prikazanim podacima.
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Dokument</strong></summary>
@@ -111,54 +159,6 @@ Izlazni računi mogu se po potrebi kreirati i ručno kao samostalni dokumenti.
 | **Intrastat – Statistička vrijednost** | Statistička vrijednost robe za Intrastat izvještavanje. |
 
 </details>
-
-## Upravljanje
-
-### Statusi dokumenta
-
-Izlazni računi koriste statuse temeljene na plaćanju:
-
-- **Nacrt** – Račun još nije objavljen i svi podaci mogu se slobodno uređivati.
-
-- **Obrađen** – Račun je objavljen i postaje službeni financijski dokument. Nakon objave moguće je mijenjati samo ograničen broj podataka, a dokument više nije moguće obrisati.
-
-    - **Neplaćeni računi** – Račun je izdan, ali nije evidentirano nijedno plaćanje.
-    - **Djelomično plaćeni računi** – Evidentirano je jedno ili više plaćanja, ali dio iznosa još nije podmiren.
-    - **Računi plaćeni u cijelosti** – Račun je u potpunosti podmiren i nema preostalog iznosa.
-    - **Written off** – Račun je otpisan.
-
-Status dokumenta određuje koje su radnje dostupne (evidencija plaćanja, storno, izvoz i slično) te način prikaza dokumenta na popisu.
-
-### Popis
-
-Na popisu se prikazuju svi izlazni računi koji odgovaraju odabranim filtrima i datumskom rasponu.
-
-![Popis izlaznih računa](../Images/IssuedInvoicesListPartiallyPaidHR.png "Popis izlaznih računa")
-
-**Pokazatelji**
-
-Na vrhu popisa sustav prikazuje ključne pokazatelje koji sažimaju trenutno filtrirane podatke. Prikazuju se sljedeći pokazatelji:
-
-- **Neplaćeni i dospjeli** (interaktivno) – Broj i ukupna vrijednost računa kojima je istekao rok plaćanja i koji još nisu plaćeni. Klikom na pokazatelj prikazuju se samo ti računi.
-- **Ukupni iznos** – Ukupni bruto iznos svih računa u trenutnom prikazu.
-
-Pokazatelji se ažuriraju prema filtrima na lijevoj strani:
-
-- **Datumi dokumenta**
-- **Datum isporuke**
-- **Datum dospijeća**
-- **Datum plaćanja**
-- **Pogled**
-    - **Nacrti**
-    - **Obrađen**
-    - **Neplaćeni računi**
-    - **Djelomično plaćeni**
-    - **Računi plaćeni u cijelosti**
-    - **Written off**
-- **Kupac**
-- **Način plaćanja**
-
-Koristite polje **Pretraživanje** za brzo pronalaženje računa prema oznaci, kupcu ili drugim prikazanim podacima.
 
 ## Radnje
 

@@ -8,14 +8,6 @@
 
 Ta stran je na voljo v domenah **Prodaja** in **Nabava**. Za dostop pojdite na **Upravljanje / Prednastavljena besedila** v [navigaciji](../../Skupno/UI/Navigacija.md).
 
-## Shema
-| Polje | Opis |
-|------|------|
-| **Entiteta** | Vrsta dokumenta, na katero se prednastavljeno besedilo nanaša (obvezno): <br>• [**Dobavnica**](../../Domene/Prodaja/Dokumenti/Dobavnice.md) <br>• [**Izdani račun**](../../Domene/Prodaja/Dokumenti/IzdaniRacuni.md) <br>• [**Ponudba**](../../Domene/Prodaja/Dokumenti/Ponudbe.md) <br>• [**Nabavni nalog**](../../Domene/Nabava/Dokumenti/NabavniNalogi.md) |
-| **Koda** | Kratek identifikator za sklicevanje na prednastavljeno besedilo (obvezno). |
-| **Besedilo** | Celotna vsebina besedila, ki se vstavi v izbrano vrsto dokumenta (obvezno). |
-| **Omogočeno** | Označuje, ali je prednastavljeno besedilo aktivno in na voljo za uporabo. |
-
 ## Upravljanje
 
 ### Seznamski pogled
@@ -29,6 +21,14 @@ Vsak zapis vključuje indikator stanja levo od imena:
 
 Na voljo je **iskalno polje** za hitro iskanje po kodi ali vsebini besedila.
 
+## Polja
+| Polje | Opis |
+|------|------|
+| **Entiteta** | Vrsta dokumenta, na katero se prednastavljeno besedilo nanaša (obvezno): <br>• [**Dobavnica**](../../Domene/Prodaja/Dokumenti/Dobavnice.md) <br>• [**Izdani račun**](../../Domene/Prodaja/Dokumenti/IzdaniRacuni.md) <br>• [**Ponudba**](../../Domene/Prodaja/Dokumenti/Ponudbe.md) <br>• [**Nabavni nalog**](../../Domene/Nabava/Dokumenti/NabavniNalogi.md) |
+| **Koda** | Kratek identifikator za sklicevanje na prednastavljeno besedilo (obvezno). |
+| **Besedilo** | Celotna vsebina besedila, ki se vstavi v izbrano vrsto dokumenta (obvezno). |
+| **Omogočeno** | Označuje, ali je prednastavljeno besedilo aktivno in na voljo za uporabo. |
+
 ## Dejanja
 
 ### Dodati novo prednastavljeno besedilo
@@ -40,7 +40,7 @@ Za ustvarjanje novega prednastavljenega besedila:
 3. Kliknite **Dodaj**, da shranite novo prednastavljeno besedilo.
 
 > [!NOTE]
-> Za več podrobnosti o poljih si oglejte zgoraj omenjeno razdelitev [**Shema**](#shema).
+> Za več podrobnosti o poljih si oglejte razdelek [**Polja**](#polja).
 
 ![Dodaj prednastavljeno besedilo](../Images/PredefinedTextsNewSL.png "Dodaj prednastavljeno besedilo")
 

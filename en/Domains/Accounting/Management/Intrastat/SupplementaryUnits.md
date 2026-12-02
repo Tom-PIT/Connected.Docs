@@ -9,14 +9,6 @@ Supplementary units are standardized measurement units used for Intrastat report
 
 To access this screen, go to **Accounting / Management / Intrastat / Supplementary units** in the [navigation](../../../../Common/UI/Navigation.md).
 
-## Schema
-
-| Field        | Description |
-|--------------|-------------|
-| Code         | Numeric code identifying the supplementary unit (Intrastat standard). |
-| Name         | Short unit name or abbreviation (for example `piece`, `m2`, `l`). |
-| Description  | Human-readable explanation of the unit. |
-
 ## List view
 
 The list view displays all available supplementary units with their codes, names, and descriptions.
@@ -27,6 +19,14 @@ You can:
 - Click a unit to open it in edit mode
 
 ![Supplementary units list](../../Images/SupplementaryUnitsList.png)
+
+## Fields
+
+| Field        | Description |
+|--------------|-------------|
+| Code         | Numeric code identifying the supplementary unit (Intrastat standard). |
+| Name         | Short unit name or abbreviation (for example `piece`, `m2`, `l`). |
+| Description  | Human-readable explanation of the unit. |
 
 ## Add a supplementary unit
 

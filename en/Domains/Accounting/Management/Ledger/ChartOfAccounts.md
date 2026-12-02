@@ -31,7 +31,21 @@ While the overall structure of charts of accounts is similar across the EU, spec
 
 The system does not enforce a single national chart of accounts but supports importing and extending country-specific templates.
 
-## Schema
+## List view
+
+The list view displays all defined accounts in a hierarchical structure.
+
+Each row shows:
+
+* **Account number**
+* **Account name**
+* **Account type and posting rules**
+
+Parent accounts can be expanded to show their child accounts. The list can be searched using the search field in the top-right corner.
+
+![Chart of accounts list](../../Images/ChartOfAccountsListV2.png "Chart of accounts list")
+
+## Fields
 
 | Field          | Description                                                                                                                 |
 | -------------- | --------------------------------------------------------------------------------------------------------------------------- |
@@ -66,20 +80,6 @@ Synthetic accounts are typically defined by national accounting frameworks and d
 
 > [!NOTE]
 > Operational postings are always performed on analytical accounts, which are defined as children of synthetic accounts.
-
-## List view
-
-The list view displays all defined accounts in a hierarchical structure.
-
-Each row shows:
-
-* **Account number**
-* **Account name**
-* **Account type and posting rules**
-
-Parent accounts can be expanded to show their child accounts. The list can be searched using the search field in the top-right corner.
-
-![Chart of accounts list](../../Images/ChartOfAccountsListV2.png "Chart of accounts list")
 
 ## Actions
 

@@ -1,6 +1,6 @@
 <!-- app_route: /management/resources -->
 <!-- app_label: Resursi -->
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/hr/Domene/Resursi/Upravljanje/Resursi.md -->
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/Resursi/Upravljanje/Resursi/ -->
 <!-- canonical_source_title: Resursi -->
 
 # Resursi
@@ -12,7 +12,43 @@ Do ove stranice dolazite tako da u [navigaciji](../../../Zajednicko/UI/Navigacij
 > [!TIP]
 > Za potpunu demonstraciju pogledajte video vodič [**Resursi**](https://www.youtube.com/watch?v=Kr5WkGMQj48).
 
-## Shema
+## Radnje na alatnoj traci
+
+![Alatna traka resursa](../Images/ResourcesToolbarHR.png "Alatna traka resursa")
+
+- **Dodaj mapu** – stvara mapu za organiziranje resursa.
+- **Dodaj ljudski resurs** – stvara pojedinačni ljudski resurs (na primjer operatera ili tehničara za održavanje).
+- **Dodaj fizički resurs** – stvara stroj, radno mjesto, opremu ili alat.
+- **Dodaj ekipu** – stvara skupinu ljudskih resursa.
+
+## Struktura
+
+Resursi se prikazuju u **stablu**. Stavke mogu, ali ne moraju biti unutar mapa.
+
+Primjeri:
+- **Montažna mjesta** (mapa)
+  • Montažno mjesto 1 (neljudski resurs)
+  • Montažno mjesto 2 (neljudski resurs)
+- **Vozila** (mapa)
+  • Osobno vozilo – Janez Novak (neljudski resurs)
+- **Janez Novak** (ljudski resurs)
+- **Peter Mlakar** (ljudski resurs)
+- **Kabina za farbanje + pištolji za farbanje** (neljudski resurs koji nije ni u jednoj mapi)
+- **Mjerni alati** (neljudski resurs)
+- **Održavanje, ekipa A** (ekipa)
+
+![Struktura resursa](../Images/ResourcesSidebarHR.png "Struktura resursa")
+
+> [!NOTE]
+> Mape su neobavezne. Samostalni resursi mogu postojati i bez mape.
+
+## Prikaz popisa
+
+Odabirom stavke u stablu prikazuju se njezini podaci i obrazac za uređivanje.
+
+![Uređivanje neljudskog resursa](../Images/ResourcesEditNonHumanHR.png "Uređivanje neljudskog resursa")
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Opće</strong></summary>
@@ -53,42 +89,6 @@ U tablici su navedena polja u odjeljku **Osnovni podaci** obrasca za uređivanje
 | **OIB** | OIB resursa (obavezno polje za izradu fiskaliziranih [maloprodajnih računa](../../Prodaja/Dokumenti/MaloprodajniRacuni.md)). |
 
 </details>
-
-## Radnje na alatnoj traci
-
-![Alatna traka resursa](../Images/ResourcesToolbarHR.png "Alatna traka resursa")
-
-- **Dodaj mapu** – stvara mapu za organiziranje resursa.
-- **Dodaj ljudski resurs** – stvara pojedinačni ljudski resurs (na primjer operatera ili tehničara za održavanje).
-- **Dodaj fizički resurs** – stvara stroj, radno mjesto, opremu ili alat.
-- **Dodaj ekipu** – stvara skupinu ljudskih resursa.
-
-## Struktura
-
-Resursi se prikazuju u **stablu**. Stavke mogu, ali ne moraju biti unutar mapa.
-
-Primjeri:
-- **Montažna mjesta** (mapa)
-  • Montažno mjesto 1 (neljudski resurs)
-  • Montažno mjesto 2 (neljudski resurs)
-- **Vozila** (mapa)
-  • Osobno vozilo – Janez Novak (neljudski resurs)
-- **Janez Novak** (ljudski resurs)
-- **Peter Mlakar** (ljudski resurs)
-- **Kabina za farbanje + pištolji za farbanje** (neljudski resurs koji nije ni u jednoj mapi)
-- **Mjerni alati** (neljudski resurs)
-- **Održavanje, ekipa A** (ekipa)
-
-![Struktura resursa](../Images/ResourcesSidebarHR.png "Struktura resursa")
-
-> [!NOTE]
-> Mape su neobavezne. Samostalni resursi mogu postojati i bez mape.
-
-## Prikaz popisa
-
-Odabirom stavke u stablu prikazuju se njezini podaci i obrazac za uređivanje.
-
-![Uređivanje neljudskog resursa](../Images/ResourcesEditNonHumanHR.png "Uređivanje neljudskog resursa")
 
 ## Stvaranje novog resursa
 

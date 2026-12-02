@@ -26,7 +26,7 @@ Entries are ordered using an **ordinal value**.
 > [!TIP]
 > Reordering entries is done via the **Ordinal** field. Drag-and-drop is not supported.
 
-## Schema
+## Fields
 
 | Field | Description |
 |------|-------------|

@@ -19,15 +19,6 @@ SLA features depend on your company configuration. If SLA settings are not enabl
 > [!WARNING]
 > If a desk has no SLA rules defined, its tickets will not appear in this view. Contact your administrator to enable desk SLA settings if you do not see any data here.
 
-## Schema
-
-| Field | Description |
-|------|-------------|
-| **Ticket** | Ticket identifier and subject |
-| **Desk** | Desk the ticket belongs to |
-| **SLA type** | Activation or Resolution |
-| **Time** | Remaining or exceeded SLA time |
-
 ## SLA indicators
 
 At the top of the screen, summary cards display the current SLA status:
@@ -70,6 +61,15 @@ The left sidebar provides filters to refine the list:
 Click a ticket name to open its detail view. From there, users can review the ticket, add comments, or change its status.
 
 If a ticket is resolved or reopened, it is automatically removed from or reclassified within the SLA tickets list.
+
+## Fields
+
+| Field | Description |
+|------|-------------|
+| **Ticket** | Ticket identifier and subject |
+| **Desk** | Desk the ticket belongs to |
+| **SLA type** | Activation or Resolution |
+| **Time** | Remaining or exceeded SLA time |
 
 ## Menu
 

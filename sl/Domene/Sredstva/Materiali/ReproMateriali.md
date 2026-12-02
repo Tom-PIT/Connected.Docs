@@ -21,7 +21,27 @@ Vsak repro material vsebuje pomembne lastnosti – kot so [merske enote](../../.
 Za dostop do šifranta **Repro materiali** pojdite na  
 **Sredstva / Materiali / Repro materiali** v [navigaciji](../../../Skupno/UI/Navigacija.md).
 
-## Shema
+## Upravljanje
+
+### Seznam repro materialov
+
+Uporabniški vmesnik vsebuje seznam repro materialov.
+
+![Repro materiali](../Images/ReproMaterialsListSL.png "Repro materiali")
+
+Seznam prikazuje ime, šifro in način generiranja serijske številke za vsak repro material.
+
+Na levi strani zaslona je na voljo filter po **Oznakah**, v zgornjem desnem kotu pa **iskalno polje** za hitro iskanje določenih materialov.
+
+### Meni
+
+Meni omogoča dodatna dejanja, ki so na voljo na zaslonu s seznamom.
+
+Razpoložljiva dejanja:
+
+- **Izvoz CSV** – Izvozite seznam materialov kot datoteko CSV. Datoteko lahko pregledate, uredite in jo pozneje ponovno uvozite za posodobitev seznama materialov.
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Repro material</strong></summary>
@@ -81,26 +101,6 @@ Za dostop do šifranta **Repro materiali** pojdite na
 | **Pretvornik merske enote** | Faktor za pretvorbo osnovne merske enote materiala v drugo mersko enoto, na primer iz kilogramov v funte, če se količina v dokumentih ali poročilih beleži v drugi enoti. |
 
 </details>
-
-## Upravljanje
-
-### Seznam repro materialov
-
-Uporabniški vmesnik vsebuje seznam repro materialov.
-
-![Repro materiali](../Images/ReproMaterialsListSL.png "Repro materiali")
-
-Seznam prikazuje ime, šifro in način generiranja serijske številke za vsak repro material.
-
-Na levi strani zaslona je na voljo filter po **Oznakah**, v zgornjem desnem kotu pa **iskalno polje** za hitro iskanje določenih materialov.
-
-### Meni
-
-Meni omogoča dodatna dejanja, ki so na voljo na zaslonu s seznamom.
-
-Razpoložljiva dejanja:
-
-- **Izvoz CSV** – Izvozite seznam materialov kot datoteko CSV. Datoteko lahko pregledate, uredite in jo pozneje ponovno uvozite za posodobitev seznama materialov.
 
 ## Dejanja
 

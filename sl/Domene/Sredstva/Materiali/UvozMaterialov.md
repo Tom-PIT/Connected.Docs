@@ -29,15 +29,6 @@ Pred dejanskim uvozom lahko izvedete **Testni uvoz**, ki preveri podatke in poro
 Za dostop do šifranta **Uvoz materialov** pojdite na  
 **Sredstva / Materiali / Uvoz materialov** v [navigaciji](../../../Skupno/UI/Navigacija.md).
 
-## Shema
-
-| Polje | Opis |
-|------|------|
-| **Ustvarjen** | Datum in čas nalaganja preglednice. |
-| **Status** | Rezultat preverjanja ali uvoza, ki prikazuje število veljavnih vrstic in vrstic z napakami. |
-| **Tip datoteke** | Oblika naložene datoteke: CSV ali XLSX. |
-| **Dodane spremembe** | Označuje, ali so bile spremembe dejansko uvožene (označeno) ali je šlo le za testni uvoz (ni označeno). |
-
 ## Vrsta datoteke
 
 Sistem sprejema uvoze v obliki **CSV** ali **XLSX**.  
@@ -84,6 +75,15 @@ Glava in prva vrstica primerne datoteke:
 Type;Code;Name;MeasureUnitAbbreviation;Tags;Description;Ean;DefaultExpirationInDays;ImageUrl;InfoUrl;Precision;TaxRateName;TaxRateValue;ExternalKey;Tolerance
 Proizvod;C0000001;Acme izdelek 1;Kg;ACME;Acme izdelek 1;C000EAN1;0;https://google.com;https://google.com;0;DDV;22;EXT01;0,56
 ```
+
+## Polja
+
+| Polje | Opis |
+|------|------|
+| **Ustvarjen** | Datum in čas nalaganja preglednice. |
+| **Status** | Rezultat preverjanja ali uvoza, ki prikazuje število veljavnih vrstic in vrstic z napakami. |
+| **Tip datoteke** | Oblika naložene datoteke: CSV ali XLSX. |
+| **Dodane spremembe** | Označuje, ali so bile spremembe dejansko uvožene (označeno) ali je šlo le za testni uvoz (ni označeno). |
 
 ## Urediti datoteke
 

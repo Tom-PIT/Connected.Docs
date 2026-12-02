@@ -1,6 +1,6 @@
 <!-- app_route: /warehouse/documents/writeoffs --> 
 <!-- app_label: Otpisi --> 
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/hr/Domene/Logistika/Dokumenti/Otpisi.md --> 
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/Logistika/Dokumenti/Otpisi/ --> 
 <!-- canonical_source_title: Otpisi -->
 
 # Otpisi
@@ -14,7 +14,27 @@ Otpisi izravno utječu na stanje zalihe. Ako je otpisana pogrešna količina, to
 
 Za pristup dokumentu **Otpisi** otvorite **Logistika / Dokumenti / Otpisi** u [navigaciji](../../../Zajednicko/UI/Navigacija.md).
 
-## Shema
+## Popis dokumenata otpisa
+
+Stranica **Otpisi** prikazuje sve dokumente otpisa. Pojedini dokument možete pronaći pomoću polja za pretraživanje ili filtrirati popis pomoću lijevog panela:
+
+- **Datumi dokumenata**
+- **Pogled**
+  - *Nacrti* — dokumenti koji još nisu objavljeni
+  - *Obrađeni* — objavljeni dokumenti otpisa
+- **Autor**
+- **Skladište**
+
+Boja oznake prikazuje status dokumenta:
+
+- **Zelena** — obrađen
+- **Siva** — nacrt
+
+Kliknite dokument kako biste otvorili njegove pojedinosti.
+
+![popis otpisanih](../Images/WriteoffsListHR.png "popis otpisanih")
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Dokument</strong></summary>
@@ -40,26 +60,6 @@ Za pristup dokumentu **Otpisi** otvorite **Logistika / Dokumenti / Otpisi** u [n
 | **Količina (kom)** | Broj komada koji se otpisuje. Zadana vrijednost je ukupna raspoloživa količina na odabranoj lokaciji, ali je treba prilagoditi stvarnom broju komada koji se uklanja sa zalihe. |
 
 </details>
-
-## Popis dokumenata otpisa
-
-Stranica **Otpisi** prikazuje sve dokumente otpisa. Pojedini dokument možete pronaći pomoću polja za pretraživanje ili filtrirati popis pomoću lijevog panela:
-
-- **Datumi dokumenata**
-- **Pogled**
-  - *Nacrti* — dokumenti koji još nisu objavljeni
-  - *Obrađeni* — objavljeni dokumenti otpisa
-- **Autor**
-- **Skladište**
-
-Boja oznake prikazuje status dokumenta:
-
-- **Zelena** — obrađen
-- **Siva** — nacrt
-
-Kliknite dokument kako biste otvorili njegove pojedinosti.
-
-![popis otpisanih](../Images/WriteoffsListHR.png "popis otpisanih")
 
 ## Radnje
 

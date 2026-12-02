@@ -1,6 +1,6 @@
 <!-- app_route: /management/customer-support/desks -->
 <!-- app_label: Područja -->
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/hr/Domene/KorisnickaPodrska/Upravljanje/Podrucja.md -->
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/KorisnickaPodrska/Upravljanje/Podrucja/ -->
 <!-- canonical_source_title: Područja -->
 
 # Područja
@@ -10,22 +10,6 @@
 Područja pomažu da se dolazni zahtjevi ispravno usmjeravaju i dosljedno obrađuju u cijeloj organizaciji.
 
 Do ovog ekrana dolazite tako da u [navigaciji](../../../Zajednicko/UI/Navigacija.md) odaberete **Upravljanje / Područja**.
-
-## Shema
-
-| Polje | Opis |
-|------|------|
-| **Naziv područja** | Naziv područja prikazan na popisima i u prikazima prijava (obavezno). |
-| **Opis** | Kratko objašnjenje namjene područja (neobavezno). |
-| **Omogućen** | Pokazuje je li područje aktivno i može li primati prijave. |
-| **Predefinirane oznake** | Neobavezne oznake koje se automatski dodjeljuju prijavama stvorenim u ovom području. |
-| **Adresa pošiljatelja** | Adresa e-pošte koja se koristi kao pošiljatelj obavijesti vezanih uz područje. |
-| **IMAP omogućen** | Omogućuje stvaranje prijava iz dolaznih e-poruka. |
-| **IMAP e-mail** | Adresa e-pošte na koju stižu dolazni zahtjevi. |
-| **IMAP korisničko ime i lozinka** | Podaci za prijavu na IMAP poštanski sandučić. |
-| **IMAP server** | Adresa IMAP poslužitelja. |
-| **IMAP port** | Port IMAP poslužitelja. |
-| **IMAP ograničenja** | Pravila koja ograničavaju tko može stvarati prijave putem e-pošte. |
 
 ## Upravljanje
 
@@ -42,27 +26,43 @@ Svako područje prikazuje:
 
 ![Popis područja](../Images/DesksListHR.png "Popis područja")
 
+## Polja
+
+| Polje | Opis |
+|------|------|
+| **Naziv područja** | Naziv područja prikazan na popisima i u prikazima prijava (obavezno). |
+| **Opis** | Kratko objašnjenje namjene područja (neobavezno). |
+| **Omogućen** | Pokazuje je li područje aktivno i može li primati prijave. |
+| **Predefinirane oznake** | Neobavezne oznake koje se automatski dodjeljuju prijavama stvorenim u ovom području. |
+| **Adresa pošiljatelja** | Adresa e-pošte koja se koristi kao pošiljatelj obavijesti vezanih uz područje. |
+| **IMAP omogućen** | Omogućuje stvaranje prijava iz dolaznih e-poruka. |
+| **IMAP e-mail** | Adresa e-pošte na koju stižu dolazni zahtjevi. |
+| **IMAP korisničko ime i lozinka** | Podaci za prijavu na IMAP poštanski sandučić. |
+| **IMAP server** | Adresa IMAP poslužitelja. |
+| **IMAP port** | Port IMAP poslužitelja. |
+| **IMAP ograničenja** | Pravila koja ograničavaju tko može stvarati prijave putem e-pošte. |
+
 ## Radnje
 
 ### Dodavanje novog područja
 
 Kliknite [gumb radnji](../../../Zajednicko/UI/AkcijskiGumb.md) da biste dodali novo područje.
 
-Obrazac područja podijeljen je u više odjeljaka koji određuju ponašanje područja. Pri dodavanju ili uređivanju koristite polja opisana u odjeljku [**Shema**](#shema).
+Obrazac područja podijeljen je u više odjeljaka koji određuju ponašanje područja. Pri dodavanju ili uređivanju koristite polja opisana u odjeljku [**Polja**](#polja).
 
 ![Dodavanje područja](../Images/DesksNewHR.png "Dodavanje područja")
 
 #### Općenito
 
-Određuje osnovna svojstva područja. Nazive polja i opise potražite u odjeljku [**Shema**](#shema).
+Određuje osnovna svojstva područja. Nazive polja i opise potražite u odjeljku [**Polja**](#polja).
 
 #### Obavijest
 
-Određuje adresu pošiljatelja koja se koristi za sve obavijesti vezane uz prijave kojima upravlja područje. Pogledajte [**Shemu**](#shema).
+Određuje adresu pošiljatelja koja se koristi za sve obavijesti vezane uz prijave kojima upravlja područje. Pogledajte [**Polja**](#polja).
 
 #### IMAP
 
-Omogućuje povezivanje područja s poštanskim sandučićem. Kada je omogućeno, dolazne e-poruke automatski se pretvaraju u prijave podrške. Polja za konfiguraciju potražite u odjeljku [**Shema**](#shema).
+Omogućuje povezivanje područja s poštanskim sandučićem. Kada je omogućeno, dolazne e-poruke automatski se pretvaraju u prijave podrške. Polja za konfiguraciju potražite u odjeljku [**Polja**](#polja).
 
 ![Postavke obavijesti područja](../Images/DesksNotificationSettingsHR.png "Postavke obavijesti područja")
 

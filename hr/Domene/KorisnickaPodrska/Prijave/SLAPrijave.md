@@ -1,6 +1,6 @@
 <!-- app_route: /customer-support/sla -->
 <!-- app_label: SLA prijave -->
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/hr/Domene/KorisnickaPodrska/Prijave/SLAPrijave.md -->
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/KorisnickaPodrska/Prijave/SLAPrijave/ -->
 <!-- canonical_source_title: SLA prijave -->
 
 # SLA prijave
@@ -18,15 +18,6 @@ Funkcije SLA ovise o konfiguraciji tvrtke. Ako postavke SLA nisu uključene ili 
 
 > [!WARNING]
 > Ako područje nema definirana SLA pravila, njegove prijave neće se prikazati u ovom prikazu. Ako ne vidite nikakve podatke, obratite se administratoru da omogući postavke SLA za područja.
-
-## Shema
-
-| Polje | Opis |
-|------|------|
-| **Prijava** | Identifikator i predmet prijave |
-| **Područje** | Područje kojem prijava pripada |
-| **Vrsta SLA** | Aktivacija ili rješavanje |
-| **Vrijeme** | Preostalo ili prekoračeno vrijeme SLA |
 
 ## Pokazatelji SLA
 
@@ -67,6 +58,15 @@ Lijevi panel nudi filtere za sužavanje popisa:
 Kliknite naziv prijave da biste otvorili njezin prikaz. Odatle korisnici mogu pregledati prijavu, dodati komentar ili promijeniti status.
 
 Ako je prijava riješena ili ponovno otvorena, automatski se uklanja s popisa SLA prijava ili se u njemu razvrstava ponovno.
+
+## Polja
+
+| Polje | Opis |
+|------|------|
+| **Prijava** | Identifikator i predmet prijave |
+| **Područje** | Područje kojem prijava pripada |
+| **Vrsta SLA** | Aktivacija ili rješavanje |
+| **Vrijeme** | Preostalo ili prekoračeno vrijeme SLA |
 
 ## Izbornik
 

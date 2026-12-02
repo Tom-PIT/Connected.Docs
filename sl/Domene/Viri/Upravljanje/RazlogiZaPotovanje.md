@@ -9,12 +9,6 @@ Razlogi za potovanje določajo možne **namene službenih poti**. Uporabljajo se
 
 Za dostop do **Razlogov za potovanje** pojdite na **Viri / Upravljanje / Razlogi za potovanje** v [navigaciji](../../../Skupno/UI/Navigacija.md).
 
-## Shema
-
-| Polje | Opis |
-|------|------|
-| **Ime** | Ime razloga za potovanje, ki je prikazano uporabnikom pri ustvarjanju potnega naloga (na primer: *Obisk dobavitelja*, *Sestanek s stranko*). |
-
 ## Upravljanje
 
 ## Seznam razlogov za potovanje
@@ -26,6 +20,12 @@ Seznam prikazuje vse konfigurirane razloge za potovanje.
 - Iskalno polje omogoča hitro iskanje posameznih razlogov.
 
 ![Seznam razlogov za potovanje](../Images/TravelOrderReasonsListSL.png "Seznam razlogov za potovanje")
+
+## Polja
+
+| Polje | Opis |
+|------|------|
+| **Ime** | Ime razloga za potovanje, ki je prikazano uporabnikom pri ustvarjanju potnega naloga (na primer: *Obisk dobavitelja*, *Sestanek s stranko*). |
 
 ## Dejanja
 

@@ -9,15 +9,6 @@ Tariffs define **commodity classification codes** used for **Intrastat reporting
 
 To access this screen, go to **Accounting / Management / Intrastat / Tariffs** in the [navigation](../../../../Common/UI/Navigation.md).
 
-## Schema
-
-| Field | Description |
-|------|------------|
-| **Code** | Tariff code used for classification (typically numeric). |
-| **Name** | Description of the goods covered by the tariff. |
-| **Supplementary unit** | Additional reporting unit required for Intrastat (for example `piece`, `m2`). |
-| **Section** | Functional area where the tariff is primarily used (for example Sales, Logistics, Production). |
-
 ## List view
 
 The list view displays all defined tariffs with the following columns:
@@ -30,6 +21,15 @@ The list view displays all defined tariffs with the following columns:
 ![Tariffs list](../../Images/TariffsList.png)
 
 Tariffs can be searched using the search field in the top-right corner.
+
+## Fields
+
+| Field | Description |
+|------|------------|
+| **Code** | Tariff code used for classification (typically numeric). |
+| **Name** | Description of the goods covered by the tariff. |
+| **Supplementary unit** | Additional reporting unit required for Intrastat (for example `piece`, `m2`). |
+| **Section** | Functional area where the tariff is primarily used (for example Sales, Logistics, Production). |
 
 ## Add a tariff
 

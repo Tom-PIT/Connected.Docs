@@ -16,7 +16,23 @@ Assets do **not** participate in stock movements. Instead, they define sales-rea
 
 To access this screen, go to **Assets / Assets** in the [navigation](../../../Common/UI/Navigation.md).
 
-## Schema
+## Management
+
+### Assets list
+
+The **Assets** list displays all existing assets, along withtheir type (service or goods), neto price, and measure unit.
+
+![Assets list](../Images/AssetsListV2.png "Assets list")
+
+You can filter the Assets list using:
+
+- **View**: Enabled / Disabled  
+- **Type**: Goods / Service  
+- **Tags**  
+
+These filters help locate specific assets and simplify management of large asset catalogs.
+
+## Fields
 
 <details open markdown="1">
 <summary><strong>Asset</strong></summary>
@@ -63,22 +79,6 @@ To access this screen, go to **Assets / Assets** in the [navigation](../../../Co
 | **Quantity** | Quantity of the linked entity. |
 
 </details>
-
-## Management
-
-### Assets list
-
-The **Assets** list displays all existing assets, along withtheir type (service or goods), neto price, and measure unit.
-
-![Assets list](../Images/AssetsListV2.png "Assets list")
-
-You can filter the Assets list using:
-
-- **View**: Enabled / Disabled  
-- **Type**: Goods / Service  
-- **Tags**  
-
-These filters help locate specific assets and simplify management of large asset catalogs.
 
 ## Actions
 

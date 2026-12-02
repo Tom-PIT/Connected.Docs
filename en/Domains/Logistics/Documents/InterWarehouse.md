@@ -14,7 +14,28 @@ The transfer process lets you scan or search for materials, choose a destination
 
 To access Inter warehouse documents, go to **Logistics / Documents / Inter warehouse** in the [navigation](../../../Common/UI/Navigation.md).
 
-## Schema
+## List of inter warehouse documents
+
+The **Inter warehouse** page displays all transfer documents. You can search for a specific document using the search bar, or filter the list using the left sidebar, which includes:
+
+- **Document dates**
+- **View**  
+  - *Drafts* — documents created but not yet published  
+  - *Committed* — published/confirmed transfers
+- **Author**
+- **Source warehouse**
+- **Destination warehouse**
+
+A color indicator next to each document shows its status:
+
+- **Green** — committed  
+- **Gray** — draft
+
+You can click any document to open and review its details.
+
+![InterWarehouse](../Images/InterWarehouse.png)
+
+## Fields
 
 <details open markdown="1">
 <summary><strong>Document</strong></summary>
@@ -42,27 +63,6 @@ To access Inter warehouse documents, go to **Logistics / Documents / Inter wareh
 | **Quantity (pc)** | Quantity to be transferred. |
 
 </details>
-
-## List of inter warehouse documents
-
-The **Inter warehouse** page displays all transfer documents. You can search for a specific document using the search bar, or filter the list using the left sidebar, which includes:
-
-- **Document dates**
-- **View**  
-  - *Drafts* — documents created but not yet published  
-  - *Committed* — published/confirmed transfers
-- **Author**
-- **Source warehouse**
-- **Destination warehouse**
-
-A color indicator next to each document shows its status:
-
-- **Green** — committed  
-- **Gray** — draft
-
-You can click any document to open and review its details.
-
-![InterWarehouse](../Images/InterWarehouse.png)
 
 ## Actions
 

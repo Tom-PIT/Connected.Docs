@@ -12,14 +12,6 @@ Postal codes appear as a tag under each **Country** entry. Click the tag to open
 
 ![Postal codes button](../Images/PostalCodesButton.png "Postal codes button")
 
-## Schema
-
-| Field | Description |
-|-------|-------------|
-| **Number** | The postal code value (for example, 1000). |
-| **Name** | The corresponding city, town, or postal area name. |
-| **Active** | Indicates whether the postal code is available for selection in addresses. |
-
 ## List view
 
 The **Postal codes** list displays all codes defined for the selected country.
@@ -27,6 +19,14 @@ The **Postal codes** list displays all codes defined for the selected country.
 ![Postal codes list](../Images/PostalCodesList.png)
 
 Use the **Enabled / Disabled** filters on the left to show active or inactive postal codes.
+
+## Fields
+
+| Field | Description |
+|-------|-------------|
+| **Number** | The postal code value (for example, 1000). |
+| **Name** | The corresponding city, town, or postal area name. |
+| **Active** | Indicates whether the postal code is available for selection in addresses. |
 
 ## Actions
 
@@ -43,7 +43,7 @@ To create a new postal code, follow these steps:
 3. Click **Add** to save the new postal code or **Cancel** to return to the list view.
 
 > [!NOTE]
-> For more details on the fields, see the [**Schema**](#schema) section above. 
+> For more details on the fields, see the [**Fields**](#fields) section. 
 
 ![Add postal code](../Images/PostalCodesNew.png)
 

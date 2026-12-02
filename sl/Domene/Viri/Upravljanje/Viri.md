@@ -12,7 +12,41 @@ Za dostop do tega zaslona odprite domeno **Proizvodnja**, **Viri** ali **Vzdrže
 > [!TIP]
 > Za celovit prikaz si oglejte video vodič **[Viri](https://www.youtube.com/watch?v=Kr5WkGMQj48)**.
 
-## Shema
+## Dejanja v orodni vrstici
+
+![Orodna vrstica virov](../Images/ResourcesListAddNewButtonsSL.png "Orodna vrstica virov")
+
+- **Dodaj mapo** – Ustvari mapo za organizacijo virov.
+- **Dodaj človeški vir** – Ustvari posamezen človeški vir (npr. operater, vzdrževalec).
+- **Dodaj stvarni vir** – Ustvari stroj, delovno postajo, opremo ali orodje.
+- **Dodaj ekipo** – Ustvari skupino človeških virov.
+
+## Struktura
+
+Viri so prikazani v **drevesnem pogledu**. Elementi so lahko v mapah ali samostojni.
+
+Primeri:
+- **Assembly stations** (mapa)  
+  • Assembly station 1 (stvarni vir)  
+  • Assembly station 2 (stvarni vir)
+- **Janez Novak** (človeški vir)
+- **Ana Kovač** (človeški vir)
+- **Spray booth + spray guns** (stvarni vir brez mape)
+- **Kalibracijska orodja** (stvarni vir)
+- **Vzdrževalna ekipa A** (ekipa)
+
+![Podrobnosti virov](../Images/ResourcesDetail.png "Podrobnosti virov")
+
+> [!NOTE]
+> Mape niso obvezne; viri lahko obstajajo tudi brez pripadnosti mapi.
+
+## Seznam
+
+Z izbiro elementa v drevesu se prikažejo njegove podrobnosti in obrazec za urejanje.
+
+![Seznam virov](../Images/ResourcesListEditV2SL.png "Seznam virov")
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Glavne podrobnosti</strong></summary>
@@ -51,40 +85,6 @@ Tabela spodaj prikazuje dodatna polja, specifična za človeške vire, ki zajema
 | **Davčna številka** | Davčna številka vira (obvezno polje za ustvarjanje davčno skladnih [maloprodajnih računov](../../Prodaja/Dokumenti/MaloprodajniRacuni.md). |
 
 </details>
-
-## Dejanja v orodni vrstici
-
-![Orodna vrstica virov](../Images/ResourcesListAddNewButtonsSL.png "Orodna vrstica virov")
-
-- **Dodaj mapo** – Ustvari mapo za organizacijo virov.
-- **Dodaj človeški vir** – Ustvari posamezen človeški vir (npr. operater, vzdrževalec).
-- **Dodaj stvarni vir** – Ustvari stroj, delovno postajo, opremo ali orodje.
-- **Dodaj ekipo** – Ustvari skupino človeških virov.
-
-## Struktura
-
-Viri so prikazani v **drevesnem pogledu**. Elementi so lahko v mapah ali samostojni.
-
-Primeri:
-- **Assembly stations** (mapa)  
-  • Assembly station 1 (stvarni vir)  
-  • Assembly station 2 (stvarni vir)
-- **Janez Novak** (človeški vir)
-- **Ana Kovač** (človeški vir)
-- **Spray booth + spray guns** (stvarni vir brez mape)
-- **Kalibracijska orodja** (stvarni vir)
-- **Vzdrževalna ekipa A** (ekipa)
-
-![Podrobnosti virov](../Images/ResourcesDetail.png "Podrobnosti virov")
-
-> [!NOTE]
-> Mape niso obvezne; viri lahko obstajajo tudi brez pripadnosti mapi.
-
-## Seznam
-
-Z izbiro elementa v drevesu se prikažejo njegove podrobnosti in obrazec za urejanje.
-
-![Seznam virov](../Images/ResourcesListEditV2SL.png "Seznam virov")
 
 ## Ustvariti nov vir
 

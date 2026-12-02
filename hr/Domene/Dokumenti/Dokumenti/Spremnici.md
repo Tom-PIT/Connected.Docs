@@ -1,6 +1,6 @@
 <!-- app_route: /documents/containers -->
 <!-- app_label: Spremnici -->
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/hr/Domene/Dokumenti/Dokumenti/Spremnici.md -->
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/Dokumenti/Dokumenti/Spremnici/ -->
 <!-- canonical_source_title: Spremnici -->
 
 # Spremnici
@@ -16,13 +16,6 @@ Spremnici služe za organizaciju učitanih vanjskih dokumenata, kao što su:
 Svaki spremnik predstavlja korijensku strukturu u kojoj se dokumenti mogu grupirati u mape i njima upravljati.
 
 Za pristup ovom zaslonu otvorite **Dokumenti / Spremnici** u [navigaciji](../../../Zajednicko/UI/Navigacija.md).
-
-## Shema
-
-| Polje | Opis |
-|-------|------|
-| **Naziv** | Naziv spremnika (obavezno). |
-| **Omogućeno** | Označava je li spremnik aktivan i dostupan. |
 
 ## Pregled popisa
 
@@ -44,6 +37,13 @@ Svaki zapis ima indikator statusa lijevo od naziva:
 
 > [!NOTE]
 > Spremnici definiraju **najvišu razinu strukture** za organizaciju dokumenata.
+
+## Polja
+
+| Polje | Opis |
+|-------|------|
+| **Naziv** | Naziv spremnika (obavezno). |
+| **Omogućeno** | Označava je li spremnik aktivan i dostupan. |
 
 ## Akcije
 

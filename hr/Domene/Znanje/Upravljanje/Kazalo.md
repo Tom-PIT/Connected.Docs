@@ -1,6 +1,6 @@
 <!-- app_route: /management/knowledge/directories -->
 <!-- app_label: Directories -->
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/hr/Domene/Znanje/Upravljanje/Kazalo.md -->
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/Znanje/Upravljanje/Kazalo/ -->
 <!-- canonical_source_title: Kazalo -->
 
 # Kazalo
@@ -26,7 +26,7 @@ Stavke se poredaju prema **rednom broju**.
 > [!TIP]
 > Redoslijed stavki mijenja se u polju **Redoslijed**. Povlačenje i ispuštanje nije podržano.
 
-## Shema
+## Polja
 
 | Polje | Opis |
 |------|------|

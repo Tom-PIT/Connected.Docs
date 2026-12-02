@@ -1,6 +1,6 @@
 <!-- app_route: /management/contacts/institutional-sectors -->
 <!-- app_label: Institucionalni sektori -->
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/hr/Domene/KorisnickaPodrska/Upravljanje/InstitucionalniSektori.md -->
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/KorisnickaPodrska/Upravljanje/InstitucionalniSektori/ -->
 <!-- canonical_source_title: Institucionalni sektori -->
 
 # Institucionalni sektori
@@ -10,13 +10,6 @@
 **Institucionalni sektori** su **šifarnik** koji se koristi za razvrstavanje kupaca prema njihovoj organizacijskoj ili institucionalnoj prirodi (primjerice javna uprava, obrazovanje, zdravstvo ili privatna poduzeća). Sektori se kasnije mogu upotrijebiti pri definiranju ili upravljanju zapisima o kupcima, a pomažu pri segmentaciji, izvještavanju i filtriranju u šifarniku [**Poslovni imenik**](../../../Zajednicko/Upravljanje/PoslovniImenik.md).
 
 Do ovog ekrana dolazite tako da u [navigaciji](../../../Zajednicko/UI/Navigacija.md) odaberete **Korisnička podrška / Upravljanje / Institucionalni sektori**.
-
-## Shema
-
-| Polje | Opis |
-|------|------------|
-| [**Oznaka**](../../../Zajednicko/UI/OznakeDokumenata.md) | Kratak, jedinstven identifikator institucionalnog sektora. |
-| **Naziv** | Opisni naziv institucionalnog sektora. |
 
 ## Popis institucionalnih sektora
 
@@ -28,6 +21,13 @@ Značajke prikaza popisa:
 - klik na redak otvara sektor za uređivanje
 
 ![Popis institucionalnih sektora](../Images/InstitutionalSectorsListHR.png "Popis institucionalnih sektora")
+
+## Polja
+
+| Polje | Opis |
+|------|------------|
+| [**Oznaka**](../../../Zajednicko/UI/OznakeDokumenata.md) | Kratak, jedinstven identifikator institucionalnog sektora. |
+| **Naziv** | Opisni naziv institucionalnog sektora. |
 
 ## Radnje
 

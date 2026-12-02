@@ -1,6 +1,6 @@
 <!-- app_route: /warehouse/documents/issues --> 
 <!-- app_label: Izdatnica --> 
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/hr/Domene/Logistika/Dokumenti/Izdatnica.md --> 
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/Logistika/Dokumenti/Izdatnica/ --> 
 <!-- canonical_source_title: Izdatnica -->
 
 # Izdatnica
@@ -14,7 +14,29 @@ Tijekom izdavanja odabirete ili skenirate materijal koji se izdaje, potvrđujete
 
 Za pristup dokumentu **Izdatnica** idite na **Logistika / Dokumenti / Izdatnica** u [navigaciji](../../../Zajednicko/UI/Navigacija.md).
 
-## Shema
+## Popis izdatnica
+
+Na stranici **Izdatnica** prikazani su svi dokumenti izdatnica. Dokument možete pronaći pomoću pretraživanja ili filtriranjem pomoću lijevog panela.
+
+Dostupni su sljedeći filtri:
+
+- **Datumi dokumenata**
+- **Pogled**
+    - **Nacrti** — dokumenti koji još nisu objavljeni.
+    - **Obrađeni** — objavljeni dokumenti.
+- **Autor**
+- **Skladište**
+
+Pokraj svakog dokumenta prikazan je indikator statusa:
+
+- **Zelena** — obrađen dokument.
+- **Siva** — nacrt.
+
+Kliknite dokument za pregled njegovih pojedinosti.
+
+![Izdatnice](../Images/IssuesHR.png "Izdatnice")
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Dokument</strong></summary>
@@ -41,28 +63,6 @@ Za pristup dokumentu **Izdatnica** idite na **Logistika / Dokumenti / Izdatnica*
 | **Količina (kom)** | Količina koja se izdaje. |
 
 </details>
-
-## Popis izdatnica
-
-Na stranici **Izdatnica** prikazani su svi dokumenti izdatnica. Dokument možete pronaći pomoću pretraživanja ili filtriranjem pomoću lijevog panela.
-
-Dostupni su sljedeći filtri:
-
-- **Datumi dokumenata**
-- **Pogled**
-    - **Nacrti** — dokumenti koji još nisu objavljeni.
-    - **Obrađeni** — objavljeni dokumenti.
-- **Autor**
-- **Skladište**
-
-Pokraj svakog dokumenta prikazan je indikator statusa:
-
-- **Zelena** — obrađen dokument.
-- **Siva** — nacrt.
-
-Kliknite dokument za pregled njegovih pojedinosti.
-
-![Izdatnice](../Images/IssuesHR.png "Izdatnice")
 
 ## Akcije
 

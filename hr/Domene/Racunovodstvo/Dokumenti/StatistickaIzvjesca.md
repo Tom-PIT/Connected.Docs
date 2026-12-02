@@ -1,6 +1,6 @@
 <!-- app_route: /accounting/ledger/statistical-reports -->
 <!-- app_label: Statistička izvješća -->
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/hr/Domene/Racunovodstvo/Dokumenti/StatistickaIzvjesca.md -->
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/Racunovodstvo/Dokumenti/StatistickaIzvjesca/ -->
 <!-- canonical_source_title: Statistička izvješća -->
 
 # Statistička izvješća
@@ -13,13 +13,6 @@ Ovom ekranu pristupate odabirom **Računovodstvo / Glavna knjiga / Statistička 
 > - Statistička izvješća su nakon generiranja **samo za čitanje**.
 > - Podaci se automatski izvode iz proknjiženih računovodstvenih zapisa.
 > - Ako se temeljni računovodstveni podaci promijene, mora se generirati **novo statističko izvješće** kako bi se prikazale ažurirane vrijednosti.
-
-## Shema
-
-| Polje | Opis |
-|------|-------------|
-| **Vrsta statističkog izvješća** | Odaberite vrstu izvješća: **Bilanca stanja** ili **Račun dobiti i gubitka**. |
-| **Datum** | Odaberite raspone datuma tekuće i prošle godine za prikaz vrijednosti. |
 
 ## Popis statističkih izvješća
 
@@ -34,6 +27,13 @@ Svaki zapis prikazuje:
 - **Datum izvješća**
 
 Kliknite izvješće na popisu da otvorite njegov pregled.
+
+## Polja
+
+| Polje | Opis |
+|------|-------------|
+| **Vrsta statističkog izvješća** | Odaberite vrstu izvješća: **Bilanca stanja** ili **Račun dobiti i gubitka**. |
+| **Datum** | Odaberite raspone datuma tekuće i prošle godine za prikaz vrijednosti. |
 
 ## Dodavanje statističkog izvješća
 

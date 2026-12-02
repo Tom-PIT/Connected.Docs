@@ -36,7 +36,7 @@ Nastavitev **Aktivni certifikat** določa, katero okolje se uporablja:
 - **Test** – podatki se pošiljajo v testni sistem FURS  
 - **Produkcija** – podatki se pošiljajo v produkcijski sistem FURS 
 
-## Schema
+## Polja
 
 | Polje | Opis |
 |------|------|

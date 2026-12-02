@@ -1,6 +1,6 @@
 <!-- app_route: /management/materials/packaging -->
 <!-- app_label: Packaging -->
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/hr/Domene/RobaIUsluge/Materijali/Pakiranje.md -->
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/RobaIUsluge/Materijali/Pakiranje/ -->
 <!-- canonical_source_title: Pakiranje -->
 
 # Pakiranje
@@ -19,21 +19,6 @@ Pakiranje određuje kako se materijal pakira, uključujući količinu, masu, dim
 > Za cjelovitu demonstraciju pogledajte video vodič **[Pakiranje](https://www.youtube.com/watch?v=-0T_l14bg5s)**.
 
 Do konfiguracije pakiranja dolazite tako da u [navigaciji](../../../Zajednicko/UI/Navigacija.md) odaberete **Roba i Usluge / Materijali / Pakiranje**.
-
-## Shema
-
-| Polje | Opis |
-|-------|------|
-| **Tip materijala** | Kategorija materijala kojoj je pakiranje dodijeljeno (na primjer Proizvodi, Poluproizvodi, Pomoćni proizvodi, Sirovine). |
-| **Entitet** | Određeni zapis materijala odabran unutar odabrane vrste materijala. |
-| **EAN** | Jedinstveni identifikator pakiranja. Koristi se i za označavanje. |
-| **Količina (kom)** | Broj stavki sadržanih u jednom pakiranju. |
-| **Zamjenska mjerna jedinica** | (Neobavezno) Zamjenska mjerna jedinica za sadržaj pakiranja. |
-| **Neto masa (kg)** | Masa bez pakiranja. |
-| **Bruto masa (kg)** | Masa s pakiranjem. |
-| **Širina (mm)** | Dimenzija širine u milimetrima. |
-| **Visina (mm)** | Dimenzija visine u milimetrima. |
-| **Dubina (mm)** | Dimenzija dubine u milimetrima. |
 
 ## Upravljanje
 
@@ -55,6 +40,21 @@ Popis prikazuje:
 - gumb **Etikete** za svako pakiranje
 
 U gornjem desnom kutu nalazi se polje za pretraživanje.
+
+## Polja
+
+| Polje | Opis |
+|-------|------|
+| **Tip materijala** | Kategorija materijala kojoj je pakiranje dodijeljeno (na primjer Proizvodi, Poluproizvodi, Pomoćni proizvodi, Sirovine). |
+| **Entitet** | Određeni zapis materijala odabran unutar odabrane vrste materijala. |
+| **EAN** | Jedinstveni identifikator pakiranja. Koristi se i za označavanje. |
+| **Količina (kom)** | Broj stavki sadržanih u jednom pakiranju. |
+| **Zamjenska mjerna jedinica** | (Neobavezno) Zamjenska mjerna jedinica za sadržaj pakiranja. |
+| **Neto masa (kg)** | Masa bez pakiranja. |
+| **Bruto masa (kg)** | Masa s pakiranjem. |
+| **Širina (mm)** | Dimenzija širine u milimetrima. |
+| **Visina (mm)** | Dimenzija visine u milimetrima. |
+| **Dubina (mm)** | Dimenzija dubine u milimetrima. |
 
 ## Radnje
 

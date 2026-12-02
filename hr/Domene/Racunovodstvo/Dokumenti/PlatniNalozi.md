@@ -1,3 +1,8 @@
+<!-- app_route: /accounting/bank/payment-orders -->
+<!-- app_label: Platni nalozi -->
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/Racunovodstvo/Dokumenti/PlatniNalozi/ -->
+<!-- canonical_source_title: Platni nalozi -->
+
 # Platni nalozi
 
 Ekran **Platni nalozi** služi za stvaranje i upravljanje odlaznim nalozima za plaćanje vanjskim primateljima, kao što su dobavljači ili pružatelji usluga. Platni nalozi predstavljaju namjeru plaćanja i prate životni ciklus plaćanja od nacrta do plaćenog statusa.
@@ -10,7 +15,42 @@ Ovom ekranu pristupate odabirom **Računovodstvo / Banka / Platni nalozi** u [na
 > * Platni nalozi obično se stvaraju nakon primitka ulaznih računa dobavljača.
 > * Objava platnog naloga ne izvršava automatski bankovnu transakciju.
 
-## Shema
+## Popis
+
+Popis prikazuje platne naloge i nudi filtre za njihovo upravljanje.
+
+![Platni nalozi – popis](../Images/PlatniNaloziListaHR.png "Platni nalozi – popis")
+
+Dostupni filtri:
+
+* **Kreiran** (datum dokumenta)
+* **Pogled**
+  * Nacrt
+  * Neplaćen
+  * Plaćen
+* **Bankovni račun organizacije**
+
+Svaki redak prikazuje oznaku dokumenta, primatelja, datum i iznos.
+
+## Tijek statusa
+
+Platni nalozi prolaze jednostavan životni ciklus:
+
+1. **Nacrt**
+
+   * Platni nalog se priprema
+   * Polja se mogu uređivati
+
+2. **Neplaćen**
+
+   * Platni nalog je objavljen
+   * Plaćanje je na čekanju
+
+3. **Plaćen**
+
+   * Plaćanje je izvršeno
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Dokument</strong></summary>
@@ -51,41 +91,6 @@ Ovom ekranu pristupate odabirom **Računovodstvo / Banka / Platni nalozi** u [na
 | **Poziv na broj** | Poziv na broj koji zahtijeva primatelj (obavezno). |
 
 </details>
-
-## Popis
-
-Popis prikazuje platne naloge i nudi filtre za njihovo upravljanje.
-
-![Platni nalozi – popis](../Images/PlatniNaloziListaHR.png "Platni nalozi – popis")
-
-Dostupni filtri:
-
-* **Kreiran** (datum dokumenta)
-* **Pogled**
-  * Nacrt
-  * Neplaćen
-  * Plaćen
-* **Bankovni račun organizacije**
-
-Svaki redak prikazuje oznaku dokumenta, primatelja, datum i iznos.
-
-## Tijek statusa
-
-Platni nalozi prolaze jednostavan životni ciklus:
-
-1. **Nacrt**
-
-   * Platni nalog se priprema
-   * Polja se mogu uređivati
-
-2. **Neplaćen**
-
-   * Platni nalog je objavljen
-   * Plaćanje je na čekanju
-
-3. **Plaćen**
-
-   * Plaćanje je izvršeno
 
 ## Radnje
 

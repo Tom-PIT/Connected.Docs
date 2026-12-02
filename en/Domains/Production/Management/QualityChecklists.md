@@ -23,7 +23,15 @@ To access this page, click the **Quality** button from:
 > [!TIP]
 > For a full demonstration, see the **[Quality](https://www.youtube.com/watch?v=B2KX_UvDiCw)** video tutorial.
 
-## Schema
+## List view
+
+When opened, the **Quality** page displays all checklists already linked to the process version or operation.
+
+![Quality list](../Images/QualityList.png)
+
+You may reorder entries by adjusting their **Ordinal** value.
+
+## Fields
 
 | Field | Description |
 |------|-------------|
@@ -32,14 +40,6 @@ To access this page, click the **Quality** button from:
 | **Order** | Determines the execution order of the checklist relative to other checklists in the same operation. |
 | **Material** | Optional material to which the checklist applies. Used when quality checks are material-specific. See **[Materials](../../Assets/Materials/README.md)**. |
 | **Period** | Defines the number of produced units after which the checklist is triggered. This field is available only when **Mode = On every N units**. |
-
-## List view
-
-When opened, the **Quality** page displays all checklists already linked to the process version or operation.
-
-![Quality list](../Images/QualityList.png)
-
-You may reorder entries by adjusting their **Ordinal** value.
 
 ## Add a new quality entry
 

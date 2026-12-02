@@ -13,7 +13,34 @@ Za dostop do tega zaslona pojdite na **Računovodstvo / Glavna knjiga / Osnovna 
 > [!NOTE]
 > Osnovna sredstva so tesno povezana z **[amortizacijskimi skupinami](../Upravljanje/GlavnaKnjiga/AmortizacijskeSkupine.md)** in **[konti glavne knjige](../Upravljanje/GlavnaKnjiga/Konti.md)**. Način knjiženja in izračun amortizacije sta odvisna od nastavitev amortizacijskih skupin in kontov.
 
-## Shema
+## Upravljanje
+
+## Stanja dokumentov
+
+Osnovna sredstva prehajajo skozi naslednja stanja:
+
+- **Osnutek** – osnovno sredstvo je v pripravi in ga je mogoče prosto urejati.
+- **Še ni v uporabi** – osnovno sredstvo je objavljeno, vendar še ni aktivirano.
+- **Aktiviran** – osnovno sredstvo je v uporabi in vključeno v amortizacijo.
+- **Amortizirano** – osnovno sredstvo je zaključilo svoj amortizacijski cikel.
+
+### Seznam
+
+Seznam prikazuje vsa osnovna sredstva.
+
+![Seznam osnovnih sredstev](../Images/FixedAssetsListSL.png)
+
+Na voljo so naslednji filtri:
+
+- **Pogled**
+  - Osnutek
+  - Še ni v uporabi
+  - Aktiviran
+  - Amortiziran
+
+Trenutno stanje posameznega sredstva odraža njegov življenjski cikel.
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Dokument</strong></summary>
@@ -48,33 +75,6 @@ Za dostop do tega zaslona pojdite na **Računovodstvo / Glavna knjiga / Osnovna 
 | **Znesek** | Denarna vrednost transakcije. |
 
 </details>
-
-## Upravljanje
-
-## Stanja dokumentov
-
-Osnovna sredstva prehajajo skozi naslednja stanja:
-
-- **Osnutek** – osnovno sredstvo je v pripravi in ga je mogoče prosto urejati.
-- **Še ni v uporabi** – osnovno sredstvo je objavljeno, vendar še ni aktivirano.
-- **Aktiviran** – osnovno sredstvo je v uporabi in vključeno v amortizacijo.
-- **Amortizirano** – osnovno sredstvo je zaključilo svoj amortizacijski cikel.
-
-### Seznam
-
-Seznam prikazuje vsa osnovna sredstva.
-
-![Seznam osnovnih sredstev](../Images/FixedAssetsListSL.png)
-
-Na voljo so naslednji filtri:
-
-- **Pogled**
-  - Osnutek
-  - Še ni v uporabi
-  - Aktiviran
-  - Amortiziran
-
-Trenutno stanje posameznega sredstva odraža njegov življenjski cikel.
 
 ## Dejanja
 

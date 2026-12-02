@@ -24,13 +24,6 @@ A ledger location:
 
 Ledger locations are typically used to describe where assets or inventory are situated, such as production areas, warehouses, or offices.
 
-## Schema
-
-| Field | Description                                        |
-| ----- | -------------------------------------------------- |
-| **Code**  | Short technical identifier of the ledger location. |
-| **Name**  | Descriptive name of the ledger location.           |
-
 ## List view
 
 The list view displays all defined ledger locations.
@@ -43,6 +36,13 @@ Each row shows:
 * **Name**
 
 Click a location in the list to open it in edit mode.
+
+## Fields
+
+| Field | Description                                        |
+| ----- | -------------------------------------------------- |
+| **Code**  | Short technical identifier of the ledger location. |
+| **Name**  | Descriptive name of the ledger location.           |
 
 ## Actions
 

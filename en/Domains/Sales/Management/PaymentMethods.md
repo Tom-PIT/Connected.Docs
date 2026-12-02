@@ -9,15 +9,6 @@ The **Payment methods** code list defines the ways customers can pay for goods o
 
 To access this page, go to **Sales / Management / Payment methods** in the [navigation](../../../Common/UI/Navigation.md).
 
-## Schema
-
-| Field | Description |
-|-------|-------------|
-| **Code** | Short identifier for the payment method (mandatory). |
-| **Name** | Full display name of the payment method (mandatory). |
-| **Tags** | Optional categorization labels (for example, *credit card*, *online payment*). |
-| **Image / Icon** | Optional logo uploaded to visually represent the method. |
-
 ## Management
 
 ### List view
@@ -27,6 +18,15 @@ The list view displays all existing payment methods, including their **code**, *
 ![Payment methods](../Images/PaymentMethods.png "Payment methods list")
 
 You can use the **Search** bar to quickly filter payment methods by their code or name.
+
+## Fields
+
+| Field | Description |
+|-------|-------------|
+| **Code** | Short identifier for the payment method (mandatory). |
+| **Name** | Full display name of the payment method (mandatory). |
+| **Tags** | Optional categorization labels (for example, *credit card*, *online payment*). |
+| **Image / Icon** | Optional logo uploaded to visually represent the method. |
 
 ## Actions
 

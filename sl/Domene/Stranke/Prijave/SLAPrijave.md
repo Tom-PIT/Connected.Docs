@@ -24,15 +24,6 @@ Prikazane so samo prijave, ki pripadajo področjem z omogočeno SLA konfiguracij
 > [!WARNING]
 > Če področje nima definiranih SLA pravil, se njegove prijave ne bodo prikazale v tem pogledu. Če ne vidite nobenih podatkov, se obrnite na skrbnika sistema.
 
-## Shema
-
-| Polje | Opis |
-|------|------|
-| **Prijava** | Identifikator in naslov prijave |
-| **Področje** | Področje, kateremu prijava pripada |
-| **SLA tip** | Aktiviranje ali Resolucija |
-| **Čas** | Preostali ali preseženi SLA čas |
-
 ## SLA kazalniki
 
 Na vrhu zaslona so prikazane povzetne kartice, ki prikazujejo trenutno stanje SLA:
@@ -75,6 +66,15 @@ Levi stranski meni omogoča filtriranje seznama:
 S klikom na ime prijave odprete njen podrobni pogled.  Tam lahko prijavo pregledate, dodate komentarje ali spremenite njen status.
 
 Ko je prijava rešena ali ponovno odprta, se samodejno odstrani iz seznama SLA prijav ali prerazvrsti glede na novo stanje.
+
+## Polja
+
+| Polje | Opis |
+|------|------|
+| **Prijava** | Identifikator in naslov prijave |
+| **Področje** | Področje, kateremu prijava pripada |
+| **SLA tip** | Aktiviranje ali Resolucija |
+| **Čas** | Preostali ali preseženi SLA čas |
 
 ## Meni
 

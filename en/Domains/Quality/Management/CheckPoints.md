@@ -17,7 +17,15 @@ To access the check points for a checklist, open **Production / Management / Che
 > [!TIP]
 > For a step-by-step example of creating and using a checklist, see [**How to create a quality checklist**](ChecklistCreate.md).
 
-## Schema
+## List view
+
+The list displays all check points belonging to the selected checklist, sorted by **Ordinal**.
+
+![Check points list](../Images/CheckpointsList.png)
+
+Use the search bar to filter check points by name or code.
+
+## Fields
 
 | Field | Description |
 |-------|-------------|
@@ -31,18 +39,10 @@ To access the check points for a checklist, open **Production / Management / Che
 | **Confirm text** | Text displayed next to the checkbox for **Check** type. |
 | **Instructions** | Additional guidelines shown to the operator performing the check. |
 
-## List view
-
-The list displays all check points belonging to the selected checklist, sorted by **Ordinal**.
-
-![Check points list](../Images/CheckpointsList.png)
-
-Use the search bar to filter check points by name or code.
-
 ## Create a new check point
 
 1. Click on the [action button](../../../Common/UI/ActionButton.md) in the bottom-right corner.  
-2. Fill in the fields described in the schema:  
+2. Fill in the following fields:  
    - **Name** (mandatory)  
    - **Description** (optional)  
    - **Ordinal** – Determines position in the checklist  

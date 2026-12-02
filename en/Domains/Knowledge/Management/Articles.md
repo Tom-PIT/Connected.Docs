@@ -11,20 +11,6 @@ Articles belong to a **directory** and can be organized and navigated using the 
 
 To manage articles, go to **Knowledge / Management / Directories** in the [navigation](../../../Common/UI/Navigation.md) and click **Articles** under the desired directory (see [**Directories**](Directories.md)).
 
-## Schema
-
-| Field | Description |
-|------|-------------|
-| **Title** | Display title of the article (mandatory). |
-| **Key** | Short unique identifier for the article (mandatory). |
-| **Content** | Main article text edited using the text editor. |
-| **Attachments** | Optional files attached to the article. |
-| **Tags** | Tags used to categorize and filter the article. |
-| **Publish date** | Date from which the article becomes visible. |
-| **Expiration date** | Date after which the article is no longer visible. |
-| **Collaboration** | Enables or disables comments on the article. |
-| **Auto save** | Automatically saves changes while editing. |
-
 ## Management
 
 ### Articles list
@@ -41,13 +27,27 @@ Articles can be searched using the **Search** field in the top-right corner.
 
 Clicking an article opens it for editing.
 
+## Fields
+
+| Field | Description |
+|------|-------------|
+| **Title** | Display title of the article (mandatory). |
+| **Key** | Short unique identifier for the article (mandatory). |
+| **Content** | Main article text edited using the text editor. |
+| **Attachments** | Optional files attached to the article. |
+| **Tags** | Tags used to categorize and filter the article. |
+| **Publish date** | Date from which the article becomes visible. |
+| **Expiration date** | Date after which the article is no longer visible. |
+| **Collaboration** | Enables or disables comments on the article. |
+| **Auto save** | Automatically saves changes while editing. |
+
 ## Actions
 
 Click the action button to create a new article.
 
 ### Add a new article
 
-When creating or editing an article, the fields described in the [Schema](#schema) section above are available.
+When creating or editing an article, the fields described in the [Fields](#fields) section are available.
 
 ![ArticlesEdit](../Images/ArticlesEdit.png "Edit article")
 

@@ -31,43 +31,6 @@ flowchart LR
 
 Delivery notes can also be copied, linked to existing issues or projects, or used to trigger production or maintenance tasks.
 
-## Schema
-
-<details open markdown="1">
-<summary><strong>Document</strong></summary>
-
-| Field | Description |
-|-------|-------------|
-| [**Code**](../../../Common/UI/DocumentCodes.md) | System-generated identifier of the delivery note. |
-| **Customer** | Delivery recipient, selected from the [Business directory](../../../Common/Management/BusinessDirectory.md) (mandatory). |
-| **Document date** | Date when the delivery note is created. |
-| **Delivery date** | Date when the delivery is planned to occur (mandatory). |
-| **Delivery – Company / Address** | Customer delivery details taken from the [Business directory](../../../Common/Management/BusinessDirectory.md). |
-| **Content top** | Optional predefined introductory text from [Predefined texts](../../../Common/Management/PredefinedTexts.md) (entity: *Delivery note*). |
-| **Content bottom** | Optional closing or legal text from [Predefined texts](../../../Common/Management/PredefinedTexts.md) (entity: *Delivery note*). |
-</details>
-
-<details markdown="1">
-<summary><strong>Transport and Delivery</strong></summary>
-
-| Field | Description |
-|--------|-------------|
-| **[Delivery term](../../../Common/Management/DeliveryTerms.md)** | Delivery conditions  as agreed upon with the customer. |
-| **[Mode of transport](../../../Common/Management/ModeOfTransport.md)** | Transport method  as agreed upon with the customer. |
-| [**Exchange rates**](../Management/ExchangeRates.md) | Exchange rate of the alternative currency with respect to the default currency	|
-| **Delivery** | Delivery company and address information. |
-</details>
-
-<details markdown="1">
-<summary><strong>Details</strong></summary>
-
-| Field | Description |
-|--------|-------------|
-| **[Asset](../../Assets/Assets/Assets.md)** | Item or service being delivered. |
-| **Delivery date** | Delivery date for this specific item. |
-| **Issued quantity** | Shows how many units have already been issued (for example, *0/3* before issue, *3/3* after full issue). |
-</details>
-
 ## Management
 
 ### Document states
@@ -103,6 +66,43 @@ These indicators update automatically based on selected filters (Document dates,
 **Completed example:**
 
 ![Delivery notes completed](../Images/DeliveryNotesListCompleted.png)
+
+## Fields
+
+<details open markdown="1">
+<summary><strong>Document</strong></summary>
+
+| Field | Description |
+|-------|-------------|
+| [**Code**](../../../Common/UI/DocumentCodes.md) | System-generated identifier of the delivery note. |
+| **Customer** | Delivery recipient, selected from the [Business directory](../../../Common/Management/BusinessDirectory.md) (mandatory). |
+| **Document date** | Date when the delivery note is created. |
+| **Delivery date** | Date when the delivery is planned to occur (mandatory). |
+| **Delivery – Company / Address** | Customer delivery details taken from the [Business directory](../../../Common/Management/BusinessDirectory.md). |
+| **Content top** | Optional predefined introductory text from [Predefined texts](../../../Common/Management/PredefinedTexts.md) (entity: *Delivery note*). |
+| **Content bottom** | Optional closing or legal text from [Predefined texts](../../../Common/Management/PredefinedTexts.md) (entity: *Delivery note*). |
+</details>
+
+<details markdown="1">
+<summary><strong>Transport and Delivery</strong></summary>
+
+| Field | Description |
+|--------|-------------|
+| **[Delivery term](../../../Common/Management/DeliveryTerms.md)** | Delivery conditions  as agreed upon with the customer. |
+| **[Mode of transport](../../../Common/Management/ModeOfTransport.md)** | Transport method  as agreed upon with the customer. |
+| [**Exchange rates**](../Management/ExchangeRates.md) | Exchange rate of the alternative currency with respect to the default currency	|
+| **Delivery** | Delivery company and address information. |
+</details>
+
+<details markdown="1">
+<summary><strong>Details</strong></summary>
+
+| Field | Description |
+|--------|-------------|
+| **[Asset](../../Assets/Assets/Assets.md)** | Item or service being delivered. |
+| **Delivery date** | Delivery date for this specific item. |
+| **Issued quantity** | Shows how many units have already been issued (for example, *0/3* before issue, *3/3* after full issue). |
+</details>
 
 ## Actions
 

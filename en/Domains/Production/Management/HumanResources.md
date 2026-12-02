@@ -16,17 +16,6 @@ To access this page, open a process version from **Production / Management / [Pr
 > [!TIP]
 > For a full demonstration, see the **[Human and Non-human resources](https://www.youtube.com/watch?v=iq7fQiPh_i4)** video tutorial.
 
-## Schema
-
-| Field | Description |
-|-------|-------------|
-| **Type** | Defines what kind of resource is used: <br>• **Competence**<br>• [**Job position**](../Management/JobPositions.md)<br>• [**Resource**](../../Resources/Management/Resources.md) |
-| **Resource** | The specific competence, job position, or resource selected based on the chosen **Type**. |
-| **Calculation type** | Defines how the planned time is calculated. <br>• **Dynamic** – time is calculated based on production quantity or other process parameters. <br>• **Static** – Quantity is fixed. |
-| **Quantity** | Planned time requirement for this human resource, entered as a duration (days, hours, minutes, seconds, milliseconds). |
-| **Tags** | Optional labels used to categorize or filter human resource assignments. |
-| **Optional** | When enabled, the resource is not strictly required for the operation to be executed. |
-
 ## List view
 
 The Human resources list shows all human resource assignments for the selected operation, including:
@@ -39,6 +28,17 @@ The Human resources list shows all human resource assignments for the selected o
 Use the **Search** bar to filter by resource name.
 
 ![Human resources list](../Images/HumanResourcesList.png "Human resources list")
+
+## Fields
+
+| Field | Description |
+|-------|-------------|
+| **Type** | Defines what kind of resource is used: <br>• **Competence**<br>• [**Job position**](../Management/JobPositions.md)<br>• [**Resource**](../../Resources/Management/Resources.md) |
+| **Resource** | The specific competence, job position, or resource selected based on the chosen **Type**. |
+| **Calculation type** | Defines how the planned time is calculated. <br>• **Dynamic** – time is calculated based on production quantity or other process parameters. <br>• **Static** – Quantity is fixed. |
+| **Quantity** | Planned time requirement for this human resource, entered as a duration (days, hours, minutes, seconds, milliseconds). |
+| **Tags** | Optional labels used to categorize or filter human resource assignments. |
+| **Optional** | When enabled, the resource is not strictly required for the operation to be executed. |
 
 ## Add a new human resource entry
 

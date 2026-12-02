@@ -10,14 +10,6 @@ This code list represents the stock boundaries for individual materials or produ
 > [!TIP]
 > For a full demonstration, see the **[Stock boundaries](https://www.youtube.com/watch?v=rcbxvffOBdM)** video tutorial.
 
-## Schema
-
-| Field | Description |
-|-------|--------------|
-| **Entity** | The material or product to which the stock boundaries apply. It is displayed with its code and name. |
-| **Min** | The minimum allowed stock quantity for the selected material or product. When the quantity drops below this value, the system highlights the condition in the [Dashboard](../Views/Dashboard.md). |
-| **Max** | The maximum allowed stock quantity for the selected material or product. When this value is exceeded, the system highlights the condition in the [Dashboard](../Views/Dashboard.md). |
-
 ## Management
 
 To access the **Stock boundaries** code list, go to **Logistics / Management / Stock boundaries** in the [navigation](../../../Common/UI/Navigation.md).
@@ -33,6 +25,14 @@ You can edit stock boundaries directly in the list view by clicking the numeric 
 ![Stock Boundaries](../Images/StockBoundaries.png "Stock Boundaries")
 
 Any stock quantity below the defined minimum or above the defined maximum is visually indicated in the [Dashboard](../Views/Dashboard.md).
+
+## Fields
+
+| Field | Description |
+|-------|--------------|
+| **Entity** | The material or product to which the stock boundaries apply. It is displayed with its code and name. |
+| **Min** | The minimum allowed stock quantity for the selected material or product. When the quantity drops below this value, the system highlights the condition in the [Dashboard](../Views/Dashboard.md). |
+| **Max** | The maximum allowed stock quantity for the selected material or product. When this value is exceeded, the system highlights the condition in the [Dashboard](../Views/Dashboard.md). |
 
 ## Actions
 

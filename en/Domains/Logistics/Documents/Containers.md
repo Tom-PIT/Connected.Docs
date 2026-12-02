@@ -12,7 +12,17 @@ A container groups one or more items under a single serial code (often an SSCC â
 
 To access this page, go to **Logistics / Documents / Containers** in the [navigation](../../../Common/UI/Navigation.md).
 
-## Schema
+## List of container documents
+
+![Containers list](../Images/ContainersList.png "Containers list")
+
+The Containers page shows all container documents. Use filters such as:
+- **Document dates**
+- **View** (Open, Packaged)
+- **Warehouse**
+- **Author**
+
+## Fields
 
 <details open markdown="1">
 <summary><strong>Document</strong></summary>
@@ -39,16 +49,6 @@ To access this page, go to **Logistics / Documents / Containers** in the [naviga
 | **Quantity (pc)** | Quantity of the packed line. |
 
 </details>
-
-## List of container documents
-
-![Containers list](../Images/ContainersList.png "Containers list")
-
-The Containers page shows all container documents. Use filters such as:
-- **Document dates**
-- **View** (Open, Packaged)
-- **Warehouse**
-- **Author**
 
 ## Actions
 
@@ -99,7 +99,7 @@ The packaged container is now ready, and the status changes to **Packaged**. You
 
 > [!TIP]
 > - Click on the **Location** link to open the [**Stock view by location**](../Views/StockViewByLocation.md) filtered to show only items in that location. 
-> - Click on a material's serial number to open the [**Stock view by serial number**](../Views/Stock.md#stock-view-by-serial-number).
+> - Click on a materialâ€™s serial number to open the [**Stock view by serial number**](../Views/Stock.md#stock-view-by-serial-number).
 
 ## Partial quantity usage
 

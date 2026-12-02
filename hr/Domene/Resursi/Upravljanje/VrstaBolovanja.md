@@ -1,6 +1,6 @@
 <!-- app_route: /management/resources/sick-leave-types -->
 <!-- app_label: Vrsta bolovanja -->
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/hr/Domene/Resursi/Upravljanje/VrstaBolovanja.md -->
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/Resursi/Upravljanje/VrstaBolovanja/ -->
 <!-- canonical_source_title: Vrsta bolovanja -->
 
 # Vrsta bolovanja
@@ -8,12 +8,6 @@
 **Vrste bolovanja** određuju **razloge bolovanja** koje zaposlenici mogu odabrati pri unosu bolovanja. Standardiziraju izvještavanje o bolovanju i osiguravaju dosljednu kategorizaciju u evidenciji vremena, evidenciji prisutnosti i upravljanju odsustvima.
 
 Do ovog popisa dolazite tako da u [navigaciji](../../../Zajednicko/UI/Navigacija.md) odaberete **Resursi / Upravljanje / Vrsta bolovanja**.
-
-## Shema
-
-| Polje | Opis |
-|------|------------|
-| **Ime** | Naziv razloga bolovanja koji se korisnicima prikazuje pri prijavi bolovanja (na primjer: *Accident at work*, *Flu*, *Child sickness*). |
 
 ## Upravljanje
 
@@ -28,6 +22,12 @@ Popis prikazuje sve definirane vrste bolovanja.
 - [Gumb radnji](../../../Zajednicko/UI/AkcijskiGumb.md) omogućuje stvaranje nove vrste bolovanja.
 
 Popis obično održavaju administratori ili voditelji ljudskih resursa.
+
+## Polja
+
+| Polje | Opis |
+|------|------------|
+| **Ime** | Naziv razloga bolovanja koji se korisnicima prikazuje pri prijavi bolovanja (na primjer: *Accident at work*, *Flu*, *Child sickness*). |
 
 ## Radnje
 

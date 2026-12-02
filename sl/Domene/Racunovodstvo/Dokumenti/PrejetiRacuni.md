@@ -29,7 +29,47 @@ Ko od dobavitelja prejmemo račun, ta sledi naslednjemu poteku:
 7. V ozadju se ustvari **temeljnica** (glejte [**Dvostavno knjigovodstvo**](DvostavnoKnjigovodstvo.md)).
 8. Iz prejetega računa se lahko ustvari **[plačilni nalog](../../Racunovodstvo/Dokumenti/PlacilniNalogi.md)**.
 
-## Shema
+## Upravljanje
+
+### Seznam
+
+Seznam prikazuje vse prejete račune skupaj s povzetnimi kazalniki. Obstajajo stolpci za **šifro dokumenta**, **datum zapadlosti** in **znesek**, ki jih lahko razvrstite s klikom na glavo stolpca. Iskalno polje omogoča filtriranje po imenu dobavitelja ali datumu.
+
+![Seznam prejetih računov](../Images/ReceivedInvoicesListSL.png "Seznam prejetih računov")
+
+Na voljo so naslednji filtri:
+
+- **Datum izdaje**
+- **Datum dobave**
+- **Pogled**
+  - Osnutek
+  - Na voljo
+  - Zaključeno
+- **Podjetje**
+- **Način plačila**
+
+Seznam prikazuje tudi agregirane kazalnike, kot so število dokumentov in skupni znesek glede na trenutne filtre.
+
+### Stanja dokumentov
+
+Prejeti računi prehajajo skozi naslednja stanja:
+
+- **Osnutek** – dokument je v urejanju in še ni knjižen.
+- **Na voljo** – dokument je objavljen, vendar vsebuje neusklajene zneske.
+- **Zaključeno** – dokument je objavljen in vsi zneski so usklajeni.
+
+Stanje dokumenta določa razpoložljiva dejanja in nadaljnje postopke.
+
+#### Neusklajeni zneski
+
+Do neusklajenosti pride, kadar znesek v glavi dokumenta ne ustreza vsoti postavk (neto in/ali DDV).  
+To se lahko zgodi, kadar je DDV vključen ali izključen nepravilno ali so zneski vneseni previsoko ali prenizko.
+
+Za odpravo:
+- z uporabo menija dokument **Vrnete v osnutek** in prilagodite glavo ali postavke (priporočeno),
+- pri dokumentu v stanju *Na voljo* je mogoče urejati samo razdelek **Postavke**.
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Dokument</strong></summary>
@@ -70,46 +110,6 @@ Ko od dobavitelja prejmemo račun, ta sledi naslednjemu poteku:
 | **Opis** | Prosto besedilo za opis postavke. |
 
 </details>
-
-## Upravljanje
-
-### Seznam
-
-Seznam prikazuje vse prejete račune skupaj s povzetnimi kazalniki. Obstajajo stolpci za **šifro dokumenta**, **datum zapadlosti** in **znesek**, ki jih lahko razvrstite s klikom na glavo stolpca. Iskalno polje omogoča filtriranje po imenu dobavitelja ali datumu.
-
-![Seznam prejetih računov](../Images/ReceivedInvoicesListSL.png "Seznam prejetih računov")
-
-Na voljo so naslednji filtri:
-
-- **Datum izdaje**
-- **Datum dobave**
-- **Pogled**
-  - Osnutek
-  - Na voljo
-  - Zaključeno
-- **Podjetje**
-- **Način plačila**
-
-Seznam prikazuje tudi agregirane kazalnike, kot so število dokumentov in skupni znesek glede na trenutne filtre.
-
-### Stanja dokumentov
-
-Prejeti računi prehajajo skozi naslednja stanja:
-
-- **Osnutek** – dokument je v urejanju in še ni knjižen.
-- **Na voljo** – dokument je objavljen, vendar vsebuje neusklajene zneske.
-- **Zaključeno** – dokument je objavljen in vsi zneski so usklajeni.
-
-Stanje dokumenta določa razpoložljiva dejanja in nadaljnje postopke.
-
-#### Neusklajeni zneski
-
-Do neusklajenosti pride, kadar znesek v glavi dokumenta ne ustreza vsoti postavk (neto in/ali DDV).  
-To se lahko zgodi, kadar je DDV vključen ali izključen nepravilno ali so zneski vneseni previsoko ali prenizko.
-
-Za odpravo:
-- z uporabo menija dokument **Vrnete v osnutek** in prilagodite glavo ali postavke (priporočeno),
-- pri dokumentu v stanju *Na voljo* je mogoče urejati samo razdelek **Postavke**.
 
 ## Dejanja
 

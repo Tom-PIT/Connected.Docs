@@ -12,18 +12,6 @@ To access this page, go to **Production / Management / Protocol operation instan
 > [!TIP]
 > For a full demonstration, see the **[Operation templates](https://www.youtube.com/watch?v=Cm8RYdO0f6E)** video tutorial.
 
-## Schema
-
-| Field | Description |
-|-------|-------------|
-| **Code** | Unique identifier of the template. |
-| **Name** | Template name shown when selecting an operation template. |
-| **Organization unit** | The organizational unit for which the template is intended (for example, production line or maintenance team). See [**Organization units**](OrganizationUnits.md). |
-| **Description** | Text describing what the operation involves and when it should be used. |
-| **Time calculation** | Defines whether the template’s time should be *included* or *excluded* in the total operation duration. |
-| **Article** | Optional article used to attach instructions to the template. See the **[Knowledge base](../../Knowledge/KnowledgeBase/KnowledgeBase.md)** for authoring instructions. |
-| **Tags** | Classification labels that help categorize templates (for example, Production, Maintenance). |
-
 ## Management
 
 ### List view
@@ -40,6 +28,18 @@ Templates help ensure consistency when defining operations in process versions.
 ![Protocol operation instance templates list](../Images/ProtocolOperationInstanceTemplateList.png "Protocol operation instance templates list")
 
 Clicking a row opens the template for editing.
+
+## Fields
+
+| Field | Description |
+|-------|-------------|
+| **Code** | Unique identifier of the template. |
+| **Name** | Template name shown when selecting an operation template. |
+| **Organization unit** | The organizational unit for which the template is intended (for example, production line or maintenance team). See [**Organization units**](OrganizationUnits.md). |
+| **Description** | Text describing what the operation involves and when it should be used. |
+| **Time calculation** | Defines whether the template’s time should be *included* or *excluded* in the total operation duration. |
+| **Article** | Optional article used to attach instructions to the template. See the **[Knowledge base](../../Knowledge/KnowledgeBase/KnowledgeBase.md)** for authoring instructions. |
+| **Tags** | Classification labels that help categorize templates (for example, Production, Maintenance). |
 
 ## Create a new protocol operation template
 

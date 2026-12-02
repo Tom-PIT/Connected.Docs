@@ -1,6 +1,6 @@
 <!-- app_route: /management/common-types/predefined-texts -->
 <!-- app_label: Unaprijed pripremljeni tekstovi -->
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/hr/Zajednicko/Upravljanje/UnaprijedPripremljeniTekstovi.md -->
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Zajednicko/Upravljanje/UnaprijedPripremljeniTekstovi/ -->
 <!-- canonical_source_title: Unaprijed pripremljeni tekstovi -->
 
 # Unaprijed pripremljeni tekstovi
@@ -8,15 +8,6 @@
 Šifrarnik **Unaprijed pripremljeni tekstovi** sadrži unaprijed definirane tekstove koji se mogu umetnuti u različite poslovne dokumente, kao što su **Otpremnice**, **Izlazni računi**, **Ponude** i **Narudžbenice**. Ovi tekstovi omogućuju brzo i dosljedno dodavanje često korištenih napomena, uputa ili posebnih uvjeta.
 
 Za pristup ovom šifrarniku idite na **Nabava / Upravljanje / Unaprijed pripremljeni tekstovi** u [navigaciji](../UI/Navigacija.md). Dostupan je i u domeni **Prodaja**. :contentReference[oaicite:0]{index=0}
-
-## Shema
-
-| Polje | Opis |
-|-------|------|
-| **Entitet** | Vrsta dokumenta na koju se unaprijed pripremljeni tekst odnosi (obavezno):<br>• [**Otpremnica**](../../Domene/Prodaja/Dokumenti/Otpremnice.md)<br>• [**Izlazni račun**](../../Domene/Prodaja/Dokumenti/IzlazniRacuni.md)<br>• [**Ponuda**](../../Domene/Prodaja/Dokumenti/Ponude.md)<br>• [**Narudžbenica**](../../Domene/Nabava/Dokumenti/Narudzbenice.md) |
-| **Oznaka** | Kratka oznaka unaprijed pripremljenog teksta (obavezno). |
-| **Tekst** | Sadržaj teksta koji će biti umetnut u odabranu vrstu dokumenta (obavezno). |
-| **Omogućeno** | Označava je li unaprijed pripremljeni tekst aktivan i dostupan za korištenje. |
 
 ## Upravljanje
 
@@ -35,6 +26,15 @@ Svaki zapis ima indikator statusa s lijeve strane:
 
 Za brzo pronalaženje zapisa prema oznaci ili sadržaju teksta koristite polje **Pretraživanje**.
 
+## Polja
+
+| Polje | Opis |
+|-------|------|
+| **Entitet** | Vrsta dokumenta na koju se unaprijed pripremljeni tekst odnosi (obavezno):<br>• [**Otpremnica**](../../Domene/Prodaja/Dokumenti/Otpremnice.md)<br>• [**Izlazni račun**](../../Domene/Prodaja/Dokumenti/IzlazniRacuni.md)<br>• [**Ponuda**](../../Domene/Prodaja/Dokumenti/Ponude.md)<br>• [**Narudžbenica**](../../Domene/Nabava/Dokumenti/Narudzbenice.md) |
+| **Oznaka** | Kratka oznaka unaprijed pripremljenog teksta (obavezno). |
+| **Tekst** | Sadržaj teksta koji će biti umetnut u odabranu vrstu dokumenta (obavezno). |
+| **Omogućeno** | Označava je li unaprijed pripremljeni tekst aktivan i dostupan za korištenje. |
+
 ## Radnje
 
 ### Dodati unaprijed pripremljeni tekst
@@ -46,7 +46,7 @@ Za dodavanje novog unaprijed pripremljenog teksta:
 3. Kliknite **Dodaj** za spremanje ili **Poništi** za odustajanje.
 
 > [!NOTE]
-> Više informacija o pojedinim poljima nalazi se u odjeljku [**Shema**](#shema).
+> Više informacija o pojedinim poljima nalazi se u odjeljku [**Polja**](#polja).
 
 ![Dodavanje unaprijed pripremljenog teksta](../Images/PredefinedTextsNewHR.png)
 

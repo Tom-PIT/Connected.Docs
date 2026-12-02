@@ -16,7 +16,24 @@ Sredstva **ne sodelujejo v premikih zalog**. Namesto tega določajo prodajne pos
 
 Za dostop do tega zaslona pojdite na **Sredstva / Sredstva** v [navigaciji](../../../Skupno/UI/Navigacija.md).
 
-## Shema
+## Upravljanje
+
+### Seznam sredstev
+
+Seznam **Sredstva** prikazuje vsa obstoječa sredstva, skupaj z njihovo vrsto (storitev ali blago), neto ceno in mersko enoto.
+
+![Seznam sredstev](../Images/AssetsListSL.png "Seznam sredstev")
+
+Seznam sredstev lahko filtrirate z uporabo:
+
+- **Pogled**: Omogočeno / Onemogočeno
+- **Tip**: Blago / Storitev
+- **Oznake**
+
+Ti filtri pomagajo pri iskanju določenih sredstev in poenostavijo upravljanje obsežnih katalogov.
+
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Sredstvo</strong></summary>
@@ -63,23 +80,6 @@ Za dostop do tega zaslona pojdite na **Sredstva / Sredstva** v [navigaciji](../.
 | **Količina** | Količina povezane entitete. |
 
 </details>
-
-## Upravljanje
-
-### Seznam sredstev
-
-Seznam **Sredstva** prikazuje vsa obstoječa sredstva, skupaj z njihovo vrsto (storitev ali blago), neto ceno in mersko enoto.
-
-![Seznam sredstev](../Images/AssetsListSL.png "Seznam sredstev")
-
-Seznam sredstev lahko filtrirate z uporabo:
-
-- **Pogled**: Omogočeno / Onemogočeno
-- **Tip**: Blago / Storitev
-- **Oznake**
-
-Ti filtri pomagajo pri iskanju določenih sredstev in poenostavijo upravljanje obsežnih katalogov.
-
 
 ## Dejanja
 

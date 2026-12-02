@@ -27,7 +27,28 @@ Dobropisi se uporabljajo po tem, ko je bil račun že izdan:
 
 Dobropisi vplivajo izključno na računovodstvo in ne vplivajo na zalogo.
 
-## Shema
+## Upravljanje
+
+Dobropisi imajo lahko status **Osnutek** ali **Potrjeno**.
+
+### Seznam
+
+Seznam dobropisov je mogoče filtrirati po:
+- **Datumih dokumentov**
+- **Pogledu** (Osnutki / Potrjeno)
+- **Stranki**
+
+Vsaka vrstica prikazuje:
+- Stranko  
+- Kodo dokumenta  
+- Datum dokumenta  
+- Znesek dobropisa (negativna vrednost)
+
+Osnutke je mogoče urejati, potrjeni dobropisi pa so dokončni, razen če so stornirani.
+
+![Seznam dobropisov](../Images/CreditNotesListSL.png "Seznam dobropisov")
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Dokument</strong></summary>
@@ -97,27 +118,6 @@ Dobropisi vplivajo izključno na računovodstvo in ne vplivajo na zalogo.
 | **Intrastat – Statistična vrednost** | Prijavljena statistična vrednost blaga za poročanje Intrastat. |
 
 </details>
-
-## Upravljanje
-
-Dobropisi imajo lahko status **Osnutek** ali **Potrjeno**.
-
-### Seznam
-
-Seznam dobropisov je mogoče filtrirati po:
-- **Datumih dokumentov**
-- **Pogledu** (Osnutki / Potrjeno)
-- **Stranki**
-
-Vsaka vrstica prikazuje:
-- Stranko  
-- Kodo dokumenta  
-- Datum dokumenta  
-- Znesek dobropisa (negativna vrednost)
-
-Osnutke je mogoče urejati, potrjeni dobropisi pa so dokončni, razen če so stornirani.
-
-![Seznam dobropisov](../Images/CreditNotesListSL.png "Seznam dobropisov")
 
 ## Dejanja
 

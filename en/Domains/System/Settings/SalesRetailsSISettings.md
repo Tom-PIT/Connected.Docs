@@ -36,7 +36,7 @@ The configuration includes two types of certificates:
 
 Switching this option changes where fiscal data is submitted.
 
-## Schema
+## Fields
 
 | Field | Description |
 |------|-------------|
@@ -47,4 +47,3 @@ Switching this option changes where fiscal data is submitted.
 | **FURS private production certificate** | Digital certificate used for connection to the FURS production environment |
 | **Production certificate password** | Password for accessing the production certificate |
 | **Automatic FURS confirmation** | If enabled, invoices are automatically sent to FURS when issued |
-

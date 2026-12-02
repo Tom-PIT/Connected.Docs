@@ -1,6 +1,6 @@
 <!-- app_route: /warehouse/documents/corrections --> 
 <!-- app_label: Corrections --> 
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/hr/Domene/Logistika/Dokumenti/Corrections.md --> 
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/Logistika/Dokumenti/Corrections/ --> 
 <!-- canonical_source_title: Corrections -->
 
 # Corrections
@@ -18,7 +18,13 @@ Koristite **Corrections** za:
 
 Za pristup dokumentima **Corrections** idite na **Logistika / Dokumenti / Corrections** u [navigaciji](../../../Zajednicko/UI/Navigacija.md).
 
-## Shema
+## Popis dokumenata Corrections
+
+Popis prikazuje postojeće dokumente **Corrections** s mogućnošću filtriranja prema datumu, skladištu i statusu (Nacrt / Obrađeno). Dokumente možete pronaći pretraživanjem prema oznaci ili materijalu.
+
+![Corrections List](../Images/CorrectionsListHR.png)
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Dokument</strong></summary>
@@ -46,12 +52,6 @@ Svaka stavka definira materijal i korekciju koja će se primijeniti.
 | **Količina** | Količina koja se ispravlja (ovisno o konfiguraciji unosi se konačna količina ili razlika). |
 
 </details>
-
-## Popis dokumenata Corrections
-
-Popis prikazuje postojeće dokumente **Corrections** s mogućnošću filtriranja prema datumu, skladištu i statusu (Nacrt / Obrađeno). Dokumente možete pronaći pretraživanjem prema oznaci ili materijalu.
-
-![Corrections List](../Images/CorrectionsListHR.png)
 
 ## Radnje
 

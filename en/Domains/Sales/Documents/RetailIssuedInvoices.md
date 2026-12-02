@@ -41,7 +41,40 @@ When these conditions are met, the retail issued invoice can be fiscalized upon 
 > [!NOTE]
 > Tom PIT Connected allows fiscalization of retail issued invoices in in **Slovenia** and **Croatia**, at the moment. Fiscalization is the process of reporting sales transactions to the tax authority in real time, ensuring compliance with local tax regulations for retail sales.
 
-## Schema
+## Management
+
+Retail issued invoices move through the following states:
+
+- **Draft**
+- **Unpaid invoices**
+- **Partially paid invoices**
+- **Fully paid invoices**
+
+### List view
+
+![Retail Issued Invoice List](../Images/RetailIssuedInvoiceList.png)
+
+The list can be filtered by:
+- **Document dates**
+- **View** (Drafts, Committed, Unpaid, Partially paid, Fully paid)
+- **Customer**
+- **Payment method**
+
+Each row displays:
+- Customer name  
+- Document code  
+- Document date  
+- Paid amount and total amount  
+
+If a partial amount is recorded, the invoice moves to **Partially paid invoices**. The list shows the whole amount and the already paid amount. On the left side the record shows **blue** color.
+
+![Partially paid retail invoice](../Images/RetailInvoicePartiallyPaid.png "Partially paid retail invoice")
+
+When the full amount is paid, the invoice moves to **Fully paid invoices**. The list shows the amount paid. On the left side the record shows **green** color.
+   
+![Fully paid retail invoice](../Images/RetailInvoiceFullyPaid.png "Fully paid retail invoice")
+
+## Fields
 
 <details open markdown="1">
 <summary><strong>Document</strong></summary>
@@ -110,39 +143,6 @@ When these conditions are met, the retail issued invoice can be fiscalized upon 
 | **Intrastat – Statistical value** | Declared statistical value of goods for Intrastat reporting. |
 
 </details>
-
-## Management
-
-Retail issued invoices move through the following states:
-
-- **Draft**
-- **Unpaid invoices**
-- **Partially paid invoices**
-- **Fully paid invoices**
-
-### List view
-
-![Retail Issued Invoice List](../Images/RetailIssuedInvoiceList.png)
-
-The list can be filtered by:
-- **Document dates**
-- **View** (Drafts, Committed, Unpaid, Partially paid, Fully paid)
-- **Customer**
-- **Payment method**
-
-Each row displays:
-- Customer name  
-- Document code  
-- Document date  
-- Paid amount and total amount  
-
-If a partial amount is recorded, the invoice moves to **Partially paid invoices**. The list shows the whole amount and the already paid amount. On the left side the record shows **blue** color.
-
-![Partially paid retail invoice](../Images/RetailInvoicePartiallyPaid.png "Partially paid retail invoice")
-
-When the full amount is paid, the invoice moves to **Fully paid invoices**. The list shows the amount paid. On the left side the record shows **green** color.
-   
-![Fully paid retail invoice](../Images/RetailInvoiceFullyPaid.png "Fully paid retail invoice")
 
 ## Actions
 

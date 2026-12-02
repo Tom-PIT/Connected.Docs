@@ -1,6 +1,6 @@
 <!-- app_route: /management/configuration -->
 <!-- app_label: Postavke sustava -->
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/hr/Domene/Sustav/Postavke/PostavkeSustava.md -->
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/Sustav/Postavke/PostavkeSustava/ -->
 <!-- canonical_source_title: Postavke sustava -->
 
 # Postavke sustava
@@ -55,7 +55,7 @@ Tim postavkama pristupate na način da idete na **Sustav / Postavke** i u popisu
 
 ![Podaci o organizaciji](../Images/ConfigurationSystemOrganization1HR.png "Podaci o organizaciji")
 
-### Shema
+### Polja
 
 | Polje | Opis |
 |---|---|

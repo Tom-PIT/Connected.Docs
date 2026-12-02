@@ -1,6 +1,6 @@
 <!-- app_route: /management/knowledge/directories -->
 <!-- app_label: Directories -->
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/hr/Domene/Znanje/Upravljanje/Imenici.md -->
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/Znanje/Upravljanje/Imenici/ -->
 <!-- canonical_source_title: Imenici -->
 
 # Imenici
@@ -10,16 +10,6 @@ Popis šifara **Imenici** određuje glavne **spremnike sadržaja** koji se koris
 Imenici se koriste za organiziranje sadržaja znanja i određuju kako se članci grupiraju i kako se kroz njih navigira u [**bazi znanja**](../BazaZnanja/BazaZnanja.md).
 
 Do ovog ekrana dolazite tako da u [navigaciji](../../../Zajednicko/UI/Navigacija.md) odaberete **Znanje / Upravljanje / Imenici**.
-
-## Shema
-
-| Polje | Opis |
-|------|------|
-| **Naziv** | Prikazani naziv imenika (obavezno). |
-| **Ključ** | Kratki jedinstveni identifikator imenika (obavezno). |
-| **Opis** | Neobavezan opis koji objašnjava namjenu imenika. |
-| **Slika** | Neobavezna slika kojom se imenik vizualno predstavlja (preporučeni omjer 1:1). |
-| **Omogućen** | Pokazuje je li imenik vidljiv i dostupan u [**bazi znanja**](../BazaZnanja/BazaZnanja.md). |
 
 ## Upravljanje
 
@@ -42,6 +32,16 @@ S lijeve strane naziva svakog imenika prikazuje se oznaka statusa:
 Imenici se mogu pretraživati pomoću polja **Pretraživanje** u gornjem desnom kutu.
 
 Klik na naziv imenika otvara ga za uređivanje.
+
+## Polja
+
+| Polje | Opis |
+|------|------|
+| **Naziv** | Prikazani naziv imenika (obavezno). |
+| **Ključ** | Kratki jedinstveni identifikator imenika (obavezno). |
+| **Opis** | Neobavezan opis koji objašnjava namjenu imenika. |
+| **Slika** | Neobavezna slika kojom se imenik vizualno predstavlja (preporučeni omjer 1:1). |
+| **Omogućen** | Pokazuje je li imenik vidljiv i dostupan u [**bazi znanja**](../BazaZnanja/BazaZnanja.md). |
 
 ## Radnje
 

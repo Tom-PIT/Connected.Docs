@@ -12,17 +12,17 @@ Za dostop do te strani pojdite na **Proizvodnja / Upravljanje / Oznake klasifika
 > [!TIP]
 > Za celovit prikaz si oglejte video vodič **[Oznake klasifikacije slabega kosa](https://www.youtube.com/watch?v=pC8TELowUgA)**.
 
-## Shema
-
-| Polje | Opis |
-|------|------|
-| **Naziv** | Naziv kategorije slabega kosa (npr. Kozmetična napaka, Poškodba pri rokovanju) (obvezno). |
-
 ## Seznamski prikaz
 
 Seznam prikazuje vse oznake klasifikacije slabega kosa, definirane v sistemu. Za hitro filtriranje po nazivu uporabite iskalno polje **Iskanje**.
 
 ![Seznam oznak klasifikacije slabega kosa](../Images/LossClassificationTagsSL.png)
+
+## Polja
+
+| Polje | Opis |
+|------|------|
+| **Naziv** | Naziv kategorije slabega kosa (npr. Kozmetična napaka, Poškodba pri rokovanju) (obvezno). |
 
 ## Ustvariti novo oznako klasifikacije slabega kosa
 

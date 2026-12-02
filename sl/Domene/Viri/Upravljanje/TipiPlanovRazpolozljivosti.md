@@ -9,14 +9,6 @@ Tipi planov razpoložljivosti določajo **kategorije razpoložljivosti in odsotn
 
 Za dostop do **Tipov planov razpoložljivosti** pojdite na **Viri / Upravljanje / Tipi planov razpoložljivosti** v [navigaciji](../../../Skupno/UI/Navigacija.md).
 
-## Shema
-
-| Polje | Opis |
-|------|------|
-| **Tip** | Določa splošno kategorijo plana razpoložljivosti. Tipične vrednosti vključujejo **Delo**, **Odsotnost**, **Osebni dopust** in **Bolniška odsotnost**. |
-| **Naziv** | Opisno ime, ki se prikazuje uporabnikom pri izbiri tipa razpoložljivosti (na primer: *Nega otroka*, *Poškodba pri delu*). |
-| **Omogočeno** | Označuje, ali je tip plana razpoložljivosti aktiven in ga je mogoče izbrati v drugih delih sistema. |
-
 ## Seznamski pogled
 
 Seznamski pogled prikazuje vse konfigurirane tipe planov razpoložljivosti.
@@ -30,6 +22,14 @@ Za vsak vnos so prikazane naslednje informacije:
 - **Indikator stanja**
 
 Klik na element v seznamu odpre njegov **zaslon za urejanje**.
+
+## Polja
+
+| Polje | Opis |
+|------|------|
+| **Tip** | Določa splošno kategorijo plana razpoložljivosti. Tipične vrednosti vključujejo **Delo**, **Odsotnost**, **Osebni dopust** in **Bolniška odsotnost**. |
+| **Naziv** | Opisno ime, ki se prikazuje uporabnikom pri izbiri tipa razpoložljivosti (na primer: *Nega otroka*, *Poškodba pri delu*). |
+| **Omogočeno** | Označuje, ali je tip plana razpoložljivosti aktiven in ga je mogoče izbrati v drugih delih sistema. |
 
 ## Dejanja
 

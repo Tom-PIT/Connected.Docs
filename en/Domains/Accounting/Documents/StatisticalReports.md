@@ -14,13 +14,6 @@ To access this screen, go to **Accounting / Ledger / Statistical reports** in th
 > - Data is derived automatically from posted accounting entries.
 > - If underlying accounting data changes, a **new statistical report** must be generated to reflect updated values.
 
-## Schema
-
-| Field | Description |
-|------|-------------|
-| **Statistical report type** | Select the report type: **Balance sheet** or **Income statement**. |
-| **Date** | Select the current year and last year's date ranges to display values. |
-
 ## Statistical reports list
 
 The list displays all generated statistical reports.
@@ -33,6 +26,13 @@ Each entry shows:
 - **Report date**
 
 Click a report in the list to open its detailed view.
+
+## Fields
+
+| Field | Description |
+|------|-------------|
+| **Statistical report type** | Select the report type: **Balance sheet** or **Income statement**. |
+| **Date** | Select the current year and last year’s date ranges to display values. |
 
 ## Add statistical report
 

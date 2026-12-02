@@ -1,6 +1,6 @@
 <!-- app_route: /management/resources/reminders -->
 <!-- app_label: Podsjetnici -->
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/hr/Domene/Resursi/Pogledi/Reminders.md -->
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/Resursi/Pogledi/Podsjetnici/ -->
 <!-- canonical_source_title: Podsjetnici -->
 
 # Podsjetnici
@@ -13,17 +13,6 @@ Do ovog pogleda dolazite tako da u [navigaciji](../../../Zajednicko/UI/Navigacij
 
 > [!NOTE]
 > Nazivi podsjetnika na slikama (na primjer *Customer follow-up*) i kategorija (na primjer *Delivery scheduling*) su podaci iz aplikacije i prikazani su onako kako ih aplikacija prikazuje.
-
-## Shema
-
-Sljedeća polja koriste se pri stvaranju ili uređivanju podsjetnika:
-
-| Polje | Opis |
-|------|------|
-| **Datum podsjetnika** | Ciljni datum i vrijeme na koji se podsjetnik odnosi (na primjer rok, datum isteka ili planirani događaj). |
-| **Kategorija** | Vrsta podsjetnika, odabrana iz unaprijed definiranih [kategorija podsjetnika](../Upravljanje/KategorijePodsjetnika.md). |
-| **Korisnici** | Korisnici koji će primiti obavijest o podsjetniku. |
-| **Mjeseci, Dani, Sati, Minute** | Vremenski pomak koji određuje **koliko prije datuma podsjetnika** se obavijest šalje. |
 
 ## Kalendar podsjetnika
 
@@ -38,6 +27,17 @@ Podsjetnici se prikazuju u **mjesečnom kalendaru**.
 Kada zadržite miš iznad podsjetnika, pojavljuje se oblačić s nazivom podsjetnika.
 
 ![Pregled podsjetnika pri zadržavanju miša](../Images/RemindersHoverHR.png "Pregled podsjetnika pri zadržavanju miša")
+
+## Polja
+
+Sljedeća polja koriste se pri stvaranju ili uređivanju podsjetnika:
+
+| Polje | Opis |
+|------|------|
+| **Datum podsjetnika** | Ciljni datum i vrijeme na koji se podsjetnik odnosi (na primjer rok, datum isteka ili planirani događaj). |
+| **Kategorija** | Vrsta podsjetnika, odabrana iz unaprijed definiranih [kategorija podsjetnika](../Upravljanje/KategorijePodsjetnika.md). |
+| **Korisnici** | Korisnici koji će primiti obavijest o podsjetniku. |
+| **Mjeseci, Dani, Sati, Minute** | Vremenski pomak koji određuje **koliko prije datuma podsjetnika** se obavijest šalje. |
 
 ## Radnje
 

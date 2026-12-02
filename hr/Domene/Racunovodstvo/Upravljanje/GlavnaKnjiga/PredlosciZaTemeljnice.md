@@ -1,6 +1,6 @@
 <!-- app_route: /management/ledger/journal-entry-templates -->
 <!-- app_label: Predlošci za temeljnice -->
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/hr/Domene/Racunovodstvo/Upravljanje/GlavnaKnjiga/PredlosciZaTemeljnice.md -->
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/Racunovodstvo/Upravljanje/GlavnaKnjiga/PredlosciZaTemeljnice/ -->
 <!-- canonical_source_title: Predlošci za temeljnice -->
 
 # Predlošci za temeljnice
@@ -17,7 +17,23 @@ Predlošci pojednostavljuju unos podataka, osiguravaju dosljednost i smanjuju ri
 
 Ovom ekranu pristupate odabirom **Računovodstvo / Glavna knjiga / Upravljanje / Predlošci za temeljnice** u [navigaciji](../../../../Zajednicko/UI/Navigacija.md).
 
-## Shema
+## Popis
+
+Popis prikazuje sve definirane predloške temeljnica.
+
+![Predlošci za temeljnice – popis](../../Images/PredlosciTemeljnicaListaHR.png "Predlošci za temeljnice – popis")
+
+Svaki redak prikazuje:
+
+* **Ime**
+* **Tip dokumenta**
+
+Svaki predložak nudi pristup njegovim **stavkama**, gdje se definiraju pojedinačni retci temeljnice.
+
+> [!NOTE]
+> Nazivi predložaka na slici (npr. *General journal entry*, *Sales journal entry*) podaci su aplikacije i prikazuju se na engleskom jeziku.
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Dokument</strong></summary>
@@ -42,22 +58,6 @@ Ovom ekranu pristupate odabirom **Računovodstvo / Glavna knjiga / Upravljanje /
 | **Opis** | Zadani opis za redak temeljnice. |
 
 </details>
-
-## Popis
-
-Popis prikazuje sve definirane predloške temeljnica.
-
-![Predlošci za temeljnice – popis](../../Images/PredlosciTemeljnicaListaHR.png "Predlošci za temeljnice – popis")
-
-Svaki redak prikazuje:
-
-* **Ime**
-* **Tip dokumenta**
-
-Svaki predložak nudi pristup njegovim **stavkama**, gdje se definiraju pojedinačni retci temeljnice.
-
-> [!NOTE]
-> Nazivi predložaka na slici (npr. *General journal entry*, *Sales journal entry*) podaci su aplikacije i prikazuju se na engleskom jeziku.
 
 ## Radnje
 

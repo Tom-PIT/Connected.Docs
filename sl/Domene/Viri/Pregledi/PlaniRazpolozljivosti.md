@@ -10,7 +10,16 @@ Običajno se uporabljajo za beleženje planiranih odsotnosti, usposabljanj ali d
 
 Za dostop do **Planov razpoložljivosti** pojdite na **Viri / Pogledi / Plani razpoložljivosti** v [navigaciji](../../../Skupno/UI/Navigacija.md).
 
-## Shema
+## Koledarski pogled
+
+Glavni zaslon prikazuje koledar v **dnevnem**, **tedenskem** ali **mesečnem** pogledu.  
+Na levi strani je mogoče izbrati enega ali več **virov**, za katere se plani prikažejo v koledarju.
+
+![Koledar planov razpoložljivosti](../Images/AvailabilityPlansCalendarSL.png "Koledar planov razpoložljivosti")
+
+Vsak vnos predstavlja planirano obdobje razpoložljivosti ali nerazpoložljivosti vira.
+
+## Polja
 
 | Polje | Opis |
 |------|------|
@@ -22,20 +31,11 @@ Za dostop do **Planov razpoložljivosti** pojdite na **Viri / Pogledi / Plani ra
 | **Začetek** | Začetni čas obdobja razpoložljivosti (če ni označeno *Cel dan*). |
 | **Konec** | Končni čas obdobja razpoložljivosti (če ni označeno *Cel dan*). |
 
-## Koledarski pogled
-
-Glavni zaslon prikazuje koledar v **dnevnem**, **tedenskem** ali **mesečnem** pogledu.  
-Na levi strani je mogoče izbrati enega ali več **virov**, za katere se plani prikažejo v koledarju.
-
-![Koledar planov razpoložljivosti](../Images/AvailabilityPlansCalendarSL.png "Koledar planov razpoložljivosti")
-
-Vsak vnos predstavlja planirano obdobje razpoložljivosti ali nerazpoložljivosti vira.
-
 ## Dejanja
 
 Za ustvarjanje novega plana razpoložljivosti kliknite [akcijski gumb](../../../Skupno/UI/AkcijskiGumb.md).
 
-Pri ustvarjanju ali urejanju plana so na voljo polja, opisana v razdelku [**Shema**](#shema).
+Pri ustvarjanju ali urejanju plana so na voljo polja, opisana v razdelku [**Polja**](#polja).
 
 ### Ustvariti nov plan razpoložljivosti
 

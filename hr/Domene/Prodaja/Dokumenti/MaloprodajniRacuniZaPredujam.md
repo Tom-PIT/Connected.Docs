@@ -1,6 +1,6 @@
 <!-- app_route: /sales/documents/retail-prepayments -->
 <!-- app_label: Maloprodajni računi za predujam -->
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/en/Domains/Sales/Documents/MaloprodajniRacuniZaPredujam.md -->
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/Prodaja/Dokumenti/MaloprodajniRacuniZaPredujam/ -->
 <!-- canonical_source_title: Maloprodajni računi za predujam -->
 
 # Maloprodajni računi za predujam
@@ -37,7 +37,38 @@ Za ažuriranje zaliha:
 - Kreirajte [**Izdatnicu**](../../Logistika/Dokumenti/Izdatnica.md), ili
 - Kreirajte [**Otpremnicu**](Otpremnice.md), a zatim [**Izdatnicu**](../../Logistika/Dokumenti/Izdatnica.md).
 
-## Shema
+## Upravljanje
+
+Maloprodajni računi za predujam podržavaju sljedeće statuse:
+
+- **Nacrt**
+- **Neplaćeni računi**
+- **Djelomično plaćeni**
+- **Računi plaćeni u cijelosti**
+
+Nakon objave dokumenta postaje dostupan gumb **Plaćanje** za evidentiranje uplata.
+
+### Pregled
+
+Popis je moguće filtrirati prema:
+
+- **Datumima dokumenata**
+- **Pogledu**
+    - Nacrti
+    - Neplaćeni računi
+    - Djelomično plaćeni
+    - Računi plaćeni u cijelosti
+- **Kupcu**
+
+Svaki red prikazuje:
+
+- Kupca
+- Oznaku dokumenta
+- Datum dokumenta
+- Plaćeni iznos
+- Ukupni iznos
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Dokument</strong></summary>
@@ -107,37 +138,6 @@ Za ažuriranje zaliha:
 | **Intrastat – Statistička vrijednost** | Statistička vrijednost robe za Intrastat izvještavanje. |
 
 </details>
-
-## Upravljanje
-
-Maloprodajni računi za predujam podržavaju sljedeće statuse:
-
-- **Nacrt**
-- **Neplaćeni računi**
-- **Djelomično plaćeni**
-- **Računi plaćeni u cijelosti**
-
-Nakon objave dokumenta postaje dostupan gumb **Plaćanje** za evidentiranje uplata.
-
-### Pregled
-
-Popis je moguće filtrirati prema:
-
-- **Datumima dokumenata**
-- **Pogledu**
-    - Nacrti
-    - Neplaćeni računi
-    - Djelomično plaćeni
-    - Računi plaćeni u cijelosti
-- **Kupcu**
-
-Svaki red prikazuje:
-
-- Kupca
-- Oznaku dokumenta
-- Datum dokumenta
-- Plaćeni iznos
-- Ukupni iznos
 
 ## Radnje
 

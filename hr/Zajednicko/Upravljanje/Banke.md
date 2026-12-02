@@ -1,6 +1,6 @@
 <!-- app_route: /management/common-types/banks -->
 <!-- app_label: Banke -->
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/hr/Zajednicko/Upravljanje/Banke.md -->
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Zajednicko/Upravljanje/Banke/ -->
 <!-- canonical_source_title: Banke -->
 
 # Banke
@@ -13,15 +13,6 @@ Za pristup ovom šifrarniku idite na **Prodaja / Upravljanje / Banke** u [naviga
 > **Preduvjeti**
 >
 > Prije upravljanja zapisima banaka provjerite je li šifrarnik [**Države**](Drzave.md) pravilno konfiguriran.
-
-## Shema
-
-| Polje | Opis |
-|-------|------|
-| **Ime** | Puni naziv banke (obavezno). |
-| **BIC** | Identifikacijska oznaka banke koja se koristi u međunarodnim transakcijama (obavezno). |
-| [**Država**](Drzave.md) | Država u kojoj je banka registrirana (obavezno). |
-| **Aktivna** | Označava može li se banka koristiti u dokumentima (zadano odabrano). |
 
 ## Upravljanje
 
@@ -40,6 +31,15 @@ Svaki zapis sadrži indikator statusa lijevo od naziva:
 
 Polje **Pretraživanje** omogućuje brzo pronalaženje banaka prema nazivu ili BIC oznaci.
 
+## Polja
+
+| Polje | Opis |
+|-------|------|
+| **Ime** | Puni naziv banke (obavezno). |
+| **BIC** | Identifikacijska oznaka banke koja se koristi u međunarodnim transakcijama (obavezno). |
+| [**Država**](Drzave.md) | Država u kojoj je banka registrirana (obavezno). |
+| **Aktivna** | Označava može li se banka koristiti u dokumentima (zadano odabrano). |
+
 ## Radnje
 
 ### Dodati novu banku
@@ -51,7 +51,7 @@ Za dodavanje nove banke:
 3. Kliknite **Dodaj** za spremanje nove banke ili **Poništi** za povratak na popis bez spremanja.
 
 > [!NOTE]
-> Više informacija o pojedinim poljima nalazi se u odjeljku [**Shema**](#shema).
+> Više informacija o pojedinim poljima nalazi se u odjeljku [**Polja**](#polja).
 
 ![Nova banka](../Images/BanksNewHR.png "Dodavanje nove banke")
 

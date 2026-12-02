@@ -12,46 +12,6 @@ To access this page, navigate to the **Production**, **Resources**, or **Mainten
 > [!TIP]
 > For a full demonstration, see the **[Resources](https://www.youtube.com/watch?v=Kr5WkGMQj48)** video tutorial.
 
-## Schema
-
-<details open markdown="1">
-<summary><strong>General</strong></summary>
-
-The following table lists all fields used across **Human**, **Non-human**, and **Team** resources.
-
-| Field | Description | H | NH | T |
-|-------|-------------|:-:|:--:|:-:|
-| **User** | Links the resource to a system user (mandatory for human resources). | ✔️ |  |  |
-| **Name** | Name of the resource or team (mandatory). | ✔️ | ✔️ | ✔️ |
-| **Folder** | Folder where the resource or team resides. | ✔️ | ✔️ | ✔️ |
-| **Tags** | Labels for classification or filtering (for example, Production, Maintenance). | ✔️ | ✔️ | ✔️ |
-| **Teams** | Teams to which a human resource belongs. | ✔️ |  |  |
-| **Resource parent** | Parent resource for hierarchical grouping. |  | ✔️ |  |
-| **Description** | Free text field for additional information about the resource. |  | ✔️ |  |
-| **External Key** | External identifier for integration. |  | ✔️ |  |
-| **Members** | Human resources included in the team. |  |  | ✔️ |
-| **Article** | Article related to the specific non-human resource. |  | ✔️ |  |
-| **Enabled** | Indicates whether the resource/team is active. | ✔️ | ✔️ | ✔️ |
-
-</details>
-
-<details markdown="1">
-<summary><strong>Basic details</strong></summary>
-
-This table lists the fields used in the **Basic details** section of the resource edit form for human resources.
-
-| Field | Description | 
-|-------|-------------|
-| **First name** | First name of the resource. |
-| **Last name** | Last name of the resource. |
-| **Country** | Country of residence. | 
-| **Postal code** | Postal code of the resource's location. |
-| **Street address** | Street address of the resource's location. |
-| **Date of birth** | Date of birth of the resource. |
-| **Tax number** | Tax number of the resource (mandatory field to create tax-compliant [retail issued invoices](../../Sales/Documents/RetailIssuedInvoices.md). |
-
-</details>
-
 ## Toolbar actions
 
 ![Resources toolbar](../Images/ResourcesListAddNewButtons.png "Resources toolbar")
@@ -88,6 +48,46 @@ Selecting an item shows its details and the Edit form.
 
 ![Resources list](../Images/ResourcesListEditV4.png "Resources list")
 
+## Fields
+
+<details open markdown="1">
+<summary><strong>General</strong></summary>
+
+The following table lists all fields used across **Human**, **Non-human**, and **Team** resources.
+
+| Field | Description | H | NH | T |
+|-------|-------------|:-:|:--:|:-:|
+| **User** | Links the resource to a system user (mandatory for human resources). | ✔️ |  |  |
+| **Name** | Name of the resource or team (mandatory). | ✔️ | ✔️ | ✔️ |
+| **Folder** | Folder where the resource or team resides. | ✔️ | ✔️ | ✔️ |
+| **Tags** | Labels for classification or filtering (for example, Production, Maintenance). | ✔️ | ✔️ | ✔️ |
+| **Teams** | Teams to which a human resource belongs. | ✔️ |  |  |
+| **Resource parent** | Parent resource for hierarchical grouping. |  | ✔️ |  |
+| **Description** | Free text field for additional information about the resource. |  | ✔️ |  |
+| **External Key** | External identifier for integration. |  | ✔️ |  |
+| **Members** | Human resources included in the team. |  |  | ✔️ |
+| **Article** | Article related to the specific non-human resource. |  | ✔️ |  |
+| **Enabled** | Indicates whether the resource/team is active. | ✔️ | ✔️ | ✔️ |
+
+</details>
+
+<details markdown="1">
+<summary><strong>Basic details</strong></summary>
+
+This table lists the fields used in the **Basic details** section of the resource edit form for human resources.
+
+| Field | Description | 
+|-------|-------------|
+| **First name** | First name of the resource. |
+| **Last name** | Last name of the resource. |
+| **Country** | Country of residence. | 
+| **Postal code** | Postal code of the resource’s location. |
+| **Street address** | Street address of the resource’s location. |
+| **Date of birth** | Date of birth of the resource. |
+| **Tax number** | Tax number of the resource (mandatory field to create tax-compliant [retail issued invoices](../../Sales/Documents/RetailIssuedInvoices.md). |
+
+</details>
+
 ## Create a new resource
 
 1. Choose from the toolbar:
@@ -95,7 +95,7 @@ Selecting an item shows its details and the Edit form.
    - **Add human resource**
    - **Add non-human resource**
    - **Add team**
-2. Complete the fields described in the appropriate schema section.
+2. Complete the fields for the appropriate resource type.
 3. Click **Add** or **Save** to confirm.
 
 > [!WARNING]

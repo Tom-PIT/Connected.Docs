@@ -1,6 +1,6 @@
 <!-- app_route: /management/knowledge/directory-tags -->
 <!-- app_label: Directory tags -->
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/hr/Domene/Znanje/Upravljanje/OznakeImenika.md -->
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/Znanje/Upravljanje/OznakeImenika/ -->
 <!-- canonical_source_title: Oznake imenika -->
 
 # Oznake imenika
@@ -10,12 +10,6 @@ Popis šifara **Oznake imenika** određuje oznake koje se mogu dodijeliti **čla
 Oznake imenika zajedničke su cijeloj domeni Znanje i mogu se ponovno koristiti u više imenika i članaka.
 
 Do ovog ekrana dolazite tako da u [navigaciji](../../../Zajednicko/UI/Navigacija.md) odaberete **Znanje / Upravljanje / Oznake imenika**.
-
-## Shema
-
-| Polje | Opis |
-|------|------|
-| **Oznaka** | Naziv oznake imenika (obavezno). |
 
 ## Upravljanje
 
@@ -31,6 +25,12 @@ Svaki redak prikazuje:
 Oznake možete brzo filtrirati po nazivu pomoću polja **Pretraživanje**.
 
 Klik na oznaku otvara je za uređivanje.
+
+## Polja
+
+| Polje | Opis |
+|------|------|
+| **Oznaka** | Naziv oznake imenika (obavezno). |
 
 ## Radnje
 

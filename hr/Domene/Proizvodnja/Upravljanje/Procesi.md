@@ -1,6 +1,6 @@
 <!-- app_route: /management/processes -->
 <!-- app_label: Procesi -->
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/hr/Domene/Proizvodnja/Upravljanje/Procesi.md -->
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/Proizvodnja/Upravljanje/Procesi/ -->
 <!-- canonical_source_title: Procesi -->
 
 # Procesi
@@ -34,7 +34,22 @@ Za pristup ovoj stranici otvorite **Proizvodnja / Upravljanje / Procesi** u [nav
 > [!TIP]
 > Za cjeloviti prikaz rada pogledajte video vodič **[Processes and versions](https://www.youtube.com/watch?v=4svpFCm7rkk)**.
 
-## Shema
+## Popis
+
+Popis procesa prikazuje sve konfigurirane procese. Svaki red sadrži oznaku procesa, naziv, opis i oznake. Za pronalaženje procesa prema oznaci ili nazivu koristite **Pretraživanje**.
+
+![Popis procesa](../Images/ProcessesListHR.png "Popis procesa")
+
+Na lijevoj strani dostupni su sljedeći filtri:
+
+- **Pogled** – Omogućeno / Neaktivno
+- **Oznake procesa** (npr. Proizvodnja, Održavanje)
+- **Vrsta ulaza**
+- **Ulaz**
+- **Vrsta izlaza**
+- **Izlazi**
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Proces</strong></summary>
@@ -60,33 +75,15 @@ Za pristup ovoj stranici otvorite **Proizvodnja / Upravljanje / Procesi** u [nav
 
 </details>
 
-## Popis
-
-Popis procesa prikazuje sve konfigurirane procese. Svaki red sadrži oznaku procesa, naziv, opis i oznake. Za pronalaženje procesa prema oznaci ili nazivu koristite **Pretraživanje**.
-
-![Popis procesa](../Images/ProcessesListHR.png "Popis procesa")
-
-Na lijevoj strani dostupni su sljedeći filtri:
-
-- **Pogled** – Omogućeno / Neaktivno
-- **Oznake procesa** (npr. Proizvodnja, Održavanje)
-- **Vrsta ulaza**
-- **Ulaz**
-- **Vrsta izlaza**
-- **Izlazi**
-
 ## Dodavanje procesa
+
+Korak po korak upute za kreiranje procesa potražite u [**Kako kreirati proces**](ProcesiIzrada.md).
 
 1. Kliknite [akcijski gumb](../../../Zajednicko/UI/AkcijskiGumb.md) i odaberite **Novi** ili **Kopiraj postojeći**.
 2. Unesite sljedeće podatke:
     - **Naziv** – Obavezno.
     - **Opis** – Nije obavezno.
-    - **Oznake** – Nisu obavezne, ali su **potrebne** kako bi proces bio dostupan u određenom području.
-        - Dodajte oznaku **Proizvodnja** kako bi proces bio dostupan prilikom izrade novog [**Proizvodnog naloga**](../Dokumenti/ProizvodniNalozi.md).
-        - Dodajte oznaku **Održavanje** kako bi proces bio dostupan prilikom izrade novog [**Naloga za održavanje**](../../Odrzavanje/Dokumenti/NaloziZaOdrzavanje.md).
-
-    ![Novi proces](../Images/ProcessesNewHR.png "Novi proces")
-
+    - **Oznake** – Nisu obavezne, ali su **potrebne** kako bi proces bio dostupan u određenom području. Dodajte oznaku **Proizvodnja** za [**Proizvodni nalog**](../Dokumenti/ProizvodniNalozi.md), odnosno oznaku **Održavanje** za [**Nalog za održavanje**](../../Odrzavanje/Dokumenti/NaloziZaOdrzavanje.md).
 3. Kliknite **Dodaj**.
 
 > [!WARNING]

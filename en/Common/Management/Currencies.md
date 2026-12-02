@@ -13,17 +13,6 @@ This page is available in the **Sales** and **Supply** domains, to access it go 
 > **Prerequisites**  
 > A currency must be configured before it can be used in price lists, documents, or financial calculations.
 
-## Schema
-
-| Field | Description |
-|-------|-------------|
-| **Name** | Full name of the currency, for example, *Euro*, *United States Dollar* (mandatory). |
-| **Code** | International three-letter currency code, for example, *EUR*, *USD* (mandatory). |
-| **Symbol** | Currency symbol used in totals and price displays, for example, *€*, *$* (mandatory). |
-| **Symbol position** | Whether the symbol appears **before** or **after** the amount (mandatory). |
-| **LCID** | Locale identifier used to standardize number and currency formatting. |
-| **Active** | Indicates whether the currency is currently available for use in the system. |
-
 ## Management
 
 ### List view
@@ -38,6 +27,17 @@ Each record includes a status indicator to the left of its name:
 
 You can use the **Search** bar to quickly filter payment methods by their code or name.
 
+## Fields
+
+| Field | Description |
+|-------|-------------|
+| **Name** | Full name of the currency, for example, *Euro*, *United States Dollar* (mandatory). |
+| **Code** | International three-letter currency code, for example, *EUR*, *USD* (mandatory). |
+| **Symbol** | Currency symbol used in totals and price displays, for example, *€*, *$* (mandatory). |
+| **Symbol position** | Whether the symbol appears **before** or **after** the amount (mandatory). |
+| **LCID** | Locale identifier used to standardize number and currency formatting. |
+| **Active** | Indicates whether the currency is currently available for use in the system. |
+
 ## Actions
 
 ### Add a new currency
@@ -49,7 +49,7 @@ To create a new currency entry, follow these steps:
 3. Click **Add** to save the new currency or **Cancel** to return to the list view.
 
 > [!NOTE]
-> For more details on the fields, see the [**Schema**](#schema) section above. 
+> For more details on the fields, see the [**Fields**](#fields) section. 
 
 ![Add new currency](../Images/CurrenciesNew.png)
 
@@ -67,7 +67,7 @@ To edit an existing currency, follow these steps:
 
 To delete a currency, follow these steps:
 
-1. Click the currency's **Name** in the list. The interface switches to edit mode, displaying the existing values for modification.
+1. Click the currency’s **Name** in the list. The interface switches to edit mode, displaying the existing values for modification.
 2. Click **Delete** in the edit screen to open a confirmation dialog. If confirmed, the entry is permanently removed; otherwise, the system keeps the record unchanged.
 
 > [!NOTE]  

@@ -10,19 +10,6 @@ Omogočajo nastavitev **cen po posameznem kupcu**, veljavnih za določeno časov
 
 Za dostop do tega zaslona pojdite na **Sredstva / Ceniki sredstev** v [navigaciji](../../../Skupno/UI/Navigacija.md).
 
-## Shema
-
-| Polje | Opis |
-|------|------|
-| **Tip** | Razvrstitev cenika (npr. *Podjetje*). |
-| [**Entiteta**](../../../Skupno/Upravljanje/PoslovniImenik.md) | Kupec ali drug poslovni partner, za katerega velja cenik. |
-| **Ime** | Prikazno ime cenika (obvezno). |
-| **Veljavno od** | Datum začetka veljavnosti cenika. |
-| **Veljavno do** | Datum konca veljavnosti cenika. |
-| [**Sredstvo**](Sredstva.md) | Izbrano sredstvo, za katerega je v ceniku določena cena. |
-| **Neto cena (na enoto) 100 %** | Osnovna neto cena sredstva pred popusti. |
-| **Razponi** | Neobvezna pravila za količinske popuste, ki prilagodijo neto ceno glede na kupljeno količino. Vključujejo **Od**, **Do**, **Odstotek (%)** in **Neto cena postavke**. |
-
 ## Upravljanje
 
 ### Zaslon seznama
@@ -43,6 +30,19 @@ Seznam je mogoče filtrirati po:
 Klik na gumb **Postavke** odpre stran, kjer se upravljajo sredstva in količinski razponi.
 
 ![Seznam podrobnosti](../Images/AssetPriceListsDetailsListSL.png "Seznam podrobnosti")
+
+## Polja
+
+| Polje | Opis |
+|------|------|
+| **Tip** | Razvrstitev cenika (npr. *Podjetje*). |
+| [**Entiteta**](../../../Skupno/Upravljanje/PoslovniImenik.md) | Kupec ali drug poslovni partner, za katerega velja cenik. |
+| **Ime** | Prikazno ime cenika (obvezno). |
+| **Veljavno od** | Datum začetka veljavnosti cenika. |
+| **Veljavno do** | Datum konca veljavnosti cenika. |
+| [**Sredstvo**](Sredstva.md) | Izbrano sredstvo, za katerega je v ceniku določena cena. |
+| **Neto cena (na enoto) 100 %** | Osnovna neto cena sredstva pred popusti. |
+| **Razponi** | Neobvezna pravila za količinske popuste, ki prilagodijo neto ceno glede na kupljeno količino. Vključujejo **Od**, **Do**, **Odstotek (%)** in **Neto cena postavke**. |
 
 ## Dejanja
 
