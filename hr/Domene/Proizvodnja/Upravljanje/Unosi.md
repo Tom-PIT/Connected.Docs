@@ -1,7 +1,7 @@
 <!-- app_route: /management/processes -->
 <!-- app_label: Unosi -->
 <!-- app_navigation_hint: Otvorite proces, odaberite verziju, kliknite Operacije, a zatim otvorite Unose za odgovarajuću operaciju. -->
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/hr/Domene/Proizvodnja/Upravljanje/Unosi.md -->
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/Proizvodnja/Upravljanje/Unosi/ -->
 <!-- canonical_source_title: Unosi -->
 
 # Unosi
@@ -16,18 +16,6 @@ Za pristup ovoj stranici otvorite **Proizvodnja / Upravljanje / [Procesi](Proces
 
 > [!TIP]
 > Za detaljan prikaz rada pogledajte video **[Inputs & Outputs](https://www.youtube.com/watch?v=647sT70tNZc)**.
-
-## Shema
-
-| Polje | Opis |
-|-------|------|
-| **Entitet** | Odaberite odnosi li se unos na **Materijal** ili **Oznaku materijala**. |
-| **Tip** | Vrsta materijala. Dostupne vrijednosti ovise o odabranom entitetu. |
-| **Materijal** | Materijal koji će se koristiti u operaciji. Dostupni materijali ovise o odabranom tipu. |
-| **Tip kalkulacije** | Određuje način izračuna količine: **Dinamično** ili **Statično**. |
-| **Količina** | Potrebna količina materijala. Mjerna jedinica preuzima se s odabranog materijala. |
-| **Redoslijed** | Određuje redoslijed prikaza unosa (počevši od 0). |
-| **Oznake** | Opcionalne oznake za grupiranje i filtriranje unosa. |
 
 ## Popis
 
@@ -50,12 +38,24 @@ Izbornik u gornjem desnom kutu omogućuje sljedeću radnju:
 
 - **Izbriši sve unose** – Briše sve unose povezane s operacijom.
 
+## Polja
+
+| Polje | Opis |
+|-------|------|
+| **Entitet** | Odaberite odnosi li se unos na **Materijal** ili **Oznaku materijala**. |
+| **Tip** | Vrsta materijala. Dostupne vrijednosti ovise o odabranom entitetu. |
+| **Materijal** | Materijal koji će se koristiti u operaciji. Dostupni materijali ovise o odabranom tipu. |
+| **Tip kalkulacije** | Određuje način izračuna količine: **Dinamično** ili **Statično**. |
+| **Količina** | Potrebna količina materijala. Mjerna jedinica preuzima se s odabranog materijala. |
+| **Redoslijed** | Određuje redoslijed prikaza unosa (počevši od 0). |
+| **Oznake** | Opcionalne oznake za grupiranje i filtriranje unosa. |
+
 ## Dodavanje unosa
 
 1. Kliknite [akcijski gumb](../../../Zajednicko/UI/AkcijskiGumb.md) u donjem desnom kutu i odaberite jednu od sljedećih mogućnosti:
 
-    - **Kopiraj iz postojećeg unosa**
-    - **Novi**
+    - **Kopiraj iz postojećeg unosa** – Odaberite postojeći unos iz druge operacije i upotrijebite ga za ovu operaciju.
+    - **Novi** – Stvorite novi unos od početka.
 
     ![Akcijski gumb Unosi](../Images/InputsActionButtonHR.png "Akcijski gumb Unosi")
 

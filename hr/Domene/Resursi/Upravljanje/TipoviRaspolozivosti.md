@@ -1,6 +1,6 @@
 <!-- app_route: /management/resources/worksheet-types -->
 <!-- app_label: Tipovi raspoloživosti -->
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/hr/Domene/Resursi/Upravljanje/TipoviRaspolozivosti.md -->
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/Resursi/Upravljanje/TipoviRaspolozivosti/ -->
 <!-- canonical_source_title: Tipovi raspoloživosti -->
 
 # Tipovi raspoloživosti
@@ -8,14 +8,6 @@
 **Tipovi raspoloživosti** određuju **kategorije dostupnosti i odsutnosti** koje se mogu dodijeliti resursima. Koriste se kao osnova za [planove dostupnosti](../Pogledi/PlanoviDostupnosti.md).
 
 Do ovog pogleda dolazite tako da u [navigaciji](../../../Zajednicko/UI/Navigacija.md) odaberete **Resursi / Upravljanje / Tipovi raspoloživosti**.
-
-## Shema
-
-| Polje | Opis |
-|------|------|
-| **Tip** | Određuje opću kategoriju plana dostupnosti. Uobičajene vrijednosti su **Rad**, **Bolovanje**, **Slobodan dan / Osobni razlozi** i **Praznik**. |
-| **Naziv** | Opisni naziv koji se korisnicima prikazuje pri odabiru vrste dostupnosti (na primjer *Child sickness*, *Work accident*). |
-| **Omogućeno** | Pokazuje je li tip plana dostupnosti aktivan i može li se odabrati u drugim dijelovima sustava. |
 
 ## Upravljanje
 
@@ -31,6 +23,14 @@ Za svaku stavku vidljivi su:
 - **oznaka statusa**
 
 Klik na stavku na popisu otvara njezin **ekran za uređivanje**.
+
+## Polja
+
+| Polje | Opis |
+|------|------|
+| **Tip** | Određuje opću kategoriju plana dostupnosti. Uobičajene vrijednosti su **Rad**, **Bolovanje**, **Slobodan dan / Osobni razlozi** i **Praznik**. |
+| **Naziv** | Opisni naziv koji se korisnicima prikazuje pri odabiru vrste dostupnosti (na primjer *Child sickness*, *Work accident*). |
+| **Omogućeno** | Pokazuje je li tip plana dostupnosti aktivan i može li se odabrati u drugim dijelovima sustava. |
 
 ## Radnje
 

@@ -11,22 +11,6 @@ Vsak obisk ima jasno določen življenjski cikel – od najave do zaključka ali
 
 Za dostop do **Urejanja obiskov** pojdite na **Stranke / Obiskovalci / Urejanje obiskov** v [navigaciji](../../../Skupno/UI/Navigacija.md).
 
-## Shema
-
-| Polje | Opis |
-|------|------|
-| **Status** | Trenutni status obiska: *Najavljen*, *Na lokaciji*, *Zaključen* ali *Odpovedan* |
-| **Avtor** | Uporabnik, ki je ustvaril zapis obiska |
-| **Načrtovan čas prihoda** | Predviden datum in čas prihoda obiskovalca |
-| **Dejanski čas prihoda** | Dejanski datum in čas prihoda obiskovalca |
-| **Obiskovalec** | Ime in priimek obiskovalca (obvezno) |
-| **E-pošta** | E-poštni naslov obiskovalca |
-| **Telefon** | Telefonska številka obiskovalca |
-| **Podjetje** | Podjetje, ki ga obiskovalec predstavlja |
-| **Lokacije** | Lokacije obiska, prevzete iz šifranta [**Organizacijske enote**](../../Proizvodnja/Upravljanje/OrganizacijskeEnote.md). |
-| **Spremljevalec** | Interna oseba, odgovorna za obiskovalca |
-| **Podpis** | Izjava obiskovalca, potrditev in podpis, na voljo v načinu urejanja. Besedilo izjave je mogoče nastaviti v sistemski konfiguraciji. |
-
 ## Seznam in filtri
 
 Seznamski pogled prikazuje vse zabeležene obiske in omogoča hitro filtriranje za lažje iskanje relevantnih vnosov.
@@ -61,6 +45,22 @@ Obisk prehaja skozi naslednje statuse:
 - **Na lokaciji** – obiskovalec je prispel na lokacijo.
 - **Zaključen** – obisk je končan.
 - **Odpovedan** – obisk je bil odpovedan in se ni izvedel.
+
+## Polja
+
+| Polje | Opis |
+|------|------|
+| **Status** | Trenutni status obiska: *Najavljen*, *Na lokaciji*, *Zaključen* ali *Odpovedan* |
+| **Avtor** | Uporabnik, ki je ustvaril zapis obiska |
+| **Načrtovan čas prihoda** | Predviden datum in čas prihoda obiskovalca |
+| **Dejanski čas prihoda** | Dejanski datum in čas prihoda obiskovalca |
+| **Obiskovalec** | Ime in priimek obiskovalca (obvezno) |
+| **E-pošta** | E-poštni naslov obiskovalca |
+| **Telefon** | Telefonska številka obiskovalca |
+| **Podjetje** | Podjetje, ki ga obiskovalec predstavlja |
+| **Lokacije** | Lokacije obiska, prevzete iz šifranta [**Organizacijske enote**](../../Proizvodnja/Upravljanje/OrganizacijskeEnote.md). |
+| **Spremljevalec** | Interna oseba, odgovorna za obiskovalca |
+| **Podpis** | Izjava obiskovalca, potrditev in podpis, na voljo v načinu urejanja. Besedilo izjave je mogoče nastaviti v sistemski konfiguraciji. |
 
 ## Ustvariti nov obisk
 

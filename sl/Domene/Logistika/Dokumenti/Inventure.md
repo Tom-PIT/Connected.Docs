@@ -17,7 +17,28 @@ Minimalni in maksimalni pragovi, prikazani v povzetkih, se nastavijo v šifrantu
 
 Za dostop do **Inventur** pojdite na **Logistika / Dokumenti / Inventure** v [navigaciji](../../../Skupno/UI/Navigacija.md).
 
-## Shema
+## Seznam inventurnih dokumentov
+
+Stran **Inventure** prikazuje vse inventurne dokumente.  
+Seznam lahko filtrirate z levim stranskim menijem, ki vključuje:
+
+- **Datume dokumentov**
+- **Pogled**
+  - *Osnutki* — dokumenti, ki še niso objavljeni  
+  - *Potrjeni* — potrjene inventurne prilagoditve
+- **Avtor**
+- **Skladišče**
+
+Barvni indikator ob dokumentu prikazuje njegovo stanje:
+
+- **Zelena** — objavljeno  
+- **Siva** — osnutek
+
+S klikom na dokument odprete njegov podroben pregled.
+
+![Inventure](../Images/InventoriesSL.png "Seznam inventur")
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Dokument</strong></summary>
@@ -42,27 +63,6 @@ Za dostop do **Inventur** pojdite na **Logistika / Dokumenti / Inventure** v [na
 | **Dejanski** | Fizično preverjena količina (urejanje dovoljeno). |
 
 </details>
-
-## Seznam inventurnih dokumentov
-
-Stran **Inventure** prikazuje vse inventurne dokumente.  
-Seznam lahko filtrirate z levim stranskim menijem, ki vključuje:
-
-- **Datume dokumentov**
-- **Pogled**
-  - *Osnutki* — dokumenti, ki še niso objavljeni  
-  - *Potrjeni* — potrjene inventurne prilagoditve
-- **Avtor**
-- **Skladišče**
-
-Barvni indikator ob dokumentu prikazuje njegovo stanje:
-
-- **Zelena** — objavljeno  
-- **Siva** — osnutek
-
-S klikom na dokument odprete njegov podroben pregled.
-
-![Inventure](../Images/InventoriesSL.png "Seznam inventur")
 
 ## Dejanja
 

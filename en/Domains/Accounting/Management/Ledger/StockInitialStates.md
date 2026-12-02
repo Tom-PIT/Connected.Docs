@@ -11,7 +11,20 @@ Stock initial states are **document-based** and directly related to accounting. 
 
 To access this screen, go to **Accounting / Ledger / Management / Stock initial states** in the [navigation](../../../../Common/UI/Navigation.md).
 
-## Schema
+## List view
+
+The list view displays one draft or committed initial state per warehouse. The list supports search and filtering.
+
+![Stock Initial States List](../../Images/StockInitialStatesList.png "Stock Initial States List")
+
+Each row shows:
+- **Code**
+- **Warehouse**
+- **Created**
+
+The list can be filtered by document status (**Draft** or **Committed**)
+
+## Fields
 
 | Field     | Description                                                             |
 | --------- | ----------------------------------------------------------------------- |
@@ -31,19 +44,6 @@ To access this screen, go to **Accounting / Ledger / Management / Stock initial 
 - **Amount actual (per unit)** is used to manually enter the opening inventory valuation (unit value). For materials with multiple serial numbers, the same unit value is typically entered for all serials of the same material.
 
 ![Stock initial state document – edit values](../../Images/StockInitialStatesDocumentDraftEdit.png "Stock initial state document – edit values")
-
-## List view
-
-The list view displays one draft or committed initial state per warehouse. The list supports search and filtering.
-
-![Stock Initial States List](../../Images/StockInitialStatesList.png "Stock Initial States List")
-
-Each row shows:
-- **Code**
-- **Warehouse**
-- **Created**
-
-The list can be filtered by document status (**Draft** or **Committed**)
 
 ## Actions
 

@@ -1,6 +1,6 @@
 <!-- app_route: /management/processes/import -->
 <!-- app_label: Import processes -->
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/hr/Domene/Proizvodnja/Upravljanje/UvozProcesa.md -->
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/Proizvodnja/Upravljanje/UvozProcesa/ -->
 <!-- canonical_source_title: Import processes -->
 
 # Uvoz procesa
@@ -15,7 +15,7 @@ Ovaj dokument opisuje kako dodati više procesa odjednom, zajedno s njihovim ver
 
 Uvozu pristupate tako da otvorite popis **Procesi**, kliknete [akcijski gumb](../../../Zajednicko/UI/AkcijskiGumb.md) i odaberete **Uvoz**.
 
-## Shema
+## Polja
 
 Popis uvoza prikazuje sve učitane datoteke.
 
@@ -25,7 +25,6 @@ Popis uvoza prikazuje sve učitane datoteke.
 | **Status** | Broj stavki u datoteci. Zelena kvačica znači da je uvoz završen. Crveni križ prikazuje broj stavki koje nisu uspjele. |
 | **File type** | Format učitane datoteke. Podržana je samo datoteka **xlsx**. |
 | **Applied changes** | Označeno kada su promjene upisane u Connected. Nije označeno za testni ili neuspjeli uvoz. |
-
 ## Tip datoteke
 
 Uvoz prihvaća samo format **xlsx**. Kliknite **Download** uz **Example of file for import** da preuzmete predložak. Predložak sadrži tražene listove i stupce u ispravnom redoslijedu.

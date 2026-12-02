@@ -14,7 +14,27 @@ Writeoffs directly adjust stock levels. If incorrect quantities are written off,
 
 To access Writeoffs, go to **Logistics / Documents / Writeoffs** in the [navigation](../../../Common/UI/Navigation.md).
 
-## Schema
+## List of writeoff documents
+
+The **Writeoffs** page shows all writeoff documents. You can search for a specific document using the search bar, or filter using the left sidebar:
+
+- **Document dates**
+- **View**  
+  - *Drafts* — documents created but not yet published  
+  - *Committed* — completed writeoffs
+- **Author**
+- **Warehouse**
+
+A color indicator shows the document status:
+
+- **Green** — committed  
+- **Gray** — draft
+
+You can open any document to review its details.
+
+![WriteoffsList](../Images/WriteoffsList.png)
+
+## Fields
 
 <details open markdown="1">
 <summary><strong>Document</strong></summary>
@@ -40,26 +60,6 @@ To access Writeoffs, go to **Logistics / Documents / Writeoffs** in the [navigat
 | **Quantity (pc)** | Number of pieces being written off. The default value is the total number of available pieces at that location, but you should adjust it to match the real number being removed. |
 
 </details>
-
-## List of writeoff documents
-
-The **Writeoffs** page shows all writeoff documents. You can search for a specific document using the search bar, or filter using the left sidebar:
-
-- **Document dates**
-- **View**  
-  - *Drafts* — documents created but not yet published  
-  - *Committed* — completed writeoffs
-- **Author**
-- **Warehouse**
-
-A color indicator shows the document status:
-
-- **Green** — committed  
-- **Gray** — draft
-
-You can open any document to review its details.
-
-![WriteoffsList](../Images/WriteoffsList.png)
 
 ## Actions
 

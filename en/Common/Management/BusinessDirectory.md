@@ -16,33 +16,6 @@ To open the list, go to **Management / Business directory** in one of the follow
 - **Sales**
 - **Supply**
 
-## Schema
-
-| Field | Description |
-|-------|--------------|
-| **Name** | Full name of the entity, for example **ACME d.o.o.** or **John Smith** (mandatory). |
-| **Code** | Internal code that ensures unique identification. For example, you might use **COK** for *Coca-Cola* or **ACM** for *ACME d.o.o.*. |
-| **Active** | Indicates whether the entry is active. Inactive entries cannot be used in new documents. |
-| **Vendor** | Checkbox indicating whether the entity acts as a vendor. |
-| **Customer** | Checkbox indicating whether the entity acts as a customer. |
-| **Cooperator** | Checkbox indicating whether the entity acts as a cooperator. |
-| **Person** | Checkbox indicating whether the entity is a natural person. |
-| **Street** | Entity's street address, for example **Dunajska cesta 10**. |
-| [**Country**](Countries.md) | Country where the entity's headquarters are located. |
-| [**Postal code**](PostalCodes.md) | Postal code of the entity's headquarters. |
-| **Type** | Defines the tax status of the entity (see the list section below). |
-| **Tax number** | VAT identification number, for example **SI12345678**. |
-| **Registration number** | Company registration number. |
-| [**Institutional sector**](../../Domains/Customers/Management/InstitutionalSectors.md) | Institutional sector to which the entity belongs. |
-| **Tags** | Tags that allow categorization of entities. |
-| **Expiration days** | Default number of days until payment is due, used to calculate the due date on documents. |
-| [**Currency**](Currencies.md) | Currency associated with the entity. |
-| **Rebate** | Default discount percentage applied to the entity. |
-| [**Primary contact**](Contacts.md) | Name and surname of the primary contact person. |
-| **Phone** | Phone number of the primary contact. |
-| **Email** | Email address of the primary contact. |
-| **Use partner currency on documents** | Checkbox defining whether the entity's [currency](Currencies.md) is used in documents. |
-
 ## Management
 
 ### List of business directory entries
@@ -65,6 +38,33 @@ The **Type** field determines the tax status of the entity. The available values
 - **Liable for tax** – The entity is a VAT-registered business. VAT handling applies on sales/purchase documents according to configured tax rules.
 - **Not liable for tax** – The entity does not charge or reclaim VAT (for example, small taxpayers or exempt entities). Documents typically use non-VAT tax rates or exemptions.
 - **Final customer** – A non-business end customer. VAT is typically included in prices and reported accordingly; business-to-consumer rules apply.
+
+## Fields
+
+| Field | Description |
+|-------|--------------|
+| **Name** | Full name of the entity, for example **ACME d.o.o.** or **John Smith** (mandatory). |
+| **Code** | Internal code that ensures unique identification. For example, you might use **COK** for *Coca-Cola* or **ACM** for *ACME d.o.o.*. |
+| **Active** | Indicates whether the entry is active. Inactive entries cannot be used in new documents. |
+| **Vendor** | Checkbox indicating whether the entity acts as a vendor. |
+| **Customer** | Checkbox indicating whether the entity acts as a customer. |
+| **Cooperator** | Checkbox indicating whether the entity acts as a cooperator. |
+| **Person** | Checkbox indicating whether the entity is a natural person. |
+| **Street** | Entity’s street address, for example **Dunajska cesta 10**. |
+| [**Country**](Countries.md) | Country where the entity’s headquarters are located. |
+| [**Postal code**](PostalCodes.md) | Postal code of the entity’s headquarters. |
+| **Type** | Defines the tax status of the entity (see the list section below). |
+| **Tax number** | VAT identification number, for example **SI12345678**. |
+| **Registration number** | Company registration number. |
+| [**Institutional sector**](../../Domains/Customers/Management/InstitutionalSectors.md) | Institutional sector to which the entity belongs. |
+| **Tags** | Tags that allow categorization of entities. |
+| **Expiration days** | Default number of days until payment is due, used to calculate the due date on documents. |
+| [**Currency**](Currencies.md) | Currency associated with the entity. |
+| **Rebate** | Default discount percentage applied to the entity. |
+| [**Primary contact**](Contacts.md) | Name and surname of the primary contact person. |
+| **Phone** | Phone number of the primary contact. |
+| **Email** | Email address of the primary contact. |
+| **Use partner currency on documents** | Checkbox defining whether the entity’s [currency](Currencies.md) is used in documents. |
 
 ## Actions
 
@@ -135,7 +135,7 @@ This section allows entering the primary contact information for the business pa
 
 #### Currency
 
-This section allows you to define whether the business partner uses the **company currency** when appearing on documents. If enabled, all related transactions (such as sales or purchase documents) default to the company's currency instead of the partner's own currency settings.
+This section allows you to define whether the business partner uses the **company currency** when appearing on documents. If enabled, all related transactions (such as sales or purchase documents) default to the company’s currency instead of the partner’s own currency settings.
 
 ![New Business Directory Collapsible Sections](../Images/BusinessDirectoryCollapsibleOptionsV2.png "New business collapsible sections")
 
@@ -143,7 +143,7 @@ This section allows you to define whether the business partner uses the **compan
 
 To edit an existing record, follow these steps:
 
-1. Click the entry's **Name** in the list. The interface switches to edit mode, displaying the existing data for modification.
+1. Click the entry’s **Name** in the list. The interface switches to edit mode, displaying the existing data for modification.
 2. Update the relevant fields as needed.
 3. Click **Save** to confirm changes or **Cancel** to discard them.
 
@@ -152,7 +152,7 @@ To edit an existing record, follow these steps:
 ### Delete an existing business directory entry
 
 To delete an existing record, follow these steps:
-1. Click the entry's **Name** in the list. The interface switches to edit mode, displaying the existing data for modification.
+1. Click the entry’s **Name** in the list. The interface switches to edit mode, displaying the existing data for modification.
 2. Click **Delete** on the edit screen to open a confirmation dialog.
 
 **Are you sure you want to delete this record?**  

@@ -16,18 +16,6 @@ To access this page, open a process version from **Production / Management / [Pr
 > [!TIP]
 > For a full demonstration, see the **[Inputs & Outputs](https://www.youtube.com/watch?v=647sT70tNZc)** video tutorial.
 
-## Schema
-
-| Field | Description |
-|-------|-------------|
-| **Entity** | Select whether the input refers to a [**Material**](../../Assets/Materials/README.md) or a **Material tag**. |
-| **Material type** | The category of the material: <br>• **[Products](../../Assets/Materials/Products.md)**<br>• **[Raw material](../../Assets/Materials/RawMaterials.md)**<br>• **[Repro materials](../../Assets/Materials/ReproMaterials.md)**<br>• **[Semi products](../../Assets/Materials/SemiProducts.md)** |
-| **Material** | The specific item being consumed (depends on the selected **Material type**). For example, for a raw material, it could be an **Oak Wood Board**. |
-| **Calculation type** | Determines how the quantity is calculated: <br>• **Dynamic** – Quantity depends on production order quantities. <br>• **Static** – Quantity is fixed. |
-| **Quantity** | Input amount required. The [**measure unit**](../../../Common/Management/MeasureUnits.md) depends on the selected material (for example, pieces, kg, meters). |
-| **Ordinal** | Defines the order in which inputs are listed (0-based). |
-| **Tags** | Optional tags for grouping or filtering inputs. |
-
 ## List view
 
 The list displays all inputs linked to the selected operation, showing material, entity type, quantity, and ordinal. Use the **Search** bar to filter by material name.
@@ -40,12 +28,24 @@ The menu in the top-right corner of the screen provides quick access to the foll
 
 - **Delete all inputs** – Deletes all inputs linked to the operation.
 
+## Fields
+
+| Field | Description |
+|-------|-------------|
+| **Entity** | Select whether the input refers to a [**Material**](../../Assets/Materials/README.md) or a **Material tag**. |
+| **Material type** | The category of the material: <br>• **[Products](../../Assets/Materials/Products.md)**<br>• **[Raw material](../../Assets/Materials/RawMaterials.md)**<br>• **[Repro materials](../../Assets/Materials/ReproMaterials.md)**<br>• **[Semi products](../../Assets/Materials/SemiProducts.md)** |
+| **Material** | The specific item being consumed (depends on the selected **Material type**). For example, for a raw material, it could be an **Oak Wood Board**. |
+| **Calculation type** | Determines how the quantity is calculated: <br>• **Dynamic** – Quantity depends on production order quantities. <br>• **Static** – Quantity is fixed. |
+| **Quantity** | Input amount required. The [**measure unit**](../../../Common/Management/MeasureUnits.md) depends on the selected material (for example, pieces, kg, meters). |
+| **Ordinal** | Defines the order in which inputs are listed (0-based). |
+| **Tags** | Optional tags for grouping or filtering inputs. |
+
 ## Add a new input
 
 1. Click the action button in the bottom-right corner and choose one of the following:
 
-    - **Copy existing outputs**
-    - **New**
+    - **Copy existing inputs** – Select an existing input from another operation and use it for this operation.
+    - **New** – Create a new input from scratch.
 
     ![Inputs action button](../Images/InputsActionButton.png "Inputs action button")
 

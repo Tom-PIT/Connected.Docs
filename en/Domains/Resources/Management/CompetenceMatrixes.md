@@ -9,7 +9,19 @@ Competence matrixes are used to define, structure, and track employee competence
 
 To access **Competence matrixes**, go to **Resources / Management / Competence matrixes** in the [navigation](../../../Common/UI/Navigation.md).
 
-## Schema
+## Management
+
+### Overview
+
+The left side of the screen displays a **tree structure** of all competence matrices. Competences can be organized into categories and sub-competences.
+
+![Competence Matrixes List](../Images/CompetenceMatrixesList.png "Competence Matrixes List")
+
+Selecting a competence shows the **Users** view on the right, where users can be assigned to that competence.
+
+![Competence matrix users](../Images/CompetenceMatrixesUsers.png "Competence Matrixes Users")
+
+## Fields
 
 | Field | Description |
 |------|------------|
@@ -26,18 +38,6 @@ To access **Competence matrixes**, go to **Resources / Management / Competence m
 |------|------------|
 | **Name** | Name of the proficiency level (for example: *Basic*, *Independent*, *Advanced*, *Certified operator*). |
 | **Level** | Numeric order of the layer. Lower numbers typically represent lower proficiency. |
-
-## Management
-
-### Overview
-
-The left side of the screen displays a **tree structure** of all competence matrices. Competences can be organized into categories and sub-competences.
-
-![Competence Matrixes List](../Images/CompetenceMatrixesList.png "Competence Matrixes List")
-
-Selecting a competence shows the **Users** view on the right, where users can be assigned to that competence.
-
-![Competence matrix users](../Images/CompetenceMatrixesUsers.png "Competence Matrixes Users")
 
 ## Actions
 

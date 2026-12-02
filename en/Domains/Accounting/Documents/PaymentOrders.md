@@ -14,7 +14,41 @@ To access this screen, go to **Accounting / Bank / Payment orders** in the [navi
 > * Payment orders are typically created after receiving supplier invoices.
 > * Publishing a payment order does not automatically execute a bank transaction.
 
-## Schema
+## List view
+The list view displays payment orders and provides filters to help manage them.
+
+![Payment orders list](../Images/PaymentOrdersList.png "Payment orders list")
+
+Available filters:
+
+* **Document date**
+* **View**
+
+  * Draft
+  * Unpaid
+  * Paid
+* **Organization bank account**
+
+Each row shows the document identifier, recipient, date, and amount.
+
+## Status flow
+Payment orders follow a simple lifecycle:
+
+1. **Draft**
+
+   * Payment order is being prepared
+   * Fields can be edited
+
+2. **Unpaid**
+
+   * Payment order has been published
+   * Payment is pending
+
+3. **Paid**
+
+   * Payment has been completed
+
+## Fields
 <details open markdown="1">
 <summary><strong>Document</strong></summary>
 
@@ -54,40 +88,6 @@ To access this screen, go to **Accounting / Bank / Payment orders** in the [navi
 | **Reference number** | Reference number required by the recipient (mandatory). |
 
 </details>
-
-## List view
-The list view displays payment orders and provides filters to help manage them.
-
-![Payment orders list](../Images/PaymentOrdersList.png "Payment orders list")
-
-Available filters:
-
-* **Document date**
-* **View**
-
-  * Draft
-  * Unpaid
-  * Paid
-* **Organization bank account**
-
-Each row shows the document identifier, recipient, date, and amount.
-
-## Status flow
-Payment orders follow a simple lifecycle:
-
-1. **Draft**
-
-   * Payment order is being prepared
-   * Fields can be edited
-
-2. **Unpaid**
-
-   * Payment order has been published
-   * Payment is pending
-
-3. **Paid**
-
-   * Payment has been completed
 
 ## Actions
 

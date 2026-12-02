@@ -9,14 +9,6 @@ Availability plan types define the **categories of availability and absence** th
 
 To access **Availability plan types**, go to **Resources / Management / Availability plan types** in the [navigation](../../../Common/UI/Navigation.md).
 
-## Schema
-
-| Field | Description |
-|------|-------------|
-| **Type** | Defines the general category of the availability plan. Typical values include **Work**, **Leave**, **Personal holiday**, and **Sick leave**. |
-| **Name** | Descriptive name displayed to users when selecting an availability type (for example: *Child sickness*, *Work accident*). |
-| **Enabled** | Indicates whether the availability plan type is active and selectable in other parts of the system. |
-
 ## Management
 
 ### List view
@@ -32,6 +24,14 @@ For each entry, the following information is visible:
 - **Status indicator**
 
 Clicking an item in the list opens its **edit screen**.
+
+## Fields
+
+| Field | Description |
+|------|-------------|
+| **Type** | Defines the general category of the availability plan. Typical values include **Work**, **Leave**, **Personal holiday**, and **Sick leave**. |
+| **Name** | Descriptive name displayed to users when selecting an availability type (for example: *Child sickness*, *Work accident*). |
+| **Enabled** | Indicates whether the availability plan type is active and selectable in other parts of the system. |
 
 ## Actions
 

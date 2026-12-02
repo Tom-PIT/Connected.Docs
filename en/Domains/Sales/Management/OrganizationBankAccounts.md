@@ -14,16 +14,6 @@ To access Organization bank accounts, go to **Sales / Management / Organization 
 > **Prerequisites**  
 > Before managing bank records, ensure that the [Banks](../../../Common/Management/Banks.md) code list is properly configured.
 
-## Schema
-
-| Field | Description |
-|-------|-------------|
-| [**Bank**](../../../Common/Management/Banks.md) | Bank to which the account belongs (mandatory). |
-| **IBAN** | International Bank Account Number (mandatory). |
-| **Active** | Indicates whether the account can be used in documents (selected by default). |
-| **Use mask** | Determines whether the IBAN is displayed and entered using an input mask for improved readability. |
-| **Ledger – Debit/Credit** | General ledger account selected from the [**Chart of accounts**](../../Accounting/Management/Ledger/ChartOfAccounts.md) that is debited/credited when a tax amount is posted using this tax rate. |
-
 ## Management
 
 ### Bank accounts list
@@ -35,6 +25,16 @@ The screen shows the list of bank accounts. Use the left panel to filter bank ac
 ![Organization bank accounts](../Images/OrganizationBankAccounts.png "Organization bank accounts list")
 
 Click on an IBAN number to edit an specific bank account.
+
+## Fields
+
+| Field | Description |
+|-------|-------------|
+| [**Bank**](../../../Common/Management/Banks.md) | Bank to which the account belongs (mandatory). |
+| **IBAN** | International Bank Account Number (mandatory). |
+| **Active** | Indicates whether the account can be used in documents (selected by default). |
+| **Use mask** | Determines whether the IBAN is displayed and entered using an input mask for improved readability. |
+| **Ledger – Debit/Credit** | General ledger account selected from the [**Chart of accounts**](../../Accounting/Management/Ledger/ChartOfAccounts.md) that is debited/credited when a tax amount is posted using this tax rate. |
 
 ## Actions
 

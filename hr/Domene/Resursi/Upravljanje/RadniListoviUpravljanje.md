@@ -1,6 +1,6 @@
 <!-- app_route: /management/resources/timesheets -->
 <!-- app_label: Radni listovi -->
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/hr/Domene/Resursi/Upravljanje/RadniListoviUpravljanje.md -->
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/Resursi/Upravljanje/RadniListoviUpravljanje/ -->
 <!-- canonical_source_title: Radni listovi -->
 
 # Radni listovi
@@ -10,12 +10,6 @@
 Do ovog popisa dolazite tako da u [navigaciji](../../../Zajednicko/UI/Navigacija.md) odaberete **Resursi / Upravljanje / Radni listovi**.
 
 Ti se unosi obično koriste za standardizaciju načina na koji se rad razvrstava pri evidentiranju vremena, što omogućuje dosljedno izvještavanje i analizu.
-
-## Shema
-
-| Polje | Opis |
-|------|-------------|
-| **Naziv** | Naziv kategorije radnog lista. Korisnicima se prikazuje pri odabiru kategorije u kojoj se evidentira njihovo vrijeme (na primjer: *Machine maintenance*, *Packaging*, *Warehouse operations*). |
 
 ## Upravljanje
 
@@ -34,6 +28,12 @@ Radni listovi služe kao **referentne kategorije** i koriste se u različitim to
 - grupiranje i izvještavanje o radnim satima prema vrsti aktivnosti
 
 Definiranjem radnih listova na jednom mjestu osigurava se dosljedno nazivlje i razvrstavanje radnih aktivnosti u svim timovima.
+
+## Polja
+
+| Polje | Opis |
+|------|-------------|
+| **Naziv** | Naziv kategorije radnog lista. Korisnicima se prikazuje pri odabiru kategorije u kojoj se evidentira njihovo vrijeme (na primjer: *Machine maintenance*, *Packaging*, *Warehouse operations*). |
 
 ## Radnje
 

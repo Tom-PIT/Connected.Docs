@@ -15,17 +15,6 @@ Za dostop do te strani odprite različico procesa v **Proizvodnja / Upravljanje 
 > [!TIP]
 > Za celovit prikaz si oglejte video vodič **[Human and Non-human resources](https://www.youtube.com/watch?v=iq7fQiPh_i4)**.
 
-## Shema
-
-| Polje | Opis |
-|------|------|
-| **Tip** | Določa vrsto vira, ki se uporablja:<br>• **Kompetenca**<br>• [**Delovno mesto**](../Upravljanje/SistematizacijaDelovnihMest.md)<br>• [**Vir**](../../Viri/Upravljanje/Viri.md) |
-| **Vir** | Izbrana kompetenca, delovno mesto ali vir glede na izbrani **Tip**. |
-| **Tip kalkulacije** | Določa način izračuna planiranega časa:<br>• **Dinamično** – čas se izračuna glede na količino proizvodnje ali druge parametre procesa.<br>• **Dinamično na serijo** – čas se izračuna glede na posamezno serijo.<br>• **Statično** – količina je fiksna. |
-| **Količina** | Planirani čas za ta človeški vir, vnesen kot trajanje (dnevi, ure, minute, sekunde, milisekunde). |
-| **Oznake** | Neobvezne oznake za razvrščanje ali filtriranje človeških virov. |
-| **Neobvezno** | Če je omogočeno, vir ni obvezen za izvedbo operacije. |
-
 ## Seznam
 
 Seznam človeških virov prikazuje vse dodelitve človeških virov za izbrano operacijo, vključno z:
@@ -38,6 +27,17 @@ Seznam človeških virov prikazuje vse dodelitve človeških virov za izbrano op
 Za filtriranje po imenu vira uporabite polje **Iskanje**.
 
 ![Seznam človeških virov](../Images/HumanResourcesListSL.png "Seznam človeških virov")
+
+## Polja
+
+| Polje | Opis |
+|------|------|
+| **Tip** | Določa vrsto vira, ki se uporablja:<br>• **Kompetenca**<br>• [**Delovno mesto**](../Upravljanje/SistematizacijaDelovnihMest.md)<br>• [**Vir**](../../Viri/Upravljanje/Viri.md) |
+| **Vir** | Izbrana kompetenca, delovno mesto ali vir glede na izbrani **Tip**. |
+| **Tip kalkulacije** | Določa način izračuna planiranega časa:<br>• **Dinamično** – čas se izračuna glede na količino proizvodnje ali druge parametre procesa.<br>• **Dinamično na serijo** – čas se izračuna glede na posamezno serijo.<br>• **Statično** – količina je fiksna. |
+| **Količina** | Planirani čas za ta človeški vir, vnesen kot trajanje (dnevi, ure, minute, sekunde, milisekunde). |
+| **Oznake** | Neobvezne oznake za razvrščanje ali filtriranje človeških virov. |
+| **Neobvezno** | Če je omogočeno, vir ni obvezen za izvedbo operacije. |
 
 ## Dodati nov človeški vir
 

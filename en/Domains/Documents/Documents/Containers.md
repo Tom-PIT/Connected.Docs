@@ -17,13 +17,6 @@ Each container acts as a root structure where documents can be grouped into fold
 
 To access this screen, navigate to **Documents / Containers** in the [navigation](../../../Common/UI/Navigation.md).
 
-## Schema
-
-| Field | Description |
-|------|-------------|
-| **Name** | Name of the container (mandatory). |
-| **Enabled** | Indicates whether the container is active and available. |
-
 ## Containers list
 
 ![Containers list](../Images/DocumentsContainers.png "Containers list")
@@ -44,6 +37,13 @@ Each record includes a status indicator to the left of its name:
 
 > [!NOTE]
 > Containers define the **top-level structure** for document organization.
+
+## Fields
+
+| Field | Description |
+|------|-------------|
+| **Name** | Name of the container (mandatory). |
+| **Enabled** | Indicates whether the container is active and available. |
 
 ## Actions
 
@@ -100,7 +100,7 @@ To upload a document, first select a folder in the sidebar, click **Upload docum
 
 The uploaded document will be added to the list. The following actions are available for each document:
 - **Check out** – locks the document for editing. Other users cannot modify the document until it is checked in again.
-- **Copy** – copies the document's URL to the clipboard.
+- **Copy** – copies the document’s URL to the clipboard.
 - **Download** – downloads the document to your device.
 
 ### Edit documents

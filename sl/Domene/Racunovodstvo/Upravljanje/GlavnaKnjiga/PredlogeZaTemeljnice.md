@@ -17,7 +17,21 @@ Predloge za temeljnice poenostavijo vnos podatkov, zagotavljajo enotnost ter zma
 
 Za dostop do tega zaslona pojdite na **Računovodstvo / Glavna knjiga / Upravljanje / Predloge za temeljnice** v [navigaciji](../../../../Skupno/UI/Navigacija.md).
 
-## Shema
+## Seznam
+
+Seznam prikazuje vse definirane predloge za temeljnice.
+
+![Seznam predlog za temeljnice](../../Images/JournalEntryTemplatesListSL.png "Seznam predlog za temeljnice")
+
+Vsaka vrstica prikazuje:
+
+- **Šifra**
+- **Ime**
+- **Tip dokumenta**
+
+Vsaka predloga omogoča dostop do **Postavk**, kjer so definirane posamezne vrstice temeljnice.
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Dokument</strong></summary>
@@ -43,20 +57,6 @@ Za dostop do tega zaslona pojdite na **Računovodstvo / Glavna knjiga / Upravlja
 | **Opis** | Privzeti opis, uporabljen pri vrstici temeljnice. |
 
 </details>
-
-## Seznam
-
-Seznam prikazuje vse definirane predloge za temeljnice.
-
-![Seznam predlog za temeljnice](../../Images/JournalEntryTemplatesListSL.png "Seznam predlog za temeljnice")
-
-Vsaka vrstica prikazuje:
-
-- **Šifra**
-- **Ime**
-- **Tip dokumenta**
-
-Vsaka predloga omogoča dostop do **Postavk**, kjer so definirane posamezne vrstice temeljnice.
 
 ## Dejanja
 

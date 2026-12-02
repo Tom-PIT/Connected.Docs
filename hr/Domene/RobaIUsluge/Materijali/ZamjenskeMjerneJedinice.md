@@ -1,6 +1,6 @@
 <!-- app_route: /management/materials/alternative-measure-units -->
 <!-- app_label: Alternative measure units -->
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/hr/Domene/RobaIUsluge/Materijali/ZamjenskeMjerneJedinice.md -->
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/RobaIUsluge/Materijali/ZamjenskeMjerneJedinice/ -->
 <!-- canonical_source_title: Zamjenske mjerne jedinice -->
 
 # Zamjenske mjerne jedinice
@@ -12,17 +12,6 @@ Do ove stranice dolazite tako da u navigaciji odaberete **Roba i Usluge / Materi
 
 > [!TIP]
 > Za cjelovitu demonstraciju pogledajte video vodič **[Zamjenske mjerne jedinice](https://www.youtube.com/watch?v=wPmLquFm8fY)**.
-
-## Shema
-
-| Polje | Opis |
-|------|------|
-| **Tip materijala** | Vrsta materijala (na primjer sirovina ili gotov proizvod). |
-| **Entitet** | Određeni materijal za koji je definirana zamjenska mjerna jedinica. |
-| **Osnovna jedinica** | Zadana mjerna jedinica definirana na materijalu (samo za čitanje). |
-| **Mjerna jedinica** | Zamjenska mjerna jedinica (na primjer komad). |
-| **Djelitelj** | Količina izražena u **osnovnoj jedinici**. |
-| **Množitelj** | Količina izražena u **zamjenskoj mjernoj jedinici**. |
 
 ## Upravljanje
 
@@ -42,6 +31,17 @@ Popis prikazuje:
 - **Množitelj**
 
 ![Popis zamjenskih mjernih jedinica](../Images/AlternativeMeasureUnitsListHR.png)
+
+## Polja
+
+| Polje | Opis |
+|------|------|
+| **Tip materijala** | Vrsta materijala (na primjer sirovina ili gotov proizvod). |
+| **Entitet** | Određeni materijal za koji je definirana zamjenska mjerna jedinica. |
+| **Osnovna jedinica** | Zadana mjerna jedinica definirana na materijalu (samo za čitanje). |
+| **Mjerna jedinica** | Zamjenska mjerna jedinica (na primjer komad). |
+| **Djelitelj** | Količina izražena u **osnovnoj jedinici**. |
+| **Množitelj** | Količina izražena u **zamjenskoj mjernoj jedinici**. |
 
 ## Radnje
 

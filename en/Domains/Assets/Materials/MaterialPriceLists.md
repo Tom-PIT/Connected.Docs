@@ -14,7 +14,30 @@ Use this screen to create and maintain price lists per material type, set the ba
 
 To access this screen, navigate to **Assets / Materials / Material price lists** in the [navigation](../../../Common/UI/Navigation.md).
 
-## Schema
+## Management
+
+### List view
+
+To access the list of material price lists, go to:
+
+**Assets / Materials / Material price lists**
+
+The list displays:
+- All existing material price lists
+- Their **valid periods**
+- A **Details** button to manage material prices
+
+The list can be filtered by:
+- **Type**
+- **Value**
+
+![Material price lists](../Images/MaterialsPriceListsList.png "Material price lists")
+
+Clicking the **Details** button opens the pricing details page.
+
+![Material price list details](../Images/MaterialsPriceListsDetailsList.png "Material price list details")
+
+## Fields
 
 <details open markdown="1">
 <summary><strong>Price list</strong></summary>
@@ -41,29 +64,6 @@ To access this screen, navigate to **Assets / Materials / Material price lists**
 | **Item price net** | Calculated net price for the specified range. |
 
 </details>
-
-## Management
-
-### List view
-
-To access the list of material price lists, go to:
-
-**Assets / Materials / Material price lists**
-
-The list displays:
-- All existing material price lists
-- Their **valid periods**
-- A **Details** button to manage material prices
-
-The list can be filtered by:
-- **Type**
-- **Value**
-
-![Material price lists](../Images/MaterialsPriceListsList.png "Material price lists")
-
-Clicking the **Details** button opens the pricing details page.
-
-![Material price list details](../Images/MaterialsPriceListsDetailsList.png "Material price list details")
 
 ## Actions
 

@@ -1,6 +1,6 @@
 <!-- app_route: /management/common-types/exchange-rates -->
 <!-- app_label: Devizni tečajevi -->
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/hr/Domene/Prodaja/Upravljanje/DevizniTecajevi.md -->
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/Prodaja/Upravljanje/DevizniTecajevi/ -->
 <!-- canonical_source_title: Devizni tečajevi -->
 
 # Devizni tečajevi
@@ -19,15 +19,6 @@ Svaki tečaj definiran je za prijelaz **iz jedne valute u drugu** na određeni d
 > Prije definiranja deviznih tečajeva potrebno je definirati [**Valute**](../../../Zajednicko/Upravljanje/Valute.md).
 
 Za pristup ovom dokumentu idite na **Prodaja / Upravljanje / Devizni tečajevi** u [navigaciji](../../../Zajednicko/UI/Navigacija.md).
-
-## Shema
-
-| Polje | Opis |
-|-------|------|
-| [**Od valute**](../../../Zajednicko/Upravljanje/Valute.md) | Polazna valuta koja se koristi za preračunavanje. |
-| [**Do valute**](../../../Zajednicko/Upravljanje/Valute.md) | Odredišna valuta u koju se iznos preračunava. |
-| **Datum** | Datum na koji tečaj vrijedi. |
-| **Tečaj** | Vrijednost tečaja koja se koristi za preračunavanje između odabranih valuta. |
 
 ## Upravljanje
 
@@ -49,6 +40,15 @@ Svaki zapis prikazuje:
 
 - Par valuta (**Od valute → Do valute**)
 - **Tečaj**
+
+## Polja
+
+| Polje | Opis |
+|-------|------|
+| [**Od valute**](../../../Zajednicko/Upravljanje/Valute.md) | Polazna valuta koja se koristi za preračunavanje. |
+| [**Do valute**](../../../Zajednicko/Upravljanje/Valute.md) | Odredišna valuta u koju se iznos preračunava. |
+| **Datum** | Datum na koji tečaj vrijedi. |
+| **Tečaj** | Vrijednost tečaja koja se koristi za preračunavanje između odabranih valuta. |
 
 ## Radnje
 

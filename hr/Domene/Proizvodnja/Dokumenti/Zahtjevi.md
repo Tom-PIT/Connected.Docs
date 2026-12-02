@@ -1,6 +1,6 @@
 <!-- app_route: /production-orders/requirements -->
 <!-- app_label: Zahtjevi -->
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/hr/Domene/Proizvodnja/Dokumenti/Zahtjevi.md -->
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/Proizvodnja/Dokumenti/Zahtjevi/ -->
 <!-- canonical_source_title: Zahtjevi -->
 
 # Zahtjevi
@@ -18,14 +18,6 @@ Stranica Zahtjevi planerima pomaže:
 > Za potpuni prikaz funkcionalnosti pogledajte video vodič **[Requirements](https://www.youtube.com/watch?v=eK7ui-ak7J0)**.
 
 Za pristup ovoj stranici otvorite **Proizvodnja / Zahtjevi** u [navigaciji](../../../Zajednicko/UI/Navigacija.md).
-
-## Shema
-
-| Stupac | Opis |
-|--------|------|
-| **Zahtjevi** | Naziv i šifra materijala. Svaki materijal možete proširiti kako biste vidjeli koje ga operacije troše. |
-| **Količina** | Prikazuje dvije vrijednosti:<br>• **Količina u intervalu** — potrebna količina u odabranom razdoblju (gornja vrijednost)<br>• **Ukupna količina** — ukupna planirana potrošnja svih operacija koje koriste taj materijal (donja vrijednost) |
-| **Zaliha** | Trenutno dostupna zaliha. Ako su u filtrima odabrani skladište ili skladišna lokacija, prikazuje se samo zaliha u tom skladištu odnosno na toj lokaciji (uključujući podređene lokacije). <br>• Ako je zaliha manja od potrebne, prikazuje se **narančasto**, a ako je zaliha **0**, **crveno** (pogledajte [Oznaka bojom](#oznaka-bojom)). <br>• Klikom na ikonu **+** otvara se prozor za izradu **nove narudžbenice**. |
 
 ## Pregled popisa
 
@@ -76,6 +68,14 @@ Stupac **Zaliha** prikazuje znak **+** pokraj količine:
 Klikom na **+** otvara se obrazac za izradu narudžbenice s unaprijed popunjenim odabranim materijalom.
 
 Tako je moguća brza nadopuna zaliha izravno sa zaslona Zahtjevi.
+
+## Polja
+
+| Stupac | Opis |
+|--------|------|
+| **Zahtjevi** | Naziv i šifra materijala. Svaki materijal možete proširiti kako biste vidjeli koje ga operacije troše. |
+| **Količina** | Prikazuje dvije vrijednosti:<br>• **Količina u intervalu** — potrebna količina u odabranom razdoblju (gornja vrijednost)<br>• **Ukupna količina** — ukupna planirana potrošnja svih operacija koje koriste taj materijal (donja vrijednost) |
+| **Zaliha** | Trenutno dostupna zaliha. Ako su u filtrima odabrani skladište ili skladišna lokacija, prikazuje se samo zaliha u tom skladištu odnosno na toj lokaciji (uključujući podređene lokacije). <br>• Ako je zaliha manja od potrebne, prikazuje se **narančasto**, a ako je zaliha **0**, **crveno** (pogledajte [Oznaka bojom](#oznaka-bojom)). <br>• Klikom na ikonu **+** otvara se prozor za izradu **nove narudžbenice**. |
 
 ## Izbornik
 

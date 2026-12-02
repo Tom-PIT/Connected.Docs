@@ -14,7 +14,21 @@ Account defaults are used whenever accounting entries are created **automaticall
 
 To access this screen, go to **Accounting / Ledger / Management / Account defaults** in the [navigation](../../../../Common/UI/Navigation.md).
 
-## Schema
+## List view
+
+The list view displays all defined account defaults.
+
+Each row shows:
+
+* **Code**
+* **Name**
+* **Account**
+
+The list can be searched using the search field in the top-right corner.
+
+![Account defaults list](../../Images/AccountDefaultsList.png "Account defaults list")
+
+## Fields
 
 | Field             | Description                                                                                                |
 | ----------------- | ---------------------------------------------------------------------------------------------------------- |
@@ -31,20 +45,6 @@ The **Posting direction** determines how the selected account is used when the d
 * **Credit** – The account is credited by the system-generated posting.
 
 The posting direction is fixed per default to ensure consistent accounting behavior across automated workflows.
-
-## List view
-
-The list view displays all defined account defaults.
-
-Each row shows:
-
-* **Code**
-* **Name**
-* **Account**
-
-The list can be searched using the search field in the top-right corner.
-
-![Account defaults list](../../Images/AccountDefaultsList.png "Account defaults list")
 
 ## Actions
 

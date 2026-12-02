@@ -15,19 +15,6 @@ To access this page, open a process version from **Production / Management / [Pr
 > [!TIP]
 > For a full demonstration, see the **[Inputs & Outputs](https://www.youtube.com/watch?v=647sT70tNZc)** video tutorial.
 
-## Schema
-
-| Field | Description |
-|-------|-------------|
-| **Entity** | Select whether the output refers to a [**Material**](../../Assets/Materials/README.md) or a **Material tag**. |
-| **Type** | The material category to output: <br>• **[Products](../../Assets/Materials/Products.md)**<br>• **[Raw materials](../../Assets/Materials/RawMaterials.md)**<br>• **[Repro materials](../../Assets/Materials/ReproMaterials.md)**<br>• **[Semi products](../../Assets/Materials/SemiProducts.md)** |
-| **Material** | The specific material or product produced by this operation. |
-| **Calculation type** | Defines how the quantity is calculated: **Dynamic** or **Static**. |
-| **Quantity** | The produced quantity. The measure unit depends on the selected material (pcs, kg, m, etc.). |
-| **Output type** | Additional output classification (dropdown). |
-| **Tags** | Optional tags used to categorize the output. |
-| **Ordinal** | Defines the order in which outputs are listed. |
-
 ## List view
 
 The list displays all outputs belonging to the selected operation. Each row shows the material, its type, and the quantity produced.
@@ -40,13 +27,26 @@ The menu in the top-right corner of the screen provides quick access to the foll
 
 - **Delete all outputs** – Deletes all outputs linked to the operation.
 
+## Fields
+
+| Field | Description |
+|-------|-------------|
+| **Entity** | Select whether the output refers to a [**Material**](../../Assets/Materials/README.md) or a **Material tag**. |
+| **Type** | The material category to output: <br>• **[Products](../../Assets/Materials/Products.md)**<br>• **[Raw materials](../../Assets/Materials/RawMaterials.md)**<br>• **[Repro materials](../../Assets/Materials/ReproMaterials.md)**<br>• **[Semi products](../../Assets/Materials/SemiProducts.md)** |
+| **Material** | The specific material or product produced by this operation. |
+| **Calculation type** | Defines how the quantity is calculated: **Dynamic** or **Static**. |
+| **Quantity** | The produced quantity. The measure unit depends on the selected material (pcs, kg, m, etc.). |
+| **Output type** | Additional output classification (dropdown). |
+| **Tags** | Optional tags used to categorize the output. |
+| **Ordinal** | Defines the order in which outputs are listed. |
+
 ## Add a new output
 
 1. Click the action button in the bottom-right corner and choose one of the following:
 
     ![Outputs action button](../Images/OutputsActionButton.png "Outputs action button")
 
-    - **Copy existing outputs**
+    - **Copy existing outputs** – Select an existing output from another operation and use it for this operation.
     - **New**
 
 2. Fill in the required fields.

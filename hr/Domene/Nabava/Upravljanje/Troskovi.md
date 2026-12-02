@@ -1,6 +1,6 @@
 <!-- app_route: /management/common-types/expenses -->
 <!-- app_label: Troškovi -->
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/hr/Domene/Nabava/Upravljanje/Troskovi.md -->
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/Nabava/Upravljanje/Troskovi/ -->
 <!-- canonical_source_title: Troškovi -->
 
 # Troškovi
@@ -11,7 +11,28 @@ Ovaj popis pomaže u održavanju dosljednosti jer su svi troškovi spremljeni na
 
 Za pristup ovom šifrarniku otvorite **Nabava / Upravljanje / Troškovi** u [navigaciji](../../../Zajednicko/UI/Navigacija.md).
 
-## Shema
+## Upravljanje
+
+### Popis troškova
+
+Popis prikazuje sve definirane troškove s njihovom zadanom neto jediničnom cijenom.
+
+![Popis troškova](../Images/ExpensesListHR.png "Popis troškova")
+
+Svaki zapis ima indikator statusa lijevo od naziva:  
+- **zelena** boja označava da je trošak **omogućen**  
+- **siva** boja označava da je trošak **onemogućen**
+
+### Filtri
+
+Bočna traka na lijevoj strani sadrži dva filtra u odjeljku **Pogled**:
+
+- **Omogućeno**  
+- **Onemogućeno**
+
+Ti filtri određuju prikazuje li popis aktivne ili neaktivne troškove.
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Općenito</strong></summary>
@@ -53,27 +74,6 @@ Za pristup ovom šifrarniku otvorite **Nabava / Upravljanje / Troškovi** u [nav
 | **Dodaj za financijsko zalihu** | Kada je označeno, trošak se evidentira, ali se **ne uključuje** u financijsku vrijednost zalihe pri obradi računa (izvorna oznaka: *Ignore for financial stock*). |
 
 </details>
-
-## Upravljanje
-
-### Popis troškova
-
-Popis prikazuje sve definirane troškove s njihovom zadanom neto jediničnom cijenom.
-
-![Popis troškova](../Images/ExpensesListHR.png "Popis troškova")
-
-Svaki zapis ima indikator statusa lijevo od naziva:  
-- **zelena** boja označava da je trošak **omogućen**  
-- **siva** boja označava da je trošak **onemogućen**
-
-### Filtri
-
-Bočna traka na lijevoj strani sadrži dva filtra u odjeljku **Pogled**:
-
-- **Omogućeno**  
-- **Onemogućeno**
-
-Ti filtri određuju prikazuje li popis aktivne ili neaktivne troškove.
 
 ## Akcije
 

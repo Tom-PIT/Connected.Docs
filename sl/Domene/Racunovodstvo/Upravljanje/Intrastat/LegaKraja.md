@@ -9,13 +9,6 @@
 
 Do tega zaslona dostopate prek **Računovodstvo / Upravljanje / Intrastat / Lega kraja** v [navigaciji](../../../../Skupno/UI/Navigacija.md).
 
-## Shema
-
-| Polje  | Opis                                                       |
-|-------|-------------------------------------------------------------|
-| Šifra | Numerični identifikator lege kraja                          |
-| Opis  | Opis kategorije kraja dobave                                |
-
 ## Seznam
 
 Seznam prikazuje vse definirane šifre lege kraja.
@@ -32,6 +25,13 @@ Tipični primeri vrednosti:
 - Kraj izven Evropske unije
 
 ![Lega kraja – seznam](../../Images/PlaceOfDeliveryListSL.png)
+
+## Polja
+
+| Polje  | Opis                                                       |
+|-------|-------------------------------------------------------------|
+| Šifra | Numerični identifikator lege kraja                          |
+| Opis  | Opis kategorije kraja dobave                                |
 
 ## Dejanja
 

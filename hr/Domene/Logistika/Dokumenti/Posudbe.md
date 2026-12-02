@@ -1,6 +1,6 @@
 <!-- app_route: /warehouse/documents/loans --> 
 <!-- app_label: Posudbe --> 
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/hr/Domene/Logistika/Dokumenti/Posudbe.md --> 
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/Logistika/Dokumenti/Posudbe/ --> 
 <!-- canonical_source_title: Posudbe -->
 
 # Posudbe
@@ -14,7 +14,27 @@ Kada se materijal posudi, postaje **rezerviran** i nije dostupan za druge proces
 
 Za pristup dokumentu **Posudbe** otvorite **Logistika / Dokumenti / Posudbe** u [navigaciji](../../../Zajednicko/UI/Navigacija.md).
 
-## Shema
+## Popis dokumenata posudbe
+
+Stranica **Posudbe** prikazuje sve dokumente posudbe. Pojedini dokument možete pronaći pomoću polja za pretraživanje ili filtrirati popis pomoću lijevog panela:
+
+- **Datumi dokumenata**
+- **Pogled**
+    - *Nacrti* — dokumenti koji još nisu objavljeni
+    - *Obrađeni* — objavljeni dokumenti posudbe
+- **Autor**
+- **Skladište**
+
+Boja oznake prikazuje status dokumenta:
+
+- **Zelena** — obrađen
+- **Siva** — nacrt
+
+Kliknite dokument kako biste otvorili njegove pojedinosti.
+
+![Loans list](../Images/LoansListHR.png)
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Dokument</strong></summary>
@@ -41,26 +61,6 @@ Za pristup dokumentu **Posudbe** otvorite **Logistika / Dokumenti / Posudbe** u 
 | **Količina (kom)** | Količina koja se posuđuje. Prije spremanja potrebno je unijeti odgovarajuću vrijednost. |
 
 </details>
-
-## Popis dokumenata posudbe
-
-Stranica **Posudbe** prikazuje sve dokumente posudbe. Pojedini dokument možete pronaći pomoću polja za pretraživanje ili filtrirati popis pomoću lijevog panela:
-
-- **Datumi dokumenata**
-- **Pogled**
-    - *Nacrti* — dokumenti koji još nisu objavljeni
-    - *Obrađeni* — objavljeni dokumenti posudbe
-- **Autor**
-- **Skladište**
-
-Boja oznake prikazuje status dokumenta:
-
-- **Zelena** — obrađen
-- **Siva** — nacrt
-
-Kliknite dokument kako biste otvorili njegove pojedinosti.
-
-![Loans list](../Images/LoansListHR.png)
 
 ## Radnje
 

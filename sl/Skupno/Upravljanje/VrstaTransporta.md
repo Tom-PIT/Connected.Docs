@@ -15,12 +15,6 @@ Za dostop do seznama pojdite v razdelek **Upravljanje / Vrsta transporta** v nas
 - **Logistika**
 - **Prodaja**
 
-## Shema
-| Polje | Opis |
-|------|------|
-| **Šifra** | Številčna identifikacija vrste transporta. |
-| **Opis** | Opis vrste transporta, prikazan uporabnikom. |
-
 ## Seznam vrst transporta
 Zaslon prikazuje seznam vseh definiranih vrst transporta.
 
@@ -34,6 +28,12 @@ Vsaka vrstica vsebuje:
 
 Klik na vrstico odpre zapis v načinu urejanja.
 
+## Polja
+| Polje | Opis |
+|------|------|
+| **Šifra** | Številčna identifikacija vrste transporta. |
+| **Opis** | Opis vrste transporta, prikazan uporabnikom. |
+
 ## Dejanja
 
 ### Dodati novo vrsto transporta
@@ -45,7 +45,7 @@ Za ustvarjanje nove vrste transporta:
 3. Kliknite **Dodaj**, da ustvarite zapis, ali **Prekliči**, da se vrnete na seznam brez shranjevanja.
 
 > [!NOTE]
-> Za več podrobnosti o poljih si oglejte zgoraj omenjeno razdelitev [**Shema**](#shema).
+> Za več podrobnosti o poljih si oglejte razdelek [**Polja**](#polja).
 
 ![Dodaj vrsto transporta](../Images/TransportModesNewSL.png "Dodaj vrsto transporta")
 

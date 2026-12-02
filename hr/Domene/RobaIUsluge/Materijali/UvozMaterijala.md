@@ -1,6 +1,6 @@
 <!-- app_route: /management/materials/import -->
 <!-- app_label: Import materials -->
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/hr/Domene/RobaIUsluge/Materijali/UvozMaterijala.md -->
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/RobaIUsluge/Materijali/UvozMaterijala/ -->
 <!-- canonical_source_title: Uvoz materijala -->
 
 # Uvoz materijala
@@ -24,15 +24,6 @@ Na ekranu je dostupna i datoteka s primjerom koju možete preuzeti; ona prikazuj
 > Ako nedostaje referencirana mjerna jedinica ili porezna stopa, ona će se tijekom uvoza automatski stvoriti. Pregled ovih popisa unaprijed pomaže osigurati ispravne nazive i povezivanja.
 
 Do popisa šifara **Uvoz materijala** dolazite tako da u [navigaciji](../../../Zajednicko/UI/Navigacija.md) odaberete **Roba i Usluge / Materijali / Uvoz materijala**.
-
-## Shema
-
-| Polje | Opis |
-|--------|------|
-| **Created** | Datum i vrijeme kada je tablična datoteka učitana. |
-| **Status** | Pokazuje rezultat provjere ili uvoza, uz broj ispravnih redaka i redaka s greškama. |
-| **File type** | Format učitane datoteke, CSV ili XLSX. |
-| **Applied changes** | Pokazuje jesu li promjene stvarno uvezene (označeno) ili je riječ samo o probnom uvozu (nije označeno). |
 
 ## Vrsta datoteke
 
@@ -77,6 +68,15 @@ Zaglavlje i prvi redak primjera datoteke:
 Type;Code;Name;MeasureUnitAbbreviation;Tags;Description;Ean;DefaultExpirationInDays;ImageUrl;InfoUrl;Precision;TaxRateName;TaxRateValue;ExternalKey;Tolerance
 Proizvod;C0000001;Acme product 1;Kg;ACME;Acme product 1;C000EAN1;0;https://google.com;https://google.com;0;DDV;22;EXT01;0,56
 ```
+
+## Polja
+
+| Polje | Opis |
+|--------|------|
+| **Created** | Datum i vrijeme kada je tablična datoteka učitana. |
+| **Status** | Pokazuje rezultat provjere ili uvoza, uz broj ispravnih redaka i redaka s greškama. |
+| **File type** | Format učitane datoteke, CSV ili XLSX. |
+| **Applied changes** | Pokazuje jesu li promjene stvarno uvezene (označeno) ili je riječ samo o probnom uvozu (nije označeno). |
 
 ## Uređivanje datoteke
 

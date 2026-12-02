@@ -1,6 +1,6 @@
 <!-- app_route: /warehouse/documents/disassemblies --> 
 <!-- app_label: Razdvajanja --> 
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/hr/Domene/Logistika/Dokumenti/Razdvajanja.md --> 
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/Logistika/Dokumenti/Razdvajanja/ --> 
 <!-- canonical_source_title: Razdvajanja -->
 
 # Razdvajanja
@@ -22,7 +22,13 @@ Za pristup dokumentima **Razdvajanja** idite na **Logistika / Dokumenti / Razdva
 
 Zaprimili ste blagovaonski set koji se sastoji od jednog stola i četiri stolice te je evidentiran kao jedan proizvod. Ako želite koristiti ili prodavati stol i stolice zasebno, izradite dokument **Razdvajanje**. Nakon objave količina seta se smanjuje, a stol i stolice pojavljuju se kao zasebni artikli na zalihi.
 
-## Shema
+## Popis dokumenata Razdvajanja
+
+Popis prikazuje postojeće dokumente **Razdvajanja** s mogućnošću filtriranja prema datumu, skladištu i statusu (Nacrt / Obrađeno). Dokumente možete pronaći pretraživanjem prema oznaci ili materijalu.
+
+![Disassemblies List](../Images/DisassembliesListHR.png)
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Dokument</strong></summary>
@@ -47,12 +53,6 @@ Zaprimili ste blagovaonski set koji se sastoji od jednog stola i četiri stolice
 | **Skladišna lokacija** | Lokacija na kojoj se nalazi set. Pogledajte [**Lokacije**](../Upravljanje/Lokacije.md). |
 
 </details>
-
-## Popis dokumenata Razdvajanja
-
-Popis prikazuje postojeće dokumente **Razdvajanja** s mogućnošću filtriranja prema datumu, skladištu i statusu (Nacrt / Obrađeno). Dokumente možete pronaći pretraživanjem prema oznaci ili materijalu.
-
-![Disassemblies List](../Images/DisassembliesListHR.png)
 
 ## Radnje
 

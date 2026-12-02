@@ -15,28 +15,6 @@ Ta zaslon se uporablja za ustvarjanje in vzdrževanje cenikov po vrsti materiala
 Za dostop do tega zaslona pojdite na  
 **Sredstva / Materiali / Ceniki materialov** v [navigaciji](../../../Skupno/UI/Navigacija.md).
 
-## Shema
-
-### Glava cenika
-
-| Polje | Opis |
-|------|------|
-| **Ime** | Prikazno ime cenika materialov (obvezno). |
-| **Veljavno od** | Datum začetka veljavnosti cenika. |
-| **Veljavno do** | Datum konca veljavnosti cenika. |
-
-### Podrobnosti cenika
-
-| Polje | Opis |
-|------|------|
-| **Tip** | Razvrstitev materiala (npr. *Surovine*, *Polizdelki*, *Repro materiali*). |
-| [**Material**](../Materiali/README.md) | Konkreten material, za katerega velja cena. |
-| **Neto cena (na enoto) 100 %** | Osnovna neto cena materiala brez popustov. |
-| **Razponi** | Neobvezna pravila količinske cenitve, ki določajo popuste ali prilagoditve. |
-| **Razpon od / Razpon do** | Količinski interval, za katerega velja pravilo. |
-| **Odstotek (%)** | Odstotek osnovne cene, ki se uporabi za razpon. |
-| **Neto cena (na enoto)** | Izračunana neto cena za določen razpon. |
-
 ## Upravljanje
 
 ### Zaslon seznama
@@ -61,6 +39,28 @@ Klik na gumb **Postavke** odpre stran s podrobnostmi cenitve.
 ![Podrobnosti cenika materialov](../Images/MaterialsPriceListsDetailsButtonSL.png "Podrobnosti cenika materialov")
 
 ![Podrobnosti cenika materialov](../Images/MaterialsPriceListsDetailsListSL.png "Podrobnosti cenika materialov")
+
+## Polja
+
+### Glava cenika
+
+| Polje | Opis |
+|------|------|
+| **Ime** | Prikazno ime cenika materialov (obvezno). |
+| **Veljavno od** | Datum začetka veljavnosti cenika. |
+| **Veljavno do** | Datum konca veljavnosti cenika. |
+
+### Podrobnosti cenika
+
+| Polje | Opis |
+|------|------|
+| **Tip** | Razvrstitev materiala (npr. *Surovine*, *Polizdelki*, *Repro materiali*). |
+| [**Material**](../Materiali/README.md) | Konkreten material, za katerega velja cena. |
+| **Neto cena (na enoto) 100 %** | Osnovna neto cena materiala brez popustov. |
+| **Razponi** | Neobvezna pravila količinske cenitve, ki določajo popuste ali prilagoditve. |
+| **Razpon od / Razpon do** | Količinski interval, za katerega velja pravilo. |
+| **Odstotek (%)** | Odstotek osnovne cene, ki se uporabi za razpon. |
+| **Neto cena (na enoto)** | Izračunana neto cena za določen razpon. |
 
 ## Dejanja
 

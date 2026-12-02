@@ -17,7 +17,13 @@ Use Corrections to:
 
 To access **Corrections**, go to **Logistics / Documents / Corrections** in the [navigation](../../../Common/UI/Navigation.md).
 
-## Schema
+## List of correction documents
+
+The list shows existing Correction documents, with filters for date, warehouse, and status (Draft/Published). Use search to find by code or material.
+
+![Corrections List](../Images/CorrectionsList.png)
+
+## Fields
 
 <details open markdown="1">
 <summary><strong>Document</strong></summary>
@@ -45,12 +51,6 @@ Each detail describes the material and the correction to apply.
 | **Quantity** | Quantity to correct (enter the final quantity or a delta, depending on configuration). |
 
 </details>
-
-## List of correction documents
-
-The list shows existing Correction documents, with filters for date, warehouse, and status (Draft/Published). Use search to find by code or material.
-
-![Corrections List](../Images/CorrectionsList.png)
 
 ## Actions
 

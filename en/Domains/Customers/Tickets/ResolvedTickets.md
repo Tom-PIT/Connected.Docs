@@ -10,22 +10,6 @@ It is used to review completed work, inspect ticket history, and optionally reop
 
 To access this screen, go to **Customers / Tickets / Resolved tickets** in the [navigation](../../../Common/UI/Navigation.md).
 
-## Schema
-
-| Field | Description |
-|-----|------------|
-| **Subject** | Short title describing the resolved issue |
-| **Number** | Unique ticket identifier |
-| **[Desk](../Management/Desks.md)** | Desk the ticket belongs to |
-| **Channel** | Origin of the ticket (**Web**, **Phone**, **Email**) |
-| **Author** | User who created the ticket |
-| **Assigned** | User who handled the ticket |
-| **[Tags](Tickets.md#schema)** | Classification labels |
-| **Priority** | Ticket priority level (**Low**, **Normal**, **High**) |
-| **Created** | Ticket creation timestamp |
-| **Activated** | Timestamp when ticket became active |
-| **Resolved** | Timestamp when ticket was resolved |
-
 ## Resolved tickets list
 
 The list displays all tickets with status **Resolved**.
@@ -47,6 +31,22 @@ Resolved tickets can be filtered using the left panel:
 - **Desk**
 - **Tags**
 - **Reason resolved**
+
+## Fields
+
+| Field | Description |
+|-----|------------|
+| **Subject** | Short title describing the resolved issue |
+| **Number** | Unique ticket identifier |
+| **[Desk](../Management/Desks.md)** | Desk the ticket belongs to |
+| **Channel** | Origin of the ticket (**Web**, **Phone**, **Email**) |
+| **Author** | User who created the ticket |
+| **Assigned** | User who handled the ticket |
+| **[Tags](Tickets.md#fields)** | Classification labels |
+| **Priority** | Ticket priority level (**Low**, **Normal**, **High**) |
+| **Created** | Ticket creation timestamp |
+| **Activated** | Timestamp when ticket became active |
+| **Resolved** | Timestamp when ticket was resolved |
 
 ## Review a resolved ticket
 

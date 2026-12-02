@@ -18,19 +18,6 @@ A typical flow:
 3. Send the reminder to the customer and record any follow-up actions.
 4. When the invoice is settled, no further reminders are needed.
 
-## Schema
-
-| Field | Description |
-|-------|-------------|
-| [**Code**](../../../Common/UI/DocumentCodes.md) | System-generated identifier of the overdue reminder. |
-| **Title** | The document title. Defaults to "Overdue reminder". |
-| **Customer** | The customer to whom the reminder is sent, selected from the [**Business directory**](../../../Common/Management/BusinessDirectory.md) (mandatory). |
-| **Document date** | Date when the reminder is created. |
-| **Reminder cost** | Fixed cost for sending the reminder (for example, administrative fee). Can be applied per document or per detail. |
-| **Details** | List of overdue items linked to [**Issued invoices**](IssuedInvoices.md) with amounts and optional interest. |
-| [**Issued invoice**](IssuedInvoices.md) | The overdue invoice being reminded. Selecting it automatically loads the outstanding amount. |
-| **Interest** | Interest value to be charged for the overdue period. Needs to be entered manually. |
-
 ## Management
 
 ### List view
@@ -42,6 +29,19 @@ The Overdue reminders list provides an overview of all reminders, separated into
 ![Overdue Reminders List](../Images/OverdueRemindersList.png)
 
 Filters on the left help narrow down results by **document dates**, **status**, and **customer**.
+
+## Fields
+
+| Field | Description |
+|-------|-------------|
+| [**Code**](../../../Common/UI/DocumentCodes.md) | System-generated identifier of the overdue reminder. |
+| **Title** | The document title. Defaults to "Overdue reminder". |
+| **Customer** | The customer to whom the reminder is sent, selected from the [**Business directory**](../../../Common/Management/BusinessDirectory.md) (mandatory). |
+| **Document date** | Date when the reminder is created. |
+| **Reminder cost** | Fixed cost for sending the reminder (for example, administrative fee). Can be applied per document or per detail. |
+| **Details** | List of overdue items linked to [**Issued invoices**](IssuedInvoices.md) with amounts and optional interest. |
+| [**Issued invoice**](IssuedInvoices.md) | The overdue invoice being reminded. Selecting it automatically loads the outstanding amount. |
+| **Interest** | Interest value to be charged for the overdue period. Needs to be entered manually. |
 
 ## Actions
 

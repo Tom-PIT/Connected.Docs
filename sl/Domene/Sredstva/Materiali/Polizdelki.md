@@ -22,7 +22,26 @@ Vsak polizdelek vsebuje ključne podatke – kot so [merske enote](../../../Skup
 Za dostop do šifranta **Polizdelki** pojdite na  
 **Sredstva / Materiali / Polizdelki** v [navigaciji](../../../Skupno/UI/Navigacija.md).
 
-## Shema
+## Upravljanje
+
+### Seznam polizdelkov
+
+Uporabniški vmesnik vsebuje seznam polizdelkov. Če zapisi še ne obstajajo, je seznam prazen.
+
+![Polizdelki](../Images/SemiProductsListSL.png "Polizdelki")
+
+Seznam prikazuje ime, šifro in način generiranja serijske številke za vsak polizdelek.
+Na levi strani zaslona je na voljo filter po **Oznakah**, v zgornjem desnem kotu pa **iskalno polje** za hitro iskanje določenih polizdelkov.
+
+### Meni
+
+Meni omogoča dodatna dejanja, ki so na voljo na zaslonu s seznamom.
+
+Razpoložljiva dejanja:
+
+- **Izvoz CSV** – Izvozite seznam materialov kot datoteko CSV. Datoteko lahko pregledate, uredite in jo pozneje ponovno uvozite za posodobitev seznama materialov.
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Polizdelek</strong></summary>
@@ -81,25 +100,6 @@ Za dostop do šifranta **Polizdelki** pojdite na
 | **Pretvornik mase** | Faktor za pretvorbo osnovne merske enote v maso (npr. kg). Uporablja se v Intrastatu ali analitiki, ko je potreben podatek o teži. |
 | **Pretvornik merske enote** | Faktor za pretvorbo osnovne merske enote materiala v drugo mersko enoto, na primer iz kilogramov v funte, če se količina v dokumentih ali poročilih beleži v drugi enoti. |
 </details>
-
-## Upravljanje
-
-### Seznam polizdelkov
-
-Uporabniški vmesnik vsebuje seznam polizdelkov. Če zapisi še ne obstajajo, je seznam prazen.
-
-![Polizdelki](../Images/SemiProductsListSL.png "Polizdelki")
-
-Seznam prikazuje ime, šifro in način generiranja serijske številke za vsak polizdelek.
-Na levi strani zaslona je na voljo filter po **Oznakah**, v zgornjem desnem kotu pa **iskalno polje** za hitro iskanje določenih polizdelkov.
-
-### Meni
-
-Meni omogoča dodatna dejanja, ki so na voljo na zaslonu s seznamom.
-
-Razpoložljiva dejanja:
-
-- **Izvoz CSV** – Izvozite seznam materialov kot datoteko CSV. Datoteko lahko pregledate, uredite in jo pozneje ponovno uvozite za posodobitev seznama materialov.
 
 ## Dejanja
 

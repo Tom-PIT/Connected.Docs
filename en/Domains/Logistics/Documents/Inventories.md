@@ -14,7 +14,30 @@ Inventory checks are performed per location and show all materials stored there,
 
 To access Inventories, go to **Logistics / Documents / Inventories** in the [navigation](../../../Common/UI/Navigation.md).
 
-## Schema
+## List of inventory documents
+
+The **Inventories** page displays all inventory documents.  
+You can filter the list using the left sidebar, which includes:
+
+- **Document dates**
+- **View**  
+  - *Drafts* — documents created but not yet published  
+  - *Committed* — published inventory adjustments
+- **Author**
+- **Warehouse**
+
+A color indicator next to each document shows its status:
+
+- **Green** — committed  
+- **Gray** — draft
+
+Click any document to open and review its contents.
+
+**List view example:**
+
+![Inventories](../Images/Inventories.png "Inventories list")
+
+## Fields
 
 <details open markdown="1">
 <summary><strong>Document</strong></summary>
@@ -39,29 +62,6 @@ To access Inventories, go to **Logistics / Documents / Inventories** in the [nav
 | **Actual (quantity)** | Physically verified quantity (editable). |
 
 </details>
-
-## List of inventory documents
-
-The **Inventories** page displays all inventory documents.  
-You can filter the list using the left sidebar, which includes:
-
-- **Document dates**
-- **View**  
-  - *Drafts* — documents created but not yet published  
-  - *Committed* — published inventory adjustments
-- **Author**
-- **Warehouse**
-
-A color indicator next to each document shows its status:
-
-- **Green** — committed  
-- **Gray** — draft
-
-Click any document to open and review its contents.
-
-**List view example:**
-
-![Inventories](../Images/Inventories.png "Inventories list")
 
 ## Actions
 

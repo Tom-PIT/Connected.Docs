@@ -11,14 +11,6 @@ Document types are a **mandatory configuration** for the ledger. They are refere
 
 To access this screen, go to **Accounting / Ledger / Management / Document types** in the [navigation](../../../../Common/UI/Navigation.md).
 
-## Schema
-
-| Field  | Description                                                                                                 |
-| ------ | ----------------------------------------------------------------------------------------------------------- |
-| **Code**   | Technical identifier of the document type. Used internally by the system and referenced by journal entries. |
-| **Name**   | Human-readable name describing the purpose of the document type.                                            |
-| **Active** | Indicates whether the document type can be selected when creating new documents.                            |
-
 ## List view
 
 The list view displays all defined document types.
@@ -32,6 +24,14 @@ Inactive document types are kept for historical consistency but cannot be used f
 
 ![Document types list](../../Images/DocumentTypesList.png "Document types list")
 
+
+## Fields
+
+| Field  | Description                                                                                                 |
+| ------ | ----------------------------------------------------------------------------------------------------------- |
+| **Code**   | Technical identifier of the document type. Used internally by the system and referenced by journal entries. |
+| **Name**   | Human-readable name describing the purpose of the document type.                                            |
+| **Active** | Indicates whether the document type can be selected when creating new documents.                            |
 
 ## Actions
 

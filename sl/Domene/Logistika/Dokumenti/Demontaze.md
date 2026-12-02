@@ -22,7 +22,13 @@ Za dostop do **Demontaž** pojdite na **Logistika / Dokumenti / Demontaže** v [
 
 Prejmete garniture pohištva, na primer jedilni komplet (ena miza in štirje stoli), zapakiran kot ena garnitura. Če želite elemente uporabljati ali prodajati ločeno, ustvarite demontažo za to garnituro in jo objavite. Količina garniture se zmanjša, posamezni deli (miza in stoli) pa se pojavijo na zalogi in so pripravljeni za izdajo.
 
-## Shema
+## Seznam demontaž
+
+Seznam **Demontaž** prikazuje obstoječe dokumente z indikatorji stanja (*Osnutek / Objavljeno*). Iskalnik in filtri omogočajo iskanje po skladišču, datumu ali kodi dokumenta.
+
+![Seznam demontaž](../Images/DisassembliesListSL.png "Seznam demontaž")
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Dokument</strong></summary>
@@ -48,12 +54,6 @@ Prejmete garniture pohištva, na primer jedilni komplet (ena miza in štirje sto
 | **Skladiščna lokacija** | Lokacija (polica/regal), uporabljena med demontažo ali za odlaganje razstavljenih delov. Glejte [Lokacije](../Upravljanje/Lokacije.md). |
 
 </details>
-
-## Seznam demontaž
-
-Seznam **Demontaž** prikazuje obstoječe dokumente z indikatorji stanja (*Osnutek / Objavljeno*). Iskalnik in filtri omogočajo iskanje po skladišču, datumu ali kodi dokumenta.
-
-![Seznam demontaž](../Images/DisassembliesListSL.png "Seznam demontaž")
 
 ## Dejanja
 

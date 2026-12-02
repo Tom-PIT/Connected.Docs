@@ -9,13 +9,6 @@ The **Cost centers** code list identifies departments or functions that create e
 
 This page is available in the **Sales** and **Supply** domains, to access it go to **Management / Cost centers** in the [navigation](../../Common/UI/Navigation.md).
 
-## Schema
-
-| Field | Description |
-|-------|-------------|
-| **Code** | Short internal identifier for the cost center (mandatory). For example, **HR** for Human Resources. |
-| **Name** | Full descriptive name of the cost center (mandatory). |
-
 ## Management
 
 ### List view
@@ -25,6 +18,13 @@ The list view displays all registered cost centers along with their **name** and
 ![Cost centers](../Images/CostCenters.png "Cost centers list")
 
 You can use the **Search** bar to filter cost centers by name or code.
+
+## Fields
+
+| Field | Description |
+|-------|-------------|
+| **Code** | Short internal identifier for the cost center (mandatory). For example, **HR** for Human Resources. |
+| **Name** | Full descriptive name of the cost center (mandatory). |
 
 ## Actions
 
@@ -37,7 +37,7 @@ To create a new cost center, follow these steps:
 3. Click **Add** to create the new cost center or **Cancel** to return to the list view.
 
 > [!NOTE]
-> For more details on the fields, see the [**Schema**](#schema) section above.
+> For more details on the fields, see the [**Fields**](#fields) section.
 
 ![Add new cost center](../Images/CostCentersNew.png "Add cost center")
 

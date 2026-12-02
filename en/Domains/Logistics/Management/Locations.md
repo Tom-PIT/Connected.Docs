@@ -12,15 +12,6 @@ To access this code list, go to **Logistics / Management / Locations** in the [n
 > [!TIP]
 > For a full demonstration, see the **[Warehouses and warehouse locations](https://www.youtube.com/watch?v=3sEE9Mrtx6M)** video tutorial.
 
-## Schema
-
-| Field | Description |
-|-------|-------------|
-| **Code** | Unique code identifying the location, often structured to reflect the hierarchy of the warehouse. |
-| **Name** | Name or label of the location, for example **Rack 1** or **Shelf 2**. |
-| **Parent location** | Defines another location within which this location is nested. For example, a shelf may belong to a specific rack. |
-| **Description** | Optional description providing additional details about the location. |
-
 ## Management
 
 ### List of locations
@@ -32,6 +23,15 @@ The interface displays a list of all locations for the selected warehouse. Use t
 Each record displays a **Stock** tag that opens the interface for managing the stock associated with the selected location. 
 
 See [Stock view by location](../Views/StockViewByLocation.md) for more details.
+
+## Fields
+
+| Field | Description |
+|-------|-------------|
+| **Code** | Unique code identifying the location, often structured to reflect the hierarchy of the warehouse. |
+| **Name** | Name or label of the location, for example **Rack 1** or **Shelf 2**. |
+| **Parent location** | Defines another location within which this location is nested. For example, a shelf may belong to a specific rack. |
+| **Description** | Optional description providing additional details about the location. |
 
 ## Actions
 
@@ -82,7 +82,7 @@ After entering the required information, click **Add** to save the location or *
 
 ### Edit a location
 
-To edit an existing location, click the location's **Name** in the list. The interface switches to edit mode, displaying the existing values. 
+To edit an existing location, click the location’s **Name** in the list. The interface switches to edit mode, displaying the existing values. 
 
 Click **Save** to confirm changes or **Cancel** to discard them.
 

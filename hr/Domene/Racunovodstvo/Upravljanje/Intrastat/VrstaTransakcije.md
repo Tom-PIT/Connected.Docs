@@ -1,6 +1,6 @@
 <!-- app_route: /management/intrastat/nature-of-transactions -->
 <!-- app_label: Vrsta transakcije -->
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/hr/Domene/Racunovodstvo/Upravljanje/Intrastat/VrstaTransakcije.md -->
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/Racunovodstvo/Upravljanje/Intrastat/VrstaTransakcije/ -->
 <!-- canonical_source_title: Vrsta transakcije -->
 
 # Vrsta transakcije
@@ -10,13 +10,6 @@
 Ovom ekranu pristupate odabirom **Računovodstvo / Upravljanje / Intrastat / Vrsta transakcije** u [navigaciji](../../../../Zajednicko/UI/Navigacija.md).
 
 U dokumentima, primjerice u [primkama](../../../Logistika/Dokumenti/Primke.md), ta se šifra bira u polju **Vrsta posla**.
-
-## Shema
-
-| Polje | Opis |
-|------|-------------|
-| **Oznaka** | Numerički identifikator vrste transakcije. |
-| **Opis** | Objašnjenje vrste transakcije. |
 
 ## Popis
 
@@ -39,6 +32,13 @@ Tipični primjeri uključuju:
 
 > [!NOTE]
 > Opisi na slici podaci su aplikacije. Dio ih je na engleskom, a dio na slovenskom jeziku, kako su uneseni u sustav.
+
+## Polja
+
+| Polje | Opis |
+|------|-------------|
+| **Oznaka** | Numerički identifikator vrste transakcije. |
+| **Opis** | Objašnjenje vrste transakcije. |
 
 ## Radnje
 

@@ -29,7 +29,54 @@ flowchart LR
 
 Račune je mogoče ustvariti tudi ročno kot samostojne dokumente, kadar je to potrebno.
 
-## Shema
+## Upravljanje
+
+### Statusi dokumenta
+
+Izdani računi uporabljajo plačilno osnovane statuse:
+
+- **Osnutki** – Račun še ni objavljen; vsa polja so prosto uredljiva.
+
+- **Obdelan** – Račun je objavljen in postane uradni finančni dokument. Po potrditvi je mogoče spreminjati le omejena polja, dokumenta pa ni mogoče izbrisati.
+
+  - **Neplačani** – Račun je izdan, vendar plačila še niso evidentirana.  
+  - **Delno plačani** – Evidentirano je eno ali več plačil, vendar ostaja odprt znesek.  
+  - **Plačani** – Račun je v celoti poravnan.  
+  - **Stornirano** – Ustvarjen je bil storno dokument za popravek ali preklic računa.
+
+Ti statusi določajo razpoložljiva dejanja (evidentiranje plačil, storniranje, izvoz ipd.) in način prikaza v seznamih.
+
+### Seznam izdanih računov
+
+Seznam prikazuje vse račune, ki ustrezajo izbranim filtrom in časovnim obdobjem.
+
+![Seznam izdanih računov](../Images/IssuedInvoicesListPaidSL.png "Seznam izdanih računov")
+
+**Kazalniki**
+
+Na vrhu seznama so prikazani ključni kazalniki:
+
+- **Zapadli neplačani** (interaktivno) – Število in vrednost zapadlih neplačanih računov; klik prikaže samo te račune.  
+- **Skupni znesek** – Skupni bruto znesek računov v trenutnem pogledu.
+
+Kazalniki se posodabljajo glede na izbrane filtre:
+- **Datumi dokumentov**
+- **Datum opravljene storitve**
+- **Datum zapadlosti**
+- **Pogled**  
+  - **Osnutki**  
+  - **Obdelan**  
+  - **Neplačani**  
+  - **Delno plačani**  
+  - **Plačani**  
+  - **Vsi**
+- **Stanje storniranja**
+- **Stranka**
+- **Način plačila**
+
+Za hitro iskanje uporabite polje **Iskanje**.
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Dokument</strong></summary>
@@ -110,53 +157,6 @@ Račune je mogoče ustvariti tudi ročno kot samostojne dokumente, kadar je to p
 | **Intrastat – Statistična vrednost** | Prijavljena statistična vrednost blaga za poročanje Intrastat. |
 
 </details>
-
-## Upravljanje
-
-### Statusi dokumenta
-
-Izdani računi uporabljajo plačilno osnovane statuse:
-
-- **Osnutki** – Račun še ni objavljen; vsa polja so prosto uredljiva.
-
-- **Obdelan** – Račun je objavljen in postane uradni finančni dokument. Po potrditvi je mogoče spreminjati le omejena polja, dokumenta pa ni mogoče izbrisati.
-
-  - **Neplačani** – Račun je izdan, vendar plačila še niso evidentirana.  
-  - **Delno plačani** – Evidentirano je eno ali več plačil, vendar ostaja odprt znesek.  
-  - **Plačani** – Račun je v celoti poravnan.  
-  - **Stornirano** – Ustvarjen je bil storno dokument za popravek ali preklic računa.
-
-Ti statusi določajo razpoložljiva dejanja (evidentiranje plačil, storniranje, izvoz ipd.) in način prikaza v seznamih.
-
-### Seznam izdanih računov
-
-Seznam prikazuje vse račune, ki ustrezajo izbranim filtrom in časovnim obdobjem.
-
-![Seznam izdanih računov](../Images/IssuedInvoicesListPaidSL.png "Seznam izdanih računov")
-
-**Kazalniki**
-
-Na vrhu seznama so prikazani ključni kazalniki:
-
-- **Zapadli neplačani** (interaktivno) – Število in vrednost zapadlih neplačanih računov; klik prikaže samo te račune.  
-- **Skupni znesek** – Skupni bruto znesek računov v trenutnem pogledu.
-
-Kazalniki se posodabljajo glede na izbrane filtre:
-- **Datumi dokumentov**
-- **Datum opravljene storitve**
-- **Datum zapadlosti**
-- **Pogled**  
-  - **Osnutki**  
-  - **Obdelan**  
-  - **Neplačani**  
-  - **Delno plačani**  
-  - **Plačani**  
-  - **Vsi**
-- **Stanje storniranja**
-- **Stranka**
-- **Način plačila**
-
-Za hitro iskanje uporabite polje **Iskanje**.
 
 ## Dejanja
 

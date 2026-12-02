@@ -10,7 +10,17 @@ Predstavljajo *planirano delo* in uporabnikom omogočajo razporejanje aktivnosti
 
 Za dostop do **Delovnih listov** pojdite na **Viri / Delovni listi** v [navigaciji](../../../Skupno/UI/Navigacija.md).
 
-## Shema
+## Koledar delovnih listov
+
+Koledar prikazuje vse delovne liste za izbrani **časovni plan**.  
+Delovne liste je mogoče prikazati v **dnevnem**, **tedenskem** ali **mesečnem** pogledu.
+
+![Koledar delovnih listov](../Images/WorksheetsCalendarSL.png "Koledar delovnih listov")
+
+Na levi strani je na voljo filter za izbiro, kateri **časovni plan** je prikazan v koledarju.  
+Prikazani so samo delovni listi, ki pripadajo izbranemu časovnemu planu.
+
+## Polja
 
 ### Polja delovnega lista
 
@@ -23,16 +33,6 @@ Za dostop do **Delovnih listov** pojdite na **Viri / Delovni listi** v [navigaci
 | **Datum** | Datum izvedbe. Če je izbrano **Večkrat**, to polje določa časovno obdobje ponavljanja. |
 | **Cel dan** | Če je omogočeno, se delovni list razteza čez celoten dan. |
 | **Opis** | Neobvezne dodatne informacije o planiranem delu. |
-
-## Koledar delovnih listov
-
-Koledar prikazuje vse delovne liste za izbrani **časovni plan**.  
-Delovne liste je mogoče prikazati v **dnevnem**, **tedenskem** ali **mesečnem** pogledu.
-
-![Koledar delovnih listov](../Images/WorksheetsCalendarSL.png "Koledar delovnih listov")
-
-Na levi strani je na voljo filter za izbiro, kateri **časovni plan** je prikazan v koledarju.  
-Prikazani so samo delovni listi, ki pripadajo izbranemu časovnemu planu.
 
 ## Dejanja
 

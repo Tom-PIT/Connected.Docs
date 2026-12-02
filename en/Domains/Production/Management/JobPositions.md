@@ -9,15 +9,6 @@ The **Job positions** code list defines the roles that employees can perform acr
 
 To access Job positions, navigate to the **Production** or **Maintenance** domains, then go to **Management / Job positions** in the [navigation](../../../Common/UI/Navigation.md).
 
-## Schema
-
-| Field | Description |
-|-------|-------------|
-| **Code** | Unique identifier of the job position (mandatory). |
-| **Name** | Human-readable name of the role (mandatory). |
-| **Description** | Optional explanation of the responsibilities associated with this position. |
-| **Active** | Indicates whether the position can be assigned to users. |
-
 ## Management
 
 From this screen, you can view, add, and edit job positions used across Production and Maintenance.
@@ -38,6 +29,15 @@ Clicking **Add user resource** opens a dialog where you can select one or more e
 
 ![Add user resource](../Images/JobPositionsListAddUserResource.png)
 
+## Fields
+
+| Field | Description |
+|-------|-------------|
+| **Code** | Unique identifier of the job position (mandatory). |
+| **Name** | Human-readable name of the role (mandatory). |
+| **Description** | Optional explanation of the responsibilities associated with this position. |
+| **Active** | Indicates whether the position can be assigned to users. |
+
 ## Actions
 
 Click the [action button](../../../Common/UI/ActionButton.md) to add a new job position.
@@ -57,7 +57,7 @@ Click **Add** to save the new position.
 
 ### Edit a job position
 
-To edit an existing job position, click on its name in the list. This opens the edit screen where you can modify the position's details.
+To edit an existing job position, click on its name in the list. This opens the edit screen where you can modify the position’s details.
 
 ## Delete a job position
 

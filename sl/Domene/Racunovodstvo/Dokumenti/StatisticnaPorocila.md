@@ -14,13 +14,6 @@ Do tega zaslona dostopate preko **Računovodstvo / Glavna knjiga / Pregledi / St
 > - Podatki se samodejno pridobijo iz **potrjenih (knjiženih) računovodskih vnosov**.
 > - Če se osnovni računovodski podatki spremenijo, je treba ustvariti **novo statistično poročilo**, da se prikažejo posodobljene vrednosti.
 
-## Shema
-
-| Polje | Opis |
-|------|------|
-| **Tip statističnega poročila** | Izberite tip poročila: **Bilanca stanja** ali **Izkaz poslovnega izida**. |
-| **Datum** | Določite časovna obdobja za **trenutno leto** in **prejšnje leto**. |
-
 ## Seznam statističnih poročil
 
 Seznam prikazuje vsa ustvarjena statistična poročila.
@@ -33,6 +26,13 @@ Vsak vnos prikazuje:
 - **Datum**
 
 S klikom na poročilo v seznamu odprete njegov podroben pogled.
+
+## Polja
+
+| Polje | Opis |
+|------|------|
+| **Tip statističnega poročila** | Izberite tip poročila: **Bilanca stanja** ali **Izkaz poslovnega izida**. |
+| **Datum** | Določite časovna obdobja za **trenutno leto** in **prejšnje leto**. |
 
 ## Dodati statistično poročilo
 

@@ -1,6 +1,6 @@
 <!-- app_route: /accounting/ledger/tax-returns -->
 <!-- app_label: Obračun PDV-a -->
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/hr/Domene/Racunovodstvo/Dokumenti/ObracunPdv.md -->
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/Racunovodstvo/Dokumenti/ObracunPdv/ -->
 <!-- canonical_source_title: Obračun PDV-a -->
 
 # Obračun PDV-a
@@ -27,7 +27,31 @@ Iznosi prikazani ovdje predstavljaju **neto poziciju PDV-a** za odabrano razdobl
 - PDV obračunat na prodaju
 - umanjen za odbitni PDV na nabave
 
-## Shema
+## Popis
+
+Prikaz popisa prikazuje sve izrađene obračune PDV-a. Kliknite redak da otvorite pojedinosti pojedinog obračuna.
+
+![Obračuni PDV-a – popis](../Images/ObracunPdvaListaHR.png "Obračuni PDV-a – popis")
+
+Potvrđeni obračuni označeni su zeleno, a nacrti sivo.
+
+## Izvješća i izvozi
+
+Na vrhu otvorenog obračuna PDV-a nalaze se brze radnje za izvješća.
+
+![Izvješća obračuna PDV-a](../Images/ObracunPdvIzvjescaHR.png "Izvješća obračuna PDV-a")
+
+Dostupni izvozi uključuju:
+- **Knjiga izdanih računa**
+- **Knjiga ulaznih računa**
+- **Izvješće o isporukama** (XML ili PDF)
+
+Ovi izvozi obično se koriste za:
+- internu provjeru
+- arhiviranje
+- podnošenje poreznim tijelima
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Dokument</strong></summary>
@@ -103,30 +127,6 @@ Iznosi prikazani ovdje predstavljaju **neto poziciju PDV-a** za odabrano razdobl
 | **Višak PDV-a** (52) | Višak PDV-a koji se može vratiti ili prenijeti dalje. |
 
 </details>
-
-## Popis
-
-Prikaz popisa prikazuje sve izrađene obračune PDV-a. Kliknite redak da otvorite pojedinosti pojedinog obračuna.
-
-![Obračuni PDV-a – popis](../Images/ObracunPdvaListaHR.png "Obračuni PDV-a – popis")
-
-Potvrđeni obračuni označeni su zeleno, a nacrti sivo.
-
-## Izvješća i izvozi
-
-Na vrhu otvorenog obračuna PDV-a nalaze se brze radnje za izvješća.
-
-![Izvješća obračuna PDV-a](../Images/ObracunPdvIzvjescaHR.png "Izvješća obračuna PDV-a")
-
-Dostupni izvozi uključuju:
-- **Knjiga izdanih računa**
-- **Knjiga ulaznih računa**
-- **Izvješće o isporukama** (XML ili PDF)
-
-Ovi izvozi obično se koriste za:
-- internu provjeru
-- arhiviranje
-- podnošenje poreznim tijelima
 
 ## Radnje
 

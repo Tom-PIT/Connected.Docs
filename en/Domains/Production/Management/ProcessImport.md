@@ -15,7 +15,11 @@ This document describes how to add many processes at once, with their versions, 
 
 To access the import, open the **Processes** list, click the [action button](../../../Common/UI/ActionButton.md) and select **Import**.
 
-## Schema
+## File type
+
+The import accepts only the **xlsx** format. Click **Download** next to **Example of file for import** to get the template. The template contains the required sheets and columns in the correct order.
+
+## Fields
 
 The import list shows every import you have uploaded.
 
@@ -25,10 +29,6 @@ The import list shows every import you have uploaded.
 | **Status** | The number of items in the file. A green tick means the import completed. A red cross shows the number of items that failed. |
 | **File type** | The format of the uploaded file. Only **xlsx** is supported. |
 | **Applied changes** | Ticked when the changes were written to Connected. Not ticked for a test import or a failed import. |
-
-## File type
-
-The import accepts only the **xlsx** format. Click **Download** next to **Example of file for import** to get the template. The template contains the required sheets and columns in the correct order.
 
 ## Upload the file
 
@@ -96,9 +96,9 @@ You can use this screen to create or update checklists without importing any pro
 
 Choose the option that matches what you want to do:
 
-- **Create a new checklist.** Use a ChecklistCode that doesn't exist yet. Fill in ChecklistName and Description on **8_Checklists**, and add the check points on **9_CheckPoints**. To link the checklist to an operation, also fill in ProcessCode, VersionCode and OperationCode, and set an ExecutionMode.
+- **Create a new checklist.** Use a ChecklistCode that doesn’t exist yet. Fill in ChecklistName and Description on **8_Checklists**, and add the check points on **9_CheckPoints**. To link the checklist to an operation, also fill in ProcessCode, VersionCode and OperationCode, and set an ExecutionMode.
 - **Update an existing checklist.** Use the code of the existing checklist. Change ChecklistName and Description on **8_Checklists**, and list the check points on **9_CheckPoints**. Existing check points are matched by their instruction. Updated instructions change the check points, and new instructions are added as new check points.
-- **Add an existing checklist to a new process.** Use the code of the existing checklist on **8_Checklists**, and fill in ProcessCode, VersionCode and OperationCode for the new operation, with an ExecutionMode. Leave the checklist's rows out of **9_CheckPoints**, so its check points stay as they are. Do not change ChecklistName and Description, because they would overwrite the current values.
+- **Add an existing checklist to a new process.** Use the code of the existing checklist on **8_Checklists**, and fill in ProcessCode, VersionCode and OperationCode for the new operation, with an ExecutionMode. Leave the checklist’s rows out of **9_CheckPoints**, so its check points stay as they are. Do not change ChecklistName and Description, because they would overwrite the current values.
 
 > [!WARNING]
 > Updating an existing checklist changes it for every process that uses it, not only for the process in the file.

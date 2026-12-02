@@ -1,6 +1,6 @@
 <!-- app_route: /management/warehouse/stock-boundaries -->
 <!-- app_label: Granice zalihe -->
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/hr/Domene/Logistika/Upravljanje/GraniceZalihe.md -->
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/Logistika/Upravljanje/GraniceZalihe/ -->
 <!-- canonical_source_title: Granice zalihe -->
 
 # Granice zalihe
@@ -9,14 +9,6 @@ Ovaj popis predstavlja granice zalihe za pojedine materijale ili proizvode u sus
 
 > [!TIP]
 > Za potpuni prikaz funkcionalnosti pogledajte video **[Granice zalihe](https://www.youtube.com/watch?v=rcbxvffOBdM)**.
-
-## Shema
-
-| Polje | Opis |
-|-------|------|
-| **Entitet** | Materijal ili proizvod na koji se primjenjuju granice zalihe. Prikazuje se sa svojom šifrom i nazivom. |
-| **Najmanje** | Minimalna dopuštena količina zalihe za odabrani materijal ili proizvod. Kada količina padne ispod ove vrijednosti, sustav označava stanje na [Nadzornoj ploči](../Pogledi/NadzornaPloca.md). |
-| **Najviše** | Maksimalna dopuštena količina zalihe za odabrani materijal ili proizvod. Kada količina premaši ovu vrijednost, sustav označava stanje na [Nadzornoj ploči](../Pogledi/NadzornaPloca.md). |
 
 ## Upravljanje
 
@@ -33,6 +25,14 @@ Granice zalihe mogu se uređivati izravno u prikazu popisa klikom na numeričku 
 ![Granice zalihe](../Images/StockBoundariesHR.png)
 
 Količine zalihe koje su manje od definirane minimalne ili veće od definirane maksimalne vrijednosti vizualno su označene na [Nadzornoj ploči](../Pogledi/NadzornaPloca.md).
+
+## Polja
+
+| Polje | Opis |
+|-------|------|
+| **Entitet** | Materijal ili proizvod na koji se primjenjuju granice zalihe. Prikazuje se sa svojom šifrom i nazivom. |
+| **Najmanje** | Minimalna dopuštena količina zalihe za odabrani materijal ili proizvod. Kada količina padne ispod ove vrijednosti, sustav označava stanje na [Nadzornoj ploči](../Pogledi/NadzornaPloca.md). |
+| **Najviše** | Maksimalna dopuštena količina zalihe za odabrani materijal ili proizvod. Kada količina premaši ovu vrijednost, sustav označava stanje na [Nadzornoj ploči](../Pogledi/NadzornaPloca.md). |
 
 ## Radnje
 

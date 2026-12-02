@@ -11,12 +11,6 @@ Za dostop do **Časovnih planov** pojdite na **Viri / Upravljanje / Časovni pla
 
 Ti vnosi se običajno uporabljajo za poenotenje načina kategorizacije dela pri beleženju časa, kar omogoča dosledno poročanje in analizo.
 
-## Shema
-
-| Polje | Opis |
-|------|------|
-| **Naziv** | Naziv kategorije časovnega plana, ki je prikazan uporabnikom pri izbiri načina kategorizacije njihovega časa (na primer: *Vzdrževanje strojev*, *Pakiranje*, *Skladiščne aktivnosti*). |
-
 ## Upravljanje
 
 ### Seznamski pogled
@@ -34,6 +28,12 @@ Seznam časovnih planov prikazuje vse definirane časovne plane.
 - združevanje in poročanje delovnih ur po tipu aktivnosti.
 
 Z osrednjim definiranjem časovnih planov organizacije zagotovijo dosledno poimenovanje in razvrščanje delovnih aktivnosti v vseh ekipah.
+
+## Polja
+
+| Polje | Opis |
+|------|------|
+| **Naziv** | Naziv kategorije časovnega plana, ki je prikazan uporabnikom pri izbiri načina kategorizacije njihovega časa (na primer: *Vzdrževanje strojev*, *Pakiranje*, *Skladiščne aktivnosti*). |
 
 ## Dejanja
 

@@ -12,19 +12,19 @@ Za dostop do te strani odprite različico procesa iz **Proizvodnja / Upravljanje
 
 ![Stroški gumb](../Images/OperationExpensesButtonSLV2.png "Stroški gumb")
 
-## Shema
+## Seznam stroškov
+
+Seznam prikazuje vse stroške, povezane z izbrano operacijo. Vsaka vrstica prikazuje ime stroška, vrsto izračuna in znesek.
+
+![Seznam stroškov](../Images/OperationExpensesListSL.png "Seznam stroškov")
+
+## Polja
 
 | Polje | Opis |
 |-------|-------------|
 | **Strošek** | Vrsta stroška, ki se uporablja (npr. elektrika, prevoz itd.). |
 | **Tip kalkulacije** | Določa, kako se strošek izračuna: **Dinamično** ali **Statično**. |
 | **Znesek** | Denarna vrednost stroška. |
-
-## Seznam stroškov
-
-Seznam prikazuje vse stroške, povezane z izbrano operacijo. Vsaka vrstica prikazuje ime stroška, vrsto izračuna in znesek.
-
-![Seznam stroškov](../Images/OperationExpensesListSL.png "Seznam stroškov")
 
 ## Dodati nov strošek   
 

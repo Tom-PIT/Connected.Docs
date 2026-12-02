@@ -12,18 +12,6 @@ Za dostop do dokumentov **Predloge za operacije** pojdite na **Proizvodnja / Upr
 > [!TIP]
 > Za celovit prikaz si oglejte video vodič **[Operation templates](https://www.youtube.com/watch?v=Cm8RYdO0f6E)**.
 
-## Shema
-
-| Polje | Opis |
-|------|------|
-| **Šifra** | Enolična identifikacijska oznaka predloge. |
-| **Naziv** | Naziv predloge, ki je prikazan pri izbiri predloge operacije. |
-| **Organizacijska enota** | Organizacijska enota, za katero je predloga namenjena (npr. proizvodna linija ali vzdrževalna ekipa). Glejte **[Organizacijske enote](OrganizacijskeEnote.md)**. |
-| **Opis** | Opis operacije in namen uporabe predloge. |
-| **Vpliv časa** | Določa, ali je čas operacije **vključen** ali **izključen** iz skupnega trajanja procesa. |
-| **Članek** | Neobvezen članek z navodili ali dokumentacijo, vezano na predlogo. Glejte **[Bazo znanja](../../Znanje/BazaZnanja/BazaZnanja.md)**. |
-| **Oznake** | Oznake za klasifikacijo in lažje iskanje predlog (npr. Proizvodnja, Vzdrževanje, Varnost). |
-
 ## Seznamski prikaz
 
 Stran prikazuje vse obstoječe predloge za operacije, skupaj z:
@@ -36,6 +24,18 @@ Stran prikazuje vse obstoječe predloge za operacije, skupaj z:
 ![Seznam predlog za operacije](../Images/ProtocolOperationInstanceTemplateListSL.png)
 
 Klik na posamezno vrstico odpre predlogo za urejanje.
+
+## Polja
+
+| Polje | Opis |
+|------|------|
+| **Šifra** | Enolična identifikacijska oznaka predloge. |
+| **Naziv** | Naziv predloge, ki je prikazan pri izbiri predloge operacije. |
+| **Organizacijska enota** | Organizacijska enota, za katero je predloga namenjena (npr. proizvodna linija ali vzdrževalna ekipa). Glejte **[Organizacijske enote](OrganizacijskeEnote.md)**. |
+| **Opis** | Opis operacije in namen uporabe predloge. |
+| **Vpliv časa** | Določa, ali je čas operacije **vključen** ali **izključen** iz skupnega trajanja procesa. |
+| **Članek** | Neobvezen članek z navodili ali dokumentacijo, vezano na predlogo. Glejte **[Bazo znanja](../../Znanje/BazaZnanja/BazaZnanja.md)**. |
+| **Oznake** | Oznake za klasifikacijo in lažje iskanje predlog (npr. Proizvodnja, Vzdrževanje, Varnost). |
 
 ## Ustvariti novo predlogo za operacijo
 

@@ -1,6 +1,6 @@
 <!-- app_route: /sales/documents/delivery-notes -->
 <!-- app_label: Otpremnice -->
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/hr/Domene/Prodaja/Dokumenti/Otpremnice.md -->
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/Prodaja/Dokumenti/Otpremnice/ -->
 <!-- canonical_source_title: Otpremnice -->
 
 # Otpremnice
@@ -31,7 +31,43 @@ flowchart LR
 
 Otpremnice se također mogu kopirati, povezati s postojećim izdatnicama ili projektima te koristiti za pokretanje proizvodnih ili naloga za održavanje.
 
-## Shema
+## Upravljanje
+
+### Statusi dokumenta
+
+Otpremnice koriste pojednostavljeni tijek rada:
+
+- **Dostupno** – Otpremnica je izrađena i spremna za obradu. Ovaj status odgovara statusu *nacrta* kod drugih dokumenata. Iz otpremnice još nije izrađena [**Izdatnica**](../../Logistika/Dokumenti/Izdatnica.md), a sve količine još se mogu uređivati.
+
+- **U tijeku je dovršavanje** – Otpremnica je djelomično obrađena. To se najčešće događa kada je izrađena [**Izdatnica**](../../Logistika/Dokumenti/Izdatnica.md) samo za dio robe ili kada isporuka još nije završena.
+
+- **Dovršen** – Sve radnje povezane s otpremnicom su završene. Dokument se više ne može uređivati, ali ga je moguće ispisati, izvesti ili koristiti za izradu računa.
+
+### Pregled popisa
+
+Popis otpremnica prikazuje dokumente razvrstane prema statusu:
+
+- **Dostupno**
+- **U tijeku je dovršavanje**
+- **Dovršen**
+- **Svi**
+- **[Storniran](../../Logistika/Dokumenti/Storno.md)** (Status storna)
+
+**Pokazatelji prikazani na vrhu:**
+
+- **Bez računa** (interaktivno) – Otpremnice za koje još nije izrađen izlazni račun. Klikom se prikazuju samo otpremnice koje još nemaju povezani račun.
+
+Pokazatelji se automatski ažuriraju prema odabranim filtrima (Datumi dokumenta, Status, Status storna, Kupac).
+
+**Primjer statusa Dostupno:**
+
+![Otpremnice dostupno](../Images/DeliveryNotesListAvailableHR.png)
+
+**Primjer statusa Dovršen:**
+
+![Otpremnice dovršeno](../Images/DeliveryNotesListCompletedHR.png)
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Dokument</strong></summary>
@@ -69,42 +105,6 @@ Otpremnice se također mogu kopirati, povezati s postojećim izdatnicama ili pro
 | **Izdana količina** | Prikazuje koliko je jedinica već izdano (npr. *0/3* prije izdavanja, *3/3* nakon potpune isporuke). |
 
 </details>
-
-## Upravljanje
-
-### Statusi dokumenta
-
-Otpremnice koriste pojednostavljeni tijek rada:
-
-- **Dostupno** – Otpremnica je izrađena i spremna za obradu. Ovaj status odgovara statusu *nacrta* kod drugih dokumenata. Iz otpremnice još nije izrađena [**Izdatnica**](../../Logistika/Dokumenti/Izdatnica.md), a sve količine još se mogu uređivati.
-
-- **U tijeku je dovršavanje** – Otpremnica je djelomično obrađena. To se najčešće događa kada je izrađena [**Izdatnica**](../../Logistika/Dokumenti/Izdatnica.md) samo za dio robe ili kada isporuka još nije završena.
-
-- **Dovršen** – Sve radnje povezane s otpremnicom su završene. Dokument se više ne može uređivati, ali ga je moguće ispisati, izvesti ili koristiti za izradu računa.
-
-### Pregled popisa
-
-Popis otpremnica prikazuje dokumente razvrstane prema statusu:
-
-- **Dostupno**
-- **U tijeku je dovršavanje**
-- **Dovršen**
-- **Svi**
-- **[Storniran](../../Logistika/Dokumenti/Storno.md)** (Status storna)
-
-**Pokazatelji prikazani na vrhu:**
-
-- **Bez računa** (interaktivno) – Otpremnice za koje još nije izrađen izlazni račun. Klikom se prikazuju samo otpremnice koje još nemaju povezani račun.
-
-Pokazatelji se automatski ažuriraju prema odabranim filtrima (Datumi dokumenta, Status, Status storna, Kupac).
-
-**Primjer statusa Dostupno:**
-
-![Otpremnice dostupno](../Images/DeliveryNotesListAvailableHR.png)
-
-**Primjer statusa Dovršen:**
-
-![Otpremnice dovršeno](../Images/DeliveryNotesListCompletedHR.png)
 
 ## Radnje
 

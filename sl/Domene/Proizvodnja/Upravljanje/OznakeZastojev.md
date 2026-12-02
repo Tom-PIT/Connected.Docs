@@ -9,13 +9,6 @@
 
 Za dostop do strani **Oznake zastojev** pojdite na **Proizvodnja / Upravljanje / Oznake zastojev** v [navigaciji](../../../Skupno/UI/Navigacija.md).
 
-## Shema
-
-| Polje | Opis |
-|------|------|
-| **Naziv** | Naziv razloga zastoja (npr. Okvara stroja, Čiščenje). Polje je obvezno. |
-| **Planirano** | Označuje, ali gre za planiran zastoj. Neplanirani zastoji so v seznamu označeni rdeče. |
-
 ## Seznamski prikaz
 
 Seznam prikazuje vse oznake zastojev, definirane v sistemu.
@@ -24,6 +17,13 @@ Seznam prikazuje vse oznake zastojev, definirane v sistemu.
 - **Neplanirani** zastoji so vizualno označeni z rdečim indikatorjem.
 
 ![Seznam oznak zastojev](../Images/DowntimeTagsListSL.png)
+
+## Polja
+
+| Polje | Opis |
+|------|------|
+| **Naziv** | Naziv razloga zastoja (npr. Okvara stroja, Čiščenje). Polje je obvezno. |
+| **Planirano** | Označuje, ali gre za planiran zastoj. Neplanirani zastoji so v seznamu označeni rdeče. |
 
 ## Dodati novo oznako zastoja
 

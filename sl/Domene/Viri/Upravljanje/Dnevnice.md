@@ -10,16 +10,6 @@ Najpogosteje se uporabljajo v dokumentih [**Potni nalogi**](../Dokumenti/PotniNa
 
 Za dostop do **Dnevnic** pojdite na **Viri / Upravljanje / Dnevnice** v [navigaciji](../../../Skupno/UI/Navigacija.md).
 
-## Shema
-
-| Polje | Opis |
-|------|------|
-| **Država** | Država, za katero velja dnevnica. |
-| **Poštna številka** | Neobvezna poštna številka ali referenca mesta (na primer: *1010 – Dunaj*). |
-| **Znesek** | Polni dnevni znesek dnevnice. |
-| **Znesek polovične** | Znižani znesek, ki se običajno uporablja pri delnih dnevih potovanja. |
-| **Znesek znižane** | Dodatno znižan znesek dnevnice, odvisen od zakonskih ali internih pravil podjetja. |
-
 ## Upravljanje
 
 ### Seznam dnevnic
@@ -39,6 +29,16 @@ Dnevnice se primarno uporabljajo v:
 - **[Potni nalogi](../Dokumenti/PotniNalogi.md)** — samodejni izračun dnevnic med službenimi potmi
 
 To zagotavlja dosledno in centralizirano upravljanje pravil za povračila stroškov službenih poti v celotnem sistemu.
+
+## Polja
+
+| Polje | Opis |
+|------|------|
+| **Država** | Država, za katero velja dnevnica. |
+| **Poštna številka** | Neobvezna poštna številka ali referenca mesta (na primer: *1010 – Dunaj*). |
+| **Znesek** | Polni dnevni znesek dnevnice. |
+| **Znesek polovične** | Znižani znesek, ki se običajno uporablja pri delnih dnevih potovanja. |
+| **Znesek znižane** | Dodatno znižan znesek dnevnice, odvisen od zakonskih ali internih pravil podjetja. |
 
 ## Dejanja
 

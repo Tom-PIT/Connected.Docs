@@ -9,22 +9,6 @@ Zaslon **Rešene prijave** omogoča pregled prijav, ki so zaključile svoj živl
 
 Za dostop do tega zaslona pojdite na **Stranke / Prijave / Rešene prijave** v [navigaciji](../../../Skupno/UI/Navigacija.md).
 
-## Shema
-
-| Polje | Opis |
-|-----|------|
-| **Zadeva** | Kratek naslov, ki opisuje rešeno težavo |
-| **Številka** | Enolična identifikacija prijave |
-| **[Področje](../Upravljanje/Podrocja.md)** | Področje, kateremu prijava pripada |
-| **Kanal** | Izvor prijave (**Splet**, **Telefon**, **E-pošta**) |
-| **Avtor** | Uporabnik, ki je ustvaril prijavo |
-| **Dodeljeno** | Uporabnik, ki je obravnaval prijavo |
-| **[Oznake](Prijave.md#shema)** | Klasifikacijske oznake |
-| **Prioriteta** | Prioriteta prijave (**Nizka**, **Normalna**, **Visoka**) |
-| **Ustvarjeno** | Čas ustvarjanja prijave |
-| **Aktivirano** | Čas, ko je prijava postala aktivna |
-| **Rešeno** | Čas rešitve prijave |
-
 ## Seznam rešenih prijav
 
 Seznam prikazuje vse prijave s stanjem **Rešeno**.
@@ -76,6 +60,22 @@ Ko je prijava ponovno odprta:
 - se odstrani iz seznama **Rešene prijave**,
 - se znova prikaže v zaslonu **[Prijave](Prijave.md)**,
 - njeno stanje se ustrezno posodobi.
+
+## Polja
+
+| Polje | Opis |
+|-----|------|
+| **Zadeva** | Kratek naslov, ki opisuje rešeno težavo |
+| **Številka** | Enolična identifikacija prijave |
+| **[Področje](../Upravljanje/Podrocja.md)** | Področje, kateremu prijava pripada |
+| **Kanal** | Izvor prijave (**Splet**, **Telefon**, **E-pošta**) |
+| **Avtor** | Uporabnik, ki je ustvaril prijavo |
+| **Dodeljeno** | Uporabnik, ki je obravnaval prijavo |
+| **[Oznake](Prijave.md#polja)** | Klasifikacijske oznake |
+| **Prioriteta** | Prioriteta prijave (**Nizka**, **Normalna**, **Visoka**) |
+| **Ustvarjeno** | Čas ustvarjanja prijave |
+| **Aktivirano** | Čas, ko je prijava postala aktivna |
+| **Rešeno** | Čas rešitve prijave |
 
 ## Meni
 

@@ -1,6 +1,6 @@
 <!-- app_route: /assets/management/asset-price-lists -->
 <!-- app_label: Asset price lists -->
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/hr/Domene/RobaIUsluge/RobaIUsluge/CjeniciStavki.md -->
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/RobaIUsluge/RobaIUsluge/CjeniciStavki/ -->
 <!-- canonical_source_title: Cjenici stavki -->
 
 # Cjenici stavki
@@ -8,19 +8,6 @@
 **Cjenici stavki** određuju koliko određeni kupac (ili drugi poslovni subjekt) plaća za vašu [robu ili usluge](RobaIUsluge.md). Omogućuju **cijene prilagođene kupcu**, vrijede za određeno razdoblje i mogu uključivati **popuste ovisno o količini** (rasponi cijena).
 
 Do ovog ekrana dolazite tako da u [navigaciji](../../../Zajednicko/UI/Navigacija.md) odaberete **Roba i Usluge / Cjenici stavki**.
-
-## Shema
-
-| Polje | Opis |
-|-------|------|
-| **Tip** | Klasifikacija cjenika (na primjer *Tvrtka*). |
-| [**Vrijednost**](../../../Zajednicko/Upravljanje/PoslovniImenik.md) | Kupac ili drugi partner na kojeg se cjenik odnosi. |
-| **Ime** | Ime cjenika koje se prikazuje (obavezno). |
-| **Valjano od** | Početni datum od kojeg cjenik postaje aktivan. |
-| **Valjano do** | Završni datum razdoblja valjanosti cjenika. |
-| [**Roba ili usluga**](RobaIUsluge.md) | Odabrana roba ili usluga za koju se u cjeniku definira cijena. |
-| **Neto cijena (jedinična) 100 %** | Osnovna neto cijena robe ili usluge prije popusta. |
-| **Rasponi** | Neobavezna pravila ovisna o količini koja prilagođavaju neto cijenu prema količini. Uključuju **Od**, **Do**, **Postotak (%)** i **Neto cijena (jedinična)**. |
 
 ## Upravljanje
 
@@ -40,6 +27,19 @@ Popis možete filtrirati prema:
 ![Popis cjenika stavki](../Images/AssetPriceListsHR.png "Popis cjenika stavki")
 
 Klikom na gumb **Detalji** otvara se stranica na kojoj se upravlja robom ili uslugama i rasponima popusta.
+
+## Polja
+
+| Polje | Opis |
+|-------|------|
+| **Tip** | Klasifikacija cjenika (na primjer *Tvrtka*). |
+| [**Vrijednost**](../../../Zajednicko/Upravljanje/PoslovniImenik.md) | Kupac ili drugi partner na kojeg se cjenik odnosi. |
+| **Ime** | Ime cjenika koje se prikazuje (obavezno). |
+| **Valjano od** | Početni datum od kojeg cjenik postaje aktivan. |
+| **Valjano do** | Završni datum razdoblja valjanosti cjenika. |
+| [**Roba ili usluga**](RobaIUsluge.md) | Odabrana roba ili usluga za koju se u cjeniku definira cijena. |
+| **Neto cijena (jedinična) 100 %** | Osnovna neto cijena robe ili usluge prije popusta. |
+| **Rasponi** | Neobavezna pravila ovisna o količini koja prilagođavaju neto cijenu prema količini. Uključuju **Od**, **Do**, **Postotak (%)** i **Neto cijena (jedinična)**. |
 
 ## Radnje
 

@@ -1,6 +1,6 @@
 <!-- app_route: /sales/documents/proforma-invoices -->
 <!-- app_label: Avansni računi -->
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/hr/Domene/Prodaja/Dokumenti/AvansniRacuni.md -->
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/Prodaja/Dokumenti/AvansniRacuni/ -->
 <!-- canonical_source_title: Avansni računi -->
 
 # Avansni računi
@@ -26,7 +26,30 @@ Prodajni proces izgleda ovako:
 
 Potvrđeni avansni račun služi isključivo u informativne svrhe i nema utjecaja na financijsko ni skladišno stanje.
 
-## Shema
+## Upravljanje
+
+Avansni računi mogu biti u stanjima **Nacrt** i **Potvrđeno**.
+
+### Popis
+
+Popis je moguće filtrirati prema:
+
+- **Datumu dokumenta**
+- **Prikazu** (Nacrt / Potvrđeno)
+- **Kupcu**
+
+Svaki red prikazuje:
+
+- Naziv kupca
+- Oznaku dokumenta
+- Datum dokumenta
+- Iznos dokumenta
+
+![Popis avansnih računa](../Images/ProformaInvoiceListHR.png)
+
+Dokumenti u stanju **Nacrt** mogu se uređivati, dok su potvrđeni avansni računi zaključeni osim ako nisu stornirani.
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Dokument</strong></summary>
@@ -106,29 +129,6 @@ Potvrđeni avansni račun služi isključivo u informativne svrhe i nema utjecaj
 | **Intrastat - Statistička vrijednost** | Statistička vrijednost robe za Intrastat. |
 
 </details>
-
-## Upravljanje
-
-Avansni računi mogu biti u stanjima **Nacrt** i **Potvrđeno**.
-
-### Popis
-
-Popis je moguće filtrirati prema:
-
-- **Datumu dokumenta**
-- **Prikazu** (Nacrt / Potvrđeno)
-- **Kupcu**
-
-Svaki red prikazuje:
-
-- Naziv kupca
-- Oznaku dokumenta
-- Datum dokumenta
-- Iznos dokumenta
-
-![Popis avansnih računa](../Images/ProformaInvoiceListHR.png)
-
-Dokumenti u stanju **Nacrt** mogu se uređivati, dok su potvrđeni avansni računi zaključeni osim ako nisu stornirani.
 
 ## Radnje
 

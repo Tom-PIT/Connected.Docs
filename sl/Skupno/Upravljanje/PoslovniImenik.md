@@ -15,7 +15,29 @@ Za odpiranje seznama pojdite v razdelek **Upravljanje / Poslovni imenik** v nasl
 - **Prodaja**
 - **Nabava**
 
-## Shema
+## Upravljanje
+
+### Seznam vnosov v poslovnem imeniku
+Uporabniški vmesnik vsebuje seznam vnosov v Poslovnem imeniku. Vsak vnos prikazuje številko, ime in naslov.
+
+![Poslovni imenik](../Images/BusinessDirectorySL.png "Poslovni imenik")
+
+Kartica prikazuje skupno število vnosov v poslovnem imeniku.
+
+Vsak zapis prikazuje več oznak, ki predstavljajo **povezane podatke**. Na teh straneh lahko dodajate povezane podatke za vsakega poslovnega partnerja:
+- [**Kontakti**](Kontakti.md)
+- [**Bančni računi**](BancniRacuni.md)
+- [**Poslovne enote**](PoslovneEnote.md)
+- [**Kartice podjetij**](../../Domene/Prodaja/Pregledi/PoslovneKartice.md)
+
+Filtri na levi strani omogočajo zoženje rezultatov po **pogledu**, **razmerju**, **tipu** in **državi**.
+
+Polje **Vrsta** določa davčni status entitete. Razpoložljive vrednosti so:
+- **Zavezanec za DDV**
+- **Ni zevezanec za DDV**
+- **Končni potrošnik**
+
+## Polja
 | Polje | Opis |
 |------|------|
 | **Ime** | Polno ime entitete, na primer **ACME d.o.o.** ali **Janez Novak** (obvezno). |
@@ -40,28 +62,6 @@ Za odpiranje seznama pojdite v razdelek **Upravljanje / Poslovni imenik** v nasl
 | **Telefon** | Telefonska številka primarne kontaktne osebe. |
 | **E-pošta** | E-poštni naslov primarne kontaktne osebe. |
 | **Uporabi strankino valuto v dokumentih** | Potrditveno polje, ki določa, ali se v dokumentih uporablja [valuta](Valute.md) partnerja. |
-
-## Upravljanje
-
-### Seznam vnosov v poslovnem imeniku
-Uporabniški vmesnik vsebuje seznam vnosov v Poslovnem imeniku. Vsak vnos prikazuje številko, ime in naslov.
-
-![Poslovni imenik](../Images/BusinessDirectorySL.png "Poslovni imenik")
-
-Kartica prikazuje skupno število vnosov v poslovnem imeniku.
-
-Vsak zapis prikazuje več oznak, ki predstavljajo **povezane podatke**. Na teh straneh lahko dodajate povezane podatke za vsakega poslovnega partnerja:
-- [**Kontakti**](Kontakti.md)
-- [**Bančni računi**](BancniRacuni.md)
-- [**Poslovne enote**](PoslovneEnote.md)
-- [**Kartice podjetij**](../../Domene/Prodaja/Pregledi/PoslovneKartice.md)
-
-Filtri na levi strani omogočajo zoženje rezultatov po **pogledu**, **razmerju**, **tipu** in **državi**.
-
-Polje **Vrsta** določa davčni status entitete. Razpoložljive vrednosti so:
-- **Zavezanec za DDV**
-- **Ni zevezanec za DDV**
-- **Končni potrošnik**
 
 ## Dejanja
 Kliknite [akcijski gumb](../../Skupno/UI/AkcijskiGumb.md) za prikaz razpoložljivih dejanj:

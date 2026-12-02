@@ -1,6 +1,6 @@
 <!-- app_route: /management/check-lists -->
 <!-- app_label: Kontrolni popisi -->
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/hr/Kvaliteta/Upravljanje/KontrolniPopisi.md -->
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/Kvaliteta/Upravljanje/KontrolniPopisi/ -->
 <!-- canonical_source_title: Kontrolni popisi -->
 
 # Kontrolni popisi
@@ -14,22 +14,6 @@ Za pristup ovoj stranici otvorite domenu **Proizvodnja** ili **Održavanje**, a 
 > [!TIP]
 > - Za potpuni prikaz funkcionalnosti pogledajte video vodič **[Quality checklists](https://www.youtube.com/watch?v=EB7WktBCFC4)**.
 > - Za upute o izradi potpunog kontrolnog popisa s različitim vrstama kontrolnih točaka pogledajte **[Izrada kontrolnih popisa](KontrolniPopisiIzrada.md)**.
-
-## Shema
-
-<details open markdown="1">
-<summary><strong>Dokument</strong></summary>
-
-| Polje | Opis |
-|-------|------|
-| [**Oznaka**](../../../Zajednicko/UI/OznakeDokumenata.md) | Automatski generirana oznaka kontrolnog popisa (samo za čitanje). |
-| **Naziv** | Naziv kontrolnog popisa (obavezno). |
-| **Opis** | Kratki opis namjene kontrolnog popisa. |
-| **Oznake** | Oznake za kategorizaciju ili grupiranje kontrolnih popisa (npr. Proizvodnja, Održavanje). |
-| **Izvršne uloge** | Uloge koje određuju koja radna mjesta mogu izvršavati kontrolni popis (npr. operateri, tehničari održavanja). |
-| **Privitci** | Dokumenti ili slike povezani s kontrolnim popisom. Ovaj odjeljak prikazuje se tek nakon izrade kontrolnog popisa. |
-
-</details>
 
 ## Pregled popisa
 
@@ -74,6 +58,22 @@ Za upravljanje kontrolnim točkama:
 Otvara se stranica **Kontrolne točke** na kojoj možete dodavati, uređivati, brisati i mijenjati redoslijed kontrolnih točaka.
 
 Više informacija potražite u dokumentima **[Kontrolne točke](KontrolneTocke.md)** i **[Izrada kontrolnih popisa](KontrolniPopisiIzrada.md)**.
+
+## Polja
+
+<details open markdown="1">
+<summary><strong>Dokument</strong></summary>
+
+| Polje | Opis |
+|-------|------|
+| [**Oznaka**](../../../Zajednicko/UI/OznakeDokumenata.md) | Automatski generirana oznaka kontrolnog popisa (samo za čitanje). |
+| **Naziv** | Naziv kontrolnog popisa (obavezno). |
+| **Opis** | Kratki opis namjene kontrolnog popisa. |
+| **Oznake** | Oznake za kategorizaciju ili grupiranje kontrolnih popisa (npr. Proizvodnja, Održavanje). |
+| **Izvršne uloge** | Uloge koje određuju koja radna mjesta mogu izvršavati kontrolni popis (npr. operateri, tehničari održavanja). |
+| **Privitci** | Dokumenti ili slike povezani s kontrolnim popisom. Ovaj odjeljak prikazuje se tek nakon izrade kontrolnog popisa. |
+
+</details>
 
 ## Uređivanje kontrolnog popisa
 

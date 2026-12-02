@@ -52,7 +52,7 @@ For information about working with document details, see [**Document details**](
 
 ### Delivery section
 
-The Delivery section defines where the ordered materials will be delivered. It is filled automatically from your company's delivery information, but the address can be adjusted for each purchase if needed.
+The Delivery section defines where the ordered materials will be delivered. It is filled automatically from your company’s delivery information, but the address can be adjusted for each purchase if needed.
 
 These values affect the printed supply order and the follow-up logistics documents (such as [Receive](../../Logistics/Documents/Receives.md) documents), but they do not modify the master data stored in the Business directory.   
 

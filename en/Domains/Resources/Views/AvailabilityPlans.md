@@ -9,7 +9,15 @@ Availability plans provide a calendar-based overview of when resources are avail
 
 To access this view, go to **Resources / Views / Availability plans** in the [navigation](../../../Common/UI/Navigation.md).
 
-## Schema
+## Calendar view
+
+The main screen displays a calendar in **Day**, **Week**, or **Month** view. On the left side, select one or more **resources** to display their plans in the calendar.
+
+![Availability plans calendar](../Images/AvailabilityPlansCalendar.png "Availability plans calendar")
+
+Each entry represents a planned availability or unavailability period for a resource.
+
+## Fields
 
 | Field | Description |
 |------|-------------|
@@ -21,19 +29,11 @@ To access this view, go to **Resources / Views / Availability plans** in the [na
 | **Start** | Start time of the availability period (if not all-day). |
 | **End** | End time of the availability period (if not all-day). |
 
-## Calendar view
-
-The main screen displays a calendar in **Day**, **Week**, or **Month** view. On the left side, select one or more **resources** to display their plans in the calendar.
-
-![Availability plans calendar](../Images/AvailabilityPlansCalendar.png "Availability plans calendar")
-
-Each entry represents a planned availability or unavailability period for a resource.
-
 ## Actions
 
 Click the [action button](../../../Common/UI/ActionButton.md) to create a new availability plan.
 
-When creating or editing a plan, the fields described in the [**Schema**](#schema) section above are available.
+When creating or editing a plan, the fields described in the [**Fields**](#fields) section are available.
 
 ### Add an availability plan
 

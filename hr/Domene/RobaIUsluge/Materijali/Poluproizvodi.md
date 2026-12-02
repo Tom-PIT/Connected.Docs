@@ -1,6 +1,6 @@
 <!-- app_route: /management/materials/semi-products -->
 <!-- app_label: Semi products -->
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/hr/Domene/RobaIUsluge/Materijali/Poluproizvodi.md -->
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/RobaIUsluge/Materijali/Poluproizvodi/ -->
 <!-- canonical_source_title: Poluproizvodi -->
 
 # Poluproizvodi
@@ -20,7 +20,27 @@ Svaki poluproizvod sadrži ključne podatke, poput [mjernih jedinica](../../../Z
 
 Do popisa šifara **Poluproizvodi** dolazite tako da u [navigaciji](../../../Zajednicko/UI/Navigacija.md) odaberete **Roba i Usluge / Materijali / Poluproizvodi**.
 
-## Shema
+## Upravljanje
+
+### Popis poluproizvoda
+
+Korisničko sučelje sadrži popis poluproizvoda. Ako još nema zapisa, popis je prazan.
+
+![Popis poluproizvoda](../Images/SemiProductsListHR.png "Popis poluproizvoda")
+
+Popis prikazuje naziv poluproizvoda (**Poluproizvodi**) i njegovu **Oznaku**.
+
+S lijeve strane ekrana dostupan je filtar **Oznaka**. Polje za pretraživanje u gornjem desnom kutu pomaže filtrirati popis.
+
+### Izbornik
+
+Izbornik nudi dodatne radnje dostupne na ekranu popisa.
+
+Dostupne radnje:
+
+- **Preuzmi CSV** – Preuzmite popis materijala kao CSV datoteku. Datoteku možete pregledati, urediti i kasnije uvesti za ažuriranje popisa materijala.
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Poluproizvod</strong></summary>
@@ -83,26 +103,6 @@ Definicija pakiranja opisuje fizička svojstva materijala i zamjenske jedinice k
 | **Konverter mjerne jedinice** | Faktor za pretvorbu osnovne mjerne jedinice materijala u drugu mjernu jedinicu, na primjer iz kilograma u funte, ako se količina u dokumentima ili izvještajima bilježi u drugoj jedinici. |
 
 </details>
-
-## Upravljanje
-
-### Popis poluproizvoda
-
-Korisničko sučelje sadrži popis poluproizvoda. Ako još nema zapisa, popis je prazan.
-
-![Popis poluproizvoda](../Images/SemiProductsListHR.png "Popis poluproizvoda")
-
-Popis prikazuje naziv poluproizvoda (**Poluproizvodi**) i njegovu **Oznaku**.
-
-S lijeve strane ekrana dostupan je filtar **Oznaka**. Polje za pretraživanje u gornjem desnom kutu pomaže filtrirati popis.
-
-### Izbornik
-
-Izbornik nudi dodatne radnje dostupne na ekranu popisa.
-
-Dostupne radnje:
-
-- **Preuzmi CSV** – Preuzmite popis materijala kao CSV datoteku. Datoteku možete pregledati, urediti i kasnije uvesti za ažuriranje popisa materijala.
 
 ## Radnje
 

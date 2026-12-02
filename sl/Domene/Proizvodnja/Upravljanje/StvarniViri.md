@@ -15,17 +15,6 @@ Za dostop do tega pogleda odprite verzijo procesa v **Proizvodnja / Upravljanje 
 > [!TIP]
 > Za celovit prikaz si oglejte video vodič **[Človeški in stvarni viri](https://www.youtube.com/watch?v=iq7fQiPh_i4)**.
 
-## Shema
-
-| Polje | Opis |
-|------|------|
-| **Tip** | Določa vrsto stvarnega vira: <br>• [**Vir**](../../Viri/Upravljanje/Viri.md)<br>• **Kategorija virov** |
-| [**Vir**](../../Viri/Upravljanje/Viri.md) | Konkreten vir ali kategorija virov, izbrana glede na izbrani **Tip**. |
-| **Tip kalkulacije** | Določa, kako se izračuna planirani čas. <br>• **Dinamično** – čas se izračuna glede na količino proizvodnje ali druge parametre procesa.<br>• **Dinamično po seriji** – čas se izračuna glede na posamezno serijo.<br>• **Statično** – količina je fiksna. |
-| **Količina** | Planirani čas uporabe vira, vnesen kot trajanje (dnevi, ure, minute, sekunde, milisekunde). |
-| **Oznake** | Neobvezne oznake za kategorizacijo ali filtriranje dodeljenih stvarnih virov. |
-| **Neobvezno** | Če je omogočeno, vir ni obvezen za izvedbo operacije. |
-
 ## Seznam
 
 Seznam **stvarnih virov** prikazuje vse dodelitve virov za izbrano operacijo, vključno z:
@@ -37,6 +26,17 @@ Seznam **stvarnih virov** prikazuje vse dodelitve virov za izbrano operacijo, vk
 Za filtriranje po imenu vira uporabite iskalno polje **Iskanje**.
 
 ![Seznam stvarnih virov](../Images/NonHumanResourcesListSL.png "Seznam stvarnih virov")
+
+## Polja
+
+| Polje | Opis |
+|------|------|
+| **Tip** | Določa vrsto stvarnega vira: <br>• [**Vir**](../../Viri/Upravljanje/Viri.md)<br>• **Kategorija virov** |
+| [**Vir**](../../Viri/Upravljanje/Viri.md) | Konkreten vir ali kategorija virov, izbrana glede na izbrani **Tip**. |
+| **Tip kalkulacije** | Določa, kako se izračuna planirani čas. <br>• **Dinamično** – čas se izračuna glede na količino proizvodnje ali druge parametre procesa.<br>• **Dinamično po seriji** – čas se izračuna glede na posamezno serijo.<br>• **Statično** – količina je fiksna. |
+| **Količina** | Planirani čas uporabe vira, vnesen kot trajanje (dnevi, ure, minute, sekunde, milisekunde). |
+| **Oznake** | Neobvezne oznake za kategorizacijo ali filtriranje dodeljenih stvarnih virov. |
+| **Neobvezno** | Če je omogočeno, vir ni obvezen za izvedbo operacije. |
 
 ## Ustvariti nov stvarni vir
 

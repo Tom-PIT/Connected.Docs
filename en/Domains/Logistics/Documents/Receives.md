@@ -18,7 +18,27 @@ The receive process captures key information such as the material, [packaging](.
 
 To access Receives, go to **Logistics / Documents / Receives** in the [navigation](../../../Common/UI/Navigation.md).
 
-## Schema
+## List of receive documents
+
+The Receives page displays all receive documents. You can search for a specific document using the search bar, or filter the list using the left sidebar, which includes:
+
+- **Document dates**
+- **View:**  
+  - *Drafts* — documents you created but have not yet published  
+  - *Committed* — documents that are published and fixed
+- **Author**
+- **Warehouse**
+
+A color indicator next to each document shows its status:
+
+- **Green** — committed  
+- **Gray** — draft
+
+You can click any document to open and review its details.
+
+![Receive documents list](../Images/Receives.png "Receive documents list")
+
+## Fields
 
 <details open markdown="1">
 <summary><strong>Document</strong></summary>
@@ -80,26 +100,6 @@ This section becomes available when Intrastat reporting is enabled and the vendo
 | **Statistical value** | Additional statistical amount required by national regulations. |
 
 </details>
-
-## List of receive documents
-
-The Receives page displays all receive documents. You can search for a specific document using the search bar, or filter the list using the left sidebar, which includes:
-
-- **Document dates**
-- **View:**  
-  - *Drafts* — documents you created but have not yet published  
-  - *Committed* — documents that are published and fixed
-- **Author**
-- **Warehouse**
-
-A color indicator next to each document shows its status:
-
-- **Green** — committed  
-- **Gray** — draft
-
-You can click any document to open and review its details.
-
-![Receive documents list](../Images/Receives.png "Receive documents list")
 
 ## Actions
 

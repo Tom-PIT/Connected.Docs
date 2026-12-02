@@ -11,7 +11,7 @@ The **Configuration** section, found under **System / Configuration**, contains 
 >
 >These settings are referenced by nearly all modules ([Sales](../../Sales/README.md), [Supply](../../Supply/README.md), [Logistics](../../Logistics/README.md), [Projects](../../Projects/README.md), etc.) and must be configured before operational work begins.
 
-While the **System / Configuration** area contains numerous technical settings that affect the system's overall behavior, this document focuses on two key groups that must be configured for initial setup:
+While the **System / Configuration** area contains numerous technical settings that affect the system’s overall behavior, this document focuses on two key groups that must be configured for initial setup:
 
 - **Common Types → Common Types Settings**  
 - **System → Organization**
@@ -55,7 +55,7 @@ To access these settings, go to **System / Organization**.
 
 ![Organization Details](../Images/ConfigurationSystemOrganization1.png "Organization Details")
 
-### Schema
+### Fields
 
 | Field | Description |
 |---|---|

@@ -1,6 +1,6 @@
 <!-- app_route: /management/intrastat/supplementary-units -->
 <!-- app_label: Pomoćne jedinice -->
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/hr/Domene/Racunovodstvo/Upravljanje/Intrastat/PomocneJedinice.md -->
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/Racunovodstvo/Upravljanje/Intrastat/PomocneJedinice/ -->
 <!-- canonical_source_title: Pomoćne jedinice -->
 
 # Pomoćne jedinice
@@ -8,14 +8,6 @@
 Pomoćne jedinice su standardizirane mjerne jedinice koje se koriste za Intrastat izvještavanje i dokumente vezane uz logistiku. Na njih se pozivaju dokumenti kao što su [narudžbe kupca](../../../Prodaja/Dokumenti/NarudzbeKupca.md) i [otpremnice](../../../Prodaja/Dokumenti/Otpremnice.md) te druge transakcije u kojima je uz osnovnu količinu potrebna i dodatna statistička jedinica.
 
 Ovom ekranu pristupate odabirom **Računovodstvo / Upravljanje / Intrastat / Pomoćne jedinice** u [navigaciji](../../../../Zajednicko/UI/Navigacija.md).
-
-## Shema
-
-| Polje | Opis |
-|------|-------------|
-| **Oznaka** | Numerička šifra koja identificira pomoćnu jedinicu (Intrastat standard). |
-| **Ime** | Kratki naziv ili oznaka jedinice (npr. `piece`, `m2`, `l`). |
-| **Opis** | Čitljivo objašnjenje jedinice. |
 
 ## Popis
 
@@ -31,6 +23,14 @@ Možete:
 
 > [!NOTE]
 > Nazivi i opisi jedinica na slici podaci su aplikacije, koji su dijelom na engleskom, a dijelom na slovenskom jeziku. Ne mijenjaju se u ovom dokumentu.
+
+## Polja
+
+| Polje | Opis |
+|------|-------------|
+| **Oznaka** | Numerička šifra koja identificira pomoćnu jedinicu (Intrastat standard). |
+| **Ime** | Kratki naziv ili oznaka jedinice (npr. `piece`, `m2`, `l`). |
+| **Opis** | Čitljivo objašnjenje jedinice. |
 
 ## Dodavanje pomoćne jedinice
 

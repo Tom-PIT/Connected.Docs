@@ -17,13 +17,6 @@ Vsak vsebnik deluje kot korenska struktura, kjer lahko dokumente razporedite v m
 
 Za dostop do tega zaslona pojdite na **Dokumenti / Vsebniki** v [navigaciji](../../../Skupno/UI/Navigacija.md).
 
-## Shema
-
-| Polje | Opis |
-|------|-------------|
-| **Naziv** | Naziv vsebovalnika (obvezno). |
-| **Omogočeno** | Označuje, ali je vsebovalnik aktiven in na voljo. |
-
 ## Seznam vsebovalnikov
 
 ![Seznam vsebovalnikov](../Images/DocumentsContainersSL.png "Seznam vsebovalnikov")
@@ -44,6 +37,13 @@ Vsak zapis vključuje indikator stanja levo od naziva:
 
 > [!NOTE]
 > Vsebniki določajo **najvišjo raven strukture** za organizacijo dokumentov.
+
+## Polja
+
+| Polje | Opis |
+|------|-------------|
+| **Naziv** | Naziv vsebovalnika (obvezno). |
+| **Omogočeno** | Označuje, ali je vsebovalnik aktiven in na voljo. |
 
 ## Dejanja
 

@@ -1,6 +1,6 @@
 <!-- app_route: /management/accounting/depreciation-groups -->
 <!-- app_label: Grupe amortizacije -->
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/hr/Domene/Racunovodstvo/Upravljanje/GlavnaKnjiga/GrupeAmortizacije.md -->
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/Racunovodstvo/Upravljanje/GlavnaKnjiga/GrupeAmortizacije/ -->
 <!-- canonical_source_title: Grupe amortizacije -->
 
 # Grupe amortizacije
@@ -27,17 +27,6 @@ Grupa amortizacije:
 
 Grupe amortizacije nisu same imovina. To su konfiguracijski zapisi koji standardiziraju ponašanje amortizacije.
 
-## Shema
-
-| Polje | Opis |
-|------|-------------|
-| **Oznaka** | Tehnički identifikator grupe amortizacije. |
-| **Ime** | Opisni naziv grupe amortizacije. |
-| **Stopa amortizacije** | Godišnja stopa amortizacije izražena u postotku. |
-| **Konto nabavne vrijednosti** | Konto na koji se evidentira izvorna nabavna vrijednost sredstva. |
-| **Konto ispravka vrijednosti** | Konto na koji se nakuplja amortizacija (ispravak vrijednosti). |
-| **Konto troška amortizacije** | Konto troška na koji se evidentira trošak amortizacije. |
-
 ## Popis
 
 Popis prikazuje sve definirane grupe amortizacije.
@@ -50,6 +39,17 @@ Svaki redak prikazuje:
 * **Stopa amortizacije**
 
 Kliknite grupu amortizacije na popisu da je otvorite u načinu uređivanja.
+
+## Polja
+
+| Polje | Opis |
+|------|-------------|
+| **Oznaka** | Tehnički identifikator grupe amortizacije. |
+| **Ime** | Opisni naziv grupe amortizacije. |
+| **Stopa amortizacije** | Godišnja stopa amortizacije izražena u postotku. |
+| **Konto nabavne vrijednosti** | Konto na koji se evidentira izvorna nabavna vrijednost sredstva. |
+| **Konto ispravka vrijednosti** | Konto na koji se nakuplja amortizacija (ispravak vrijednosti). |
+| **Konto troška amortizacije** | Konto troška na koji se evidentira trošak amortizacije. |
 
 ## Radnje
 

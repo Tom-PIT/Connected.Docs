@@ -15,21 +15,6 @@ Te nastavitve zagotavljajo, da ima vsak uporabnik ustrezna dovoljenja glede na s
 Za dostop do strani **Uporabniki** pojdite na **Sistem / Uporabniki** v
 [navigaciji](../../../Skupno/UI/Navigacija.md).
 
-## Shema
-
-| Polje | Opis |
-|------|------|
-| **Ime** | Ime uporabnika. |
-| **Priimek** | Priimek uporabnika. |
-| **E-pošta** | E-poštni naslov za identifikacijo računa in komunikacijo. |
-| **Uporabniško ime** | Prijavno ime za dostop do sistema. |
-| **Vloge** | Ena ali več sistemskih vlog, ki določajo dostopne pravice. |
-| **PIN** | Neobvezna številčna koda za poenostavljeno prijavo. |
-| **Varnostna koda** | Neobvezna dodatna varnostna koda (uporaba je odvisna od sistema). |
-| **Status** | Status uporabnika: *Aktiven*, *Zaklenjen* ali *Arhiviran*. |
-| **Časovni pas** | Določa privzeti časovni pas za vse datumske in časovne operacije. |
-| **Jezik** | Jezik uporabniškega vmesnika (*Privzeto*, *Slovenščina*, *Angleščina*). |
-
 ## Upravljanje
 
 Do šifranta **Uporabniki** dostopate prek **Sistem / Uporabniki** v
@@ -48,6 +33,21 @@ Uporabnike lahko **iščete**, **razvrščate** ali kliknete posameznega uporabn
 za urejanje njegovih podatkov.
 
 ![Seznam uporabnikov](../Images/UserListSL.png "Seznam uporabnikov")
+
+## Polja
+
+| Polje | Opis |
+|------|------|
+| **Ime** | Ime uporabnika. |
+| **Priimek** | Priimek uporabnika. |
+| **E-pošta** | E-poštni naslov za identifikacijo računa in komunikacijo. |
+| **Uporabniško ime** | Prijavno ime za dostop do sistema. |
+| **Vloge** | Ena ali več sistemskih vlog, ki določajo dostopne pravice. |
+| **PIN** | Neobvezna številčna koda za poenostavljeno prijavo. |
+| **Varnostna koda** | Neobvezna dodatna varnostna koda (uporaba je odvisna od sistema). |
+| **Status** | Status uporabnika: *Aktiven*, *Zaklenjen* ali *Arhiviran*. |
+| **Časovni pas** | Določa privzeti časovni pas za vse datumske in časovne operacije. |
+| **Jezik** | Jezik uporabniškega vmesnika (*Privzeto*, *Slovenščina*, *Angleščina*). |
 
 ## Dejanja
 

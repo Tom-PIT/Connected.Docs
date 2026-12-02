@@ -13,18 +13,6 @@ To access this view, navigate to **Quality / Views / Active checklists** in the 
 
 This view provides a real-time list of all checklists that are currently active (not completed). It is intended for shop-floor personnel, maintenance staff, and supervisors to quickly identify which checklists require attention.
 
-## Schema
-
-| Field | Description |
-|-------|-------------|
-| **Checklist** | Code and name of the checklist being executed; shows current phase via status chip (for example, On start). |
-| **Document** | Source document type and code: [Production order](../../Production/Documents/ProductionOrders.md) or [Maintenance order](../../Maintenance/Documents/MaintenanceOrders.md). |
-| **Operation** | Operation code and name attached to the checklist execution. |
-| **Product** | Product name and code related to the operation (production contexts). |
-| [**Organization unit**](../../Production/Management/OrganizationUnits.md) | Unit responsible for execution (for example, Assembly, Electrical maintenance). |
-| **Equipment** | Appears for maintenance-linked checklists; equipment being maintained/checked. |
-
-
 ## Active Checklists list
 
 ![Active Checklists List](../Images/ActiveChecklistsList.png "Active Checklists List")
@@ -52,9 +40,20 @@ Use filters to narrow down the list:
   - [Maintenance order](../../Maintenance/Documents/MaintenanceOrders.md) when the document type is Maintenance order
 - Click the **Operation code** to open the [Production Execution](../../Production/Documents/Execution.md) page focused on the current execution.
 
+## Fields
+
+| Field | Description |
+|-------|-------------|
+| **Checklist** | Code and name of the checklist being executed; shows current phase via status chip (for example, On start). |
+| **Document** | Source document type and code: [Production order](../../Production/Documents/ProductionOrders.md) or [Maintenance order](../../Maintenance/Documents/MaintenanceOrders.md). |
+| **Operation** | Operation code and name attached to the checklist execution. |
+| **Product** | Product name and code related to the operation (production contexts). |
+| [**Organization unit**](../../Production/Management/OrganizationUnits.md) | Unit responsible for execution (for example, Assembly, Electrical maintenance). |
+| **Equipment** | Appears for maintenance-linked checklists; equipment being maintained/checked. |
+
 ## Review a checklist 
 
-The checklist review page shows the current checklist **code** and **name**, followed by an overview of the checklist's checkpoints.
+The checklist review page shows the current checklist **code** and **name**, followed by an overview of the checklist’s checkpoints.
 
 ![Active Checklists Checklist Edit](../Images/ActiveChecklistsChecklistEdit.png "Checklist edit")
 

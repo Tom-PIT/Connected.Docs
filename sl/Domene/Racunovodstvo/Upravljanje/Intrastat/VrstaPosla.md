@@ -9,13 +9,6 @@
 
 Do tega zaslona dostopate preko **Računovodstvo / Upravljanje / Intrastat / Vrsta posla** v [navigaciji](../../../../Skupno/UI/Navigacija.md).
 
-## Shema
-
-| Polje | Opis |
-|------|------|
-| Šifra | Številčna oznaka vrste posla |
-| Opis | Opis vrste transakcije |
-
 ## Seznam
 
 Seznam prikazuje vse definirane šifre vrste posla.
@@ -34,6 +27,13 @@ Tipični primeri vključujejo:
 - Posle predelave po pogodbi
 
 ![Seznam vrst posla](../../Images/NatureOfTransactionListSL.png)
+
+## Polja
+
+| Polje | Opis |
+|------|------|
+| Šifra | Številčna oznaka vrste posla |
+| Opis | Opis vrste transakcije |
 
 ## Dejanja
 

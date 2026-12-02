@@ -1,6 +1,6 @@
 <!-- app_route: /management/common-types/countries -->
 <!-- app_label: Države -->
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/hr/Zajednicko/Upravljanje/Drzave.md -->
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Zajednicko/Upravljanje/Drzave/ -->
 <!-- canonical_source_title: Države -->
 
 # Države
@@ -14,15 +14,6 @@ Za otvaranje šifrarnika idite na **Upravljanje / Države** u jednoj od sljedeć
 - **Logistika**
 - **Prodaja**
 - **Nabava**
-
-## Shema
-
-| Polje | Opis |
-|-------|------|
-| **Ime** | Naziv države, primjerice **Hrvatska** ili **Austrija** (obavezno). |
-| **LCID** | Identifikator lokalizacije koji određuje jezične i regionalne postavke države. |
-| **ISO oznaka (2 znaka)** | Međunarodna oznaka države prema standardu ISO 3166-1 Alpha-2, primjerice **HR** za Hrvatsku ili **AT** za Austriju. |
-| **Aktivan** | Označava je li država aktivna. Neaktivne države ne mogu se koristiti u novim zapisima, ali ostaju vidljive u postojećim podacima. |
 
 ## Upravljanje
 
@@ -42,6 +33,15 @@ Svaki zapis također sadrži karticu koja predstavlja povezane podatke — [**Po
 Klikom na karticu otvara se zaslon za upravljanje poštanskim brojevima odabrane države.
 
 ![Kartica Poštanski brojevi](../Images/PostalCodesButtonHR.png "Kartica Poštanski brojevi")
+
+## Polja
+
+| Polje | Opis |
+|-------|------|
+| **Ime** | Naziv države, primjerice **Hrvatska** ili **Austrija** (obavezno). |
+| **LCID** | Identifikator lokalizacije koji određuje jezične i regionalne postavke države. |
+| **ISO oznaka (2 znaka)** | Međunarodna oznaka države prema standardu ISO 3166-1 Alpha-2, primjerice **HR** za Hrvatsku ili **AT** za Austriju. |
+| **Aktivan** | Označava je li država aktivna. Neaktivne države ne mogu se koristiti u novim zapisima, ali ostaju vidljive u postojećim podacima. |
 
 ## Radnje
 
@@ -86,7 +86,7 @@ Za dodavanje nove države:
 3. Kliknite **Dodaj** za spremanje zapisa ili **Poništi** za povratak na popis bez spremanja.
 
 > [!NOTE]
-> Više informacija o pojedinim poljima nalazi se u odjeljku [**Shema**](#shema).
+> Više informacija o pojedinim poljima nalazi se u odjeljku [**Polja**](#polja).
 
 ![Nova država](../Images/NewCountryHR.png "Nova država")
 

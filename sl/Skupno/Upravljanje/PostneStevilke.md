@@ -12,14 +12,6 @@ Poštne številke so prikazane kot oznaka pod vsakim vnosom države. Kliknite to
 
 ![Gumb poštne številke](../Images/PostalCodesButton.png "Gumb poštne številke")
 
-## Shema
-
-| Polje | Opis |
-|------|------|
-| **Številka** | Vrednost poštne številke (npr. **1000**). |
-| **Ime** | Pripadajoče mesto, kraj ali poštno območje. |
-| **Aktiven** | Označuje, ali je poštna številka na voljo za izbiro pri vnosu naslovov. |
-
 ## Seznamski pogled
 
 Seznam poštnih številk prikazuje vse šifre, definirane za izbrano državo.
@@ -27,6 +19,14 @@ Seznam poštnih številk prikazuje vse šifre, definirane za izbrano državo.
 ![Seznam poštnih številk](../Images/PostalCodesListSL.png)
 
 Uporabite filtre **Omogočeno / Onemogočeno** na levi strani za prikaz aktivnih ali neaktivnih poštnih številk.
+
+## Polja
+
+| Polje | Opis |
+|------|------|
+| **Številka** | Vrednost poštne številke (npr. **1000**). |
+| **Ime** | Pripadajoče mesto, kraj ali poštno območje. |
+| **Aktiven** | Označuje, ali je poštna številka na voljo za izbiro pri vnosu naslovov. |
 
 ## Dejanja
 
@@ -53,7 +53,7 @@ Za dodajanje nove poštne številke:
 ![Dodaj poštno številko](../Images/PostalCodesNewSL.png)
 
 > [!NOTE]
-> Za več podrobnosti o poljih si oglejte zgoraj omenjeno razdelitev [**Shema**](#shema).
+> Za več podrobnosti o poljih si oglejte razdelek [**Polja**](#polja).
 
 ### Urediti poštno številko
 

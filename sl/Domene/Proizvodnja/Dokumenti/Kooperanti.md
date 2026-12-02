@@ -81,7 +81,7 @@ Po izbiri se nadaljuje standardni tok:
 
 Ko je material izdan, se operacija odstrani s seznama **Za izdajo**.
 
-> [!EXAMPLE]
+> [!NOTE]
 > **Primer:**  
 >  
 > Za lakiranje miz uporabljate zunanje podjetje. V pogledu **Za izdajo** izberete operacijo lakiranja za mizo iz bora, izberete kooperanta, ustvarite **Dobavnico** in nato celotno **Izdajo**. Mize se odpošljejo, operacija pa se premakne na seznam **Za prevzem**.
@@ -102,7 +102,7 @@ Od tu se delovni tok obrne:
 
 Ko je material prevzet, operacija ni več v čakanju.
 
-> [!EXAMPLE]
+> [!NOTE]
 > **Primer:**  
 >  
 > Lakirane mize iz bora so pripravljene za vračilo od kooperanta. Ustvarite **Nabavni nalog** za storitev lakiranja in nato **Prevzem**, da mize vrnete na zalogo. Operacija izgine s seznama **Za prevzem**.

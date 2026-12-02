@@ -1,6 +1,6 @@
 <!-- app_route: /management/resources/organization-units -->
 <!-- app_label: Organizacijske jedinice -->
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/hr/Domene/Proizvodnja/Upravljanje/OrganizacijskeJedinice.md -->
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/Proizvodnja/Upravljanje/OrganizacijskeJedinice/ -->
 <!-- canonical_source_title: Organizacijske jedinice -->
 
 # Organizacijske jedinice
@@ -13,19 +13,6 @@ Za pristup ovoj stranici otvorite **Proizvodnja / Upravljanje / Organizacijske j
 
 > [!TIP]
 > Za detaljan prikaz rada pogledajte video **[Organization units](https://www.youtube.com/watch?v=qGkHEuOEWT4)**.
-
-## Shema
-
-| Polje | Opis |
-|-------|------|
-| [**Oznaka**](../../../Zajednicko/UI/OznakeDokumenata.md) | Jedinstvena oznaka organizacijske jedinice koju generira sustav. |
-| **Naziv** | Naziv organizacijske jedinice. |
-| **Opis** | Kratak opis organizacijske jedinice. |
-| **Redoslijed** | Redoslijed prikaza organizacijske jedinice u popisima. |
-| **Oznake** | Opcionalne oznake za grupiranje i filtriranje organizacijskih jedinica. |
-| **Nadređeni** | Nadređena organizacijska jedinica u hijerarhiji. |
-| **Članak** | Članak iz [Baze znanja](../../Znanje/BazaZnanja/BazaZnanja.md) povezan s organizacijskom jedinicom. |
-| **Omogućeno** | Određuje je li organizacijska jedinica dostupna za korištenje. |
 
 ## Popis
 
@@ -51,6 +38,19 @@ Gumbi na kartici omogućuju upravljanje:
 - [Ljudskim resursima](LjudskiResursi.md)
 - [Fizičkim resursima](FizickiResursi.md)
 - Kvalitetom
+
+## Polja
+
+| Polje | Opis |
+|-------|------|
+| [**Oznaka**](../../../Zajednicko/UI/OznakeDokumenata.md) | Jedinstvena oznaka organizacijske jedinice koju generira sustav. |
+| **Naziv** | Naziv organizacijske jedinice. |
+| **Opis** | Kratak opis organizacijske jedinice. |
+| **Redoslijed** | Redoslijed prikaza organizacijske jedinice u popisima. |
+| **Oznake** | Opcionalne oznake za grupiranje i filtriranje organizacijskih jedinica. |
+| **Nadređeni** | Nadređena organizacijska jedinica u hijerarhiji. |
+| **Članak** | Članak iz [Baze znanja](../../Znanje/BazaZnanja/BazaZnanja.md) povezan s organizacijskom jedinicom. |
+| **Omogućeno** | Određuje je li organizacijska jedinica dostupna za korištenje. |
 
 ## Dodavanje organizacijske jedinice
 

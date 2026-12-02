@@ -2,7 +2,7 @@
 <!-- app_label: Procesi -->
 <!-- app_navigation_hint: Razina procesa: otvorite proces, odaberite odgovarajuću verziju i otvorite **Kvaliteta**.
 Razina operacije: otvorite proces, odaberite verziju, kliknite **Operacije**, a zatim otvorite **Kvaliteta** za odgovarajuću operaciju. -->
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/hr/Domene/Proizvodnja/Upravljanje/KontrolniPopisiKvalitete.md -->
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/Proizvodnja/Upravljanje/KontrolniPopisiKvalitete/ -->
 <!-- canonical_source_title: Kvaliteta — Kontrolni popisi izvođenja -->
 
 # Kvaliteta — Kontrolni popisi izvođenja
@@ -25,7 +25,15 @@ Za pristup ovoj stranici kliknite **Kvaliteta** na:
 > [!TIP]
 > Za potpuni prikaz funkcionalnosti pogledajte video vodič **[Kvaliteta](https://www.youtube.com/watch?v=B2KX_UvDiCw)**.
 
-## Shema
+## Prikaz popisa
+
+Prilikom otvaranja stranice **Kvaliteta** prikazuju se svi kontrolni popisi povezani s odabranom verzijom procesa ili operacijom.
+
+![Popis kvalitete](../Images/QualityListHR.png)
+
+Redoslijed zapisa možete promijeniti izmjenom vrijednosti polja **Redoslijed**.
+
+## Polja
 
 | Polje | Opis |
 |------|------|
@@ -34,14 +42,6 @@ Za pristup ovoj stranici kliknite **Kvaliteta** na:
 | **Redoslijed** | Određuje redoslijed izvršavanja kontrolnog popisa u odnosu na ostale kontrolne popise povezane s istom operacijom ili verzijom procesa. |
 | **Materijal** | Neobavezni materijal na koji se kontrolni popis odnosi. Koristi se kada se kontrola kvalitete provodi za određeni materijal. Pogledajte **[Materijali](../../RobaIUsluge/Materijali/README.md)**. |
 | **Period** | Određuje broj proizvedenih jedinica nakon kojeg se kontrolni popis pokreće. Ovo je polje dostupno samo kada je **Način = Svakih n jedinica**. |
-
-## Prikaz popisa
-
-Prilikom otvaranja stranice **Kvaliteta** prikazuju se svi kontrolni popisi povezani s odabranom verzijom procesa ili operacijom.
-
-![Popis kvalitete](../Images/QualityListHR.png)
-
-Redoslijed zapisa možete promijeniti izmjenom vrijednosti polja **Redoslijed**.
 
 ## Dodavanje novog kontrolnog popisa
 

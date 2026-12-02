@@ -14,7 +14,28 @@ Postopek prenosa omogoča skeniranje ali iskanje materialov, izbiro ciljnega [sk
 
 Za dostop do dokumentov **Med-skladiščnega prometa** pojdite na **Logistika / Dokumenti / Med-skladiščni promet** v [navigaciji](../../../Skupno/UI/Navigacija.md).
 
-## Shema
+## Seznam dokumentov med-skladiščnega prometa
+
+Stran **Med-skladiščni promet** prikazuje vse dokumente prenosa. Dokument lahko poiščete z iskalnikom ali uporabite filtre v levem stranskem meniju:
+
+- **Datumi dokumentov**
+- **Pogled**  
+  - *Osnutki* — dokumenti, ki še niso objavljeni  
+  - *Potrjeni* — potrjeni in zaključeni prenosi
+- **Avtor**
+- **Izvorno skladišče**
+- **Končno skladišče**
+
+Barvni indikator ob dokumentu prikazuje njegovo stanje:
+
+- **Zelena** — objavljeno  
+- **Siva** — osnutek
+
+S klikom na dokument odprete njegov podroben pregled.
+
+![Med-skladiščni promet](../Images/InterWarehouseSL.png)
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Dokument</strong></summary>
@@ -42,27 +63,6 @@ Za dostop do dokumentov **Med-skladiščnega prometa** pojdite na **Logistika / 
 | **Količina** | Količina, ki se prenaša. |
 
 </details>
-
-## Seznam dokumentov med-skladiščnega prometa
-
-Stran **Med-skladiščni promet** prikazuje vse dokumente prenosa. Dokument lahko poiščete z iskalnikom ali uporabite filtre v levem stranskem meniju:
-
-- **Datumi dokumentov**
-- **Pogled**  
-  - *Osnutki* — dokumenti, ki še niso objavljeni  
-  - *Potrjeni* — potrjeni in zaključeni prenosi
-- **Avtor**
-- **Izvorno skladišče**
-- **Končno skladišče**
-
-Barvni indikator ob dokumentu prikazuje njegovo stanje:
-
-- **Zelena** — objavljeno  
-- **Siva** — osnutek
-
-S klikom na dokument odprete njegov podroben pregled.
-
-![Med-skladiščni promet](../Images/InterWarehouseSL.png)
 
 ## Dejanja
 

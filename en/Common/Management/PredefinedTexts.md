@@ -9,15 +9,6 @@ The **Predefined texts** code list stores ready-to-use text snippets that can be
 
 This page is available in the **Sales** and **Supply** domains, to access it go to **Management / Predefined texts** in the [navigation](../../Common/UI/Navigation.md).
 
-## Schema
-
-| Field | Description |
-|-------|-------------|
-| **Entity** | Document type to which the predefined text applies (mandatory): <br>• [**Delivery note**](../../Domains/Sales/Documents/DeliveryNotes.md) <br>• [**Issued invoice**](../../Domains/Sales/Documents/IssuedInvoices.md) <br>• [**Offer**](../../Domains/Sales/Documents/Offers.md) <br>• [**Supply order**](../../Domains/Supply/Documents/SupplyOrders.md) |
-| **Code** | Short identifier used to reference the predefined text (mandatory). |
-| **Text** | Full text content that will be inserted into the selected document type (mandatory). |
-| **Enabled** | Indicates whether the predefined text is active and available for use. |
-
 ## Management
 
 ### List view
@@ -32,6 +23,15 @@ Each record includes a status indicator to the left of its name:
 
 A **Search** bar is available to quickly find records by code or text content.
 
+## Fields
+
+| Field | Description |
+|-------|-------------|
+| **Entity** | Document type to which the predefined text applies (mandatory): <br>• [**Delivery note**](../../Domains/Sales/Documents/DeliveryNotes.md) <br>• [**Issued invoice**](../../Domains/Sales/Documents/IssuedInvoices.md) <br>• [**Offer**](../../Domains/Sales/Documents/Offers.md) <br>• [**Supply order**](../../Domains/Supply/Documents/SupplyOrders.md) |
+| **Code** | Short identifier used to reference the predefined text (mandatory). |
+| **Text** | Full text content that will be inserted into the selected document type (mandatory). |
+| **Enabled** | Indicates whether the predefined text is active and available for use. |
+
 ## Actions
 
 ### Add new predefined text
@@ -43,7 +43,7 @@ To create a new predefined text, follow these steps:
 3. Click **Add** to save the new predefined text or **Cancel** to return to the list view.
 
 > [!NOTE]
-> For more details on the fields, see the [**Schema**](#schema) section above.
+> For more details on the fields, see the [**Fields**](#fields) section.
 
 ![Add predefined text](../Images/PredefinedTextsNew.png "Add predefined text")
 

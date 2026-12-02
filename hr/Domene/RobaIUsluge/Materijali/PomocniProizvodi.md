@@ -1,6 +1,6 @@
 <!-- app_route: /management/materials/repro-materials -->
 <!-- app_label: Repro materials -->
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/hr/Domene/RobaIUsluge/Materijali/PomocniProizvodi.md -->
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/RobaIUsluge/Materijali/PomocniProizvodi/ -->
 <!-- canonical_source_title: Pomoćni proizvodi -->
 
 # Pomoćni proizvodi
@@ -20,7 +20,27 @@ Svaki pomoćni proizvod sadrži važne atribute, poput [mjernih jedinica](../../
 
 Do popisa šifara **Pomoćni proizvodi** dolazite tako da u [navigaciji](../../../Zajednicko/UI/Navigacija.md) odaberete **Roba i Usluge / Materijali / Pomoćni proizvodi**.
 
-## Shema
+## Upravljanje
+
+### Popis pomoćnih proizvoda
+
+Korisničko sučelje sadrži popis pomoćnih proizvoda.
+
+![Popis pomoćnih proizvoda](../Images/ReproMaterialsListHR.png "Popis pomoćnih proizvoda")
+
+Popis prikazuje naziv pomoćnog proizvoda (**Materijal**) i njegovu **Oznaku**.
+
+S lijeve strane ekrana dostupan je filtar **Oznaka**. U gornjem desnom kutu nalazi se polje za pretraživanje.
+
+### Izbornik
+
+Izbornik nudi dodatne radnje dostupne na ekranu popisa.
+
+Dostupne radnje:
+
+- **Preuzmi CSV** – Preuzmite popis materijala kao CSV datoteku. Datoteku možete pregledati, urediti i kasnije uvesti za ažuriranje popisa materijala.
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Pomoćni proizvod</strong></summary>
@@ -83,26 +103,6 @@ Definicija pakiranja opisuje fizička svojstva materijala i zamjenske jedinice k
 | **Konverter mjerne jedinice** | Faktor za pretvorbu osnovne mjerne jedinice materijala u drugu mjernu jedinicu, na primjer iz kilograma u funte, ako se količina u dokumentima ili izvještajima bilježi u drugoj jedinici. |
 
 </details>
-
-## Upravljanje
-
-### Popis pomoćnih proizvoda
-
-Korisničko sučelje sadrži popis pomoćnih proizvoda.
-
-![Popis pomoćnih proizvoda](../Images/ReproMaterialsListHR.png "Popis pomoćnih proizvoda")
-
-Popis prikazuje naziv pomoćnog proizvoda (**Materijal**) i njegovu **Oznaku**.
-
-S lijeve strane ekrana dostupan je filtar **Oznaka**. U gornjem desnom kutu nalazi se polje za pretraživanje.
-
-### Izbornik
-
-Izbornik nudi dodatne radnje dostupne na ekranu popisa.
-
-Dostupne radnje:
-
-- **Preuzmi CSV** – Preuzmite popis materijala kao CSV datoteku. Datoteku možete pregledati, urediti i kasnije uvesti za ažuriranje popisa materijala.
 
 ## Radnje
 

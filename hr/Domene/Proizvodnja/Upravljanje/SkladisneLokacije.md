@@ -1,6 +1,6 @@
 <!-- app_route: /management/organization-units/warehouse-locations -->
 <!-- app_label: Skladišne lokacije -->
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/hr/Domene/Proizvodnja/Upravljanje/SkladisneLokacije.md -->
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/Proizvodnja/Upravljanje/SkladisneLokacije/ -->
 <!-- canonical_source_title: Skladišne lokacije -->
 
 # Skladišne lokacije
@@ -11,15 +11,6 @@ Za pristup ovoj stranici otvorite **Proizvodnja / Upravljanje / Skladišne lokac
 
 > [!TIP]
 > Za detaljan prikaz rada pogledajte video **[Warehouse locations](https://www.youtube.com/watch?v=qR3o0CpIGpo)**.
-
-## Shema
-
-| Polje | Opis |
-|-------|------|
-| [**Organizacijska jedinica**](OrganizacijskeJedinice.md) | Organizacijska jedinica kojoj se dodjeljuje skladišna lokacija. |
-| [**Skladište**](../../Logistika/Upravljanje/Skladista.md) | Skladište u kojem se nalazi odabrana skladišna lokacija. |
-| [**Skladišna lokacija**](../../Logistika/Upravljanje/Lokacije.md) | Skladišna lokacija koja se koristi za ulaz ili izlaz. |
-| **Vrsta veze** | Određuje koristi li se lokacija za **Ulaz** ili **Izlaz**. |
 
 ## Popis
 
@@ -36,6 +27,15 @@ Za pronalaženje zapisa koristite **Pretraživanje**.
 ![Popis skladišnih lokacija](../Images/WarehouseLocationsListHR.png "Popis skladišnih lokacija")
 
 Kliknite naziv organizacijske jedinice za otvaranje podataka o zapisu.
+
+## Polja
+
+| Polje | Opis |
+|-------|------|
+| [**Organizacijska jedinica**](OrganizacijskeJedinice.md) | Organizacijska jedinica kojoj se dodjeljuje skladišna lokacija. |
+| [**Skladište**](../../Logistika/Upravljanje/Skladista.md) | Skladište u kojem se nalazi odabrana skladišna lokacija. |
+| [**Skladišna lokacija**](../../Logistika/Upravljanje/Lokacije.md) | Skladišna lokacija koja se koristi za ulaz ili izlaz. |
+| **Vrsta veze** | Određuje koristi li se lokacija za **Ulaz** ili **Izlaz**. |
 
 ## Radnje
 

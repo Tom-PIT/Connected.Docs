@@ -13,14 +13,6 @@ Most delivery terms are based on internationally recognized **Incoterms®** publ
 
 To access this screen, go to **Accounting / Management / Intrastat / Delivery terms** in the [navigation](../../Common/UI/Navigation.md). It appears also under **Management** in the **Sales** domain.
 
-## Schema
-
-| Field | Description |
-|-----|------------|
-| Code | Short identifier of the delivery term (for example, EXW, DAP, CIF). |
-| Description | Description of the delivery condition. |
-| Location to be indicated | Optional field used for delivery terms that require a named place (for example, port, terminal, or delivery address). |
-
 ## List view
 
 The list view displays all available delivery terms with their codes and descriptions.
@@ -30,6 +22,14 @@ The list view displays all available delivery terms with their codes and descrip
 Delivery terms are shared across domains and can be referenced in documents such as [sales orders](../../Domains/Sales/Documents/SalesOrders.md) or [delivery notes](../../Domains/Sales/Documents/DeliveryNotes.md).
 
 The list can be searched using the search field in the top-right corner.
+
+## Fields
+
+| Field | Description |
+|-----|------------|
+| Code | Short identifier of the delivery term (for example, EXW, DAP, CIF). |
+| Description | Description of the delivery condition. |
+| Location to be indicated | Optional field used for delivery terms that require a named place (for example, port, terminal, or delivery address). |
 
 ## Actions
 
@@ -42,7 +42,7 @@ To create a new delivery term, follow these steps:
 3. Click **Add** to save the new delivery term or **Cancel** to return to the list view.
 
 > [!NOTE]
-> For more details on the fields, see the [**Schema**](#schema) section above. 
+> For more details on the fields, see the [**Fields**](#fields) section. 
 
 > [!TIP]
 > Make sure to use standard Incoterms® codes and descriptions when applicable, to ensure clarity and consistency in international trade.

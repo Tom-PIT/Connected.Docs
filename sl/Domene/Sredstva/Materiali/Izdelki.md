@@ -22,7 +22,27 @@ Vsak izdelek vsebuje pomembne podatke – kot so [merske enote](../../../Skupno/
 Za dostop do šifranta **Izdelki** pojdite na  
 **Sredstva / Materiali / Izdelki** v [navigaciji](../../../Skupno/UI/Navigacija.md).
 
-## Shema
+## Upravljanje
+
+### Seznam izdelkov
+
+Uporabniški vmesnik vsebuje seznam izdelkov. Če zapisi še ne obstajajo, je seznam prazen.
+
+![Izdelki](../Images/ProductsListSL.png "Izdelki")
+
+Seznam prikazuje ime izdelka, šifro in način generiranja serijske številke.
+
+Na levi strani zaslona je na voljo filter po **Oznakah**, v zgornjem desnem kotu pa **iskalno polje** za hitro iskanje določenih izdelkov.
+
+### Meni
+
+Meni omogoča dodatna dejanja, ki so na voljo na zaslonu s seznamom.
+
+Razpoložljiva dejanja:
+
+- **Izvoz CSV** – Izvozite seznam materialov kot datoteko CSV. Datoteko lahko pregledate, uredite in jo pozneje ponovno uvozite za posodobitev seznama materialov.
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Izdelek</strong></summary>
@@ -82,26 +102,6 @@ Za dostop do šifranta **Izdelki** pojdite na
 | **Pretvornik merske enote** | Faktor za pretvorbo osnovne merske enote materiala v drugo mersko enoto, na primer iz kilogramov v funte, če se količina v dokumentih ali poročilih beleži v drugi enoti. |
 
 </details>
-
-## Upravljanje
-
-### Seznam izdelkov
-
-Uporabniški vmesnik vsebuje seznam izdelkov. Če zapisi še ne obstajajo, je seznam prazen.
-
-![Izdelki](../Images/ProductsListSL.png "Izdelki")
-
-Seznam prikazuje ime izdelka, šifro in način generiranja serijske številke.
-
-Na levi strani zaslona je na voljo filter po **Oznakah**, v zgornjem desnem kotu pa **iskalno polje** za hitro iskanje določenih izdelkov.
-
-### Meni
-
-Meni omogoča dodatna dejanja, ki so na voljo na zaslonu s seznamom.
-
-Razpoložljiva dejanja:
-
-- **Izvoz CSV** – Izvozite seznam materialov kot datoteko CSV. Datoteko lahko pregledate, uredite in jo pozneje ponovno uvozite za posodobitev seznama materialov.
 
 ## Dejanja
 

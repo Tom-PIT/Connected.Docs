@@ -11,7 +11,19 @@ For the production‑side entry of outputs, see **[Execution](../../Production/D
 
 To access this page, go to **Logistics / Documents / Productions** in the [navigation](../../../Common/UI/Navigation.md).
 
-## Schema
+## List of production documents
+
+The **Productions** page displays all production documents created through execution. You can filter the list using:
+
+- **Document dates**
+- **View**
+  - *Draft* — production in progress (still being recorded in execution)
+  - *Committed* — finalized production document
+- **Warehouse**
+
+![Productions list](../Images/ProductionsList.png "Productions list")
+
+## Fields
 
 <details open markdown="1">
 <summary><strong>Document</strong></summary>
@@ -33,18 +45,6 @@ To access this page, go to **Logistics / Documents / Productions** in the [navig
 | **Quantity** | Produced quantity recorded for the material line. |
 
 </details>
-
-## List of production documents
-
-The **Productions** page displays all production documents created through execution. You can filter the list using:
-
-- **Document dates**
-- **View**
-  - *Draft* — production in progress (still being recorded in execution)
-  - *Committed* — finalized production document
-- **Warehouse**
-
-![Productions list](../Images/ProductionsList.png "Productions list")
 
 ## Actions
 

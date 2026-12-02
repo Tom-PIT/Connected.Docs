@@ -9,14 +9,6 @@ Tipi dela določajo **kategorije dela**, ki jih je mogoče izbrati pri beleženj
 
 Za dostop do **Tipov dela** pojdite na **Viri / Upravljanje / Tipi dela** v [navigaciji](../../../Skupno/UI/Navigacija.md).
 
-## Shema
-
-| Polje | Opis |
-|------|------|
-| **Naziv tipa dela** | Naziv tipa dela, kot je prikazan uporabnikom pri beleženju napora (na primer: *Sestavljanje*, *Barvanje*, *Vzdrževalna dela*). |
-| **Uredi tip dela** | Neobvezen opis, ki pojasnjuje, kaj tip dela predstavlja. Namenjen je predvsem notranji razjasnitvi in administraciji. |
-| **Omogočeno** | Določa, ali je tip dela aktiven in na voljo za izbiro v obrazcih za beleženje napora. |
-
 ## Upravljanje
 
 ## Seznam tipov dela
@@ -28,6 +20,14 @@ Seznamski pogled prikazuje vse definirane tipe dela v sistemu.
 - Klik na tip dela ga odpre v načinu urejanja.
 
 ![Seznam tipov dela](../Images/EffortTypesListSL.png "Seznam tipov dela")
+
+## Polja
+
+| Polje | Opis |
+|------|------|
+| **Naziv tipa dela** | Naziv tipa dela, kot je prikazan uporabnikom pri beleženju napora (na primer: *Sestavljanje*, *Barvanje*, *Vzdrževalna dela*). |
+| **Uredi tip dela** | Neobvezen opis, ki pojasnjuje, kaj tip dela predstavlja. Namenjen je predvsem notranji razjasnitvi in administraciji. |
+| **Omogočeno** | Določa, ali je tip dela aktiven in na voljo za izbiro v obrazcih za beleženje napora. |
 
 ## Dejanja
 

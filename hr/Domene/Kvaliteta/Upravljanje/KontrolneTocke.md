@@ -1,6 +1,6 @@
 <!-- app_route: /management/check-lists -->
 <!-- app_label: Kontrolne točke -->
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/hr/Kvaliteta/Upravljanje/KontrolneTocke.md -->
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/Kvaliteta/Upravljanje/KontrolneTocke/ -->
 <!-- canonical_source_title: Kontrolne točke -->
 
 # Kontrolne točke
@@ -16,24 +16,6 @@ Za pristup kontrolnim točkama otvorite **Proizvodnja / Upravljanje / Kontrolni 
 
 > [!TIP]
 > Za primjer izrade i korištenja kontrolnog popisa korak po korak pogledajte **[Izrada kontrolnih popisa](KontrolniPopisiIzrada.md)**.
-
-## Shema
-
-<details open markdown="1">
-<summary><strong>Dokument</strong></summary>
-
-| Polje | Opis |
-|-------|------|
-| [**Oznaka**](../../../Zajednicko/UI/OznakeDokumenata.md) | Automatski generirana jedinstvena oznaka kontrolne točke. |
-| **Naziv** | Naziv kontrolne točke (obavezno). |
-| **Opis** | Dodatni opis ili informacije o kontrolnoj točki. |
-| **Redoslijed** | Redni broj koji određuje položaj kontrolne točke unutar kontrolnog popisa. |
-| **Kategorija** | Kategorija za grupiranje ili filtriranje kontrolnih točaka. |
-| **Neobvezno** | Označava može li se kontrolna točka preskočiti tijekom izvršavanja. |
-| **Tip** | Određuje vrstu unosa koji operater mora izvršiti. |
-| **Upute** | Upute prikazane operateru tijekom izvršavanja kontrolne točke. |
-
-</details>
 
 ## Pregled popisa
 
@@ -62,6 +44,24 @@ Za pretraživanje kontrolnih točaka prema nazivu ili oznaci koristite polje **P
 
 > [!NOTE]
 > Ovisno o odabranom **Tipu**, mogu se prikazati dodatna polja. Više informacija potražite u odjeljku [Posebnosti prema tipu](#posebnosti-prema-tipu).
+
+## Polja
+
+<details open markdown="1">
+<summary><strong>Dokument</strong></summary>
+
+| Polje | Opis |
+|-------|------|
+| [**Oznaka**](../../../Zajednicko/UI/OznakeDokumenata.md) | Automatski generirana jedinstvena oznaka kontrolne točke. |
+| **Naziv** | Naziv kontrolne točke (obavezno). |
+| **Opis** | Dodatni opis ili informacije o kontrolnoj točki. |
+| **Redoslijed** | Redni broj koji određuje položaj kontrolne točke unutar kontrolnog popisa. |
+| **Kategorija** | Kategorija za grupiranje ili filtriranje kontrolnih točaka. |
+| **Neobvezno** | Označava može li se kontrolna točka preskočiti tijekom izvršavanja. |
+| **Tip** | Određuje vrstu unosa koji operater mora izvršiti. |
+| **Upute** | Upute prikazane operateru tijekom izvršavanja kontrolne točke. |
+
+</details>
 
 ## Uređivanje kontrolne točke
 

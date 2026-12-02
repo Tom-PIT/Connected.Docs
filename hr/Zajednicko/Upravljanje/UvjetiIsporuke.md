@@ -1,6 +1,6 @@
 <!-- app_route: /management/common/delivery-terms -->
 <!-- app_label: Uvjeti isporuke -->
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/hr/Zajednicko/Upravljanje/UvjetiIsporuke.md -->
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Zajednicko/Upravljanje/UvjetiIsporuke/ -->
 <!-- canonical_source_title: Uvjeti isporuke -->
 
 # Uvjeti isporuke
@@ -12,14 +12,6 @@ Uvjeti isporuke najčešće se koriste u **prodajnim** dokumentima za jasno odre
 Većina uvjeta isporuke temelji se na međunarodno priznatim pravilima **Incoterms®**, koje objavljuje Međunarodna trgovačka komora (ICC), uz mogućnost definiranja vlastitih uvjeta prema potrebi.
 
 Za pristup ovom zaslonu idite na **Računovodstvo / Upravljanje / Intrastat / Uvjeti isporuke** u [navigaciji](../../Zajednicko/UI/Navigacija.md). Dostupan je i u domeni **Prodaja** pod **Upravljanje**.
-
-## Shema
-
-| Polje | Opis |
-|-------|------|
-| **Oznaka** | Kratka oznaka uvjeta isporuke (primjerice **EXW**, **DAP**, **CIF**). |
-| **Opis** | Opis uvjeta isporuke. |
-| **Navedeno mjesto** | Neobavezno polje koje se koristi za uvjete isporuke kod kojih je potrebno navesti određeno mjesto (primjerice luka, terminal ili adresa isporuke). |
 
 ## Upravljanje
 
@@ -33,6 +25,14 @@ Uvjeti isporuke zajednički su svim domenama te se mogu koristiti u dokumentima 
 
 Popis možete pretraživati pomoću polja **Pretraživanje** u gornjem desnom kutu.
 
+## Polja
+
+| Polje | Opis |
+|-------|------|
+| **Oznaka** | Kratka oznaka uvjeta isporuke (primjerice **EXW**, **DAP**, **CIF**). |
+| **Opis** | Opis uvjeta isporuke. |
+| **Navedeno mjesto** | Neobavezno polje koje se koristi za uvjete isporuke kod kojih je potrebno navesti određeno mjesto (primjerice luka, terminal ili adresa isporuke). |
+
 ## Radnje
 
 ### Dodati nove uvjete isporuke
@@ -44,7 +44,7 @@ Za dodavanje novih uvjeta isporuke:
 3. Kliknite **Dodaj** za spremanje novih uvjeta isporuke ili **Poništi** za povratak na popis bez spremanja.
 
 > [!NOTE]
-> Više informacija o pojedinim poljima nalazi se u odjeljku [**Shema**](#shema).
+> Više informacija o pojedinim poljima nalazi se u odjeljku [**Polja**](#polja).
 
 > [!TIP]
 > Preporučuje se koristiti standardne **Incoterms®** oznake i opise kako bi se osigurala jasnoća i dosljednost u međunarodnoj trgovini.

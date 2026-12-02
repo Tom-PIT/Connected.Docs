@@ -1,6 +1,6 @@
 <!-- app_route: /management/resources/travel-order-reasons -->
 <!-- app_label: Razlozi putovanja -->
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/hr/Domene/Resursi/Upravljanje/RazloziPutovanja.md -->
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/Resursi/Upravljanje/RazloziPutovanja/ -->
 <!-- canonical_source_title: Razlozi putovanja -->
 
 # Razlozi putovanja
@@ -8,12 +8,6 @@
 **Razlozi putovanja** određuju moguće svrhe službenog putovanja. Koriste se pri stvaranju [putnih naloga](../Dokumenti/PutniNalozi.md), pa korisnici mogu odabrati unaprijed određeni razlog umjesto slobodnog unosa teksta.
 
 Do ovog popisa dolazite tako da u [navigaciji](../../../Zajednicko/UI/Navigacija.md) odaberete **Resursi / Upravljanje / Razlozi putovanja**.
-
-## Shema
-
-| Polje | Opis |
-|------|------------|
-| **Ime** | Naziv razloga putovanja koji se korisnicima prikazuje pri stvaranju putnog naloga (na primjer: *Supplier visit*, *Customer meeting*). |
 
 ## Upravljanje
 
@@ -26,6 +20,12 @@ Popis prikazuje sve konfigurirane razloge putovanja.
 - Svaki redak predstavlja jedan razlog.
 - Klik na razlog otvara ga za uređivanje.
 - Polje za pretraživanje služi za brzo pronalaženje određenih razloga.
+
+## Polja
+
+| Polje | Opis |
+|------|------------|
+| **Ime** | Naziv razloga putovanja koji se korisnicima prikazuje pri stvaranju putnog naloga (na primjer: *Supplier visit*, *Customer meeting*). |
 
 ## Radnje
 

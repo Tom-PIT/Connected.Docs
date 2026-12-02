@@ -37,7 +37,44 @@ Ko je naročilo stranke v celoti izpolnjeno in obračunano, se premakne v zaklju
 > [!NOTE]
 > Podjetje lahko uporablja vse ali le nekatere korake, odvisno od vrste dejavnosti (npr. storitvena podjetja morda ne uporabljajo dobavnic).
 
-## Shema
+## Upravljanje
+
+### Statusi dokumenta
+
+Dokumenti v svojem življenjskem ciklu prehajajo skozi naslednje statuse:
+
+- **Osnutki** – Dokument še ni objavljen; vsa polja so prosto uredljiva.
+- **Obdelan** – Dokument je objavljen; ni ga mogoče izbrisati ali prosto spreminjati.
+  - **Na voljo** – Dokument je veljaven in pripravljen za nadaljnjo obdelavo.
+  - **V zaključevanju** – Dokument je delno obdelan (npr. delno dobavljen).
+  - **Zaključen** – Vsa dejanja, povezana z dokumentom, so zaključena.
+
+### Seznam
+
+Seznam prikazuje vsa naročila strank z njihovim trenutnim statusom in datumi dobave.
+
+Na vrhu seznama sistem prikazuje povzetne kazalnike glede na trenutno uporabljene filtre:
+
+- **Zamujena naročila** – Naročila strank, katerih predviden datum dobave je potekel in še niso zaključena.
+- **Skupna cena vseh naročil** – Skupna cena vseh naročil strank v aktivnem filtru.
+
+**Osnutki:**
+
+![Naročila strank – Osnutki](../Images/SalesOrdersListDraftsSL.png "Naročila strank – Osnutki")
+
+**Na voljo (potrjena):**
+
+![Naročila strank – Na voljo](../Images/SalesOrdersListAvailableSL.png "Naročila strank – Na voljo")
+
+Filtri vključujejo:
+- **Datumi dokumentov**
+- **Osnutki**
+- **Obdelan:** Na voljo, V zaključevanju, Zaključen
+- **Stranka**
+- **Poslovni vnos**
+- **Iskalno polje**
+
+## Polja
 
 <details open markdown="1">
 <summary><strong>Dokument</strong></summary>
@@ -96,43 +133,6 @@ Ko je naročilo stranke v celoti izpolnjeno in obračunano, se premakne v zaklju
 | **Intrastat – Statistična vrednost** | Prijavljena statistična vrednost blaga za Intrastat poročanje. |
 
 </details>
-
-## Upravljanje
-
-### Statusi dokumenta
-
-Dokumenti v svojem življenjskem ciklu prehajajo skozi naslednje statuse:
-
-- **Osnutki** – Dokument še ni objavljen; vsa polja so prosto uredljiva.
-- **Obdelan** – Dokument je objavljen; ni ga mogoče izbrisati ali prosto spreminjati.
-  - **Na voljo** – Dokument je veljaven in pripravljen za nadaljnjo obdelavo.
-  - **V zaključevanju** – Dokument je delno obdelan (npr. delno dobavljen).
-  - **Zaključen** – Vsa dejanja, povezana z dokumentom, so zaključena.
-
-### Seznam
-
-Seznam prikazuje vsa naročila strank z njihovim trenutnim statusom in datumi dobave.
-
-Na vrhu seznama sistem prikazuje povzetne kazalnike glede na trenutno uporabljene filtre:
-
-- **Zamujena naročila** – Naročila strank, katerih predviden datum dobave je potekel in še niso zaključena.
-- **Skupna cena vseh naročil** – Skupna cena vseh naročil strank v aktivnem filtru.
-
-**Osnutki:**
-
-![Naročila strank – Osnutki](../Images/SalesOrdersListDraftsSL.png "Naročila strank – Osnutki")
-
-**Na voljo (potrjena):**
-
-![Naročila strank – Na voljo](../Images/SalesOrdersListAvailableSL.png "Naročila strank – Na voljo")
-
-Filtri vključujejo:
-- **Datumi dokumentov**
-- **Osnutki**
-- **Obdelan:** Na voljo, V zaključevanju, Zaključen
-- **Stranka**
-- **Poslovni vnos**
-- **Iskalno polje**
 
 ## Dejanja
 

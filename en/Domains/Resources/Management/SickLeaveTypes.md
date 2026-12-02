@@ -9,12 +9,6 @@ Sick leave types define the **reasons for sickness absence** that employees can 
 
 To access **Sick leave types**, go to **Resources / Management / Sick leave types** in the [navigation](../../../Common/UI/Navigation.md).
 
-## Schema
-
-| Field | Description |
-|------|------------|
-| **Name** | The name of the sick leave reason shown to users when reporting sick leave (for example: *Accident at work*, *Flu*, *Child sickness*). |
-
 ## Management
 
 ### List view
@@ -28,6 +22,12 @@ The list displays all defined sick leave types.
 ![Sick Leave Types List](../Images/SickLeaveTypesList.png "Sick Leave Types List")
 
 This list is typically maintained by administrators or HR managers.
+
+## Fields
+
+| Field | Description |
+|------|------------|
+| **Name** | The name of the sick leave reason shown to users when reporting sick leave (for example: *Accident at work*, *Flu*, *Child sickness*). |
 
 ## Actions
 

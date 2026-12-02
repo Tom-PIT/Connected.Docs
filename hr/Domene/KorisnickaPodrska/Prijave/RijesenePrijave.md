@@ -1,6 +1,6 @@
 <!-- app_route: /customer-support/resolved-tickets -->
 <!-- app_label: Riješene prijave -->
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/hr/Domene/KorisnickaPodrska/Prijave/RijesenePrijave.md -->
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/KorisnickaPodrska/Prijave/RijesenePrijave/ -->
 <!-- canonical_source_title: Riješene prijave -->
 
 # Riješene prijave
@@ -8,22 +8,6 @@
 Ekran **Riješene prijave** prikazuje pregled prijava koje su završile svoj životni ciklus. Služi za pregled dovršenog rada, uvid u povijest prijave i, po potrebi, ponovno otvaranje prijava ako je potrebna daljnja radnja.
 
 Do ovog ekrana dolazite tako da u [navigaciji](../../../Zajednicko/UI/Navigacija.md) odaberete **Korisnička podrška / Prijave / Riješene prijave**.
-
-## Shema
-
-| Polje | Opis |
-|-----|------------|
-| **Predmet** | Kratki naslov riješenog problema |
-| **Broj** | Jedinstveni identifikator prijave |
-| **[Područje](../Upravljanje/Podrucja.md)** | Područje kojem prijava pripada |
-| **Kanal** | Izvor prijave (**Internet**, **Telefon**, **E-mail**) |
-| **Autor** | Korisnik koji je stvorio prijavu |
-| **Dodijeljeno** | Korisnik koji je obradio prijavu |
-| **[Oznake](Prijave.md#shema)** | Oznake za razvrstavanje |
-| **Prioritet** | Razina prioriteta prijave (**Nizak**, **Uobičajen**, **Visok**) |
-| **Kreirano** | Vremenska oznaka stvaranja prijave |
-| **Aktiviran** | Vremenska oznaka kada je prijava postala aktivna |
-| **Riješeno** | Vremenska oznaka kada je prijava riješena |
 
 ## Popis riješenih prijava
 
@@ -71,6 +55,22 @@ Kada se prijava ponovno otvori:
 - uklanja se s popisa **Riješene prijave**
 - ponovno se pojavljuje na ekranu [**Prijave**](Prijave.md)
 - njezin se status ažurira u skladu s odabirom
+
+## Polja
+
+| Polje | Opis |
+|-----|------------|
+| **Predmet** | Kratki naslov riješenog problema |
+| **Broj** | Jedinstveni identifikator prijave |
+| **[Područje](../Upravljanje/Podrucja.md)** | Područje kojem prijava pripada |
+| **Kanal** | Izvor prijave (**Internet**, **Telefon**, **E-mail**) |
+| **Autor** | Korisnik koji je stvorio prijavu |
+| **Dodijeljeno** | Korisnik koji je obradio prijavu |
+| **[Oznake](Prijave.md#polja)** | Oznake za razvrstavanje |
+| **Prioritet** | Razina prioriteta prijave (**Nizak**, **Uobičajen**, **Visok**) |
+| **Kreirano** | Vremenska oznaka stvaranja prijave |
+| **Aktiviran** | Vremenska oznaka kada je prijava postala aktivna |
+| **Riješeno** | Vremenska oznaka kada je prijava riješena |
 
 ## Izbornik
 

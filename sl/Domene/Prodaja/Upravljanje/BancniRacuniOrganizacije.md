@@ -14,15 +14,6 @@ Za dostop do tega zaslona pojdite na **Prodaja / Šifranti / Bančni računi org
 > **Predpogoji**  
 > Pred upravljanjem bančnih računov zagotovite, da je šifrant [**Banke**](../../../Skupno/Upravljanje/BancniRacuni.md) pravilno nastavljen.
 
-## Shema
-
-| Polje | Opis |
-|------|------|
-| [**Banka**](../../../Skupno/Upravljanje/BancniRacuni.md) | Banka, pri kateri je odprt račun (obvezno). |
-| **IBAN** | Mednarodna številka bančnega računa (obvezno). |
-| **Aktiven** | Določa, ali je račun na voljo za uporabo v dokumentih (privzeto označeno). |
-| **Uporabljaj IBAN masko** | Določa, ali se IBAN prikazuje in vnaša z vnosno masko za boljšo berljivost. |
-
 ## Upravljanje
 
 ### Seznam bančnih računov
@@ -34,6 +25,15 @@ Zaslon prikazuje seznam bančnih računov. Na levi strani lahko račune filtrira
 ![Bančni računi organizacije](../Images/OrganizationBankAccountsSL.png "Seznam bančnih računov organizacije")
 
 S klikom na IBAN številko odprete urejanje izbranega bančnega računa.
+
+## Polja
+
+| Polje | Opis |
+|------|------|
+| [**Banka**](../../../Skupno/Upravljanje/BancniRacuni.md) | Banka, pri kateri je odprt račun (obvezno). |
+| **IBAN** | Mednarodna številka bančnega računa (obvezno). |
+| **Aktiven** | Določa, ali je račun na voljo za uporabo v dokumentih (privzeto označeno). |
+| **Uporabljaj IBAN masko** | Določa, ali se IBAN prikazuje in vnaša z vnosno masko za boljšo berljivost. |
 
 ## Dejanja
 

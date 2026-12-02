@@ -1,7 +1,7 @@
 <!-- app_route: /management/contacts/companies -->
 <!-- app_label: Kontakti -->
 <!-- app_navigation_hint: Otvorite **Poslovni imenik**, zatim otvorite **Kontakti** za odgovarajući zapis. -->
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/hr/Zajednicko/Upravljanje/Kontakti.md -->
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Zajednicko/Upravljanje/Kontakti/ -->
 <!-- canonical_source_title: Kontakti -->
 
 # Kontakti
@@ -14,7 +14,15 @@ Svaki kontakt sadrži **Naziv radnog mjesta**, koji se odabire iz šifrarnika [*
 
 ![Kartica Kontakti](../Images/ContactsButtonHR.png "Kartica Kontakti")
 
-## Shema
+## Popis
+
+Popis **Kontakata** prikazuje sve kontakte povezane s odabranim zapisom u **Poslovnom imeniku**.
+
+![Popis kontakata](../Images/ContactsListHR.png "Popis kontakata")
+
+Pomoću filtara na lijevoj strani (**Aktivan / Neaktivan**) možete prikazati samo aktivne ili neaktivne kontakte.
+
+## Polja
 
 | Polje | Opis |
 |-------|------|
@@ -28,14 +36,6 @@ Svaki kontakt sadrži **Naziv radnog mjesta**, koji se odabire iz šifrarnika [*
 | **Oznake** | Oznake za grupiranje i filtriranje kontakata. |
 | **Aktivan** | Označava može li se kontakt koristiti u dokumentima. |
 
-## Popis
-
-Popis **Kontakata** prikazuje sve kontakte povezane s odabranim zapisom u **Poslovnom imeniku**.
-
-![Popis kontakata](../Images/ContactsListHR.png "Popis kontakata")
-
-Pomoću filtara na lijevoj strani (**Aktivan / Neaktivan**) možete prikazati samo aktivne ili neaktivne kontakte.
-
 ## Radnje
 
 ### Dodati novi kontakt
@@ -47,7 +47,7 @@ Za dodavanje novog kontakta:
 3. Kliknite **Dodaj** za spremanje novog kontakta ili **Poništi** za povratak na popis bez spremanja.
 
 > [!NOTE]
-> Više informacija o pojedinim poljima nalazi se u odjeljku [**Shema**](#shema).
+> Više informacija o pojedinim poljima nalazi se u odjeljku [**Polja**](#polja).
 
 ![Novi kontakt](../Images/ContactsNewHR.png "Novi kontakt")
 

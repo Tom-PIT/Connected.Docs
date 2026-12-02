@@ -11,17 +11,6 @@ Za dostop do **Opomnikov** pojdite na **Viri / Opomniki** v [navigaciji](../../.
 
 ![Koledar opomnikov](../Images/RemindersCalendarSL.png)
 
-## Shema
-
-Pri ustvarjanju ali urejanju opomnika se uporabljajo naslednja polja:
-
-| Polje | Opis |
-|------|------|
-| **Datum opomnika** | Ciljni datum in čas, na katerega se opomnik nanaša (na primer rok, datum poteka ali načrtovan dogodek). |
-| **Kategorija** | Razvrstitev opomnika, izbrana iz vnaprej definiranih [kategorij opomnikov](../Upravljanje/KategorijeOpomnikov.md). |
-| **Uporabniki** | Uporabniki, ki bodo prejeli obvestilo opomnika. |
-| **Zamik opomnika (Meseci, Dnevi, Ure, Minute)** | Časovni zamik, ki določa, **koliko časa pred datumom opomnika** se sproži obvestilo. |
-
 ## Koledarski pogled opomnikov
 
 Opomniki so prikazani v **mesečnem koledarskem pogledu**.
@@ -39,6 +28,17 @@ Premik kazalca nad opomnik prikaže informativni namig z:
 - nastavitvijo zamika.
 
 ![Podrobnosti opomnika ob prehodu](../Images/RemindersCalendarHoverSL.png)
+
+## Polja
+
+Pri ustvarjanju ali urejanju opomnika se uporabljajo naslednja polja:
+
+| Polje | Opis |
+|------|------|
+| **Datum opomnika** | Ciljni datum in čas, na katerega se opomnik nanaša (na primer rok, datum poteka ali načrtovan dogodek). |
+| **Kategorija** | Razvrstitev opomnika, izbrana iz vnaprej definiranih [kategorij opomnikov](../Upravljanje/KategorijeOpomnikov.md). |
+| **Uporabniki** | Uporabniki, ki bodo prejeli obvestilo opomnika. |
+| **Zamik opomnika (Meseci, Dnevi, Ure, Minute)** | Časovni zamik, ki določa, **koliko časa pred datumom opomnika** se sproži obvestilo. |
 
 ## Dejanja
 

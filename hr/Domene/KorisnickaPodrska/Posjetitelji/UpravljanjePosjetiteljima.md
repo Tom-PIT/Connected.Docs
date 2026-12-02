@@ -1,6 +1,6 @@
 <!-- app_route: /customers/visitors/management -->
 <!-- app_label: Upravljanje posjetiteljima -->
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/hr/Domene/KorisnickaPodrska/Posjetitelji/UpravljanjePosjetiteljima.md -->
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/KorisnickaPodrska/Posjetitelji/UpravljanjePosjetiteljima/ -->
 <!-- canonical_source_title: Upravljanje posjetiteljima -->
 
 # Upravljanje posjetiteljima
@@ -10,22 +10,6 @@ Ekran **Upravljanje posjetiteljima** služi za stvaranje i praćenje zapisa o po
 Svaka posjeta prolazi jasno definirani životni ciklus, od najave do završetka ili otkazivanja.
 
 Do ovog ekrana dolazite tako da u [navigaciji](../../../Zajednicko/UI/Navigacija.md) odaberete **Korisnička podrška / Posjetitelji / Upravljanje posjetiteljima**.
-
-## Shema
-
-| Polje | Opis |
-|------|-------------|
-| **Status** | Trenutni status posjete: Najavljeni, Na lokaciji, Dovršeni ili Otkazani. |
-| **Autor** | Korisnik koji je stvorio zapis o posjeti. |
-| **Planirano vrijeme dolaska** | Planirani datum i vrijeme posjete. |
-| **Stvarno vrijeme dolaska** | Stvarni datum i vrijeme kada je posjetitelj stigao. |
-| **Posjetitelj** | Ime posjetitelja (obavezno). |
-| **Email** | Adresa e-pošte posjetitelja. |
-| **Telefon** | Broj telefona posjetitelja. |
-| **Poduzeće** | Tvrtka koju posjetitelj predstavlja. |
-| **Lokacije** | Lokacije koje se posjećuju, preuzete iz šifrarnika [**Organizacijske jedinice**](../../Proizvodnja/Upravljanje/OrganizacijskeJedinice.md). |
-| **Vodič** | Interna osoba odgovorna za posjetitelja. |
-| **Potpis** | Izjava posjetitelja, potvrda i potpis, dostupni u načinu uređivanja. Tekst izjave može se konfigurirati u postavkama sustava. |
 
 ## Prikaz popisa i filteri
 
@@ -61,6 +45,22 @@ Posjeta prolazi kroz sljedeće statuse:
 - **Na lokaciji** – posjetitelj je stigao na lokaciju
 - **Dovršeni** – posjeta je završila
 - **Otkazani** – posjeta je otkazana i nije se dogodila
+
+## Polja
+
+| Polje | Opis |
+|------|-------------|
+| **Status** | Trenutni status posjete: Najavljeni, Na lokaciji, Dovršeni ili Otkazani. |
+| **Autor** | Korisnik koji je stvorio zapis o posjeti. |
+| **Planirano vrijeme dolaska** | Planirani datum i vrijeme posjete. |
+| **Stvarno vrijeme dolaska** | Stvarni datum i vrijeme kada je posjetitelj stigao. |
+| **Posjetitelj** | Ime posjetitelja (obavezno). |
+| **Email** | Adresa e-pošte posjetitelja. |
+| **Telefon** | Broj telefona posjetitelja. |
+| **Poduzeće** | Tvrtka koju posjetitelj predstavlja. |
+| **Lokacije** | Lokacije koje se posjećuju, preuzete iz šifrarnika [**Organizacijske jedinice**](../../Proizvodnja/Upravljanje/OrganizacijskeJedinice.md). |
+| **Vodič** | Interna osoba odgovorna za posjetitelja. |
+| **Potpis** | Izjava posjetitelja, potvrda i potpis, dostupni u načinu uređivanja. Tekst izjave može se konfigurirati u postavkama sustava. |
 
 ## Dodavanje nove posjete
 

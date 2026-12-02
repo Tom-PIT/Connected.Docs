@@ -13,7 +13,26 @@ When items are loaned, they become **reserved** and unavailable for other operat
 
 To access Loans, go to **Logistics / Documents / Loans** in the [navigation](../../../Common/UI/Navigation.md).
 
-## Schema
+## List of loan documents
+
+The Loans page displays all loan documents. You can search for a specific document using the search bar or narrow the list with the left-side filters:
+
+- **Document dates**
+- **View:**  
+  - *Drafts* — documents not yet published  
+  - *Committed* — published and finalized documents  
+- **Author**
+- **Warehouse**
+
+A color indicator shows status:  
+- **Green** — committed  
+- **Gray** — draft
+
+Click any loan to open and review its details.
+
+![Loans list](../Images/LoansList.png "Loans list")
+
+## Fields
 
 <details open markdown="1">
 <summary><strong>Document</strong></summary>
@@ -40,25 +59,6 @@ To access Loans, go to **Logistics / Documents / Loans** in the [navigation](../
 | **Quantity (pc)** | Quantity being loaned. Must be edited before saving. |
 
 </details>
-
-## List of loan documents
-
-The Loans page displays all loan documents. You can search for a specific document using the search bar or narrow the list with the left-side filters:
-
-- **Document dates**
-- **View:**  
-  - *Drafts* — documents not yet published  
-  - *Committed* — published and finalized documents  
-- **Author**
-- **Warehouse**
-
-A color indicator shows status:  
-- **Green** — committed  
-- **Gray** — draft
-
-Click any loan to open and review its details.
-
-![Loans list](../Images/LoansList.png "Loans list")
 
 ## Actions
 

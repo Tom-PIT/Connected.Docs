@@ -24,7 +24,28 @@ Proforma invoices are used as an intermediate step when confirming commercial te
 
 A committed proforma invoice is informational and does not affect financial or stock balances.
 
-## Schema
+## Management
+
+Proforma invoices can have **Draft** and **Committed** states.
+
+### List view
+
+The list can be filtered by:
+- **Document dates**
+- **View** (Draft / Committed)
+- **Customer**
+
+Each row shows:
+- Customer name  
+- Document code  
+- Document date  
+- Document amount  
+
+![Proforma invoice list](../Images/ProformaInvoiceList.png "Proforma invoice list")
+
+Drafts can be edited; committed proforma invoices are final unless reversed.
+
+## Fields
 
 <details open markdown="1">
 <summary><strong>Document</strong></summary>
@@ -40,7 +61,7 @@ A committed proforma invoice is informational and does not affect financial or s
 | **Reference number** | Reference number based on the selected reference type. |
 | **[Organization bank account](../Management/OrganizationBankAccounts.md)** | Bank account displayed on the document (mandatory). |
 | **[Cost center](../../../Common/Management/CostCenters.md)** | Optional allocation to a cost center. |
-| **Purpose code** | Optional description of the document's purpose. |
+| **Purpose code** | Optional description of the document’s purpose. |
 | **Rebate** | Overall rebate applied to the total amount. |
 | **Content top** | Introductory text from [**Predefined texts**](../../../Common/Management/PredefinedTexts.md). |
 | **Content bottom** | Closing or legal text from [**Predefined texts**](../../../Common/Management/PredefinedTexts.md). |
@@ -102,27 +123,6 @@ A committed proforma invoice is informational and does not affect financial or s
 | **Intrastat – Statistical value** | Declared statistical value of goods for Intrastat reporting. |
 
 </details>
-
-## Management
-
-Proforma invoices can have **Draft** and **Committed** states.
-
-### List view
-
-The list can be filtered by:
-- **Document dates**
-- **View** (Draft / Committed)
-- **Customer**
-
-Each row shows:
-- Customer name  
-- Document code  
-- Document date  
-- Document amount  
-
-![Proforma invoice list](../Images/ProformaInvoiceList.png "Proforma invoice list")
-
-Drafts can be edited; committed proforma invoices are final unless reversed.
 
 ## Actions
 

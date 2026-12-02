@@ -14,37 +14,6 @@ Za dostop do tega zaslona pojdite na **Računovodstvo / Glavna knjiga / Dvostavn
 > Temeljnice se običajno ustvarijo **samodejno** iz drugih dokumentov (na primer izdanih ali prejetih računov, premikov zaloge, inventur ali prilagoditev zaloge).  
 > Možno je tudi **ročno ustvarjanje in urejanje** temeljnic za popravke in prilagoditve.
 
-## Shema
-
-<details open markdown="1">
-<summary><strong>Dokument</strong></summary>
-
-| Polje | Opis |
-|------|------|
-| [**Šifra**](../../../Skupno/UI/SifreDokumentov.md) | Sistemsko generirana enolična oznaka temeljnice. |
-| **Datum temeljnice** | Datum, na katerega se temeljnica knjiži v glavno knjigo. |
-| **Opis** | Neobvezen opis temeljnice. |
-| [**Tip dokumenta**](../Upravljanje/GlavnaKnjiga/TipiDokumentov.md) | Razvrstitev temeljnice (npr. splošna temeljnica, premik zaloge). |
-| [**Predloga**](../Upravljanje/GlavnaKnjiga/PredlogeZaTemeljnice.md) | Neobvezna predloga za predizpolnitev postavk temeljnice. |
-
-</details>
-
-<details markdown="1">
-<summary><strong>Postavke</strong></summary>
-
-| Polje | Opis |
-|------|------|
-| [**Konto**](../Upravljanje/GlavnaKnjiga/Konti.md) | Konto glavne knjige, na katerega se knjiži postavka. |
-| **Smer knjiženja** | Določa, ali gre za **Debet** ali **Kredit**. |
-| **Znesek** | Denarni znesek knjižbe. |
-| **Datum knjiženja** | Datum, uporabljen za posamezno postavko. |
-| **Opis** | Opis ali referenca postavke. |
-
-</details>
-
-> [!NOTE]
-> Vsaka temeljnica mora vsebovati **vsaj eno debetno in eno kreditno postavko**, skupni znesek debeta pa mora biti **enak** skupnemu znesku kredita.
-
 ## Upravljanje
 
 ### Seznam
@@ -84,6 +53,37 @@ Temeljnice so lahko v enem izmed naslednjih stanj:
 
 Osnutkov z neusklajenim debetom in kreditom **ni mogoče objaviti**.  
 Pred objavo mora sistem preveriti, da se zneska ujemata.
+
+## Polja
+
+<details open markdown="1">
+<summary><strong>Dokument</strong></summary>
+
+| Polje | Opis |
+|------|------|
+| [**Šifra**](../../../Skupno/UI/SifreDokumentov.md) | Sistemsko generirana enolična oznaka temeljnice. |
+| **Datum temeljnice** | Datum, na katerega se temeljnica knjiži v glavno knjigo. |
+| **Opis** | Neobvezen opis temeljnice. |
+| [**Tip dokumenta**](../Upravljanje/GlavnaKnjiga/TipiDokumentov.md) | Razvrstitev temeljnice (npr. splošna temeljnica, premik zaloge). |
+| [**Predloga**](../Upravljanje/GlavnaKnjiga/PredlogeZaTemeljnice.md) | Neobvezna predloga za predizpolnitev postavk temeljnice. |
+
+</details>
+
+<details markdown="1">
+<summary><strong>Postavke</strong></summary>
+
+| Polje | Opis |
+|------|------|
+| [**Konto**](../Upravljanje/GlavnaKnjiga/Konti.md) | Konto glavne knjige, na katerega se knjiži postavka. |
+| **Smer knjiženja** | Določa, ali gre za **Debet** ali **Kredit**. |
+| **Znesek** | Denarni znesek knjižbe. |
+| **Datum knjiženja** | Datum, uporabljen za posamezno postavko. |
+| **Opis** | Opis ali referenca postavke. |
+
+</details>
+
+> [!NOTE]
+> Vsaka temeljnica mora vsebovati **vsaj eno debetno in eno kreditno postavko**, skupni znesek debeta pa mora biti **enak** skupnemu znesku kredita.
 
 ## Dejanja
 

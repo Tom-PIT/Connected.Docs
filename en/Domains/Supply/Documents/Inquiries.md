@@ -29,25 +29,6 @@ flowchart LR
 > Inquiries are not mandatory — Supply orders can also be created directly without a prior inquiry. Your organization may follow all steps or only some of them, depending on the purchasing process.
 
 
-## Schema
-
-| Field | Description |
-|-------|-------------|
-| [**Code**](../../../Common/UI/DocumentCodes.md) | System-generated identifier of the inquiry. |
-| **Vendor** | Vendor receiving the inquiry, selected from the [**Business directory**](../../../Common/Management/BusinessDirectory.md) (mandatory). |
-| **Document date** | Date when the inquiry is created. |
-| **Validity date** | Deadline by which the inquiry is valid (similar to an expiration date). |
-| **Details** | List of requested materials or services (mandatory). |
-
-### Detail fields
-
-| Field | Description |
-|--------|-------------|
-| **[Material](../../Assets/Materials/README.md)** | Material for which information is requested. |
-| **Validity date** | Expected or proposed delivery date. |
-| **Quantity** | Requested quantity of the selected material. |
-| **Supplier code** | Vendor’s internal material reference code (optional). |
-
 ## Management
 
 ### Document states
@@ -88,6 +69,25 @@ Filters on the left help narrow down results by:
 - Search bar  
 
 These filters allow quick navigation through vendor requests across different statuses and time periods.
+
+## Fields
+
+| Field | Description |
+|-------|-------------|
+| [**Code**](../../../Common/UI/DocumentCodes.md) | System-generated identifier of the inquiry. |
+| **Vendor** | Vendor receiving the inquiry, selected from the [**Business directory**](../../../Common/Management/BusinessDirectory.md) (mandatory). |
+| **Document date** | Date when the inquiry is created. |
+| **Validity date** | Deadline by which the inquiry is valid (similar to an expiration date). |
+| **Details** | List of requested materials or services (mandatory). |
+
+### Detail fields
+
+| Field | Description |
+|--------|-------------|
+| **[Material](../../Assets/Materials/README.md)** | Material for which information is requested. |
+| **Validity date** | Expected or proposed delivery date. |
+| **Quantity** | Requested quantity of the selected material. |
+| **Supplier code** | Vendor’s internal material reference code (optional). |
 
 ## Actions
 

@@ -19,14 +19,6 @@ Stran **Zahteve** planerjem omogoča:
 
 Do strani dostopate prek **Proizvodnja / Zahteve** v [navigaciji](../../../Skupno/UI/Navigacija.md).
 
-## Shema
-
-| Stolpec | Opis |
-|--------|------|
-| **Zahteva** | Naziv in šifra materiala. Posamezen material lahko razširite za ogled operacij, ki ga porabljajo. |
-| **Količina** | Prikazani sta dve vrednosti:<br>• **Količina v intervalu** — potrebna količina v izbranem časovnem obdobju (zgornja vrednost)<br>• **Skupna količina** — celotna planirana poraba za vse operacije, ki uporabljajo ta material (spodnja vrednost) |
-| **Zaloga** | Trenutna razpoložljiva zaloga. Če sta v filtrih izbrana skladišče ali skladiščna lokacija, je prikazana samo zaloga v tem skladišču oziroma na tej lokaciji (vključno s podrejenimi lokacijami).<br>• Če je zaloge manj, kot je zahtevano, je vrednost prikazana **oranžno**, če je zaloga **0**, pa **rdeče** (glejte [Barvna koda](#barvna-koda)).<br>• Klik na ikono **+** odpre okno za ustvarjanje **novega nabavnega naloga**. |
-
 ## Seznam zahtev
 
 Vsaka vrstica predstavlja **zahtevo po materialu**, izračunano na podlagi vhodov, definiranih v procesih in proizvodnih nalogih.
@@ -66,6 +58,14 @@ Sistem prikaže številke porabe z barvno kodo:
 - **Rdeče** – zaloga je **0**.
 - **Oranžno** – če je zaloga manjša od potreb.
 - **Črno** – če je zaloga zadostna za pokritje porabe.
+
+## Polja
+
+| Stolpec | Opis |
+|--------|------|
+| **Zahteva** | Naziv in šifra materiala. Posamezen material lahko razširite za ogled operacij, ki ga porabljajo. |
+| **Količina** | Prikazani sta dve vrednosti:<br>• **Količina v intervalu** — potrebna količina v izbranem časovnem obdobju (zgornja vrednost)<br>• **Skupna količina** — celotna planirana poraba za vse operacije, ki uporabljajo ta material (spodnja vrednost) |
+| **Zaloga** | Trenutna razpoložljiva zaloga. Če sta v filtrih izbrana skladišče ali skladiščna lokacija, je prikazana samo zaloga v tem skladišču oziroma na tej lokaciji (vključno s podrejenimi lokacijami).<br>• Če je zaloge manj, kot je zahtevano, je vrednost prikazana **oranžno**, če je zaloga **0**, pa **rdeče** (glejte [Barvna koda](#barvna-koda)).<br>• Klik na ikono **+** odpre okno za ustvarjanje **novega nabavnega naloga**. |
 
 ## Ustvariti nabavni nalog
 

@@ -27,17 +27,6 @@ A depreciation group:
 
 Depreciation groups do not represent assets themselves. They are configuration entries that standardize depreciation behavior.
 
-## Schema
-
-| Field                     | Description                                                          |
-| ------------------------- | -------------------------------------------------------------------- |
-| **Code**                      | Technical identifier of the depreciation group.                      |
-| **Name**                      | Descriptive name of the depreciation group.                          |
-| **Depreciation rate (%)**     | Annual depreciation rate expressed as a percentage.                  |
-| **Purchase value account**    | Account used to record the original purchase value of the asset.     |
-| **Value correction account**  | Account used to accumulate depreciation amounts (value corrections). |
-| **Depreciation cost account** | Expense account used to record depreciation costs.                   |
-
 ## List view
 
 The list view displays all defined depreciation groups.
@@ -50,6 +39,17 @@ Each row shows:
 * **Depreciation rate**
 
 Click a depreciation group to open it in edit mode.
+
+## Fields
+
+| Field                     | Description                                                          |
+| ------------------------- | -------------------------------------------------------------------- |
+| **Code**                      | Technical identifier of the depreciation group.                      |
+| **Name**                      | Descriptive name of the depreciation group.                          |
+| **Depreciation rate (%)**     | Annual depreciation rate expressed as a percentage.                  |
+| **Purchase value account**    | Account used to record the original purchase value of the asset.     |
+| **Value correction account**  | Account used to accumulate depreciation amounts (value corrections). |
+| **Depreciation cost account** | Expense account used to record depreciation costs.                   |
 
 ## Actions
 
@@ -83,7 +83,7 @@ Click **Save** to apply changes or **Cancel** to discard the entry.
 
 ## Practical examples
 
-The following example illustrate a typical depreciation group. Let's imagine a company that needs to define a depreciation group for its production machinery, which has an expected useful life of 10 years. 
+The following example illustrate a typical depreciation group. Let’s imagine a company that needs to define a depreciation group for its production machinery, which has an expected useful life of 10 years. 
 
 ### Machinery – 10 years
 

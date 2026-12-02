@@ -1,6 +1,6 @@
 <!-- app_route: /management/ledger/document-types -->
 <!-- app_label: Tipovi dokumenata -->
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/hr/Domene/Racunovodstvo/Upravljanje/GlavnaKnjiga/TipoviDokumenata.md -->
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/Racunovodstvo/Upravljanje/GlavnaKnjiga/TipoviDokumenata/ -->
 <!-- canonical_source_title: Tipovi dokumenata -->
 
 # Tipovi dokumenata
@@ -10,14 +10,6 @@
 Tipovi dokumenata obvezna su konfiguracija glavne knjige. Na njih se pozivaju temeljnice, a sustav ih koristi za grupiranje knjiženja, primjenu pravila knjiženja te za izvještavanje i reviziju.
 
 Ovom ekranu pristupate odabirom **Računovodstvo / Glavna knjiga / Upravljanje / Tipovi dokumenata** u [navigaciji](../../../../Zajednicko/UI/Navigacija.md).
-
-## Shema
-
-| Polje | Opis |
-|------|-------------|
-| **Oznaka** | Tehnički identifikator tipa dokumenta. Sustav ga interno koristi, a na njega se pozivaju temeljnice. |
-| **Ime** | Čitljiv naziv koji opisuje namjenu tipa dokumenta. |
-| **Aktivan** | Pokazuje može li se tip dokumenta odabrati pri stvaranju novih dokumenata. |
 
 ## Popis
 
@@ -34,6 +26,14 @@ Neaktivni tipovi dokumenata čuvaju se radi dosljednosti povijesnih podataka, al
 
 > [!NOTE]
 > Nazivi tipova na slici (npr. *General journal*, *Sales document*) podaci su aplikacije i prikazuju se na engleskom jeziku.
+
+## Polja
+
+| Polje | Opis |
+|------|-------------|
+| **Oznaka** | Tehnički identifikator tipa dokumenta. Sustav ga interno koristi, a na njega se pozivaju temeljnice. |
+| **Ime** | Čitljiv naziv koji opisuje namjenu tipa dokumenta. |
+| **Aktivan** | Pokazuje može li se tip dokumenta odabrati pri stvaranju novih dokumenata. |
 
 ## Radnje
 
