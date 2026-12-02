@@ -1718,6 +1718,8 @@
       
         
       
+        
+      
     
     
     
@@ -2048,14 +2050,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../Production/Management/ProcessImport/" class="md-nav__link">
+      <a href="../../../Production/Management/Processes/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Process import
+    Processes
   
 
     
@@ -2076,14 +2078,42 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../Production/Management/Processes/" class="md-nav__link">
+      <a href="../../../Production/Management/ProcessCreate/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Processes
+    How to create a process
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../Production/Management/ProcessImport/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Process import
   
 
     
@@ -12456,6 +12486,8 @@
       
         
       
+        
+      
     
     
     
@@ -12842,6 +12874,62 @@
   
   
     <li class="md-nav__item">
+      <a href="../../../../../sl/Domene/Proizvodnja/Upravljanje/ProcesUstvarjanje/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Kako ustvariti proces
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../sl/Domene/Proizvodnja/Upravljanje/UvozProcesov/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Uvoz procesov
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../../../../sl/Domene/Proizvodnja/Upravljanje/SistematizacijaDelovnihMest/" class="md-nav__link">
         
   
@@ -12906,34 +12994,6 @@
     
   
     Stvarni viri
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../../sl/Domene/Proizvodnja/Upravljanje/UvozProcesov/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Uvoz procesov
   
 
     
@@ -23788,6 +23848,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../../../../../hr/Domene/Proizvodnja/Upravljanje/UvozProcesa/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Uvoz procesa
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../../../../hr/Domene/Proizvodnja/Upravljanje/SistematizacijaRadnihMjesta/" class="md-nav__link">
         
   
@@ -23852,34 +23940,6 @@
     
   
     Troškovi operacije
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../../hr/Domene/Proizvodnja/Upravljanje/UvozProcesa/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Uvoz procesa
   
 
     
@@ -33160,17 +33220,6 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#schema" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Schema
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#list-view" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -33195,6 +33244,17 @@
         
       </ul>
     </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fields" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Fields
+      
+    </span>
+  </a>
   
 </li>
       
@@ -33301,7 +33361,21 @@
 <h1 id="project-management">Project Management<a class="headerlink" href="#project-management" title="Permanent link">&para;</a></h1>
 <p>Project management is used to <strong>create, configure, and maintain projects</strong> in TomPIT. Projects define a structured container for tasks, timelines, responsibilities, and progress tracking, and can be visualized using <strong>Kanban boards</strong>.</p>
 <p>To access project management, go to <strong>Projects / Management / Projects</strong> in the <a href="../../../../Common/UI/Navigation/">navigation</a>.</p>
-<h2 id="schema">Schema<a class="headerlink" href="#schema" title="Permanent link">&para;</a></h2>
+<h2 id="list-view">List view<a class="headerlink" href="#list-view" title="Permanent link">&para;</a></h2>
+<p><img alt="Projects Management Overview" src="../../Images/ProjectsManagementList.png" title="Projects management overview" /></p>
+<p>The Projects list displays all projects created in the system. Each row shows:
+- <strong>Project code and name</strong>
+- <strong>Planned date range</strong>
+- Assigned <strong>tags</strong>
+- Access to <strong>Kanban board columns</strong> configuration
+- Access to <strong>project management</strong> (edit screen)</p>
+<p><img alt="Projects Management List" src="../../Images/ProjectsManagementListLineDetail.png" title="Projects list item" /></p>
+<h3 id="filters">Filters<a class="headerlink" href="#filters" title="Permanent link">&para;</a></h3>
+<p>On the left side of the list, you can filter projects by:
+- <strong>Customer</strong> (dropdown)
+- <strong>Project manager</strong> (dropdown)</p>
+<p>The search field allows filtering by project code or name.</p>
+<h2 id="fields">Fields<a class="headerlink" href="#fields" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
 <tr>
@@ -33352,24 +33426,10 @@
 </tr>
 </tbody>
 </table>
-<h2 id="list-view">List view<a class="headerlink" href="#list-view" title="Permanent link">&para;</a></h2>
-<p><img alt="Projects Management Overview" src="../../Images/ProjectsManagementList.png" title="Projects management overview" /></p>
-<p>The Projects list displays all projects created in the system. Each row shows:
-- <strong>Project code and name</strong>
-- <strong>Planned date range</strong>
-- Assigned <strong>tags</strong>
-- Access to <strong>Kanban board columns</strong> configuration
-- Access to <strong>project management</strong> (edit screen)</p>
-<p><img alt="Projects Management List" src="../../Images/ProjectsManagementListLineDetail.png" title="Projects list item" /></p>
-<h3 id="filters">Filters<a class="headerlink" href="#filters" title="Permanent link">&para;</a></h3>
-<p>On the left side of the list, you can filter projects by:
-- <strong>Customer</strong> (dropdown)
-- <strong>Project manager</strong> (dropdown)</p>
-<p>The search field allows filtering by project code or name.</p>
 <h2 id="actions">Actions<a class="headerlink" href="#actions" title="Permanent link">&para;</a></h2>
 <h3 id="create-a-new-project">Create a new project<a class="headerlink" href="#create-a-new-project" title="Permanent link">&para;</a></h3>
 <p>Click the <a href="../../../../Common/UI/ActionButton/">action button</a> to create a new project.</p>
-<p>When creating or editing a project, the fields described in the <a href="#schema"><strong>Schema</strong></a> section above are available.</p>
+<p>When creating or editing a project, the fields described in the <a href="#fields"><strong>Fields</strong></a> section are available.</p>
 <p><img alt="Add Project" src="../../Images/ProjectsManagementNew.png" title="Add project" /></p>
 <p>Click <strong>Create</strong> to save the project.</p>
 <h3 id="edit-a-project">Edit a project<a class="headerlink" href="#edit-a-project" title="Permanent link">&para;</a></h3>

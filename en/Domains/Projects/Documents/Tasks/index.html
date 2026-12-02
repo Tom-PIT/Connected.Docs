@@ -1718,6 +1718,8 @@
       
         
       
+        
+      
     
     
     
@@ -2048,14 +2050,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../Production/Management/ProcessImport/" class="md-nav__link">
+      <a href="../../../Production/Management/Processes/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Process import
+    Processes
   
 
     
@@ -2076,14 +2078,42 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../Production/Management/Processes/" class="md-nav__link">
+      <a href="../../../Production/Management/ProcessCreate/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Processes
+    How to create a process
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../Production/Management/ProcessImport/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Process import
   
 
     
@@ -12456,6 +12486,8 @@
       
         
       
+        
+      
     
     
     
@@ -12842,6 +12874,62 @@
   
   
     <li class="md-nav__item">
+      <a href="../../../../../sl/Domene/Proizvodnja/Upravljanje/ProcesUstvarjanje/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Kako ustvariti proces
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../sl/Domene/Proizvodnja/Upravljanje/UvozProcesov/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Uvoz procesov
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../../../../sl/Domene/Proizvodnja/Upravljanje/SistematizacijaDelovnihMest/" class="md-nav__link">
         
   
@@ -12906,34 +12994,6 @@
     
   
     Stvarni viri
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../../sl/Domene/Proizvodnja/Upravljanje/UvozProcesov/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Uvoz procesov
   
 
     
@@ -23788,6 +23848,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../../../../../hr/Domene/Proizvodnja/Upravljanje/UvozProcesa/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Uvoz procesa
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../../../../hr/Domene/Proizvodnja/Upravljanje/SistematizacijaRadnihMjesta/" class="md-nav__link">
         
   
@@ -23852,34 +23940,6 @@
     
   
     Troškovi operacije
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../../hr/Domene/Proizvodnja/Upravljanje/UvozProcesa/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Uvoz procesa
   
 
     
@@ -33160,17 +33220,6 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#schema" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Schema
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#tasks-list" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -33195,6 +33244,17 @@
         
       </ul>
     </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fields" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Fields
+      
+    </span>
+  </a>
   
 </li>
       
@@ -33353,7 +33413,34 @@
 It is used by both managers and workers to track progress, open individual tasks, and record work.</p>
 <p>Tasks always belong to a <strong>project</strong> and cannot exist independently.</p>
 <p>To access the Tasks screen, navigate to <strong>Projects / Tasks</strong> in the <a href="../../../../Common/UI/Navigation/">navigation</a>.</p>
-<h2 id="schema">Schema<a class="headerlink" href="#schema" title="Permanent link">&para;</a></h2>
+<h2 id="tasks-list">Tasks list<a class="headerlink" href="#tasks-list" title="Permanent link">&para;</a></h2>
+<p>The list shows tasks across all projects that match the selected filters.</p>
+<p><img alt="Tasks list" src="../../Images/TasksList.png" title="Tasks list" /></p>
+<p>Each task card displays:
+- <strong>Task name</strong>
+- <strong>Customer</strong>
+- <strong>Project</strong>
+- <strong>Current status</strong></p>
+<p>Click a task to open its <strong>task detail view</strong>.</p>
+<h3 id="filters">Filters<a class="headerlink" href="#filters" title="Permanent link">&para;</a></h3>
+<p>The left panel allows filtering tasks by:</p>
+<ul>
+<li><strong>Status</strong></li>
+<li>Pending</li>
+<li>Active</li>
+<li>Closed</li>
+<li><strong>Responsibility</strong></li>
+<li>Assigned</li>
+<li>Open</li>
+<li><strong>Assigned</strong></li>
+<li><strong>Project</strong></li>
+<li><strong>Dates</strong></li>
+<li><strong>Tag</strong></li>
+<li><strong>Customer</strong></li>
+<li><strong>Project manager</strong></li>
+</ul>
+<p>Filters can be combined to quickly narrow down relevant tasks.</p>
+<h2 id="fields">Fields<a class="headerlink" href="#fields" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
 <tr>
@@ -33412,33 +33499,6 @@ It is used by both managers and workers to track progress, open individual tasks
 </tr>
 </tbody>
 </table>
-<h2 id="tasks-list">Tasks list<a class="headerlink" href="#tasks-list" title="Permanent link">&para;</a></h2>
-<p>The list shows tasks across all projects that match the selected filters.</p>
-<p><img alt="Tasks list" src="../../Images/TasksList.png" title="Tasks list" /></p>
-<p>Each task card displays:
-- <strong>Task name</strong>
-- <strong>Customer</strong>
-- <strong>Project</strong>
-- <strong>Current status</strong></p>
-<p>Click a task to open its <strong>task detail view</strong>.</p>
-<h3 id="filters">Filters<a class="headerlink" href="#filters" title="Permanent link">&para;</a></h3>
-<p>The left panel allows filtering tasks by:</p>
-<ul>
-<li><strong>Status</strong></li>
-<li>Pending</li>
-<li>Active</li>
-<li>Closed</li>
-<li><strong>Responsibility</strong></li>
-<li>Assigned</li>
-<li>Open</li>
-<li><strong>Assigned</strong></li>
-<li><strong>Project</strong></li>
-<li><strong>Dates</strong></li>
-<li><strong>Tag</strong></li>
-<li><strong>Customer</strong></li>
-<li><strong>Project manager</strong></li>
-</ul>
-<p>Filters can be combined to quickly narrow down relevant tasks.</p>
 <h2 id="edit-a-task">Edit a task<a class="headerlink" href="#edit-a-task" title="Permanent link">&para;</a></h2>
 <p>Click a task to open the <strong>task detail screen</strong>, where users can review information, add comments, attach files, and record work.</p>
 <p><img alt="Task detail view" src="../../Images/TasksView.png" title="Task detail view" /></p>

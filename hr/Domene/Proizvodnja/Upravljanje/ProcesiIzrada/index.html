@@ -12,7 +12,7 @@
         <link rel="prev" href="../Procesi/">
       
       
-        <link rel="next" href="../SistematizacijaRadnihMjesta/">
+        <link rel="next" href="../UvozProcesa/">
       
       
         
@@ -1724,6 +1724,8 @@
       
         
       
+        
+      
     
     
     
@@ -2054,14 +2056,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../../../en/Domains/Production/Management/ProcessImport/" class="md-nav__link">
+      <a href="../../../../../en/Domains/Production/Management/Processes/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Process import
+    Processes
   
 
     
@@ -2082,14 +2084,42 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../../../en/Domains/Production/Management/Processes/" class="md-nav__link">
+      <a href="../../../../../en/Domains/Production/Management/ProcessCreate/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Processes
+    How to create a process
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../en/Domains/Production/Management/ProcessImport/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Process import
   
 
     
@@ -12462,6 +12492,8 @@
       
         
       
+        
+      
     
     
     
@@ -12848,6 +12880,62 @@
   
   
     <li class="md-nav__item">
+      <a href="../../../../../sl/Domene/Proizvodnja/Upravljanje/ProcesUstvarjanje/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Kako ustvariti proces
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../sl/Domene/Proizvodnja/Upravljanje/UvozProcesov/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Uvoz procesov
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../../../../sl/Domene/Proizvodnja/Upravljanje/SistematizacijaDelovnihMest/" class="md-nav__link">
         
   
@@ -12912,34 +13000,6 @@
     
   
     Stvarni viri
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../../sl/Domene/Proizvodnja/Upravljanje/UvozProcesov/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Uvoz procesov
   
 
     
@@ -24137,6 +24197,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../UvozProcesa/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Uvoz procesa
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../SistematizacijaRadnihMjesta/" class="md-nav__link">
         
   
@@ -24201,34 +24289,6 @@
     
   
     Troškovi operacije
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../UvozProcesa/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Uvoz procesa
   
 
     
@@ -33897,7 +33957,7 @@
 
 <!-- app_route: /management/processes -->
 <!-- app_label: Procesi -->
-<!-- canonical_source_url: https://github.com/Tom-PIT/Connected.Docs/blob/main/hr/Domene/Proizvodnja/Upravljanje/ProcesiIzrada.md -->
+<!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/Proizvodnja/Upravljanje/ProcesiIzrada/ -->
 <!-- canonical_source_title: Kako kreirati proces -->
 
 <h1 id="kako-kreirati-proces">Kako kreirati proces<a class="headerlink" href="#kako-kreirati-proces" title="Permanent link">&para;</a></h1>
@@ -33927,6 +33987,7 @@
 <li>Kliknite <strong>Dodaj</strong>.</li>
 </ol>
 <p>Proces je sada kreiran.</p>
+<p>Da biste novi proces temeljili na postojećem, umjesto <strong>Novi</strong> odaberite <strong>Kopiraj postojeći</strong>.</p>
 <div class="admonition warning">
 <p class="admonition-title">Warning</p>
 <p>Provjerite je li dodijeljena oznaka <strong>Production</strong>, inače proces neće biti dostupan prilikom kreiranja proizvodnih naloga.</p>
@@ -33973,17 +34034,8 @@
 <p>Prikazuje se popis operacija. Budući da je riječ o novoj verziji, popis je u početku prazan.</p>
 <ol>
 <li>Kliknite <a href="../../../../Zajednicko/UI/AkcijskiGumb/">akcijski gumb</a> i odaberite <strong>Novi</strong>.</li>
-<li>Unesite:</li>
-<li><strong>Naziv</strong></li>
-<li><strong>Opis</strong> (nije obavezno)</li>
-<li><strong>Redoslijed</strong></li>
-<li><strong>Uvjet za početak</strong></li>
-<li><strong>Podstatus aktivacije</strong></li>
-<li><strong>Utjecaj vremena</strong></li>
-<li><strong>Zadana organizacijska jedinica</strong></li>
-<li><strong>Članak</strong> (nije obavezno)</li>
 <li>
-<p><strong>Oznake</strong> (nije obavezno)</p>
+<p>Unesite podatke operacije, počevši od <strong>Naziva</strong>. Za opis svih polja pogledajte <a href="../Operacije/">Operacije</a>.</p>
 </li>
 <li>
 <p>Kliknite <strong>Dodaj</strong>.</p>
@@ -34193,13 +34245,13 @@
         
         
           
-          <a href="../SistematizacijaRadnihMjesta/" class="md-footer__link md-footer__link--next" aria-label="Next: Sistematizacija radnih mjesta">
+          <a href="../UvozProcesa/" class="md-footer__link md-footer__link--next" aria-label="Next: Uvoz procesa">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                Sistematizacija radnih mjesta
+                Uvoz procesa
               </div>
             </div>
             <div class="md-footer__button md-icon">

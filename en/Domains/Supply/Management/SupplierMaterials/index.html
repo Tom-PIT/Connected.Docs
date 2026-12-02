@@ -1718,6 +1718,8 @@
       
         
       
+        
+      
     
     
     
@@ -2048,14 +2050,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../Production/Management/ProcessImport/" class="md-nav__link">
+      <a href="../../../Production/Management/Processes/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Process import
+    Processes
   
 
     
@@ -2076,14 +2078,42 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../Production/Management/Processes/" class="md-nav__link">
+      <a href="../../../Production/Management/ProcessCreate/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Processes
+    How to create a process
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../Production/Management/ProcessImport/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Process import
   
 
     
@@ -12456,6 +12486,8 @@
       
         
       
+        
+      
     
     
     
@@ -12842,6 +12874,62 @@
   
   
     <li class="md-nav__item">
+      <a href="../../../../../sl/Domene/Proizvodnja/Upravljanje/ProcesUstvarjanje/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Kako ustvariti proces
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../sl/Domene/Proizvodnja/Upravljanje/UvozProcesov/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Uvoz procesov
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../../../../sl/Domene/Proizvodnja/Upravljanje/SistematizacijaDelovnihMest/" class="md-nav__link">
         
   
@@ -12906,34 +12994,6 @@
     
   
     Stvarni viri
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../../sl/Domene/Proizvodnja/Upravljanje/UvozProcesov/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Uvoz procesov
   
 
     
@@ -23788,6 +23848,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../../../../../hr/Domene/Proizvodnja/Upravljanje/UvozProcesa/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Uvoz procesa
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../../../../hr/Domene/Proizvodnja/Upravljanje/SistematizacijaRadnihMjesta/" class="md-nav__link">
         
   
@@ -23852,34 +23940,6 @@
     
   
     Troškovi operacije
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../../../hr/Domene/Proizvodnja/Upravljanje/UvozProcesa/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Uvoz procesa
   
 
     
@@ -33160,17 +33220,6 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#schema" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Schema
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#management" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -33206,6 +33255,17 @@
         
       </ul>
     </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fields" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Fields
+      
+    </span>
+  </a>
   
 </li>
       
@@ -33358,7 +33418,25 @@
 <p>Supplier materials represent the list of materials that vendors provide to your organization. Each entry links an existing material from the <a href="../../../Assets/Materials/"><strong>Materials</strong></a> domain with a specific vendor and includes additional information such as the supplier’s material code, price, and delivery time.</p>
 <p>This code list ensures that procurement processes can correctly identify which materials are available from each vendor and at what cost.</p>
 <p>To access this code list, go to <strong>Supply / Management / Supplier materials</strong> in the <a href="../../../../Common/UI/Navigation/">navigation</a>.</p>
-<h2 id="schema">Schema<a class="headerlink" href="#schema" title="Permanent link">&para;</a></h2>
+<h2 id="management">Management<a class="headerlink" href="#management" title="Permanent link">&para;</a></h2>
+<h3 id="list-of-supplier-materials">List of supplier materials<a class="headerlink" href="#list-of-supplier-materials" title="Permanent link">&para;</a></h3>
+<p>The user interface contains a list of all supplier materials, showing:</p>
+<ul>
+<li>Vendor  </li>
+<li>Material (with its code and name)  </li>
+<li>Price  </li>
+</ul>
+<p>A search field is available in the upper-right corner.</p>
+<p><img alt="Supplier materials list" src="../../Images/SupplierMaterialsList.png" title="Supplier materials list" /></p>
+<h3 id="filters">Filters<a class="headerlink" href="#filters" title="Permanent link">&para;</a></h3>
+<p>The left sidebar contains the following filters:</p>
+<ul>
+<li><strong>Vendor</strong>  </li>
+<li><strong>Material type</strong>  </li>
+<li><strong>Entity</strong></li>
+</ul>
+<p>These filters allow narrowing the results based on supplier and material category.</p>
+<h2 id="fields">Fields<a class="headerlink" href="#fields" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
 <tr>
@@ -33393,24 +33471,6 @@
 </tr>
 </tbody>
 </table>
-<h2 id="management">Management<a class="headerlink" href="#management" title="Permanent link">&para;</a></h2>
-<h3 id="list-of-supplier-materials">List of supplier materials<a class="headerlink" href="#list-of-supplier-materials" title="Permanent link">&para;</a></h3>
-<p>The user interface contains a list of all supplier materials, showing:</p>
-<ul>
-<li>Vendor  </li>
-<li>Material (with its code and name)  </li>
-<li>Price  </li>
-</ul>
-<p>A search field is available in the upper-right corner.</p>
-<p><img alt="Supplier materials list" src="../../Images/SupplierMaterialsList.png" title="Supplier materials list" /></p>
-<h3 id="filters">Filters<a class="headerlink" href="#filters" title="Permanent link">&para;</a></h3>
-<p>The left sidebar contains the following filters:</p>
-<ul>
-<li><strong>Vendor</strong>  </li>
-<li><strong>Material type</strong>  </li>
-<li><strong>Entity</strong></li>
-</ul>
-<p>These filters allow narrowing the results based on supplier and material category.</p>
 <h2 id="actions">Actions<a class="headerlink" href="#actions" title="Permanent link">&para;</a></h2>
 <p>Click the <a href="../../../../Common/UI/ActionButton/">action button</a> to display the available actions:</p>
 <ul>
