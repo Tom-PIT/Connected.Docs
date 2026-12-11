@@ -47,6 +47,9 @@ Konfigurirajte zajedničke strukture koje koristi održavanje. Domena Održavanj
 - **[Organizacijske jedinice](../Proizvodnja/Upravljanje/OrganizacijskeJedinice.md)** — definiranje operativnih jedinica (npr. odjeli održavanja, servisne ekipe).
 - **[Resursi](../Resursi/Upravljanje/Resursi.md)** — upravljanje ljudskim i neljudskim resursima (tehničari, alati, oprema).
 - **[Kontrolni popisi](../Kvaliteta/Upravljanje/KontrolniPopisi.md)** — izrada i kategoriziranje kontrolnih popisa koji se koriste tijekom operacija održavanja.
+- **[Radna mjesta](../Proizvodnja/Upravljanje/SistematizacijaRadnihMjesta.md)** — uloge koje zaposlenici mogu obavljati u tijekovima održavanja i proizvodnje.
+- **[Mjerne jedinice](../../Zajednicko/Upravljanje/MjerneJedinice.md)** — mjerne jedinice koje se koriste u održavanju.
+- **[Pravilnici za operacije](../Proizvodnja/Upravljanje/PravilniciZaOperacije.md)** — višekratno upotrebljivi predlošci operacija koje je moguće umetnuti u procese održavanja.
 - **[Konfiguracija održavanja](Upravljanje/KonfiguracijaOdrzavanja.md)** — postavke numeriranja dokumenata naloga za održavanje: model numeriranja (zasebno za svaku godinu ili jedan globalni niz) i oblik šifre dokumenta.
 
 Koristite ove šifrarnike za vođenje tijeka rada održavanja i izvršavanja kroz naloge i rasporede.
