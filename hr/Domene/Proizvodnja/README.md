@@ -1,7 +1,7 @@
 <!-- app_route: /sitemap/production -->
-<!-- app_label: Proizvodnja -->
+<!-- app_label: Domena Proizvodnja -->
 <!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/Proizvodnja/ -->
-<!-- canonical_source_title: Proizvodnja -->
+<!-- canonical_source_title: Domena Proizvodnja -->
 
 # Proizvodnja
 
@@ -13,20 +13,20 @@ Za pristup domeni otvorite **Proizvodnja** u [navigaciji](../../Zajednicko/UI/Na
 
 ![Karta domene Proizvodnja](Images/ProductionDomainSitemapHR.png "Karta domene Proizvodnja")
 
-> [!NOTE]  
+> [!NOTE]
 > Dostupnost proizvodnih funkcionalnosti ovisi o proizvodnoj konfiguraciji tvrtke, procesima i postavkama resursa.
 
 ## Što sadrži domena Proizvodnja?
 
 Domena je organizirana u sljedeća funkcionalna područja:
 
-- **[Proizvodni nalozi](Dokumenti/ProizvodniNalozi.md)** – definiranje i izvođenje proizvodnog rada  
-- **[Izvedba](Dokumenti/Izvedba.md)** – evidentiranje aktivnosti u pogonu u stvarnom vremenu  
-- **[Kooperanti](Dokumenti/Kooperanti.md)** – izdavanje i zaprimanje materijala za operacije koje izvode vanjski kooperanti  
-- **[Zahtjevi](Dokumenti/Zahtjevi.md)** – zbirne potrebe za materijalom za planiranu proizvodnju  
-- [**Dokumenti**](#dokumenti) – proizvodni dokumenti, uključujući [**Material requests**](Dokumenti/MaterialRequests.md) za zahtjev skladištu za materijale  
-- **[Analiza](#analiza)** – uvid u zastoje, učinkovitost, gubitke, OEE i ključne pokazatelje  
-- **[Upravljanje](#upravljanje)** – konfiguracija, oblikovanje procesa i matični podaci  
+- **[Proizvodni nalozi](Dokumenti/ProizvodniNalozi.md)** – definiranje i izvođenje proizvodnog rada
+- **[Izvedba](Dokumenti/Izvedba.md)** – evidentiranje aktivnosti u pogonu u stvarnom vremenu
+- **[Kooperanti](Dokumenti/Kooperanti.md)** – izdavanje i zaprimanje materijala za operacije koje izvode vanjski kooperanti
+- **[Zahtjevi](Dokumenti/Zahtjevi.md)** – zbirne potrebe za materijalom za planiranu proizvodnju
+- [**Dokumenti**](#dokumenti) – proizvodni dokumenti, uključujući [**Material requests**](Dokumenti/MaterialRequests.md) za zahtjev skladištu za materijale
+- **[Upravljanje](#upravljanje)** – konfiguracija, oblikovanje procesa i matični podaci
+- **[Analiza](#analiza)** – uvid u zastoje, učinkovitost, gubitke, OEE i ključne pokazatelje
 
 ![Pregled domene Proizvodnja](Images/ProductionDomainOverviewHR.png "Pregled domene Proizvodnja")
 
@@ -52,9 +52,9 @@ Izvedba osigurava točno prikupljanje podataka, što omogućuje pouzdanu analiti
 
 Stranica **[Zahtjevi](Dokumenti/Zahtjevi.md)** objedinjuje sve planirane ulazne materijale proizvodnih naloga u odabranom razdoblju. Prikazuje:
 
-- potrebne i dostupne količine materijala  
-- zahtjeve grupirane po materijalu  
-- izravne poveznice na proizvodne naloge i operacije koje troše te materijale  
+- potrebne i dostupne količine materijala
+- zahtjeve grupirane po materijalu
+- izravne poveznice na proizvodne naloge i operacije koje troše te materijale
 
 ## Dokumenti
 
@@ -64,25 +64,6 @@ Odjeljak **Dokumenti** sadrži proizvodne dokumente. Uključuje i
 ### Material requests
 
 Stranica **[Material requests](Dokumenti/MaterialRequests.md)** služi za zahtjev skladištu za materijalima. Stvara se iz proizvodnog naloga i ne mijenja zalihu. Međuskladišni prijenosi nastali iz zahtjeva premještaju materijale, a jedan se zahtjev može ispuniti u više prijenosa.
-
-## Analiza
-
-Odjeljak **Analiza** pruža uvid u učinkovitost proizvodnje, zastoje, kvalitetu, raspodjelu gubitaka i OEE.
-
-![Analiza](Images/ProductionDomainAnalyticsHR.png "Analiza proizvodnje")
-
-Dostupni analitički prikazi:
-
-- **[Sažetak zastoja](Analiza/SazetakZastoja.md)** – pregled uzroka, trajanja i utjecaja zastoja.
-- **[Sažetak stroja](Analiza/SazetakStroja.md)** – pokazatelji dostupnosti, vremena rada i iskorištenosti strojeva.
-- **[Ključni pokazatelji uspješnosti proizvodnje](Analiza/KljucniPokazateljiProizvodnje.md)** – pokazatelji protoka, iskoristivosti, vremena ciklusa i učinkovitosti.
-- **[Sažetak gubitka (škarta)](Analiza/SazetakGubitka.md)** – raspodjela gubitaka (škart, dorada, neučinkovitost) po kategorijama.
-- **[Organization unit downtime](Analiza/OrganizationUnitDowntime.md)** – analiza zastoja po organizacijskoj jedinici.
-- **[Organization unit loss](Analiza/OrganizationUnitLoss.md)** – analiza gubitaka po organizacijskoj jedinici.
-- **[Organization unit running times](Analiza/OrganizationUnitRunningTimes.md)** – zabilježena vremena izvođenja po organizacijskoj jedinici.
-- **[Pregled troška verzije](Analiza/TrosakVerzije.md)** – procijenjeni trošak proizvodnje po komadu za određenu verziju procesa, uključujući materijale, rad i troškove.
-
-Ti uvidi podržavaju planiranje proizvodnje, kontinuirano poboljšanje i donošenje operativnih odluka.
 
 ## Upravljanje
 
@@ -119,23 +100,42 @@ Ti elementi određuju ponašanje proizvodnje: dostupnost resursa, strukturu proc
 > [!TIP]
 > Pregled svih šifrarnika dostupan je u **[Indeksu upravljanja](../../IndeksUpravljanja.md)**.
 
-## Životni ciklus proizvodnog procesa
+## Analiza
+
+Odjeljak **Analiza** pruža uvid u učinkovitost proizvodnje, zastoje, kvalitetu, raspodjelu gubitaka i OEE.
+
+![Analiza](Images/ProductionDomainAnalyticsHR.png "Analiza proizvodnje")
+
+Dostupni analitički prikazi:
+
+- **[Sažetak zastoja](Analiza/SazetakZastoja.md)** – pregled uzroka, trajanja i utjecaja zastoja.
+- **[Sažetak stroja](Analiza/SazetakStroja.md)** – pokazatelji dostupnosti, vremena rada i iskorištenosti strojeva.
+- **[Ključni pokazatelji uspješnosti proizvodnje](Analiza/KljucniPokazateljiProizvodnje.md)** – pokazatelji protoka, iskoristivosti, vremena ciklusa i učinkovitosti.
+- **[Sažetak gubitka (škarta)](Analiza/SazetakGubitka.md)** – raspodjela gubitaka (škart, dorada, neučinkovitost) po kategorijama.
+- **[Organization unit downtime](Analiza/OrganizationUnitDowntime.md)** – analiza zastoja po organizacijskoj jedinici.
+- **[Organization unit loss](Analiza/OrganizationUnitLoss.md)** – analiza gubitaka po organizacijskoj jedinici.
+- **[Organization unit running times](Analiza/OrganizationUnitRunningTimes.md)** – zabilježena vremena izvođenja po organizacijskoj jedinici.
+- **[Pregled troška verzije](Analiza/TrosakVerzije.md)** – procijenjeni trošak proizvodnje po komadu za određenu verziju procesa, uključujući materijale, rad i troškove.
+
+Ti uvidi podržavaju planiranje proizvodnje, kontinuirano poboljšanje i donošenje operativnih odluka.
+
+## Tipičan tijek rada
 
 Proizvodne aktivnosti obično slijede ovaj redoslijed:
 
-### **1. Oblikovanje procesa**  
+### 1. Oblikovanje procesa
 Konfiguriraju se procesi i verzije, uključujući operacije, unose, izlaze, resurse i kontrolne popise.
 
-### **2. Izrada proizvodnog naloga**  
+### 2. Izrada proizvodnog naloga
 Proizvodni nalog izrađuje se na temelju potražnje za proizvodom ili planiranja.
 
-### **3. Izvođenje**  
+### 3. Izvođenje
 Radnici u stvarnom vremenu evidentiraju napredak, zastoje, gubitke i potrošnju materijala.
 
-### **4. Dovršetak**  
+### 4. Dovršetak
 Operacije se dovršavaju, rezultati se evidentiraju i proizvodni nalog se zatvara.
 
-### **5. Analiza**  
+### 5. Analiza
 Analitika pruža uvid u učinkovitost, kvalitetu, uzroke zastoja i učinak resursa.
 
 ## Proizvodnja i druge domene

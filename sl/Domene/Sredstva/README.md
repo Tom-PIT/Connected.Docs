@@ -14,11 +14,11 @@ Na primer: **sredstvo** je lahko *Komplet prenosnega računalnika*, prodan kot p
 
 Ta domena združuje vse elemente, potrebne za definiranje, cenitev, organizacijo in operativno upravljanje kataloga v prodaji in logistiki.
 
-Za dostop do domene Sredstva pojdite na **Sredstva** v [navigaciji](../../Skupno/UI/Navigacija.md).
+Za dostop do domene **Sredstva** pojdite na **Sredstva** v [navigaciji](../../Skupno/UI/Navigacija.md).
 
-![Domena Sredstva](Images/AssetsSitemapSL.png)
+![Domena Sredstva](Images/AssetsSitemapSL.png "Domena Sredstva")
 
-> [!NOTE]  
+> [!NOTE]
 > Razpoložljive domene so odvisne od konfiguracije sistema in poslovnega modela podjetja.
 
 ## Kaj vključuje domena Sredstva?
@@ -43,7 +43,7 @@ Domena je razdeljena na več funkcionalnih področij:
   - **[Merske enote](../../Skupno/Upravljanje/MerskeEnote.md)**
 Te nastavitve določajo strukturo in vedenje sredstev ter način njihove cenitve.
 
-![Upravljanje domene Sredstva](Images/AssetsDomainManagementSL.png)
+![Upravljanje domene Sredstva](Images/AssetsDomainManagementSL.png "Upravljanje domene Sredstva")
 
 ## Sredstva vs. Materiali
 
@@ -64,3 +64,13 @@ Spodnja tabela povzema ključne razlike:
 | **Sestava** | Lahko vsebuje materiale kot komponente. | Lahko je del kosovnic ali struktur sredstev. |
 | **Vidnost za kupce** | Vidno kupcem. | Interno, kupci materialov ne vidijo. |
 | **Življenjski cikel** | Tržno usmerjen. | Operativno usmerjen. |
+
+## Sredstva in druge domene
+
+| Območje | Interakcija |
+|------|-------------|
+| **[Računovodstvo](../Racunovodstvo/README.md)** | Osnovna sredstva in amortizacija. |
+| **[Logistika](../Logistika/README.md)** | Razpoložljivost temelji na stanju zaloge. |
+| **[Proizvodnja](../Proizvodnja/README.md)** | Določajo, kaj se proizvaja in porablja. |
+| **[Prodaja](../Prodaja/README.md)** | Določa elemente, cene in konfiguracije, uporabljene v prodajnih dokumentih. |
+| **[Nabava](../Nabava/README.md)** | Določa artikle, ki se nabavljajo. |

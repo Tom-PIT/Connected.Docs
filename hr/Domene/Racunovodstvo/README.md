@@ -1,19 +1,19 @@
 <!-- app_route: /sitemap/accounting -->
-<!-- app_label: Accounting domain -->
+<!-- app_label: Domena Računovodstvo -->
 <!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/Racunovodstvo/ -->
-<!-- canonical_source_title: Accounting domain -->
+<!-- canonical_source_title: Domena Računovodstvo -->
 
 # Računovodstvo
 
-Domena **Računovodstvo** sadrži sve zapise, izvještaje i konfiguraciju potrebnu za **evidentiranje, kontrolu i analizu financijskih transakcija**.  
+Domena **Računovodstvo** sadrži sve zapise, izvještaje i konfiguraciju potrebnu za **evidentiranje, kontrolu i analizu financijskih transakcija**.
 
 Domena preuzima operativne dokumente nastale u drugim domenama (kao što su [**Prodaja**](../Prodaja/README.md), [**Nabava**](../Nabava/README.md) i [**Logistika**](../Logistika/README.md)) i pretvara ih u **službena knjigovodstvena knjiženja**, čime se osiguravaju usklađenost, sljedivost i točno financijsko izvještavanje.
 
-Za pristup ovoj domeni u [navigaciji](../../Zajednicko/UI/Navigacija.md) odaberite **Računovodstvo**.
+Za pristup domeni otvorite **Računovodstvo** u [navigaciji](../../Zajednicko/UI/Navigacija.md).
 
 ![Navigacija s odabranom domenom Računovodstvo](Images/AccountingDomainSitemapHR.png "Navigacija")
 
-> [!NOTE]  
+> [!NOTE]
 > Dostupni odjeljci i funkcionalnosti ovise o konfiguraciji tvrtke, uključenim knjigovodstvenim modulima i lokalnom zakonodavstvu.
 
 ## Što sadrži domena Računovodstvo?
@@ -22,10 +22,10 @@ Domena Računovodstvo znatno je **složenija od većine drugih domena**. Nekolik
 
 Domena je organizirana u sljedeća glavna područja:
 
-- **[Glavna knjiga](#glavna-knjiga)** – temeljni knjigovodstveni zapisi, knjiženja i zakonsko izvještavanje  
-- **[Banka](#banka)** – knjigovodstvene operacije vezane uz banku  
-- **[Računi](#racuni-racunovodstvo)** – dokumenti računa iz knjigovodstvene perspektive  
-- **[Pregledi](#pregledi)** – analitički prikazi računovodstva samo za čitanje  
+- **[Glavna knjiga](#glavna-knjiga)** – temeljni knjigovodstveni zapisi, knjiženja i zakonsko izvještavanje
+- **[Banka](#banka)** – knjigovodstvene operacije vezane uz banku
+- **[Računi](#racuni-racunovodstvo)** – dokumenti računa iz knjigovodstvene perspektive
+- **[Pregledi](#pregledi)** – analitički prikazi računovodstva samo za čitanje
 - **[Upravljanje](#upravljanje)** – globalna konfiguracija računovodstva i matični podaci
 
 ![Pregled domene Računovodstvo](Images/AccountingDomainOverviewHR.png "Pregled domene Računovodstvo")

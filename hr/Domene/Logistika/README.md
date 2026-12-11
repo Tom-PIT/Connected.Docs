@@ -1,7 +1,7 @@
 <!-- app_route: /sitemap/logistics -->
-<!-- app_label: Logistika -->
+<!-- app_label: Domena Logistika -->
 <!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/Logistika/ -->
-<!-- canonical_source_title: Logistika -->
+<!-- canonical_source_title: Domena Logistika -->
 
 # Logistika
 
@@ -9,9 +9,9 @@ Domena **Logistika** obuhvaća sve procese povezane sa skladišnim poslovanjem u
 
 Dok domena **[Materijali](../RobaIUsluge/Materijali/README.md)** definira *što* postoji na zalihi, domena **Logistika** definira *gdje* se materijal nalazi, *kako* se kreće te *kako* se njime upravlja.
 
-Za pristup ovoj domeni odaberite **Logistika** u [navigaciji](../../Zajednicko/UI/Navigacija.md).
+Za pristup domeni otvorite **Logistika** u [navigaciji](../../Zajednicko/UI/Navigacija.md).
 
-![Logistics Domain](Images/LogisticsSitemapHR.png)
+![Domena Logistika](Images/LogisticsSitemapHR.png "Domena Logistika")
 
 > [!NOTE]
 > Dostupne domene ovise o konfiguraciji sustava i poslovnom modelu pojedine tvrtke.
@@ -26,13 +26,13 @@ Domena je organizirana u nekoliko funkcionalnih cjelina:
 - **[Pogledi](#pogledi)** – analitički pregledi potrošnje, izdatnica i rasporeda zaliha
 - **[Upravljanje](#upravljanje)** – šifrarnici i konfiguracija logistike
 
-![Logistics Domain Overview](Images/LogisticsDomainOverviewHR.png)
+![Pregled domene Logistika](Images/LogisticsDomainOverviewHR.png "Pregled domene Logistika")
 
 ## Nadzorna ploča
 
 **[Nadzorna ploča](Pogledi/NadzornaPloca.md)** pruža pregled logističkih aktivnosti i skladišnog poslovanja. Prikazuje ključne operativne pokazatelje, poput broja ulaza i izlaza robe, otvorenih inventura te utvrđenih razlika u zalihama.
 
-![Logistics Dashboard](Images/DashboardHR.png)
+![Nadzorna ploča logistike](Images/DashboardHR.png "Nadzorna ploča logistike")
 
 Nadzorna ploča predstavlja početnu točku za voditelje skladišta i skladišne operatere kojima je potreban brz pregled trenutnog stanja logističkih procesa.
 
@@ -40,13 +40,13 @@ Nadzorna ploča predstavlja početnu točku za voditelje skladišta i skladišne
 
 Stranica **[Zaliha](Pogledi/Zaliha.md)** omogućuje pregled svih materijala pohranjenih u skladištima i na skladišnim lokacijama. Prikazuje raspoložive količine, serijske brojeve, lotove i fizičke lokacije materijala. Ovaj pregled služi isključivo za pregled podataka.
 
-![Stock Screen](Images/StockHR.png)
+![Zaliha](Images/StockHR.png "Zaliha")
 
 ## Dokumenti
 
 Odjeljak **Dokumenti** sadrži sve logističke dokumente koji **mijenjaju stanje zaliha** ili **evidentiraju skladišne aktivnosti**.
 
-![Logistics Documents](Images/LogisticsDomainDocumentsHR.png)
+![Dokumenti logistike](Images/LogisticsDomainDocumentsHR.png "Dokumenti logistike")
 
 Dostupni dokumenti:
 
@@ -73,7 +73,7 @@ Svi ovi dokumenti osiguravaju potpunu sljedivost skladišnih procesa.
 
 Odjeljak **Pogledi** sadrži analitičke prikaze za praćenje kretanja materijala, potrošnje i raspodjele zaliha.
 
-![Logistics Views](Images/LogisticsDomainViewsHR.png)
+![Pogledi logistike](Images/LogisticsDomainViewsHR.png "Pogledi logistike")
 
 Dostupni pogledi:
 
@@ -87,7 +87,7 @@ Ovi pregledi služe isključivo za analizu podataka i ne stvaraju nove transakci
 
 Odjeljak **Upravljanje** sadrži šifrarnike i konfiguracijske postavke koje koriste svi logistički procesi.
 
-![Logistics Management](Images/LogisticsDomainManagementHR.png)
+![Upravljanje logistikom](Images/LogisticsDomainManagementHR.png "Upravljanje logistikom")
 
 Dostupni šifrarnici:
 
@@ -105,7 +105,7 @@ Ovi elementi određuju način rada logističkih procesa i organizaciju logistič
 > [!TIP]
 > Pregled svih šifrarnika dostupan je u **[Popisu šifrarnika](../../IndeksUpravljanja.md)**.
 
-## Logistički procesi
+## Tipičan tijek rada
 
 Logistički procesi slijede uobičajeni tijek rada:
 
@@ -129,7 +129,7 @@ Logistički procesi slijede uobičajeni tijek rada:
 
 - Analitički pregledi omogućuju uvid u stanje, potrošnju i raspoloživost zaliha.
 
-## Povezanost s drugim domenama
+## Logistika i ostale domene
 
 | Domena | Opis |
 |--------|------|

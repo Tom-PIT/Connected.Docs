@@ -1,7 +1,7 @@
 <!-- app_route: /sitemap/resources -->
-<!-- app_label: Resources -->
+<!-- app_label: Resources domain -->
 <!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/en/Domains/Resources/ -->
-<!-- canonical_source_title: Resources -->
+<!-- canonical_source_title: Resources domain -->
 
 # Resources
 
@@ -9,21 +9,21 @@ The **Resources** domain manages all human-related operational data within your 
 
 Where other domains (such as **Production**, **Maintenance**, or **Projects**) define *what work needs to be done*, the Resources domain defines *who does the work*, *when*, and *under which conditions*.
 
-To access this domain, navigate to **Resources** in the main navigation.
+To access the Resources domain, navigate to **Resources** in the [navigation](../../Common/UI/Navigation.md).
 
 ![Resources Domain](Images/ResourcesDomainSitemap.png "Resources Domain")
 
-> [!NOTE]  
+> [!NOTE]
 > The available features in the Resources domain depend on company configuration, enabled modules, and internal policies.
 
 ## What is included in the Resources domain?
 
 The domain is organized into several functional areas:
 
-- [**Documents**](#documents) – resource-related operational documents  
-- [**Views**](#views) – day-to-day operational and personal views  
-- [**Management**](#management) – configuration and master data  
-- [**Analytics**](#analytics) – workforce reporting and analysis  
+- [**Documents**](#documents) – resource-related operational documents
+- [**Views**](#views) – day-to-day operational and personal views
+- [**Management**](#management) – configuration and master data
+- [**Analytics**](#analytics) – workforce reporting and analysis
 
 ![Resources Domain Overview](Images/ResourcesDomainOverview.png "Resources Domain Overview")
 
@@ -72,23 +72,23 @@ The **Management** section contains configuration screens and master data requir
 
 Available configuration and master data include:
 
-- **[Availability plan types](Management/AvailabilityPlanTypes.md)**  
-- **[Availability plans](Views/AvailabilityPlans.md)**  
-- **[Competence matrices](Management/CompetenceMatrixes.md)**  
-- **[Configuration](Management/ResourcesConfiguration.md)**  
-- **[Resources settings](../System/Settings/ResourcesSettings.md)** – Automatic closing of time logs, folder limits, paid lunch time, and paid leave recipients. Configured under **System / Configuration**.  
-- **[Resources costs](Management/ResourcesCosts.md)**  
-- **[Currencies](../../Common/Management/Currencies.md)**  
-- **[Travel destinations](Management/TravelDestinations.md)**  
-- **[Travel order reasons](Management/TravelOrderReasons.md)**  
-- **[Effort types](Management/EffortTypes.md)**  
-- **[Job positions](../Production/Management/JobPositions.md)**  
-- **[Organization units](../Production/Management/OrganizationUnits.md)**  
-- **[Reminder categories](Management/ReminderCategories.md)**  
-- **[Resources](../Resources/Management/Resources.md)**  
-- **[Sick leave types](Management/SickLeaveTypes.md)**  
-- **[Subsistence allowances](Management/SubsistenceAllowances.md)**  
-- **[Timesheets](Management/Timesheets.md)**  
+- **[Availability plan types](Management/AvailabilityPlanTypes.md)**
+- **[Availability plans](Views/AvailabilityPlans.md)**
+- **[Competence matrices](Management/CompetenceMatrixes.md)**
+- **[Configuration](Management/ResourcesConfiguration.md)**
+- **[Resources settings](../System/Settings/ResourcesSettings.md)** – Automatic closing of time logs, folder limits, paid lunch time, and paid leave recipients. Configured under **System / Configuration**.
+- **[Resources costs](Management/ResourcesCosts.md)**
+- **[Currencies](../../Common/Management/Currencies.md)**
+- **[Travel destinations](Management/TravelDestinations.md)**
+- **[Travel order reasons](Management/TravelOrderReasons.md)**
+- **[Effort types](Management/EffortTypes.md)**
+- **[Job positions](../Production/Management/JobPositions.md)**
+- **[Organization units](../Production/Management/OrganizationUnits.md)**
+- **[Reminder categories](Management/ReminderCategories.md)**
+- **[Resources](../Resources/Management/Resources.md)**
+- **[Sick leave types](Management/SickLeaveTypes.md)**
+- **[Subsistence allowances](Management/SubsistenceAllowances.md)**
+- **[Timesheets](Management/Timesheets.md)**
 
 These elements define how resources are structured, categorized, costed, and reported across the system.
 
@@ -104,7 +104,7 @@ Available analytical views include:
 
 Analytics screens are **read-only** and support planning, optimization, and decision-making.
 
-## Resources and Other Domains
+## Resources and other domains
 
 The Resources domain integrates closely with other operational areas:
 

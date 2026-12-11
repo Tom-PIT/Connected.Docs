@@ -1,7 +1,7 @@
 <!-- app_route: /sitemap/projects -->
-<!-- app_label: Projekti -->
+<!-- app_label: Domena Projekti -->
 <!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/Projekti/ -->
-<!-- canonical_source_title: Projekti -->
+<!-- canonical_source_title: Domena Projekti -->
 
 # Projekti
 
@@ -10,7 +10,7 @@ Pruža alate za organizaciju projekata, upravljanje zadacima, praćenje napretka
 
 Domena Projekti obično se koristi za **interne inicijative**, **aktivnosti koje obuhvaćaju više odjela** ili **rad koji nije proizvodnja** a zahtijeva koordinaciju, praćenje zadataka i preglednost kroz vrijeme.
 
-Za pristup ovoj domeni u [navigaciji](../../Zajednicko/UI/Navigacija.md) odaberite **Projekti**.
+Za pristup domeni otvorite **Projekti** u [navigaciji](../../Zajednicko/UI/Navigacija.md).
 
 ![Domena Projekti](Images/ProjectsDomainSitemapHR.png "Domena Projekti")
 
@@ -89,23 +89,30 @@ Promjene napravljene ovdje utječu na to kako se projekti i zadaci strukturiraju
 > [!TIP]
 > Sve stavke upravljanja pogledajte u **[Indeksu upravljanja](../../IndeksUpravljanja.md)**.
 
-## Pregled tijeka rada
+## Tipičan tijek rada
 
 Tipičan tijek rada u domeni Projekti sastoji se od sljedećih koraka:
 
-### **1. Definiranje projekta**
+### 1. Definiranje projekta
 - Projekt se stvara kako bi predstavljao određenu inicijativu ili cilj.
 
-### **2. Planiranje zadataka**
+### 2. Planiranje zadataka
 - Zadaci se definiraju i povezuju s projektom (ili se upravljaju samostalno).
 - Dodjeljuju se odgovornosti i rokovi.
 
-### **3. Izvođenje zadataka**
+### 3. Izvođenje zadataka
 - Korisnici rade na zadacima, ažuriraju napredak i završavaju dodijeljeni posao.
 
-### **4. Praćenje i koordinacija**
+### 4. Praćenje i koordinacija
 - Napredak se prati kroz popise zadataka i kalendarske prikaze.
 - Voditelji i sudionici dobivaju uvid u opterećenje i status.
+
+## Projekti i ostale domene
+
+| Područje | Interakcija |
+|------|-------------|
+| **[Korisnička podrška](../KorisnickaPodrska/README.md)** | Prijave mogu biti povezane s tekućim projektima kupaca. |
+| **[Resursi](../Resursi/README.md)** | Zadaci se dodjeljuju resursima; trud i dostupnost prate se po projektu. |
 
 ## Sažetak
 

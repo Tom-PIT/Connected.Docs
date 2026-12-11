@@ -9,7 +9,7 @@ The **System** domain contains administrative tools used to configure, secure, a
 
 Unlike operational domains such as **Sales**, **Supply**, or **Production**, the System domain is primarily intended for administrators and advanced users responsible for system setup, user management, integrations, and global configuration.
 
-To access this domain, navigate to **System** from the sitemap.
+To access the System domain, navigate to **System** in the [navigation](../../Common/UI/Navigation.md).
 
 ![System Domain](Images/SystemDomainSitemap.png "System Domain")
 
@@ -97,7 +97,7 @@ Depending on configuration, these services may be responsible for:
 * Integration processing
 * Other automated operations
 
-## System and Other Domains
+## System and other domains
 
 The System domain supports all other domains throughout the platform.
 

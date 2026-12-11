@@ -1,7 +1,7 @@
 <!-- app_route: /sitemap/knowledge -->
-<!-- app_label: Znanje -->
+<!-- app_label: Domena Znanje -->
 <!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/sl/Domene/Znanje/ -->
-<!-- canonical_source_title: Znanje -->
+<!-- canonical_source_title: Domena Znanje -->
 
 # Znanje
 
@@ -9,19 +9,19 @@ Domena **Znanje** zagotavlja centralizirano **bazo znanja**, namenjeno interni d
 
 Domena se najpogosteje uporablja za **interno dokumentacijo**, gradiva za uvajanje novih zaposlenih, operativna navodila in referenčne vsebine.
 
-Za dostop do domene pojdite na **Znanje** v [navigaciji](../../Skupno/UI/Navigacija.md).
+Za dostop do domene **Znanje** pojdite na **Znanje** v [navigaciji](../../Skupno/UI/Navigacija.md).
 
 ![Domena Znanje](Images/KnowledgeDomainSitemapSL.png "Domena Znanje")
 
-> [!NOTE]  
+> [!NOTE]
 > Razpoložljive domene so odvisne od konfiguracije sistema in poslovnega modela podjetja.
 
 ## Kaj vključuje domena Znanje?
 
 Domena je razdeljena na dve glavni funkcionalni področji:
 
-- **[Baza znanja](BazaZnanja/BazaZnanja.md)** – uporabniški dostop do objavljenih člankov in dokumentacije  
-- **[Upravljanje](#upravljanje)** – nastavitev strukture in vsebine  
+- **[Baza znanja](BazaZnanja/BazaZnanja.md)** – uporabniški dostop do objavljenih člankov in dokumentacije
+- **[Upravljanje](#upravljanje)** – nastavitev strukture in vsebine
 
 ![Pregled domene Znanje](Images/KnowledgeDomainOverviewSL.png "Pregled domene Znanje")
 
@@ -31,23 +31,23 @@ Domena je razdeljena na dve glavni funkcionalni področji:
 
 Namenjena je:
 
-- operaterjem in zaposlenim  
-- vodjem ekip in nadzornikom  
-- interni podpori in administraciji  
-- deljenju znanja med oddelki  
+- operaterjem in zaposlenim
+- vodjem ekip in nadzornikom
+- interni podpori in administraciji
+- deljenju znanja med oddelki
 
 Tipična uporaba vključuje:
 
-- branje internih postopkov in delovnih navodil  
-- pregled smernic in dobrih praks  
-- iskanje dokumentacije po ključnih besedah ali oznakah  
-- pregled obvestil in referenčnih gradiv  
+- branje internih postopkov in delovnih navodil
+- pregled smernic in dobrih praks
+- iskanje dokumentacije po ključnih besedah ali oznakah
+- pregled obvestil in referenčnih gradiv
 
 Članki v **Bazi znanja** lahko vključujejo:
 
-- besedilno vsebino  
-- priloge (dokumenti, slike, datoteke)  
-- komentarje (če so omogočeni)  
+- besedilno vsebino
+- priloge (dokumenti, slike, datoteke)
+- komentarje (če so omogočeni)
 
 **Baza znanja** je za večino uporabnikov **samo za branje**, razen komentiranja, kjer je to dovoljeno.
 
@@ -69,17 +69,17 @@ Upravljanje vključuje naslednja konfiguracijska področja:
 
 **Imeniki** določajo glavno strukturo **Baze znanja**. Vsak imenik predstavlja **temo ali kategorijo** in lahko vsebuje:
 
-- [**Članke**](Upravljanje/Clanki.md)  
-- [**Kazalo**](Upravljanje/Kazalo.md) (strukturirano navigacijo)  
-- **Priloge**  
+- [**Članke**](Upravljanje/Clanki.md)
+- [**Kazalo**](Upravljanje/Kazalo.md) (strukturirano navigacijo)
+- **Priloge**
 
 Imeniki omogočajo logično združevanje vsebine (npr. kadrovske smernice, proizvodna navodila, IT dokumentacija).
 
 Tipična konfiguracija imenika vključuje:
 
-- naziv in opis  
-- stanje (omogočeno / onemogočeno)  
-- članke in kazala znotraj imenika  
+- naziv in opis
+- stanje (omogočeno / onemogočeno)
+- članke in kazala znotraj imenika
 
 ### Oznake imenika
 
@@ -87,39 +87,41 @@ Tipična konfiguracija imenika vključuje:
 
 Oznake se običajno uporabljajo za:
 
-- kategorizacijo člankov po temah  
-- filtriranje v **Bazi znanja**  
-- povezovanje sorodne vsebine med imeniki  
+- kategorizacijo člankov po temah
+- filtriranje v **Bazi znanja**
+- povezovanje sorodne vsebine med imeniki
 
 Oznake so skupne celotni domeni Znanje in jih uporabljajo različni imeniki in članki. Glejte [Oznake imenika](Upravljanje/OznakeImenika.md).
 
-## Potek dela v domeni Znanje
+## Tipičen potek dela
 
 Domena Znanje običajno sledi naslednjemu življenjskemu ciklu:
 
-### **1. Nastavitev strukture**
+### 1. Nastavitev strukture
 Imeniki in oznake imenika se definirajo v razdelku **Upravljanje**.
 
-### **2. Ustvarjanje vsebine**
-
+### 2. Ustvarjanje vsebine
 [Članki](Upravljanje/Clanki.md) se ustvarijo, dodelijo imenikom ter po potrebi označijo in obogatijo s prilogami.
 
-### **3. Objavljanje**
-
+### 3. Objavljanje
 Članki se objavijo in postanejo vidni v **Bazi znanja** glede na svoje stanje in časovno veljavnost.
 
-### **4. Uporaba**
-
+### 4. Uporaba
 Uporabniki brskajo, iščejo, berejo in komentirajo članke v **Bazi znanja**.
 
-### **5. Vzdrževanje**
-
+### 5. Vzdrževanje
 Vsebina se posodablja, onemogoča ali arhivira skladno s spremembami procesov in dokumentacije.
+
+## Znanje in druge domene
+
+| Območje | Interakcija |
+|------|-------------|
+| **[Stranke](../Stranke/README.md)** | Dokumentacija in baza znanja za podporo reševanju težav. |
 
 ## Povezano
 
-- **[Baza znanja](BazaZnanja/BazaZnanja.md)** – brskanje po objavljeni dokumentaciji  
-- **[Imeniki](Upravljanje/Imeniki.md)** – upravljanje vsebinskih vsebnikov  
-- **[Članki](Upravljanje/Clanki.md)** – ustvarjanje in vzdrževanje vsebine  
-- **[Oznake imenika](Upravljanje/OznakeImenika.md)** – definicija oznak za filtriranje  
-- **[Kazalo](Upravljanje/Kazalo.md)** – nastavitev navigacije znotraj imenikov  
+- **[Baza znanja](BazaZnanja/BazaZnanja.md)** – brskanje po objavljeni dokumentaciji
+- **[Imeniki](Upravljanje/Imeniki.md)** – upravljanje vsebinskih vsebnikov
+- **[Članki](Upravljanje/Clanki.md)** – ustvarjanje in vzdrževanje vsebine
+- **[Oznake imenika](Upravljanje/OznakeImenika.md)** – definicija oznak za filtriranje
+- **[Kazalo](Upravljanje/Kazalo.md)** – nastavitev navigacije znotraj imenikov
