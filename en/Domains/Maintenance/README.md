@@ -47,6 +47,10 @@ Configure shared structures used by maintenance. The Maintenance domain leverage
 - **[Organization units](../Production/Management/OrganizationUnits.md)** — Define operational units (for example, maintenance departments, service teams).
 - **[Resources](../Resources/Management/Resources.md)** — Manage human and non-human resources (technicians, tools, equipment).
 - **[Checklists](../Quality/Management/Checklists.md)** — Create and categorize checklists used during maintenance operations.
+- **[Configuration](Management/MaintenanceConfiguration.md)** — Maintenance settings, such as document numbering.
+- **[Job positions](../Production/Management/JobPositions.md)** — Roles that employees can perform in maintenance and production workflows.
+- **[Measure units](../../Common/Management/MeasureUnits.md)** — Units of measure used across maintenance.
+- **[Protocol operation instance templates](../Production/Management/ProtocolOperationsInstanceTemplates.md)** — Reusable operation templates that can be inserted into maintenance processes.
 
 Use these code lists to drive maintenance workflows and execution across orders and schedules.
 

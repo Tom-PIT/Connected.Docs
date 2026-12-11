@@ -30,7 +30,7 @@ Domena je organizirana v naslednja funkcionalna področja:
 - **[Izvedba](Dokumenti/Izvedba.md)** – sprotno poročanje o dejavnostih na proizvodnih linijah
 - **[Kooperanti](Dokumenti/Kooperanti.md)** – izdaja in prevzem materiala za operacije, ki jih izvajajo zunanji kooperanti
 - **[Zahteve](Dokumenti/Zahteve.md)** – agregirane materialne potrebe za planirano proizvodnjo
-- **[Zahtevek za material](Dokumenti/ZahteveZaMaterial.md)** – zahteva skladišču za materiale. Ne spremeni zaloge; iz njega ustvarjeni dokumenti med-skladiščnega prometa materiale premaknejo.
+- [**Dokumenti**](#dokumenti) – proizvodni dokumenti, vključno z [**zahtevki za material**](Dokumenti/ZahteveZaMaterial.md), s katerimi skladišču zahtevate materiale
 - **[Analiza](#analiza)** – vpogled v zastoje, uspešnost, izgube, OEE in kazalnike
 - **[Upravljanje](#upravljanje)** – konfiguracija, zasnova procesov in šifranti
 
@@ -67,7 +67,12 @@ za proizvodne naloge v izbranem obdobju. Prikazuje:
 - neposredne povezave do proizvodnih nalogov in operacij,
   ki te materiale porabljajo
 
-## Zahtevki za material
+## Dokumenti
+
+Razdelek **Dokumenti** vsebuje proizvodne dokumente. Vključuje tudi
+**[zahtevke za material](Dokumenti/ZahteveZaMaterial.md)**, opisane spodaj.
+
+### Zahtevki za material
 
 **[Zahtevek za material](Dokumenti/ZahteveZaMaterial.md)** skladišču zahteva materiale za proizvodni nalog. Ustvari se iz proizvodnega naloga in ne spremeni zaloge. Med-skladiščni promet, ustvarjen iz zahtevka, materiale premakne, en zahtevek pa lahko izpolnite v več prenosih.
 
@@ -108,18 +113,17 @@ Na voljo so naslednje nastavitve in šifranti:
 - **[Sistematizacija delovnih mest](../../Skupno/Upravljanje/NaziviDelovnihMest.md)** – delovna mesta v proizvodnji
 - **[Merske enote](../../Skupno/Upravljanje/MerskeEnote.md)** – poenotene merske enote
 - **[Organizacijske enote](../../Skupno/Upravljanje/PoslovneEnote.md)** – hierarhija organizacijskih enot
-- **[Procesi](Upravljanje/Procesi.md)** – definicije procesov, verzij, operacij, vhodov in izhodov
-- **[Predloge za operacije](Upravljanje/PredlogeZaOperacije.md)** – predloge protokolov operacij
- - **[Procesi](Upravljanje/Procesi.md)** in **[Operacije](Upravljanje/Operacije.md)** – definicije procesov, verzij, operacij, vhodov in izhodov
- - **[Predloge za operacije](Upravljanje/PredlogeZaOperacije.md)** – predloge protokolov operacij
- - **[Viri](../Viri/Upravljanje/Viri.md)** – človeški in nečloveški viri v proizvodnji
- - **[Človeški viri](Upravljanje/CloveskiViri.md)** – ljudje in vloge, dodeljene proizvodnim nalogam
- - **[Nečloveški viri](Upravljanje/StvarniViri.md)** – stroji, orodja in oprema v proizvodnji
- - **[Vhodi](Upravljanje/Vhodi.md)** – materialni vhodi in definicije porabe za operacije
- - **[Izhodi](Upravljanje/Izhodi.md)** – proizvedeni artikli in stranski produkti, definirani za operacije
- - **[Stroški operacije](Upravljanje/StroskiOperacije.md)** – kategorizacija stroškov in odhodkov operacij
- - **[Kvaliteta - kontrolne liste](Upravljanje/KvalitetaKontrolneListe.md)** – kontrolni seznami in proizvodni ukrepi za kakovost
- - **[Skladiščne lokacije](Upravljanje/SkladiscneLokacije.md)** – lokacije za proizvodnjo in logistiko
+- **[Procesi](Upravljanje/Procesi.md)** – definicije procesov in verzij
+  - **[Operacije](Upravljanje/Operacije.md)** – definicije operacij znotraj procesa
+    - **[Vhodi](Upravljanje/Vhodi.md)** – materialni vhodi in definicije porabe za operacije
+    - **[Izhodi](Upravljanje/Izhodi.md)** – proizvedeni artikli in stranski produkti, definirani za operacije
+    - **[Stroški operacije](Upravljanje/StroskiOperacije.md)** – kategorizacija stroškov in odhodkov operacij
+    - **[Kvaliteta – kontrolne liste](Upravljanje/KvalitetaKontrolneListe.md)** – kontrolni seznami in proizvodni ukrepi za kakovost
+    - **[Človeški viri](Upravljanje/CloveskiViri.md)** – ljudje in vloge, dodeljene operacijam
+    - **[Nečloveški viri](Upravljanje/StvarniViri.md)** – stroji, orodja in oprema, dodeljeni operacijam
+  - **[Predloge za operacije](Upravljanje/PredlogeZaOperacije.md)** – predloge protokolov operacij
+- **[Viri](../Viri/Upravljanje/Viri.md)** – človeški in nečloveški viri v proizvodnji
+- **[Skladiščne lokacije](Upravljanje/SkladiscneLokacije.md)** – lokacije za proizvodnjo in logistiko
 
 Ti elementi določajo delovanje proizvodnje: razpoložljivost virov, strukturo procesov, nastavitev operacij, preverjanje kakovosti in analitično klasifikacijo.
 

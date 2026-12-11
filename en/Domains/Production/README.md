@@ -24,7 +24,7 @@ The domain is organized into the following functional areas:
 - **[Execution](Documents/Execution.md)** – real-time shop-floor activity reporting  
 - **[Cooperators](Documents/Cooperators.md)** – issuing and receiving materials for operations performed by external cooperators  
 - **[Requirements](Documents/Requirements.md)** – aggregated material needs for planned production  
-- **[Material request](Documents/MaterialRequests.md)** – ask the warehouse for materials. Does not change stock; inter warehouse documents created from it move the materials.  
+- [**Documents**](#documents) – production documents, including [**Material requests**](Documents/MaterialRequests.md) to ask the warehouse for materials  
 - **[Analytics](#analytics)** – insights into downtime, performance, loss, OEE, and KPIs  
 - **[Management](#management)** – configuration, process design, and master data  
 
@@ -56,7 +56,11 @@ The **[Requirements](Documents/Requirements.md)** page aggregates all planned ma
 - Requirements grouped by material  
 - Direct links to production orders and operations that consume those materials  
 
-## Material requests
+## Documents
+
+The **Documents** section contains production documents. It includes the **[Material requests](Documents/MaterialRequests.md)** described below.
+
+### Material requests
 
 A **[Material request](Documents/MaterialRequests.md)** asks the warehouse for the materials a production area needs. It is created from a production order, and it does not change stock. The [**Inter warehouse**](../Logistics/Documents/InterWarehouse.md) documents created from it move the materials, and a request can be filled in several transfers.
 
@@ -93,15 +97,16 @@ Available configuration and code lists include:
 - **[Job positions](Management/JobPositions.md)** – Roles and positions for shop-floor personnel.
 - **[Measure units](../../Common/Management/MeasureUnits.md)** – Unified measurement units across production.
 - **[Organization units](Management/OrganizationUnits.md)** – Hierarchical production units used for planning and analytics.
-- **[Processes](Management/Processes.md)** and **[Operations](Management/Operations.md)** – Definitions of production processes, versions, operations, inputs, and outputs.
-- **[Protocol operation instance templates](Management/ProtocolOperationsInstanceTemplates.md)** – Templates for step-by-step operation protocols.
+- **[Processes](Management/Processes.md)** – Definitions of production processes and versions.
+  - **[Operations](Management/Operations.md)** – Definitions of the operations within a process.
+    - **[Inputs](Management/Inputs.md)** – Material inputs and consumption definitions for operations.
+    - **[Outputs](Management/Outputs.md)** – Produced items and by-products configured per operation.
+    - **[Operation expenses](Management/OperationExpenses.md)** – Costing and expense categories for operations.
+    - **[Quality checklists](Management/QualityChecklists.md)** – Production-specific checklists and quality controls.
+    - **[Human resources](Management/HumanResources.md)** – People and roles assigned to the operation.
+    - **[Non-human resources](Management/NonHumanResources.md)** – Machines, tools and equipment assigned to the operation.
+  - **[Protocol operation instance templates](Management/ProtocolOperationsInstanceTemplates.md)** – Templates for step-by-step operation protocols.
 - **[Resources](../Resources/Management/Resources.md)** – Human and non-human resources used in production.
-- **[Human resources](Management/HumanResources.md)** – People and roles assigned to production operations.
-- **[Non-human resources](Management/NonHumanResources.md)** – Machines, tools and equipment used in production operations.
-- **[Inputs](Management/Inputs.md)** – Material inputs and consumption definitions for operations.
-- **[Outputs](Management/Outputs.md)** – Produced items and by-products configured per operation.
-- **[Operation expenses](Management/OperationExpenses.md)** – Costing and expense categories for operations.
-- **[Quality checklists](Management/QualityChecklists.md)** – Production-specific checklists and quality controls.
 - **[Warehouse locations](Management/WarehouseLocations.md)** – Logistics-backed staging and storage locations for production.
 
 These elements define how production behaves: resource availability, process structure, operation setup, quality checks, and analytics classification.
