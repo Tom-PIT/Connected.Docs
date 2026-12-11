@@ -54,6 +54,10 @@ Domena Vzdrževanje uporablja skupne šifrante, ki so deljeni s
 - **[Organizacijske enote](../Proizvodnja/Upravljanje/OrganizacijskeEnote.md)** — definicija operativnih enot (npr. vzdrževalni oddelki, servisne ekipe).
 - **[Viri](../Viri/Upravljanje/Viri.md)** — upravljanje človeških in nečloveških virov (tehniki, orodja, oprema).
 - **[Kontrolni seznami](../Kvaliteta/Upravljanje/KontrolneListe.md)** — ustvarjanje in kategorizacija kontrolnih seznamov, ki se uporabljajo med vzdrževalnimi operacijami.
+- **[Konfiguracija](Upravljanje/KonfiguracijaVzdrzevanja.md)** — nastavitve vzdrževanja, na primer številčenje dokumentov.
+- **[Sistematizacija delovnih mest](../Proizvodnja/Upravljanje/SistematizacijaDelovnihMest.md)** — vloge, ki jih lahko zaposleni opravljajo v vzdrževalnih in proizvodnih delovnih tokovih.
+- **[Merske enote](../../Skupno/Upravljanje/MerskeEnote.md)** — merske enote, ki se uporabljajo pri vzdrževanju.
+- **[Predloge za operacije](../Proizvodnja/Upravljanje/PredlogeZaOperacije.md)** — ponovno uporabni predlogi operacij, ki jih lahko vstavite v vzdrževalne procese.
 
 Ti šifranti omogočajo vodenje vzdrževalnih tokov dela in izvajanja prek nalogov in urnikov.
 
