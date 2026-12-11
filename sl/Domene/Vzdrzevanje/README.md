@@ -31,13 +31,20 @@ Do domene Vzdrževanje dostopate prek **Vzdrževanje** v
 
 Domena je strukturirana v funkcionalna področja za dnevno delo in analizo:
 
-- **Dokumenti** – ustvarjanje in upravljanje vzdrževalnih aktivnosti ter njihovega življenjskega cikla
-  - **[Vzdrževalni nalogi](Dokumenti/VzdrzevalniNalogi.md)** — definiranje in izvajanje planiranega ali kurativnega vzdrževanja na podlagi izbranega vzdrževalnega procesa in verzije. Podpira operacije, vire, vhode in preverjanja kakovosti.
-  - **[Izvedba](Dokumenti/IzvedbaVzdrzevanja.md)** — izvajanje aktivnih vzdrževalnih operacij, beleženje opravljenega dela in porabe materiala, izpolnjevanje kontrolnih listov kakovosti, beleženje dela ter ogled navodil.
-  - **[Urniki vzdrževanja](Dokumenti/UrnikiVzdrzevanja.md)** — konfiguracija ponavljajočih se vzorcev izvajanja (časovno ali na podlagi števcev), ki samodejno ustvarjajo vzdrževalne naloge.
-  - **[Prijavljene napake](Dokumenti/PrijavljeneNapake.md)** — zajem težav z opremo na terenu; iz prijavljenih napak se ustvarijo kurativni vzdrževalni nalogi.
-  - **[Koledar vzdrževanja](Dokumenti/KoledarVzdrzevanja.md)** — koledarski pogled planiranega in aktivnega vzdrževanja z možnostjo filtriranja po organizacijski enoti, virih in statusu naloga.
-  - **[Stanja števcev](Dokumenti/StanjaStevcev.md)** — konfiguracija delovnih časovnih oken in števcev uporabe (npr. kosi, metri, grami, ure), ki se uporabljajo v urnikih in vzdrževanju na podlagi števcev.
+- [**Dokumenti**](#dokumenti) – ustvarjanje in upravljanje vzdrževalnih aktivnosti ter njihovega življenjskega cikla
+- [**Upravljanje**](#upravljanje) – konfiguracija skupnih struktur in šifrantov, ki se uporabljajo pri vzdrževanju
+- [**Analitika**](#analitika) – spremljanje uspešnosti in zanesljivosti z vgrajeno analitiko
+
+## Dokumenti
+
+Razdelek **Dokumenti** vsebuje vzdrževalne aktivnosti in njihov življenjski cikel:
+
+- **[Vzdrževalni nalogi](Dokumenti/VzdrzevalniNalogi.md)** — definiranje in izvajanje planiranega ali kurativnega vzdrževanja na podlagi izbranega vzdrževalnega procesa in verzije. Podpira operacije, vire, vhode in preverjanja kakovosti.
+- **[Izvedba](Dokumenti/IzvedbaVzdrzevanja.md)** — izvajanje aktivnih vzdrževalnih operacij, beleženje opravljenega dela in porabe materiala, izpolnjevanje kontrolnih listov kakovosti, beleženje dela ter ogled navodil.
+- **[Urniki vzdrževanja](Dokumenti/UrnikiVzdrzevanja.md)** — konfiguracija ponavljajočih se vzorcev izvajanja (časovno ali na podlagi števcev), ki samodejno ustvarjajo vzdrževalne naloge.
+- **[Prijavljene napake](Dokumenti/PrijavljeneNapake.md)** — zajem težav z opremo na terenu; iz prijavljenih napak se ustvarijo kurativni vzdrževalni nalogi.
+- **[Koledar vzdrževanja](Dokumenti/KoledarVzdrzevanja.md)** — koledarski pogled planiranega in aktivnega vzdrževanja z možnostjo filtriranja po organizacijski enoti, virih in statusu naloga.
+- **[Stanja števcev](Dokumenti/StanjaStevcev.md)** — konfiguracija delovnih časovnih oken in števcev uporabe (npr. kosi, metri, grami, ure), ki se uporabljajo v urnikih in vzdrževanju na podlagi števcev.
 
 > [!TIP]
 > Oglejte si [**Kako ustvariti vzdrževalni nalog**](Dokumenti/VzdrzevalniNalogiUstvarjanje.md) za vodnik po korakih za ustvarjanje teh dokumentov.

@@ -26,13 +26,20 @@ Za pristup domeni Održavanje otvorite **Održavanje** u [navigaciji](../../Zaje
 
 Domena je organizirana u funkcionalna područja za svakodnevni rad i analizu:
 
-- **Dokumenti** – izrada i upravljanje aktivnostima održavanja i njihovim životnim ciklusom
-  - **[Nalozi za održavanje](Dokumenti/NaloziZaOdrzavanje.md)** — planiranje i izvršavanje planiranog ili kurativnog održavanja na temelju odabranog procesa održavanja i verzije. Podržava operacije, resurse, ulaze i kontrole kvalitete.
-  - **[Izvođenje održavanja](Dokumenti/IzvodenjeOdrzavanja.md)** — izvođenje aktivnih operacija održavanja, evidentiranje obavljenog rada i potrošnje materijala, dovršavanje kontrola kvalitete, evidentiranje rada i pregled uputa.
-  - **[Raspored održavanja](Dokumenti/RasporedOdrzavanja.md)** — konfiguriranje ponavljajućih obrazaca izvršavanja (prema vremenu ili brojaču) koji automatski generiraju naloge za održavanje.
-  - **[Prijavljeni kvarovi](Dokumenti/PrijavljeniKvarovi.md)** — evidentiranje kvarova opreme s terena; iz prijavljenih kvarova nastaju nalozi za kurativno održavanje.
-  - **[Kalendar održavanja](Dokumenti/KalendarOdrzavanja.md)** — kalendarski prikaz planiranog i aktivnog održavanja s filtrima po organizacijskoj jedinici, resursu i statusu naloga.
-  - **[Radno vrijeme resursa i brojači](Dokumenti/RadnoVrijemeIBrojaci.md)** — konfiguriranje radnih vremena i brojača korištenja (npr. komadi, metri, grami, sati) koji se koriste u rasporedima i održavanju temeljenom na brojaču.
+- [**Dokumenti**](#dokumenti) – izrada i upravljanje aktivnostima održavanja i njihovim životnim ciklusom
+- [**Upravljanje**](#upravljanje) – konfiguracija zajedničkih struktura i šifrarnika koje koristi održavanje
+- [**Analiza**](#analiza) – praćenje učinkovitosti i pouzdanosti ugrađenom analitikom
+
+## Dokumenti
+
+Odjeljak **Dokumenti** sadrži aktivnosti održavanja i njihov životni ciklus:
+
+- **[Nalozi za održavanje](Dokumenti/NaloziZaOdrzavanje.md)** — planiranje i izvršavanje planiranog ili kurativnog održavanja na temelju odabranog procesa održavanja i verzije. Podržava operacije, resurse, ulaze i kontrole kvalitete.
+- **[Izvođenje održavanja](Dokumenti/IzvodenjeOdrzavanja.md)** — izvođenje aktivnih operacija održavanja, evidentiranje obavljenog rada i potrošnje materijala, dovršavanje kontrola kvalitete, evidentiranje rada i pregled uputa.
+- **[Raspored održavanja](Dokumenti/RasporedOdrzavanja.md)** — konfiguriranje ponavljajućih obrazaca izvršavanja (prema vremenu ili brojaču) koji automatski generiraju naloge za održavanje.
+- **[Prijavljeni kvarovi](Dokumenti/PrijavljeniKvarovi.md)** — evidentiranje kvarova opreme s terena; iz prijavljenih kvarova nastaju nalozi za kurativno održavanje.
+- **[Kalendar održavanja](Dokumenti/KalendarOdrzavanja.md)** — kalendarski prikaz planiranog i aktivnog održavanja s filtrima po organizacijskoj jedinici, resursu i statusu naloga.
+- **[Radno vrijeme resursa i brojači](Dokumenti/RadnoVrijemeIBrojaci.md)** — konfiguriranje radnih vremena i brojača korištenja (npr. komadi, metri, grami, sati) koji se koriste u rasporedima i održavanju temeljenom na brojaču.
 
 > [!TIP]
 > Pogledajte [**Kako izraditi nalog za održavanje**](Dokumenti/NaloziZaOdrzavanjeIzrada.md) za korak-po-korak vodič za izradu ovih dokumenata.
