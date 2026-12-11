@@ -9,11 +9,11 @@ Domena **Računovodstvo** vsebuje vse zapise, poročila in nastavitve, potrebne 
 
 Operativne dokumente, ustvarjene v drugih domenah (npr. [**Prodaja**](../Prodaja/README.md), [**Nabava**](../Nabava/README.md) in [**Logistika**](../Logistika/README.md)), pretvarja v **uradne računovodske knjižbe**, s čimer zagotavlja skladnost, sledljivost in pravilno finančno poročanje.
 
-Do domene dostopate preko **Računovodstvo** v [navigaciji](../../Skupno/UI/Navigacija.md).
+Za dostop do domene **Računovodstvo** pojdite na **Računovodstvo** v [navigaciji](../../Skupno/UI/Navigacija.md).
 
 ![Domena Računovodstvo](Images/AccountingDomainSitemapSL.png "Domena Računovodstvo")
 
-> [!NOTE]  
+> [!NOTE]
 > Razpoložljivi razdelki in funkcionalnosti so odvisni od konfiguracije podjetja, omogočenih računovodskih modulov in lokalne zakonodaje.
 
 ## Kaj vključuje domena Računovodstvo?
@@ -22,10 +22,10 @@ Domena Računovodstvo je **strukturno ena najobsežnejših domen**. Več njenih 
 
 Domena je razdeljena na naslednja glavna področja:
 
-- **[Glavna knjiga](#glavna-knjiga)** – osnovni računovodski zapisi, knjižbe in zakonska poročila  
-- **[Banka](#banka)** – bančne računovodske operacije  
-- **[Računi](#racuni-v-racunovodstvu)** – računski dokumenti z računovodskega vidika  
-- **[Pregledi](#pregledi)** – analitični, samo-za-branje pregledi  
+- **[Glavna knjiga](#glavna-knjiga)** – osnovni računovodski zapisi, knjižbe in zakonska poročila
+- **[Banka](#banka)** – bančne računovodske operacije
+- **[Računi](#racuni-v-racunovodstvu)** – računski dokumenti z računovodskega vidika
+- **[Pregledi](#pregledi)** – analitični, samo-za-branje pregledi
 - **[Upravljanje](#upravljanje)** – globalne računovodske nastavitve in šifranti
 
 ![Pregled domene Računovodstvo](Images/AccountingDomainOverviewSL.png "Pregled domene Računovodstvo")
@@ -172,6 +172,9 @@ Poseben sklop predstavljajo **Intrastat** šifranti:
 - **[Lega kraja](Upravljanje/Intrastat/LegaKraja.md)**
 - **[Merske enote Intrastat](Upravljanje/Intrastat/IntrastatMerskeEnote.md)**
 - **[Tarife](Upravljanje/Intrastat/Tarife.md)**
+
+> [!TIP]
+> Pregled vseh šifrantov je na voljo v **[Kazalu upravljanja](../../KazaloUpravljanja.md)**.
 
 ## Računovodstvo in druge domene
 

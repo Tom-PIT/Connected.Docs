@@ -1,7 +1,7 @@
 <!-- app_route: /sitemap/knowledge -->
-<!-- app_label: Knowledge domain -->
+<!-- app_label: Domena Znanje -->
 <!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/Znanje/ -->
-<!-- canonical_source_title: Znanje -->
+<!-- canonical_source_title: Domena Znanje -->
 
 # Znanje
 
@@ -9,19 +9,19 @@ Domena **Znanje** pruža centralizirano **knjižnicu baze znanja** koja služi z
 
 Ova domena se obično koristi za **interne dokumente**, materijale za uvođenje novih zaposlenika, operativne upute i referentne sadržaje.
 
-Do ove domene dolazite tako da u [navigaciji](../../Zajednicko/UI/Navigacija.md) odaberete **Znanje**.
+Za pristup domeni otvorite **Znanje** u [navigaciji](../../Zajednicko/UI/Navigacija.md).
 
 ![Domena Znanje](Images/KnowledgeDomainSitemapHR.png "Domena Znanje")
 
-> [!NOTE]  
+> [!NOTE]
 > Dostupne domene ovise o konfiguraciji i poslovnom modelu svake tvrtke.
 
 ## Što je uključeno u domenu Znanje?
 
 Domena je podijeljena u dva glavna funkcionalna područja:
 
-- **[Baza znanja](BazaZnanja/BazaZnanja.md)** – pristup krajnjih korisnika objavljenim člancima i dokumentaciji  
-- **[Upravljanje](#upravljanje)** – postavljanje konfiguracije i strukture sadržaja  
+- **[Baza znanja](BazaZnanja/BazaZnanja.md)** – pristup krajnjih korisnika objavljenim člancima i dokumentaciji
+- **[Upravljanje](#upravljanje)** – postavljanje konfiguracije i strukture sadržaja
 
 ![Pregled domene Znanje](Images/KnowledgeDomainOverviewHR.png "Pregled domene Znanje")
 
@@ -92,24 +92,30 @@ Oznake se obično koriste za:
 
 Oznake imenika zajedničke su cijeloj domeni Znanje i koriste ih više imenika i članaka. Pogledajte [Oznake imenika](Upravljanje/OznakeImenika.md).
 
-## Tijek rada u domeni Znanje
+## Tipičan tijek rada
 
 Domena Znanje obično slijedi ovaj životni ciklus:
 
-### **1. Postavljanje strukture**
+### 1. Postavljanje strukture
 Imenici i oznake imenika definiraju se u **Upravljanju**.
 
-### **2. Izrada sadržaja**
+### 2. Izrada sadržaja
 [Članci](Upravljanje/Clanci.md) se izrađuju i dodjeljuju imenicima, po potrebi se označavaju i obogaćuju prilozima.
 
-### **3. Objavljivanje**
+### 3. Objavljivanje
 Članci se objavljuju i postaju vidljivi u **bazi znanja** prema svom statusu i postavkama valjanosti.
 
-### **4. Korištenje**
+### 4. Korištenje
 Korisnici pregledavaju, pretražuju, čitaju i komentiraju članke u **bazi znanja**.
 
-### **5. Održavanje**
+### 5. Održavanje
 Sadržaj se ažurira, onemogućuje ili arhivira kako se postupci i dokumentacija mijenjaju.
+
+## Znanje i ostale domene
+
+| Područje | Interakcija |
+|------|-------------|
+| **[Korisnička podrška](../KorisnickaPodrska/README.md)** | Dokumentacija i unosi baze znanja koji podupiru rješavanje problema. |
 
 ## Sažetak
 

@@ -9,21 +9,21 @@ The **Supply** domain manages all processes related to procurement, supplier int
 
 Where the **[Sales](../Sales/README.md)** domain manages customer-facing activities, the Supply domain manages supplier-facing workflows that ensure materials are available when needed.
 
-To access Supply, navigate to **Supply** in the [navigation](../../Common/UI/Navigation.md).
+To access the Supply domain, navigate to **Supply** in the [navigation](../../Common/UI/Navigation.md).
 
 ![Supply Domain](Images/SupplyDomainSitemap.png "Supply Domain")
 
-> [!NOTE]  
+> [!NOTE]
 > The available domains depend on each company’s configuration and business model.
 
 ## What is included in the Supply domain?
 
 The domain is organized into several functional areas:
 
-- **[Documents](#documents)** – procurement documents used to request or order materials  
-- **[Supply stock boundaries planning](Documents/SupplyStockBoundariesPlanning.md)** – planning tools based on stock boundary rules  
+- **[Documents](#documents)** – procurement documents used to request or order materials
+- **[Supply stock boundaries planning](Documents/SupplyStockBoundariesPlanning.md)** – planning tools based on stock boundary rules
 - [**Supply planning by sales orders**](Documents/SupplyStockBoundariesPlanningBySales.md) – planning based on sales demand
-- **[Views](#views)** – analytical tools for understanding procurement trends  
+- **[Views](#views)** – analytical tools for understanding procurement trends
 - **[Management](#management)** – code lists and configuration for supplier-related processes
 
 ![Supply Domain Overview](Images/SupplyDomainOverviewV2.png "Supply Domain Overview")
@@ -55,7 +55,7 @@ The **Views** section provides analytical insight into supply orders and procure
 
 Available views include:
 
-- **[Supply order details](Views/SupplyOrderDetails.md)** – Detailed information on supply orders, including items, deadlines, and supplier metrics.  
+- **[Supply order details](Views/SupplyOrderDetails.md)** – Detailed information on supply orders, including items, deadlines, and supplier metrics.
 - **[Supply orders report](Views/SupplyOrdersReport.md)** – Aggregated overview of supply order volume, trends, and statuses.
 
 These screens support analysis and decision-making but do **not** create transactions.
@@ -68,15 +68,15 @@ The **Management** section contains configuration and master data required by pr
 
 Available configuration and code lists include:
 
-- **[Configuration](Management/SupplyConfiguration.md)** – Supply settings and procurement rules, including document numbering for supply orders.  
-- **[Supplier materials](Management/SupplierMaterials.md)** – Mapping of which suppliers can provide which materials; may include lead times, MOQs, and price sources.  
-- **[Expenses](Management/Expenses.md)** – Expense categories (for example, freight, customs) used on supply orders; affect the total procurement cost.  
-- **[Business directory](../../Common/Management/BusinessDirectory.md)** – Supplier and partner records.  
-- **[Cost centers](../../Common/Management/CostCenters.md)** – Financial allocation of procurement expenses.  
-- **[Currencies](../../Common/Management/Currencies.md)** – Currency definitions used in quotations and supply orders.  
-- **[Predefined texts](../../Common/Management/PredefinedTexts.md)** – Standard text blocks used in procurement documents.  
-- **[Countries](../../Common/Management/Countries.md)** – Geographic information used in supplier profiles.  
-- **[Measure units](../../Common/Management/MeasureUnits.md)** – Measurement units used across supply documents.  
+- **[Configuration](Management/SupplyConfiguration.md)** – Supply settings and procurement rules, including document numbering for supply orders.
+- **[Supplier materials](Management/SupplierMaterials.md)** – Mapping of which suppliers can provide which materials; may include lead times, MOQs, and price sources.
+- **[Expenses](Management/Expenses.md)** – Expense categories (for example, freight, customs) used on supply orders; affect the total procurement cost.
+- **[Business directory](../../Common/Management/BusinessDirectory.md)** – Supplier and partner records.
+- **[Cost centers](../../Common/Management/CostCenters.md)** – Financial allocation of procurement expenses.
+- **[Currencies](../../Common/Management/Currencies.md)** – Currency definitions used in quotations and supply orders.
+- **[Predefined texts](../../Common/Management/PredefinedTexts.md)** – Standard text blocks used in procurement documents.
+- **[Countries](../../Common/Management/Countries.md)** – Geographic information used in supplier profiles.
+- **[Measure units](../../Common/Management/MeasureUnits.md)** – Measurement units used across supply documents.
 - **[Tax rates](../../Common/Management/TaxRates.md)** – Tax definitions applied during procurement.
 
 These elements determine how the procurement processes behave and how supply-related data is structured.
@@ -84,26 +84,26 @@ These elements determine how the procurement processes behave and how supply-rel
 > [!TIP]
 > See all management entries in the **[Management Index](../../ManagementIndex.md)**.
 
-## Supply Processes
+## Typical workflow
 
 Procurement operations typically follow a structured lifecycle:
 
-### **1. Inquiry**  
+### 1. Inquiry
 An [inquiry](Documents/Inquiries.md) is requested from the supplier, providing pricing, availability, and expected delivery dates.
 
-### **2. Ordering**  
+### 2. Ordering
 A [supply order](Documents/SupplyOrders.md) is created and issued based on material needs or supplier agreements.
 
-### **3. Delivery & Receipt**  
+### 3. Delivery & Receipt
 Goods are delivered by suppliers and processed through **Logistics** [**Receives**](../Logistics/Documents/Receives.md).
 
-### **4. Planning & Replenishment**  
+### 4. Planning & Replenishment
 [**Stock boundaries**](../Logistics/Management/StockBoundaries.md) and planning views (see [**Supply stock boundaries planning**](Documents/SupplyStockBoundariesPlanning.md)) help determine when new procurement cycles should begin.
 
-### **5. Analysis**  
+### 5. Analysis
 Views provide insights into supplier performance, order timelines, and overall procurement efficiency.
 
-## Supply and Other Domains
+## Supply and other domains
 
 Supply integrates with other operational domains:
 

@@ -1,7 +1,7 @@
 <!-- app_route: /sitemap/resources -->
-<!-- app_label: Resources -->
+<!-- app_label: Domena Resursi -->
 <!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/Resursi/ -->
-<!-- canonical_source_title: Resursi -->
+<!-- canonical_source_title: Domena Resursi -->
 
 # Resursi
 
@@ -9,11 +9,11 @@ Domena **Resursi** upravlja svim podacima o ljudima potrebnima za operativni rad
 
 Dok druge domene (na primjer **Proizvodnja**, **Održavanje** ili **Projekti**) određuju *koji posao treba obaviti*, domena Resursi određuje *tko obavlja posao*, *kada* i *pod kojim uvjetima*.
 
-Do domene dolazite tako da u [navigaciji](../../Zajednicko/UI/Navigacija.md) odaberete **Resursi**.
+Za pristup domeni otvorite **Resursi** u [navigaciji](../../Zajednicko/UI/Navigacija.md).
 
 ![Domena Resursi](Images/ResourcesDomainSitemapHR.png "Domena Resursi")
 
-> [!NOTE]  
+> [!NOTE]
 > Dostupne značajke domene Resursi ovise o konfiguraciji tvrtke, uključenim modulima i internim pravilima.
 
 ## Što je uključeno u domenu Resursi?
@@ -75,7 +75,7 @@ Dostupne konfiguracije i glavni podaci uključuju:
 - **[Tipovi raspoloživosti](Upravljanje/TipoviRaspolozivosti.md)**
 - **[Planovi dostupnosti](Pogledi/PlanoviDostupnosti.md)**
 - **[Matrice kompetencija](Upravljanje/MatriceKompetencija.md)**
-- **[Konfiguracija](Upravljanje/Konfiguracija.md)**  
+- **[Konfiguracija](Upravljanje/Konfiguracija.md)**
 - **[Postavke resursa](../Sustav/Postavke/PostavkeResursa.md)** – Automatsko zatvaranje dnevnika vremena, ograničenje mape resursa, plaćeno vrijeme za ručak i primatelji zahtjeva za godišnji. Postavke se nalaze pod **Sustav / Konfiguracija**.
 - **[Trošak resursa](Upravljanje/TroskoviResursa.md)**
 - **[Valute](../../Zajednicko/Upravljanje/Valute.md)**

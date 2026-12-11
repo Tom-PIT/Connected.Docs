@@ -9,21 +9,21 @@ The **Logistics** domain covers all warehouse-related operations within your org
 
 Where the **[Materials](../Assets/Materials/README.md)** domain defines *what* exists in stock, the Logistics domain defines *where it is stored*, *how it moves*, and *how it is controlled*.
 
-To access this domain, navigate to **Logistics** in the [navigation](../../Common/UI/Navigation.md).
+To access the Logistics domain, navigate to **Logistics** in the [navigation](../../Common/UI/Navigation.md).
 
 ![Logistics Domain](Images/LogisticsSitemap.png "Logistics Domain")
 
-> [!NOTE]  
+> [!NOTE]
 > The available domains depend on each company’s configuration and business model.
 
 ## What is included in the Logistics domain?
 
 The domain is organized into several functional areas:
 
-- [**Dashboard**](Views/Dashboard.md) – high-level overview of warehouse activity (read-only KPIs)  
-- [**Stock**](Views/Stock.md) – provides a real-time overview of warehouse stock (read-only; filters by warehouse, location, material, batch/serial)  
-- [**Documents**](#documents) – all stock-affecting logistics transactions  
-- [**Views**](#views) – analytical screens for consumption, issuing, and stock distribution  
+- [**Dashboard**](Views/Dashboard.md) – high-level overview of warehouse activity (read-only KPIs)
+- [**Stock**](Views/Stock.md) – provides a real-time overview of warehouse stock (read-only; filters by warehouse, location, material, batch/serial)
+- [**Documents**](#documents) – all stock-affecting logistics transactions
+- [**Views**](#views) – analytical screens for consumption, issuing, and stock distribution
 - [**Management**](#management) – code lists and configuration for warehouses and locations
 
 ![Logistics Domain Overview](Images/LogisticsDomainOverview.png "Logistics Domain Overview")
@@ -104,26 +104,26 @@ These elements define how logistics operations behave and how data is structured
 > [!TIP]
 > See all management entries in the **[Management Index](../../ManagementIndex.md)**.
 
-## Logistics Processes
+## Typical workflow
 
 Logistics operations follow a consistent lifecycle:
 
-### **1. Receiving goods**
+### 1. Receiving goods
 - Goods enter the warehouse through [receives](Documents/Receives.md) or [production outputs](Documents/Productions.md).
 
-### **2. Moving and organizing**
+### 2. Moving and organizing
 - Goods are stored, relocated, or distributed across warehouses using [inter warehouse](Documents/InterWarehouse.md), [move serial](Documents/MoveSerial.md), [move container](Documents/MoveContainer.md), and [locations](Management/Locations.md).
 
-### **3. Issuing and consuming**
+### 3. Issuing and consuming
 - Stock leaves the warehouse for production, sales, or internal use via [issues](Documents/Issues.md) and [consumptions](Documents/Consumptions.md).
 
-### **4. Inventory and reconciliation**
+### 4. Inventory and reconciliation
 - Accuracy is maintained through [inventories](Documents/Inventories.md), [writeoffs](Documents/Writeoffs.md), and [corrections](Documents/Corrections.md).
 
-### **5. Reporting and analysis**
+### 5. Reporting and analysis
 - Views provide insight into stock usage, availability, and discrepancies (see [Views](#views)).
 
-## Logistics and Other Domains
+## Logistics and other domains
 
 Logistics integrates tightly with other operational areas:
 

@@ -1,7 +1,7 @@
 <!-- app_route: /sitemap/production -->
-<!-- app_label: Production -->
+<!-- app_label: Production domain -->
 <!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/en/Domains/Production/ -->
-<!-- canonical_source_title: Production -->
+<!-- canonical_source_title: Production domain -->
 
 # Production
 
@@ -9,24 +9,24 @@ The **Production** domain manages all processes related to manufacturing, shop-f
 
 Where the **[Supply](../Supply/README.md)** domain ensures material availability, the Production domain ensures that these materials are transformed into finished or semi-finished goods through controlled and traceable workflows.
 
-To access Production, navigate to **Production** in the [navigation](../../Common/UI/Navigation.md).
+To access the Production domain, navigate to **Production** in the [navigation](../../Common/UI/Navigation.md).
 
 ![Production Domain](Images/ProductionDomainSitemap.png "Production Domain")
 
-> [!NOTE]  
+> [!NOTE]
 > The availability of production features depends on the company’s manufacturing configuration, processes, and resource setup.
 
 ## What is included in the Production domain?
 
 The domain is organized into the following functional areas:
 
-- **[Production orders](Documents/ProductionOrders.md)** – definition and execution of manufacturing work  
-- **[Execution](Documents/Execution.md)** – real-time shop-floor activity reporting  
-- **[Cooperators](Documents/Cooperators.md)** – issuing and receiving materials for operations performed by external cooperators  
-- **[Requirements](Documents/Requirements.md)** – aggregated material needs for planned production  
-- [**Documents**](#documents) – production documents, including [**Material requests**](Documents/MaterialRequests.md) to ask the warehouse for materials  
-- **[Analytics](#analytics)** – insights into downtime, performance, loss, OEE, and KPIs  
-- **[Management](#management)** – configuration, process design, and master data  
+- **[Production orders](Documents/ProductionOrders.md)** – definition and execution of manufacturing work
+- **[Execution](Documents/Execution.md)** – real-time shop-floor activity reporting
+- **[Cooperators](Documents/Cooperators.md)** – issuing and receiving materials for operations performed by external cooperators
+- **[Requirements](Documents/Requirements.md)** – aggregated material needs for planned production
+- [**Documents**](#documents) – production documents, including [**Material requests**](Documents/MaterialRequests.md) to ask the warehouse for materials
+- **[Analytics](#analytics)** – insights into downtime, performance, loss, OEE, and KPIs
+- **[Management](#management)** – configuration, process design, and master data
 
 ![Production Overview](Images/ProductionDomainOverview.png "Production Overview")
 
@@ -52,9 +52,9 @@ Execution ensures accurate data collection, enabling reliable analytics and trac
 
 The **[Requirements](Documents/Requirements.md)** page aggregates all planned material inputs across production orders within a selected period. It displays:
 
-- Required vs. available material quantities  
-- Requirements grouped by material  
-- Direct links to production orders and operations that consume those materials  
+- Required vs. available material quantities
+- Requirements grouped by material
+- Direct links to production orders and operations that consume those materials
 
 ## Documents
 
@@ -63,24 +63,6 @@ The **Documents** section contains production documents. It includes the **[Mate
 ### Material requests
 
 A **[Material request](Documents/MaterialRequests.md)** asks the warehouse for the materials a production area needs. It is created from a production order, and it does not change stock. The [**Inter warehouse**](../Logistics/Documents/InterWarehouse.md) documents created from it move the materials, and a request can be filled in several transfers.
-
-## Analytics
-
-The **Analytics** section provides insight into production performance, downtime, quality, loss distribution, and OEE.
-
-![Analytics](Images/ProductionDomainAnalytics.png "Production Analytics")
-
-Available analytical views include:
-
-- **[Downtime summary](Analytics/DowntimeSummary.md)** – Overview of downtime causes, durations, and impact.
-- **[Equipment summary](Analytics/EquipmentSummary.md)** – Machine availability, uptime, and utilization metrics.
-- **[Production KPIs](Analytics/ProductionKPIs.md)** – Throughput, yield, cycle time, and efficiency indicators.
-- **[Loss summary](Analytics/LossSummary.md)** – Distribution of losses (scrap, rework, inefficiency) by category.
-- **[Organization unit downtime](Analytics/OrganizationUnitDowntime.md)** – Downtime analysis by organization unit.
-- **[Organization unit loss](Analytics/OrganizationUnitLoss.md)** – Loss analysis by organization unit.
-- **[Organization unit running times](Analytics/OrganizationUnitRunningTimes.md)** – Recorded running times and their total duration by organization unit.
-- **[Version cost view](Analytics/VersionCostView.md)** – Estimated production cost per item for a specific process version, including materials, effort, and expenses.
-These insights support production planning, continuous improvement, and operational decision-making.
 
 ## Management
 
@@ -117,23 +99,41 @@ These elements define how production behaves: resource availability, process str
 > [!TIP]
 > See all management entries in the **[Management Index](../../ManagementIndex.md)**.
 
-## Production process lifecycle
+## Analytics
+
+The **Analytics** section provides insight into production performance, downtime, quality, loss distribution, and OEE.
+
+![Analytics](Images/ProductionDomainAnalytics.png "Production Analytics")
+
+Available analytical views include:
+
+- **[Downtime summary](Analytics/DowntimeSummary.md)** – Overview of downtime causes, durations, and impact.
+- **[Equipment summary](Analytics/EquipmentSummary.md)** – Machine availability, uptime, and utilization metrics.
+- **[Production KPIs](Analytics/ProductionKPIs.md)** – Throughput, yield, cycle time, and efficiency indicators.
+- **[Loss summary](Analytics/LossSummary.md)** – Distribution of losses (scrap, rework, inefficiency) by category.
+- **[Organization unit downtime](Analytics/OrganizationUnitDowntime.md)** – Downtime analysis by organization unit.
+- **[Organization unit loss](Analytics/OrganizationUnitLoss.md)** – Loss analysis by organization unit.
+- **[Organization unit running times](Analytics/OrganizationUnitRunningTimes.md)** – Recorded running times and their total duration by organization unit.
+- **[Version cost view](Analytics/VersionCostView.md)** – Estimated production cost per item for a specific process version, including materials, effort, and expenses.
+These insights support production planning, continuous improvement, and operational decision-making.
+
+## Typical workflow
 
 Production activities typically follow this sequence:
 
-### **1. Process design**  
+### 1. Process design
 Processes and versions are configured, including operations, inputs, outputs, resources, and checklists.
 
-### **2. Production order creation**  
+### 2. Production order creation
 A production order is created based on product demand or planning.
 
-### **3. Execution**  
+### 3. Execution
 Workers report real-time progress, downtimes, losses, and material consumption.
 
-### **4. Completion**  
+### 4. Completion
 Operations finish, results are recorded, and the production order closes.
 
-### **5. Analysis**  
+### 5. Analysis
 Analytics provide insight into efficiency, quality, downtime causes, and resource performance.
 
 ## Production and other domains

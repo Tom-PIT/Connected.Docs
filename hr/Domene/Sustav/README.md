@@ -9,7 +9,7 @@ Domena **Sustav** sadrži administrativne alate za konfiguriranje, zaštitu i od
 
 Za razliku od operativnih domena, kao što su **Prodaja**, **Nabava** ili **Proizvodnja**, domena Sustav namijenjena je prvenstveno administratorima i naprednim korisnicima zaduženima za postavljanje sustava, upravljanje korisnicima, integracije i globalnu konfiguraciju.
 
-Za pristup ovoj domeni u karti sustava odaberite **Sustav**.
+Za pristup domeni otvorite **Sustav** u [navigaciji](../../Zajednicko/UI/Navigacija.md).
 
 ![Karta domene Sustav](Images/SystemDomainSitemapHR.png "Karta domene Sustav")
 

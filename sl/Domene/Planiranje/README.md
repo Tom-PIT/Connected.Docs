@@ -1,13 +1,13 @@
 <!-- app_route: /sitemap/planning -->
-<!-- app_label: Planiranje -->
+<!-- app_label: Domena Planiranje -->
 <!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/sl/Domene/Planiranje/ -->
-<!-- canonical_source_title: Planiranje -->
+<!-- canonical_source_title: Domena Planiranje -->
 
 # Planiranje
 
 Domena **Planiranje** se uporablja za **razporejanje in spremljanje proizvodnih nalogov**. Omogoča vizualna orodja za upravljanje časovnic proizvodnje in pregled planiranega dela.
 
-Do te domene dostopate preko **Planiranje** v [navigaciji](../../Skupno/UI/Navigacija.md).
+Za dostop do domene **Planiranje** pojdite na **Planiranje** v [navigaciji](../../Skupno/UI/Navigacija.md).
 
 ![Planning Domain](Images/PlanningSitemapSL.png "Planning Domain")
 
@@ -15,7 +15,13 @@ Do te domene dostopate preko **Planiranje** v [navigaciji](../../Skupno/UI/Navig
 
 Domena vključuje naslednje poglede:
 
-- **[Planiranje](Pregledi/Planiranje.md)** – koledarski prikaz planiranih proizvodnih nalogov, kjer lahko razporejate in prilagajate časovnice proizvodnje  
-- **Časovnica proizvodnih nalogov** – časovni prikaz zaporedja in trajanja proizvodnih nalogov  
+- **[Planiranje](Pregledi/Planiranje.md)** – koledarski prikaz planiranih proizvodnih nalogov, kjer lahko razporejate in prilagajate časovnice proizvodnje
+- **Časovnica proizvodnih nalogov** – časovni prikaz zaporedja in trajanja proizvodnih nalogov
 
 ![Planning Domain Overview](Images/PlanningOverviewSL.png "Planning Domain Overview")
+
+## Planiranje in druge domene
+
+| Območje | Interakcija |
+|------|-------------|
+| **[Proizvodnja](../Proizvodnja/README.md)** | Načrtuje in spremlja proizvodne naloge. |

@@ -1,7 +1,7 @@
 <!-- app_route: /sitemap/assets -->
-<!-- app_label: Assets domain -->
+<!-- app_label: Domena Roba i usluge -->
 <!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/RobaIUsluge/ -->
-<!-- canonical_source_title: Roba i usluge -->
+<!-- canonical_source_title: Domena Roba i usluge -->
 
 # Roba i usluge
 
@@ -15,11 +15,11 @@ Na primjer, **roba ili usluga** može biti *kompletni set prijenosnog računala*
 Ova domena objedinjuje sve elemente potrebne za definiranje, određivanje cijena, organiziranje i vođenje vašeg kataloga u prodaji i logistici.
 
 
-Do domene Roba i usluge dolazite tako da u [navigaciji](../../Zajednicko/UI/Navigacija.md) odaberete **Roba i Usluge**.
+Za pristup domeni otvorite **Roba i usluge** u [navigaciji](../../Zajednicko/UI/Navigacija.md).
 
-![Roba i usluge](Images/AssetsSitemapHR.png)
+![Roba i usluge](Images/AssetsSitemapHR.png "Roba i usluge")
 
-> [!NOTE]  
+> [!NOTE]
 > Dostupne domene ovise o konfiguraciji i poslovnom modelu svake tvrtke.
 
 ## Što je uključeno u domenu Roba i usluge?
@@ -41,7 +41,7 @@ Domena je podijeljena u nekoliko funkcionalnih područja:
 
 - **Upravljanje** – Sadrži dodatne konfigurabilne elemente, poput [**Poreznih stopa**](../../Zajednicko/Upravljanje/PorezneStope.md) i [**Mjernih jedinica**](../../Zajednicko/Upravljanje/MjerneJedinice.md). Oni određuju strukturu i ponašanje robe ili usluga te cijena.
 
-![Upravljanje u domeni Roba i usluge](Images/AssetsDomainManagementHR.png)
+![Upravljanje u domeni Roba i usluge](Images/AssetsDomainManagementHR.png "Upravljanje u domeni Roba i usluge")
 
 ## Roba i usluge naspram materijala
 
@@ -62,3 +62,11 @@ Tablica u nastavku sažima ključne razlike i pomaže odrediti gdje pripada svak
 | **Sastav** | Mogu sadržavati komponente materijala preko detalja stavke. | Mogu biti dio sastavnica ili struktura robe ili usluga. |
 | **Vidljivost izvana** | Vidljivo kupcima. | Samo interno; kupci nikada ne vide zapise o materijalima. |
 | **Životni ciklus** | Orijentiran na tržište (vođen komercijalnom strategijom). | Orijentiran na proizvodnju (vođen operativnim potrebama). |
+
+## Roba i usluge i ostale domene
+
+| Područje | Interakcija |
+|------|-------------|
+| **[Računovodstvo](../Racunovodstvo/README.md)** | Osnovna sredstva, amortizacija i praćenje dugoročne vrijednosti. |
+| **[Logistika](../Logistika/README.md)** | Koristi podatke o zalihama za izračun raspoloživosti. |
+| **[Prodaja](../Prodaja/README.md)** | Definira što se prodaje, a domena Prodaja određuje kako se to nudi, isporučuje i fakturira. |

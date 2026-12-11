@@ -1,7 +1,7 @@
 <!-- app_route: /sitemap/planning -->
-<!-- app_label: Planiranje -->
+<!-- app_label: Domena Planiranje -->
 <!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/Planiranje/ -->
-<!-- canonical_source_title: Planiranje -->
+<!-- canonical_source_title: Domena Planiranje -->
 
 # Planiranje
 
@@ -15,7 +15,13 @@ Za pristup domeni otvorite **Planiranje** u [navigaciji](../../Zajednicko/UI/Nav
 
 Domena sadrži sljedeće poglede:
 
-- **[Planiranje](Pogledi/Planiranje.md)** – kalendarski prikaz planiranih proizvodnih naloga u kojem možete rasporediti i prilagoditi vremenski raspored proizvodnje  
-- **Production order timeline** – vremenska crta koja prikazuje redoslijed i trajanje proizvodnih naloga  
+- **[Planiranje](Pogledi/Planiranje.md)** – kalendarski prikaz planiranih proizvodnih naloga u kojem možete rasporediti i prilagoditi vremenski raspored proizvodnje
+- **Production order timeline** – vremenska crta koja prikazuje redoslijed i trajanje proizvodnih naloga
 
 ![Pregled domene Planiranje](Images/PlanningOverviewHR.png "Pregled domene Planiranje")
+
+## Planiranje i ostale domene
+
+| Područje | Interakcija |
+|------|-------------|
+| **[Proizvodnja](../Proizvodnja/README.md)** | Planira i prati proizvodne naloge. |

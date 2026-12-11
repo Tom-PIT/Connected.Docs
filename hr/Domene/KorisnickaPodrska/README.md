@@ -1,7 +1,7 @@
 <!-- app_route: /sitemap/customers -->
-<!-- app_label: Korisnička podrška -->
+<!-- app_label: Domena Korisnička podrška -->
 <!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/KorisnickaPodrska/ -->
-<!-- canonical_source_title: Korisnička podrška -->
+<!-- canonical_source_title: Domena Korisnička podrška -->
 
 # Korisnička podrška
 
@@ -9,7 +9,7 @@ Domena **Korisnička podrška** pruža alate za upravljanje interakcijama s kupc
 
 Dok se domena [**Prodaja**](../Prodaja/README.md) bavi komercijalnim transakcijama, domena Korisnička podrška bavi se **komunikacijom nakon prodaje, rješavanjem problema i pomoći kupcima**.
 
-Do ove domene dolazite tako da u glavnoj navigaciji odaberete **Korisnička podrška**.
+Za pristup domeni otvorite **Korisnička podrška** u [navigaciji](../../Zajednicko/UI/Navigacija.md).
 
 ![Domena Korisnička podrška](Images/CustomerSupportDomainSitemapHR.png "Domena Korisnička podrška")
 

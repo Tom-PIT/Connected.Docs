@@ -1,7 +1,7 @@
 <!-- app_route: /sitemap/supply -->
-<!-- app_label: Nabava -->
+<!-- app_label: Domena Nabava -->
 <!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/sl/Domene/Nabava/ -->
-<!-- canonical_source_title: Nabava -->
+<!-- canonical_source_title: Domena Nabava -->
 
 # Nabava
 
@@ -9,21 +9,21 @@ Področje **Nabava** upravlja vse procese, povezane z nabavo, sodelovanjem z dob
 
 Medtem ko področje **[Prodaja](../Prodaja/README.md)** upravlja procese, usmerjene k strankam, področje Nabava upravlja procese, usmerjene k dobaviteljem, ki zagotavljajo razpoložljivost materialov ob pravem času.
 
-Za dostop do področja Nabava pojdite na **Nabava** v [navigaciji](../../Skupno/UI/Navigacija.md).
+Za dostop do domene **Nabava** pojdite na **Nabava** v [navigaciji](../../Skupno/UI/Navigacija.md).
 
 ![Področje Nabava](Images/SupplyDomainSitemapSL.png "Področje Nabava")
 
-> [!NOTE]  
+> [!NOTE]
 > Razpoložljiva področja so odvisna od konfiguracije in poslovnega modela posameznega podjetja.
 
 ## Kaj vključuje področje Nabava?
 
 Področje je organizirano v več funkcionalnih sklopov:
 
-- **[Dokumenti](#dokumenti)** – nabavni dokumenti za povpraševanje in naročanje materialov  
+- **[Dokumenti](#dokumenti)** – nabavni dokumenti za povpraševanje in naročanje materialov
 - **[Planiranje nabave po mejah zaloge](Dokumenti/PlaniranjeNabavePoMejahZaloge.md)** – planiranje na podlagi pravil mej zaloge
 - **[Planiranje nabave po naročilih strank](Dokumenti/PlaniranjeNabavePoNarocilihStrank.md)** – planiranje na podlagi prodajnega povpraševanja
-- **[Pregledi](#pregledi)** – analitični pregledi za spremljanje nabavnih trendov  
+- **[Pregledi](#pregledi)** – analitični pregledi za spremljanje nabavnih trendov
 - **[Šifranti](#upravljanje)** – nastavitve in osnovni podatki za nabavne procese
 
 ![Pregled področja Nabava](Images/SupplyDomainOverviewSL.png "Pregled področja Nabava")
@@ -55,7 +55,7 @@ Razdelek **Pregledi** omogoča analitičen vpogled v nabavne naloge in nabavne v
 
 Razpoložljivi pregledi vključujejo:
 
-- **[Postavke nabavnih nalogov](Pregledi/PostavkeNabavnihNalogov.md)** – Podroben pregled postavk nabavnih nalogov, vključno z roki dobave in podatki o dobaviteljih.  
+- **[Postavke nabavnih nalogov](Pregledi/PostavkeNabavnihNalogov.md)** – Podroben pregled postavk nabavnih nalogov, vključno z roki dobave in podatki o dobaviteljih.
 - **[Poročilo nabavnih nalogov](Pregledi/PorociloNabavnihNalogov.md)** – Agregiran pregled obsega, trendov in statusov nabavnih nalogov.
 
 Ti pregledi podpirajo analizo in odločanje, vendar **ne ustvarjajo** transakcij.
@@ -68,15 +68,15 @@ Razdelek **Upravljanje** vsebuje konfiguracijo in osnovne podatke, potrebne za d
 
 Razpoložljive nastavitve in šifranti vključujejo:
 
-- **[Konfiguracija nabave](Upravljanje/KonfiguracijaNabave.md)** – Nastavitve nabave, vključno s pravili in številčenjem nabavnih nalogov.  
-- **[Materiali dobaviteljev](Upravljanje/MaterialiDobaviteljev.md)** – Povezava med dobavitelji in materiali; lahko vključuje dobavne roke, minimalne količine in cenike.  
-- **[Stroški](Upravljanje/Stroski.md)** – Kategorije stroškov (npr. prevoz, carina), ki vplivajo na skupni strošek nabave.  
-- **[Poslovni imenik](../../Skupno/Upravljanje/PoslovniImenik.md)** – Podatki o dobaviteljih in partnerjih.  
-- **[Stroškovna mesta](../../Skupno/Upravljanje/StroskovnaMesta.md)** – Finančna razporeditev nabavnih stroškov.  
-- **[Valute](../../Skupno/Upravljanje/Valute.md)** – Definicije valut, uporabljene v nabavnih dokumentih.  
-- **[Vnaprej določena besedila](../../Skupno/Upravljanje/VnaprejDolocenaBesedila.md)** – Standardna besedila v nabavnih dokumentih.  
-- **[Države](../../Skupno/Upravljanje/Drzave.md)** – Geografski podatki za profile dobaviteljev.  
-- **[Merske enote](../../Skupno/Upravljanje/MerskeEnote.md)** – Enote mere, uporabljene v nabavnih dokumentih.  
+- **[Konfiguracija nabave](Upravljanje/KonfiguracijaNabave.md)** – Nastavitve nabave, vključno s pravili in številčenjem nabavnih nalogov.
+- **[Materiali dobaviteljev](Upravljanje/MaterialiDobaviteljev.md)** – Povezava med dobavitelji in materiali; lahko vključuje dobavne roke, minimalne količine in cenike.
+- **[Stroški](Upravljanje/Stroski.md)** – Kategorije stroškov (npr. prevoz, carina), ki vplivajo na skupni strošek nabave.
+- **[Poslovni imenik](../../Skupno/Upravljanje/PoslovniImenik.md)** – Podatki o dobaviteljih in partnerjih.
+- **[Stroškovna mesta](../../Skupno/Upravljanje/StroskovnaMesta.md)** – Finančna razporeditev nabavnih stroškov.
+- **[Valute](../../Skupno/Upravljanje/Valute.md)** – Definicije valut, uporabljene v nabavnih dokumentih.
+- **[Vnaprej določena besedila](../../Skupno/Upravljanje/VnaprejDolocenaBesedila.md)** – Standardna besedila v nabavnih dokumentih.
+- **[Države](../../Skupno/Upravljanje/Drzave.md)** – Geografski podatki za profile dobaviteljev.
+- **[Merske enote](../../Skupno/Upravljanje/MerskeEnote.md)** – Enote mere, uporabljene v nabavnih dokumentih.
 - **[Davčne stopnje](../../Skupno/Upravljanje/DavcneStopnje.md)** – Davčne definicije, uporabljene pri nabavi.
 
 Ti elementi določajo, kako se nabavni procesi izvajajo in kako so strukturirani nabavni podatki.
@@ -84,26 +84,26 @@ Ti elementi določajo, kako se nabavni procesi izvajajo in kako so strukturirani
 > [!TIP]
 > Oglejte si celoten seznam upravljanja: **[Kazalo upravljanja](../../KazaloUpravljanja.md)**.
 
-## Nabavni procesi
+## Tipičen potek dela
 
 Nabavni procesi običajno sledijo strukturiranemu življenjskemu ciklu:
 
-### **1. Povpraševanje**  
+### 1. Povpraševanje
 [Povpraševanje](Dokumenti/Povprasevanja.md) se pošlje dobavitelju za pridobitev cen, razpoložljivosti in predvidenih dobavnih rokov.
 
-### **2. Naročanje**  
+### 2. Naročanje
 [Nabavni nalog](Dokumenti/NabavniNalogi.md) se ustvari na podlagi potreb po materialu ali dogovorov z dobavitelji.
 
-### **3. Dobava in prevzem**  
+### 3. Dobava in prevzem
 Dobavljeno blago se obdeluje v **Logistiki** preko dokumentov [**Prevzemi**](../Logistika/Dokumenti/Prevzemi.md).
 
-### **4. Planiranje in obnova zalog**  
+### 4. Planiranje in obnova zalog
 [**Meje zaloge**](../Logistika/Upravljanje/MejeZaloge.md) in planirni pregledi (glej [**Planiranje nabave po mejah zaloge**](Dokumenti/PlaniranjeNabavePoMejahZaloge.md)) pomagajo določiti, kdaj se začne nov nabavni cikel.
 
-### **5. Analiza**  
+### 5. Analiza
 Pregledi omogočajo vpogled v uspešnost dobaviteljev, roke dobave in splošno učinkovitost nabave.
 
-## Nabava in druga področja
+## Nabava in druge domene
 
 Področje Nabava je povezano z drugimi operativnimi področji:
 
