@@ -1,7 +1,7 @@
 <!-- app_route: /sitemap/sales -->
-<!-- app_label: Prodaja -->
+<!-- app_label: Domena Prodaja -->
 <!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/Prodaja/ -->
-<!-- canonical_source_title: Prodaja -->
+<!-- canonical_source_title: Domena Prodaja -->
 
 # Prodaja
 
@@ -9,7 +9,7 @@ Domena **Prodaja** sadrži sve dokumente i šifrarnike potrebne za upravljanje k
 
 Dok domena **[Roba i usluge](../RobaIUsluge/README.md)** definira **što** se prodaje, domena **Prodaja** određuje **kako** se proizvodi i usluge nude, potvrđuju, isporučuju i fakturiraju.
 
-Za pristup ovoj domeni otvorite **Prodaja** u [navigaciji](../../Zajednicko/UI/Navigacija.md).
+Za pristup domeni otvorite **Prodaja** u [navigaciji](../../Zajednicko/UI/Navigacija.md).
 
 ![Prodaja](Images/SalesDomainSitemapHR.png "Prodaja")
 
@@ -100,3 +100,11 @@ Ovi šifrarnici i postavke određuju način rada prodajnih procesa te osiguravaj
 
 > [!TIP]
 > Pregled svih šifrarnika dostupan je u dokumentu **[Indeks upravljanja](../../IndeksUpravljanja.md)**.
+
+## Prodaja i ostale domene
+
+| Područje | Interakcija |
+|------|-------------|
+| **[Korisnička podrška](../KorisnickaPodrska/README.md)** | Komunikacija nakon prodaje, rješavanje problema i pomoć kupcima. |
+| **[Logistika](../Logistika/README.md)** | Logistika osigurava raspoloživost robe i izvršenje skladišnih procesa. |
+| **[Sustav](../Sustav/README.md)** | Osigurava postavke fiskalizacije, organizacije i korisnika. |

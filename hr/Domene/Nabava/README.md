@@ -1,7 +1,7 @@
 <!-- app_route: /sitemap/supply -->
-<!-- app_label: Nabava -->
+<!-- app_label: Domena Nabava -->
 <!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/Nabava/ -->
-<!-- canonical_source_title: Nabava -->
+<!-- canonical_source_title: Domena Nabava -->
 
 # Nabava
 
@@ -9,22 +9,22 @@ Domena **Nabava** upravlja svim procesima povezanima s nabavom, komunikacijom s 
 
 Dok domena **[Prodaja](../Prodaja/README.md)** upravlja aktivnostima prema kupcima, domena Nabava upravlja tijekovima rada prema dobavljačima koji osiguravaju dostupnost materijala kada je potreban.
 
-Za pristup domeni Nabava otvorite **Nabava** u [navigaciji](../../Zajednicko/UI/Navigacija.md).
+Za pristup domeni otvorite **Nabava** u [navigaciji](../../Zajednicko/UI/Navigacija.md).
 
 ![Karta domene Nabava](Images/SupplyDomainSitemapHR.png "Karta domene Nabava")
 
-> [!NOTE]  
+> [!NOTE]
 > Dostupne domene ovise o konfiguraciji tvrtke i poslovnom modelu.
 
 ## Što sadrži domena Nabava?
 
 Domena je organizirana u nekoliko funkcionalnih područja:
 
-- **[Dokumenti](#dokumenti)** – nabavni dokumenti za traženje ili naručivanje materijala  
-- **[Planiranje nabavke](Dokumenti/PlaniranjeNabavke.md)** – alati za planiranje na temelju pravila granica zaliha  
-- [**Planiranje nabave nakon narudžbi kupaca**](Dokumenti/PlaniranjeNabavePoNarudzbamaKupaca.md) – planiranje na temelju potražnje iz prodaje  
-- **[Pogledi](#pogledi)** – analitički alati za razumijevanje trendova nabave  
-- **[Upravljanje](#upravljanje)** – šifrarnici i konfiguracija za procese vezane uz dobavljače  
+- **[Dokumenti](#dokumenti)** – nabavni dokumenti za traženje ili naručivanje materijala
+- **[Planiranje nabavke](Dokumenti/PlaniranjeNabavke.md)** – alati za planiranje na temelju pravila granica zaliha
+- [**Planiranje nabave nakon narudžbi kupaca**](Dokumenti/PlaniranjeNabavePoNarudzbamaKupaca.md) – planiranje na temelju potražnje iz prodaje
+- **[Pogledi](#pogledi)** – analitički alati za razumijevanje trendova nabave
+- **[Upravljanje](#upravljanje)** – šifrarnici i konfiguracija za procese vezane uz dobavljače
 
 ![Pregled domene Nabava](Images/SupplyDomainOverviewHR.png "Pregled domene Nabava")
 
@@ -55,7 +55,7 @@ Odjeljak **Pogledi** pruža analitički uvid u narudžbenice i obrasce nabave. T
 
 Dostupni prikazi:
 
-- **[Stavke narudžbenica](Pregledi/StavkeNarudzbenica.md)** – pojedinosti o stavkama narudžbenica, uključujući rokove i isporuke.  
+- **[Stavke narudžbenica](Pregledi/StavkeNarudzbenica.md)** – pojedinosti o stavkama narudžbenica, uključujući rokove i isporuke.
 - **[Izvješće o narudžbama](Pregledi/IzvjesceONarudzbama.md)** – zbirni pregled količina, vrijednosti i statusa narudžbi po dobavljaču.
 
 Ti zasloni podržavaju analizu i donošenje odluka, ali **ne** izrađuju transakcije.
@@ -68,15 +68,15 @@ Odjeljak **Upravljanje** sadrži konfiguraciju i matične podatke potrebne proce
 
 Dostupna konfiguracija i šifrarnici:
 
-- **[Konfiguracija](Upravljanje/KonfiguracijaNabave.md)** – postavke nabave i pravila, uključujući numeriranje narudžbenica.  
-- **[Materijali dobavljača](Upravljanje/MaterijaliDobavljaca.md)** – povezivanje dobavljača s materijalima koje mogu isporučiti; mogu uključivati rokove isporuke i cijene.  
-- **[Troškovi](Upravljanje/Troskovi.md)** – kategorije troškova (npr. prijevoz, carina) koje se koriste na narudžbenicama; utječu na ukupni trošak nabave.  
-- **[Poslovni imenik](../../Zajednicko/Upravljanje/PoslovniImenik.md)** – podaci o dobavljačima i partnerima.  
-- **[Mjesta troška](../../Zajednicko/Upravljanje/MjestaTroska.md)** – financijska raspodjela troškova nabave.  
-- **[Valute](../../Zajednicko/Upravljanje/Valute.md)** – definicije valuta koje se koriste u ponudama i narudžbenicama.  
-- **[Unaprijed pripremljeni tekstovi](../../Zajednicko/Upravljanje/UnaprijedPripremljeniTekstovi.md)** – standardni tekstualni blokovi u dokumentima nabave.  
-- **[Države](../../Zajednicko/Upravljanje/Drzave.md)** – geografski podaci koji se koriste u profilima dobavljača.  
-- **[Mjerne jedinice](../../Zajednicko/Upravljanje/MjerneJedinice.md)** – mjerne jedinice koje se koriste u dokumentima nabave.  
+- **[Konfiguracija](Upravljanje/KonfiguracijaNabave.md)** – postavke nabave i pravila, uključujući numeriranje narudžbenica.
+- **[Materijali dobavljača](Upravljanje/MaterijaliDobavljaca.md)** – povezivanje dobavljača s materijalima koje mogu isporučiti; mogu uključivati rokove isporuke i cijene.
+- **[Troškovi](Upravljanje/Troskovi.md)** – kategorije troškova (npr. prijevoz, carina) koje se koriste na narudžbenicama; utječu na ukupni trošak nabave.
+- **[Poslovni imenik](../../Zajednicko/Upravljanje/PoslovniImenik.md)** – podaci o dobavljačima i partnerima.
+- **[Mjesta troška](../../Zajednicko/Upravljanje/MjestaTroska.md)** – financijska raspodjela troškova nabave.
+- **[Valute](../../Zajednicko/Upravljanje/Valute.md)** – definicije valuta koje se koriste u ponudama i narudžbenicama.
+- **[Unaprijed pripremljeni tekstovi](../../Zajednicko/Upravljanje/UnaprijedPripremljeniTekstovi.md)** – standardni tekstualni blokovi u dokumentima nabave.
+- **[Države](../../Zajednicko/Upravljanje/Drzave.md)** – geografski podaci koji se koriste u profilima dobavljača.
+- **[Mjerne jedinice](../../Zajednicko/Upravljanje/MjerneJedinice.md)** – mjerne jedinice koje se koriste u dokumentima nabave.
 - **[Porezne stope](../../Zajednicko/Upravljanje/PorezneStope.md)** – porezne definicije koje se primjenjuju pri nabavi.
 
 Ti elementi određuju kako se procesi nabave ponašaju i kako su podaci o nabavi strukturirani.
@@ -84,23 +84,23 @@ Ti elementi određuju kako se procesi nabave ponašaju i kako su podaci o nabavi
 > [!TIP]
 > Pregled svih šifrarnika dostupan je u **[Indeksu upravljanja](../../IndeksUpravljanja.md)**.
 
-## Tijek nabave
+## Tipičan tijek rada
 
 Postupci nabave obično slijede strukturirani životni ciklus:
 
-### **1. Upit**  
+### 1. Upit
 Od dobavljača se traži [upit](Dokumenti/Upiti.md) s cijenama, dostupnošću i očekivanim rokovima isporuke.
 
-### **2. Naručivanje**  
+### 2. Naručivanje
 [Narudžbenica](Dokumenti/Narudzbenice.md) se izrađuje i šalje na temelju potreba za materijalom ili dogovora s dobavljačem.
 
-### **3. Isporuka i primitak**  
+### 3. Isporuka i primitak
 Dobavljači isporučuju robu, a ona se obrađuje u **Logistici** kroz [primke](../Logistika/Dokumenti/Primke.md).
 
-### **4. Planiranje i nadopuna**  
+### 4. Planiranje i nadopuna
 [**Granice zalihe**](../Logistika/Upravljanje/GraniceZalihe.md) i prikazi planiranja (vidi [**Planiranje nabavke**](Dokumenti/PlaniranjeNabavke.md)) pomažu odrediti kada treba započeti novi ciklus nabave.
 
-### **5. Analiza**  
+### 5. Analiza
 Prikazi pružaju uvid u učinkovitost dobavljača, rokove narudžbi i ukupnu učinkovitost nabave.
 
 ## Nabava i ostale domene

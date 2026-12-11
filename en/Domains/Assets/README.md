@@ -17,9 +17,9 @@ This domain groups together all elements needed to define, price, organize, and 
 
 To access the Assets domain, navigate to **Assets** in the [navigation](../../Common/UI/Navigation.md).
 
-![Assets Domain](Images/AssetsSitemap.png)
+![Assets Domain](Images/AssetsSitemap.png "Assets Domain")
 
-> [!NOTE]  
+> [!NOTE]
 > The available domains depend on each company’s configuration and business model.
 
 ## What is included in the Assets domain?
@@ -41,7 +41,7 @@ The domain is structured into several functional areas:
 
 - **Management** – Contains additional configurable elements such as [**Tax rates**](../../Common/Management/TaxRates.md) and [**Measure units**](../../Common/Management/MeasureUnits.md). These define the structure and behavior of assets and pricing.
 
-![Assets Domain Management](Images/AssetsDomainManagement.png)
+![Assets Domain Management](Images/AssetsDomainManagement.png "Assets Domain Management")
 
 ## Assets vs. Materials
 
@@ -62,3 +62,13 @@ The table below summarizes the key differences and helps determine where each ty
 | **Composition** | May contain material components via asset details. | May be included as parts of BOMs or asset structures. |
 | **External visibility** | Visible to customers. | Internal only; customers never see material records. |
 | **Lifecycle** | Market-oriented (driven by commercial strategy). | Production-oriented (driven by operational needs). |
+
+## Assets and other domains
+
+| Area | Interaction |
+|------|-------------|
+| **[Accounting](../Accounting/README.md)** | Fixed assets, depreciation, and long-term value tracking. |
+| **[Logistics](../Logistics/README.md)** | Materials are stored and moved in logistics. |
+| **[Production](../Production/README.md)** | Defines what is being produced and consumed. |
+| **[Sales](../Sales/README.md)** | Defines the items, prices, and configurations used in sales documents. |
+| **[Supply](../Supply/README.md)** | Defines the items being procured. |

@@ -5,15 +5,15 @@
 
 # Accounting
 
-The **Accounting** domain contains all records, reports, and configuration required to **record, control, and analyze financial transactions**.  
+The **Accounting** domain contains all records, reports, and configuration required to **record, control, and analyze financial transactions**.
 
 It transforms operational documents created in other domains (such as [**Sales**](../Sales/README.md), [**Supply**](../Supply/README.md), and [**Logistics**](../Logistics/README.md)) into **official accounting entries**, ensuring compliance, traceability, and accurate financial reporting.
 
-To access this domain, navigate to **Accounting** in the [navigation](../../Common/UI/Navigation.md).
+To access the Accounting domain, navigate to **Accounting** in the [navigation](../../Common/UI/Navigation.md).
 
 ![Accounting Domain](Images/AccountingDomainSitemap.png "Accounting Domain")
 
-> [!NOTE]  
+> [!NOTE]
 > The available sections and features depend on company configuration, enabled accounting modules, and local legislation.
 
 ## What is included in the Accounting domain?
@@ -22,10 +22,10 @@ The Accounting domain is **structurally denser than most other domains**. Severa
 
 The domain is organized into the following major areas:
 
-- **[Ledger](#ledger)** – core accounting records, postings, and statutory reporting  
-- **[Bank](#bank)** – bank-related accounting operations  
-- **[Invoices](#invoices-accounting)** – invoice documents from an accounting perspective  
-- **[Views](#views)** – analytical, read-only accounting overviews  
+- **[Ledger](#ledger)** – core accounting records, postings, and statutory reporting
+- **[Bank](#bank)** – bank-related accounting operations
+- **[Invoices](#invoices-accounting)** – invoice documents from an accounting perspective
+- **[Views](#views)** – analytical, read-only accounting overviews
 - **[Management](#management)** – global accounting configuration and master data
 
 ![Accounting Domain Overview](Images/AccountingDomainOverview.png "Accounting Domain Overview")
@@ -162,7 +162,7 @@ Available configuration includes:
 - [**Organization bank accounts**](../Sales/Management/OrganizationBankAccounts.md)
 - [**Tax rates**](../../Common/Management/TaxRates.md)
 - [**Exchange rates**](../Sales/Management/ExchangeRates.md)
-- **Intrastat** - related code lists for EU trade reporting:
+- **Intrastat** – related code lists for EU trade reporting:
   - [**Overview**](Management/Intrastat/Index.md)
   - [**Nature of transactions**](Management/Intrastat/NatureOfTransactions.md)
   - [**Delivery terms**](../../Common/Management/DeliveryTerms.md)
@@ -173,7 +173,10 @@ Available configuration includes:
 
 These code lists ensure **consistent financial classification and reporting**.
 
-## Accounting and Other Domains
+> [!TIP]
+> See all management entries in the **[Management Index](../../ManagementIndex.md)**.
+
+## Accounting and other domains
 
 Accounting integrates tightly with other operational domains:
 

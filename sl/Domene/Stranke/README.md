@@ -1,7 +1,7 @@
 <!-- app_route: /sitemap/customers -->
 <!-- app_label: Domena Stranke -->
 <!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/sl/Domene/Stranke/ -->
-<!-- canonical_source_title: Stranke -->
+<!-- canonical_source_title: Domena Stranke -->
 
 # Stranke
 
@@ -9,7 +9,7 @@ Domena **Stranke** zagotavlja orodja za upravljanje interakcij s strankami, podp
 
 Medtem ko se domena **[Prodaja](../Prodaja/README.md)** osredotoča na komercialne transakcije, se domena Stranke osredotoča na **poprodajno komunikacijo, reševanje težav in podporo strankam**.
 
-Za dostop do domene pojdite na **Stranke** v glavnem zemljevidu aplikacije.
+Za dostop do domene **Stranke** pojdite na **Stranke** v [navigaciji](../../Skupno/UI/Navigacija.md).
 
 ![Domena Stranke – zemljevid](Images/CustomerSupportDomainSitemapSL.png "Domena Stranke")
 
@@ -20,10 +20,10 @@ Za dostop do domene pojdite na **Stranke** v glavnem zemljevidu aplikacije.
 
 Domena je organizirana v naslednje funkcionalne sklope:
 
-- **[Obiskovalci](#obiskovalci)** – upravljanje zunanjih obiskovalcev in kontaktov  
-- **[Prijave](#prijave)** – obravnava podpornih prijav in zahtevkov  
-- **[Pogledi](#pogledi)** – pregledni in analitični pogledi nad podatki strank  
-- **[Upravljanje](#upravljanje)** – konfiguracija in osnovni podatki za podporne procese  
+- **[Obiskovalci](#obiskovalci)** – upravljanje zunanjih obiskovalcev in kontaktov
+- **[Prijave](#prijave)** – obravnava podpornih prijav in zahtevkov
+- **[Pogledi](#pogledi)** – pregledni in analitični pogledi nad podatki strank
+- **[Upravljanje](#upravljanje)** – konfiguracija in osnovni podatki za podporne procese
 
 ![Pregled domene Stranke](Images/CustomerSupportDomainOverviewSL.png "Pregled domene Stranke")
 
@@ -48,9 +48,9 @@ Razdelek **Prijave** vsebuje vse zapise, povezane s podporo strankam in reševan
 
 Vključuje naslednje zaslone:
 
-- **[Prijave](Prijave/Prijave.md)** – aktivne in odprte podporne prijave  
-- **[Rešene prijave](Prijave/ResenePrijave.md)** – zaključeni in rešeni primeri  
-- **[SLA prijave](Prijave/SLAPrijave.md)** – prijave, spremljane glede na dogovorjene ravni storitev (SLA)  
+- **[Prijave](Prijave/Prijave.md)** – aktivne in odprte podporne prijave
+- **[Rešene prijave](Prijave/ResenePrijave.md)** – zaključeni in rešeni primeri
+- **[SLA prijave](Prijave/SLAPrijave.md)** – prijave, spremljane glede na dogovorjene ravni storitev (SLA)
 
 Ti zasloni predstavljajo **operativno jedro domene Stranke**. Podpornim ekipam omogočajo spremljanje prijav od prejema do zaključka ter nadzor odzivnih in reševalnih časov.
 
@@ -74,11 +74,11 @@ Razdelek **Upravljanje** vsebuje konfiguracijske zaslone in šifrante, potrebne 
 
 Razpoložljive nastavitve vključujejo:
 
-- **[Nastavitve obvestil](Upravljanje/NastavitveObvestil.md)** – prilagoditev obvestil, povezanih s prijavami, po posameznih mizah  
-- **[Področja](Upravljanje/Podrocja.md)** – definicija podpornih področij in kanalov  
-- **[Poslovni imenik](../../Skupno/Upravljanje/PoslovniImenik.md)** – skupni imenik podjetij in kontaktov  
-- **[Institucionalni sektorji](Upravljanje/InstitucionalniSektorji.md)** – razvrščanje strank po sektorjih  
-- **[Nazivi delovnih mest](../../Skupno/Upravljanje/NaziviDelovnihMest.md)** – opredelitev vlog, povezanih s kontakti in uporabniki  
+- **[Nastavitve obvestil](Upravljanje/NastavitveObvestil.md)** – prilagoditev obvestil, povezanih s prijavami, po posameznih mizah
+- **[Področja](Upravljanje/Podrocja.md)** – definicija podpornih področij in kanalov
+- **[Poslovni imenik](../../Skupno/Upravljanje/PoslovniImenik.md)** – skupni imenik podjetij in kontaktov
+- **[Institucionalni sektorji](Upravljanje/InstitucionalniSektorji.md)** – razvrščanje strank po sektorjih
+- **[Nazivi delovnih mest](../../Skupno/Upravljanje/NaziviDelovnihMest.md)** – opredelitev vlog, povezanih s kontakti in uporabniki
 
 Ti elementi določajo strukturo podpore strankam ter način obveščanja in razvrščanja prijav.
 

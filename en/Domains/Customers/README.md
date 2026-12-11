@@ -1,7 +1,7 @@
 <!-- app_route: /sitemap/customers -->
-<!-- app_label: Customers Domain -->
+<!-- app_label: Customers domain -->
 <!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/en/Domains/Customers/ -->
-<!-- canonical_source_title: Customers Domain -->
+<!-- canonical_source_title: Customers domain -->
 
 # Customers
 
@@ -9,21 +9,21 @@ The **Customers** domain provides tools for managing customer interactions, supp
 
 Where the **[Sales](../Sales/README.md)** domain focuses on commercial transactions, the Customers domain focuses on **post-sale communication, issue resolution, and customer assistance**.
 
-To access this domain, navigate to **Customers** from the main sitemap.
+To access the Customers domain, navigate to **Customers** in the [navigation](../../Common/UI/Navigation.md).
 
 ![Customers Domain](Images/CustomerSupportDomainSitemap.png "Customers Domain")
 
-> [!NOTE]  
+> [!NOTE]
 > The available domains and features depend on the company configuration and enabled modules.
 
 ## What is included in the Customers domain?
 
 The domain is organized into the following functional areas:
 
-- **[Visitors](#visitors)** – management of external users and customer contacts  
-- **[Tickets](#tickets)** – handling of support requests and service issues  
-- **[Views](#views)** – analytical and summary views related to customer support  
-- **[Management](#management)** – configuration and master data for customer support processes  
+- **[Visitors](#visitors)** – management of external users and customer contacts
+- **[Tickets](#tickets)** – handling of support requests and service issues
+- **[Views](#views)** – analytical and summary views related to customer support
+- **[Management](#management)** – configuration and master data for customer support processes
 
 ![CustomersDomain Overview](Images/CustomerSupportDomainOverview.png "CustomersDomain Overview")
 
@@ -41,9 +41,9 @@ The **Tickets** section contains all support-related records used to track custo
 
 It includes screens for:
 
-- **[Tickets](Tickets/Tickets.md)** – active and open support requests  
-- **[Resolved tickets](Tickets/ResolvedTickets.md)** – completed and closed support cases  
-- **[SLA tickets](Tickets/SLATickets.md)** – tickets monitored against defined service level agreements  
+- **[Tickets](Tickets/Tickets.md)** – active and open support requests
+- **[Resolved tickets](Tickets/ResolvedTickets.md)** – completed and closed support cases
+- **[SLA tickets](Tickets/SLATickets.md)** – tickets monitored against defined service level agreements
 
 These screens represent the core operational area of the Customers domain, allowing support agents to follow tickets from creation through resolution while maintaining visibility of response and resolution times.
 
@@ -67,11 +67,11 @@ The **Management** section contains configuration screens and code lists require
 
 Available configuration screens include:
 
-- **[Notification settings](Management/NotificationsSettings.md)** – personalization of ticket-related notifications per desk  
-- **[Desks](Management/Desks.md)** – definition of support desks and service channels  
-- **[Business directory](../../Common/Management/BusinessDirectory.md)** – shared directory of companies and contacts used across domains  
-- **[Institutional sectors](Management/InstitutionalSectors.md)** – classification of customers by sector  
-- **[Job titles](../../Common/Management/JobTitles.md)** – role definitions associated with customer contacts and users  
+- **[Notification settings](Management/NotificationsSettings.md)** – personalization of ticket-related notifications per desk
+- **[Desks](Management/Desks.md)** – definition of support desks and service channels
+- **[Business directory](../../Common/Management/BusinessDirectory.md)** – shared directory of companies and contacts used across domains
+- **[Institutional sectors](Management/InstitutionalSectors.md)** – classification of customers by sector
+- **[Job titles](../../Common/Management/JobTitles.md)** – role definitions associated with customer contacts and users
 
 These elements define how customer support is structured and how users interact with tickets and notifications.
 

@@ -1,7 +1,7 @@
 <!-- app_route: /sitemap/resources -->
-<!-- app_label: Viri -->
+<!-- app_label: Domena Viri -->
 <!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/sl/Domene/Viri/ -->
-<!-- canonical_source_title: Viri -->
+<!-- canonical_source_title: Domena Viri -->
 
 # Viri
 
@@ -9,7 +9,7 @@ Domena **Viri** upravlja vse operativne podatke, povezane z ljudmi, znotraj orga
 
 Medtem ko druge domene (na primer **Proizvodnja**, **Vzdrževanje** ali **Projekti**) določajo, *katero delo je treba opraviti*, domena Viri določa, *kdo delo opravlja*, *kdaj* in *pod katerimi pogoji*.
 
-Za dostop do domene **Viri** pojdite na **Navigacija / Viri** v [navigaciji](../../Skupno/UI/Navigacija.md).
+Za dostop do domene **Viri** pojdite na **Viri** v [navigaciji](../../Skupno/UI/Navigacija.md).
 
 ![Domena Viri – zemljevid](Images/ResourcesDomainSitemapSL.png "Domena Viri")
 
@@ -20,10 +20,10 @@ Za dostop do domene **Viri** pojdite na **Navigacija / Viri** v [navigaciji](../
 
 Domena je organizirana v več funkcionalnih sklopov:
 
-- [**Dokumenti**](#dokumenti) – operativni dokumenti, povezani z viri  
-- [**Pogledi**](#pogledi) – vsakodnevni operativni in osebni pogledi  
-- [**Upravljanje**](#upravljanje) – konfiguracija in osnovni podatki  
-- [**Analiza**](#analiza) – poročanje in analiza delovne sile  
+- [**Dokumenti**](#dokumenti) – operativni dokumenti, povezani z viri
+- [**Pogledi**](#pogledi) – vsakodnevni operativni in osebni pogledi
+- [**Upravljanje**](#upravljanje) – konfiguracija in osnovni podatki
+- [**Analiza**](#analiza) – poročanje in analiza delovne sile
 
 ![Pregled domene Viri](Images/ResourcesDomainOverviewSL.png "Pregled domene Viri")
 
@@ -69,23 +69,23 @@ Razdelek **Upravljanje** vsebuje konfiguracijske zaslone in osnovne podatke, ki 
 
 Razpoložljive nastavitve in osnovni podatki vključujejo:
 
-- **[Tipi planov razpoložljivosti](Upravljanje/TipiPlanovRazpolozljivosti.md)**  
-- **[Plani razpoložljivosti](Pregledi/PlaniRazpolozljivosti.md)**  
-- **[Matrike kompetenc](Upravljanje/MatrikeKompetenc.md)**  
-- **[Konfiguracija](Upravljanje/KonfiguracijaVirov.md)**  
-- **[Postavke virov](Upravljanje/PostavkeVirov.md)**  
-- **[Nastavitve virov](../Sistem/Nastavitve/NastavitveVirov.md)** – Samodejno zapiranje dnevnikov časa, omejitev virov v mapah, plačana malica in prejemniki prošenj za dopust. Nastavitve so v **Sistem / Konfiguracija**.  
-- **[Valute](../../Skupno/Upravljanje/Valute.md)**  
-- **[Relacije](Upravljanje/Relacije.md)**  
-- **[Razlogi za potovanje](Upravljanje/RazlogiZaPotovanje.md)**  
-- **[Tipi dela](Upravljanje/TipiDela.md)**  
-- **[Delovna mesta](../Proizvodnja/Upravljanje/SistematizacijaDelovnihMest.md)**  
-- **[Organizacijske enote](../Proizvodnja/Upravljanje/OrganizacijskeEnote.md)**  
-- **[Kategorije opomnikov](Upravljanje/KategorijeOpomnikov.md)**  
-- **[Viri](../Viri/Upravljanje/Viri.md)**  
-- **[Tipi bolniških odsotnosti](Upravljanje/TipiBolniskihOdsotnosti.md)**  
-- **[Dnevnice](Upravljanje/Dnevnice.md)**  
-- **[Časovni plani](Upravljanje/CasovniPlani.md)**  
+- **[Tipi planov razpoložljivosti](Upravljanje/TipiPlanovRazpolozljivosti.md)**
+- **[Plani razpoložljivosti](Pregledi/PlaniRazpolozljivosti.md)**
+- **[Matrike kompetenc](Upravljanje/MatrikeKompetenc.md)**
+- **[Konfiguracija](Upravljanje/KonfiguracijaVirov.md)**
+- **[Postavke virov](Upravljanje/PostavkeVirov.md)**
+- **[Nastavitve virov](../Sistem/Nastavitve/NastavitveVirov.md)** – Samodejno zapiranje dnevnikov časa, omejitev virov v mapah, plačana malica in prejemniki prošenj za dopust. Nastavitve so v **Sistem / Konfiguracija**.
+- **[Valute](../../Skupno/Upravljanje/Valute.md)**
+- **[Relacije](Upravljanje/Relacije.md)**
+- **[Razlogi za potovanje](Upravljanje/RazlogiZaPotovanje.md)**
+- **[Tipi dela](Upravljanje/TipiDela.md)**
+- **[Delovna mesta](../Proizvodnja/Upravljanje/SistematizacijaDelovnihMest.md)**
+- **[Organizacijske enote](../Proizvodnja/Upravljanje/OrganizacijskeEnote.md)**
+- **[Kategorije opomnikov](Upravljanje/KategorijeOpomnikov.md)**
+- **[Viri](../Viri/Upravljanje/Viri.md)**
+- **[Tipi bolniških odsotnosti](Upravljanje/TipiBolniskihOdsotnosti.md)**
+- **[Dnevnice](Upravljanje/Dnevnice.md)**
+- **[Časovni plani](Upravljanje/CasovniPlani.md)**
 
 Ti elementi določajo, kako so viri strukturirani, kategorizirani, stroškovno ovrednoteni in poročani v celotnem sistemu.
 

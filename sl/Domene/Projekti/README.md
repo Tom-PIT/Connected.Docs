@@ -1,7 +1,7 @@
 <!-- app_route: /sitemap/projects -->
-<!-- app_label: Projekti -->
+<!-- app_label: Domena Projekti -->
 <!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/sl/Domene/Projekti/ -->
-<!-- canonical_source_title: Projekti -->
+<!-- canonical_source_title: Domena Projekti -->
 
 # Projekti
 
@@ -10,21 +10,21 @@ Zagotavlja orodja za organizacijo projektov, upravljanje opravil, spremljanje na
 
 Domena Projekti se običajno uporablja za **interne pobude**, **medoddelčne aktivnosti** ali **neprodukcijsko delo**, ki zahteva usklajevanje, sledenje opravilom in preglednost skozi čas.
 
-Za dostop do te domene pojdite na **Projekti** v [navigaciji](../../Skupno/UI/Navigacija.md).
+Za dostop do domene **Projekti** pojdite na **Projekti** v [navigaciji](../../Skupno/UI/Navigacija.md).
 
 ![Domena Projekti](Images/ProjectsDomainSitemapSL.png "Domena Projekti")
 
-> [!NOTE]  
+> [!NOTE]
 > Razpoložljive domene in funkcionalnosti so odvisne od konfiguracije podjetja in omogočenih modulov.
 
 ## Kaj je vključeno v domeno Projekti?
 
 Domena je organizirana v več funkcionalnih sklopov:
 
-- **Projekti** – definicije projektov in struktura na visoki ravni  
-- **Opravila** – izvedbene enote znotraj projektov  
-- **Pregledi** – personalizirani in analitični pregledi opravil  
-- **Upravljanje** – nastavitve in podporne definicije za projekte  
+- **Projekti** – definicije projektov in struktura na visoki ravni
+- **Opravila** – izvedbene enote znotraj projektov
+- **Pregledi** – personalizirani in analitični pregledi opravil
+- **Upravljanje** – nastavitve in podporne definicije za projekte
 
 ![Pregled domene Projekti](Images/ProjectsDomainOverviewSL.png "Pregled domene Projekti")
 
@@ -63,8 +63,8 @@ Razdelek **Pregledi** ponuja **uporabniško usmerjene in analitične poglede** n
 
 Razpoložljivi pregledi vključujejo:
 
-- [**Moja opravila**](Pregledi/MojaOpravila.md) – personaliziran seznam opravil, dodeljenih trenutnemu uporabniku  
-- [**Moj koledar**](Pregledi/MojKoledar.md) – koledarski pogled opravil in rokov  
+- [**Moja opravila**](Pregledi/MojaOpravila.md) – personaliziran seznam opravil, dodeljenih trenutnemu uporabniku
+- [**Moj koledar**](Pregledi/MojKoledar.md) – koledarski pogled opravil in rokov
 
 Ti pregledi so namenjeni temu, da uporabnikom pomagajo:
 - razvrščati delo po prioritetah
@@ -89,33 +89,40 @@ Spremembe, narejene tukaj, vplivajo na strukturo in prikaz projektov ter opravil
 > [!TIP]
 > Oglejte si celoten seznam upravljanja: **[Kazalo upravljanja](../../KazaloUpravljanja.md)**.
 
-## Pregled poteka dela v domeni Projekti
+## Tipičen potek dela
 
 Tipičen potek dela v domeni Projekti vključuje naslednje korake:
 
-### **1. Definicija projekta**
+### 1. Definicija projekta
 - Ustvari se projekt, ki predstavlja določeno pobudo ali cilj.
 
-### **2. Načrtovanje opravil**
+### 2. Načrtovanje opravil
 - Opravila se definirajo in povežejo s projektom (ali upravljajo samostojno).
 - Dodelijo se odgovornosti in roki.
 
-### **3. Izvajanje opravil**
+### 3. Izvajanje opravil
 - Uporabniki delajo na opravilih, posodabljajo napredek in zaključujejo dodeljeno delo.
 
-### **4. Spremljanje in usklajevanje**
+### 4. Spremljanje in usklajevanje
 - Napredek se spremlja prek seznamov opravil in koledarskih pregledov.
 - Vodje in udeleženci pridobijo vpogled v obremenitve in statuse.
+
+## Projekti in druge domene
+
+| Območje | Interakcija |
+|------|-------------|
+| **[Stranke](../Stranke/README.md)** | Prijave se lahko nanašajo na projekte strank. |
+| **[Viri](../Viri/README.md)** | Opravila so dodeljena virom; napor in razpoložljivost se spremljata po projektih. |
 
 ## Povzetek
 
 Domena Projekti zagotavlja strukturirano okolje za organizacijo in izvajanje projektnega dela.  
 Omogoča:
 
-- jasno organizacijo projektov  
-- izvajanje na osnovi opravil  
-- osebno preglednost opravil  
-- načrtovanje na osnovi koledarja  
-- usklajevanje med ekipami  
+- jasno organizacijo projektov
+- izvajanje na osnovi opravil
+- osebno preglednost opravil
+- načrtovanje na osnovi koledarja
+- usklajevanje med ekipami
 
 Podpira ekipe pri upravljanju dela, ki ne sodi v transakcijske ali proizvodno usmerjene procese, hkrati pa ostaja v celoti integrirana v širši sistem.

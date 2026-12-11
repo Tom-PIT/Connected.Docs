@@ -9,7 +9,7 @@ Domena **Sistem** vsebuje administrativna orodja za konfiguracijo, zaščito in 
 
 Za razliko od operativnih domen, kot so **Prodaja**, **Nabava** ali **Proizvodnja**, je domena Sistem namenjena predvsem skrbnikom in naprednim uporabnikom, ki upravljajo nastavitve sistema, uporabnike, integracije in globalno konfiguracijo.
 
-Za dostop do te domene izberite **Sistem** na zemljevidu strani.
+Za dostop do domene **Sistem** pojdite na **Sistem** v [navigaciji](../../Skupno/UI/Navigacija.md).
 
 ![Domena Sistem](Images/SystemDomainSitemapSL.png "Domena Sistem")
 

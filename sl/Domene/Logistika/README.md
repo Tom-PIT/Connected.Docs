@@ -1,7 +1,7 @@
 <!-- app_route: /sitemap/logistics -->
-<!-- app_label: Logistika -->
+<!-- app_label: Domena Logistika -->
 <!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/sl/Domene/Logistika/ -->
-<!-- canonical_source_title: Logistika -->
+<!-- canonical_source_title: Domena Logistika -->
 
 # Logistika
 
@@ -9,7 +9,7 @@ Področje **Logistika** pokriva vse skladiščne in logistične operacije znotra
 
 Medtem ko področje **[Materiali](../Sredstva/Materiali/README.md)** določa, *kaj* obstaja na zalogi, področje Logistike določa, *kje je material shranjen*, *kako se premika* in *kako se nadzira*.
 
-Za dostop do tega področja pojdite na **Logistika** v [navigaciji](../../Skupno/UI/Navigacija.md).
+Za dostop do domene **Logistika** pojdite na **Logistika** v [navigaciji](../../Skupno/UI/Navigacija.md).
 
 ![Področje logistike](Images/LogisticsSitemapSL.png "Področje logistike")
 
@@ -20,11 +20,11 @@ Za dostop do tega področja pojdite na **Logistika** v [navigaciji](../../Skupno
 
 Področje je razdeljeno na več funkcionalnih sklopov:
 
-- **[Nadzorna plošča](Pregledi/NadzornaPlosca.md)** – hiter pregled logističnih aktivnosti in delovanja skladišč (kazalniki samo za branje)  
-- **[Zaloga](Pregledi/Zaloga.md)** – pregled zaloge v realnem času (samo za branje; filtriranje po skladišču, lokaciji, materialu, seriji/serijski številki)  
-- **[Dokumenti](#dokumenti)** – vsi logistični dokumenti, ki vplivajo na zalogo  
-- **[Pregledi](#pregledi)** – analitični pregledi porabe, izdaj in razporeditve zaloge  
-- **[Upravljanje](#upravljanje)** – konfiguracija skladišč, lokacij in logističnih pravil  
+- **[Nadzorna plošča](Pregledi/NadzornaPlosca.md)** – hiter pregled logističnih aktivnosti in delovanja skladišč (kazalniki samo za branje)
+- **[Zaloga](Pregledi/Zaloga.md)** – pregled zaloge v realnem času (samo za branje; filtriranje po skladišču, lokaciji, materialu, seriji/serijski številki)
+- **[Dokumenti](#dokumenti)** – vsi logistični dokumenti, ki vplivajo na zalogo
+- **[Pregledi](#pregledi)** – analitični pregledi porabe, izdaj in razporeditve zaloge
+- **[Upravljanje](#upravljanje)** – konfiguracija skladišč, lokacij in logističnih pravil
 
 ![Pregled področja logistike](Images/LogisticsDomainOverviewSL.png "Pregled področja logistike")
 
@@ -103,7 +103,7 @@ Razpoložljivi šifranti vključujejo:
 > [!TIP]
 > Oglejte si celoten seznam upravljanja: **[Kazalo upravljanja](../../KazaloUpravljanja.md)**.
 
-## Logistični procesi
+## Tipičen potek dela
 
 Logistične operacije sledijo doslednemu življenjskemu ciklu:
 
@@ -122,7 +122,7 @@ Logistične operacije sledijo doslednemu življenjskemu ciklu:
 ### 5. Poročanje in analiza
 - Pregledi omogočajo vpogled v uporabo, razpoložljivost in odstopanja zaloge.
 
-## Logistika in druga področja
+## Logistika in druge domene
 
 Logistika je tesno povezana z drugimi področji sistema:
 

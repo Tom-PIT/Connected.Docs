@@ -1,7 +1,7 @@
 <!-- app_route: /sitemap/quality -->
-<!-- app_label: Kvaliteta -->
+<!-- app_label: Domena Kvaliteta -->
 <!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/hr/Domene/Kvaliteta/ -->
-<!-- canonical_source_title: Kvaliteta -->
+<!-- canonical_source_title: Domena Kvaliteta -->
 
 # Kvaliteta
 
@@ -15,7 +15,7 @@ Koristite ovu domenu za:
 
 Za pristup domeni otvorite **Kvaliteta** u [navigaciji](../../Zajednicko/UI/Navigacija.md).
 
-![Karta domene Kvaliteta](Images/QualitySitemapHR.png)
+![Karta domene Kvaliteta](Images/QualitySitemapHR.png "Karta domene Kvaliteta")
 
 > [!NOTE]
 > Dostupne domene ovise o konfiguraciji i poslovnom modelu pojedine tvrtke.
@@ -26,21 +26,11 @@ Za pristup domeni otvorite **Kvaliteta** u [navigaciji](../../Zajednicko/UI/Navi
 
 Domena je organizirana u dva funkcionalna područja:
 
-- **Upravljanje** – definiranje i održavanje kontrolnih popisa.
 - **Pregledi** – praćenje i analiza aktivnih i dovršenih izvršavanja kontrolnih popisa.
+- **Upravljanje** – definiranje i održavanje kontrolnih popisa.
 
 > [!TIP]
 > Za detaljne upute pogledajte **[Izrada kontrolnog popisa](Upravljanje/KontrolniPopisiIzrada.md)**.
-
-## Upravljanje
-
-- [**Kontrolni popisi**](Upravljanje/KontrolniPopisi.md) – upravljanje predlošcima kontrolnih popisa, njihovim kontrolnim točkama i kriterijima provjere.
-- [**Mjerne jedinice**](../../Zajednicko/Upravljanje/MjerneJedinice.md) – definiranje mjernih jedinica koje se koriste u brojčanim kontrolnim točkama (npr. °C, kg ili bar).
-
-![Upravljanje kvalitetom](Images/QualityDomainManagementHR.png)
-
-> [!TIP]
-> Pregled svih šifrarnika dostupan je u **[Indeksu upravljanja](../../IndeksUpravljanja.md)**.
 
 ## Pregledi
 
@@ -49,4 +39,19 @@ Područje **Pregledi** omogućuje praćenje i analizu izvršavanja kontrolnih po
 - [**Aktivni kontrolni popisi**](Pregledi/AktivniKontrolniPopisi.md) – pregled svih kontrolnih popisa koji su trenutno u tijeku ili čekaju dovršetak. Omogućuje nastavak izvršavanja i pregled detalja pojedinog kontrolnog popisa.
 - [**Gotovi kontrolni popisi**](Pregledi/GotoviKontrolniPopisi.md) – pregled dovršenih kontrolnih popisa s rezultatima, odgovornim korisnicima i detaljnim izvješćima. Omogućuje analizu uspješnosti te filtriranje rezultata za potrebe kontrole kvalitete i revizije.
 
-![Pregledi kvalitete](Images/QualityDomainViewsHR.png "Pregledi kvalitete")
+![Pregledi kvalitete](Images/QualityDomainViewsHR.png "Pregledi kvalitete")## Upravljanje
+
+- [**Kontrolni popisi**](Upravljanje/KontrolniPopisi.md) – upravljanje predlošcima kontrolnih popisa, njihovim kontrolnim točkama i kriterijima provjere.
+- [**Mjerne jedinice**](../../Zajednicko/Upravljanje/MjerneJedinice.md) – definiranje mjernih jedinica koje se koriste u brojčanim kontrolnim točkama (npr. °C, kg ili bar).
+
+![Upravljanje kvalitetom](Images/QualityDomainManagementHR.png "Upravljanje kvalitetom")
+
+> [!TIP]
+> Pregled svih šifrarnika dostupan je u **[Indeksu upravljanja](../../IndeksUpravljanja.md)**.
+
+## Kvaliteta i ostale domene
+
+| Područje | Interakcija |
+|------|-------------|
+| **[Održavanje](../Odrzavanje/README.md)** | Kontrolni popisi koji se koriste tijekom aktivnosti održavanja. |
+| **[Proizvodnja](../Proizvodnja/README.md)** | Kontrolni popisi kvalitete i procesa koji se koriste tijekom izvođenja. |

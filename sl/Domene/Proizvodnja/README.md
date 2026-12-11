@@ -1,7 +1,7 @@
 <!-- app_route: /sitemap/production -->
-<!-- app_label: Proizvodnja -->
+<!-- app_label: Domena Proizvodnja -->
 <!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/sl/Domene/Proizvodnja/ -->
-<!-- canonical_source_title: Proizvodnja -->
+<!-- canonical_source_title: Domena Proizvodnja -->
 
 # Proizvodnja
 
@@ -13,8 +13,7 @@ Medtem ko domena **[Nabava](../Nabava/README.md)** zagotavlja razpoložljivost m
 domena Proizvodnja skrbi, da se ti materiali pretvorijo v končne ali polizdelke
 prek nadzorovanih in sledljivih delovnih tokov.
 
-Do domene Proizvodnja dostopate prek **Proizvodnja** v
-[navigaciji](../../Skupno/UI/Navigacija.md).
+Za dostop do domene **Proizvodnja** pojdite na **Proizvodnja** v [navigaciji](../../Skupno/UI/Navigacija.md).
 
 ![Zemljevid domene proizvodnje](Images/ProductionDomainSitemapSL.png "Zemljevid domene proizvodnje")
 
@@ -31,8 +30,8 @@ Domena je organizirana v naslednja funkcionalna področja:
 - **[Kooperanti](Dokumenti/Kooperanti.md)** – izdaja in prevzem materiala za operacije, ki jih izvajajo zunanji kooperanti
 - **[Zahteve](Dokumenti/Zahteve.md)** – agregirane materialne potrebe za planirano proizvodnjo
 - [**Dokumenti**](#dokumenti) – proizvodni dokumenti, vključno z [**zahtevki za material**](Dokumenti/ZahteveZaMaterial.md), s katerimi skladišču zahtevate materiale
-- **[Analiza](#analiza)** – vpogled v zastoje, uspešnost, izgube, OEE in kazalnike
 - **[Upravljanje](#upravljanje)** – konfiguracija, zasnova procesov in šifranti
+- **[Analiza](#analiza)** – vpogled v zastoje, uspešnost, izgube, OEE in kazalnike
 
 ![Pregled domene proizvodnje](Images/ProductionDomainOverviewSL.png "Pregled domene proizvodnje")
 
@@ -76,27 +75,6 @@ Razdelek **Dokumenti** vsebuje proizvodne dokumente. Vključuje tudi
 
 **[Zahtevek za material](Dokumenti/ZahteveZaMaterial.md)** skladišču zahteva materiale za proizvodni nalog. Ustvari se iz proizvodnega naloga in ne spremeni zaloge. Med-skladiščni promet, ustvarjen iz zahtevka, materiale premakne, en zahtevek pa lahko izpolnite v več prenosih.
 
-## Analiza
-
-Razdelek **Analiza** omogoča vpogled v uspešnost proizvodnje, zastoje,
-kakovost, porazdelitev izgub in OEE.
-
-![Analiza proizvodnje](Images/ProductionDomainAnalyticsSL.png "Analiza proizvodnje")
-
-Na voljo so naslednji analitični pregledi:
-
-- **[Povzetek zastojev](Analiza/PovzetekZastojev.md)** – pregled vzrokov zastojev, trajanj in vpliva
-- **[Povzetek stroja](Analiza/PovzetekStroja.md)** – razpoložljivost, čas obratovanja in izkoriščenost strojev
-- **[Kazalniki proizvodnje](Analiza/KazalnikiProizvodnje.md)** – pretok, izmet, čas cikla in kazalniki učinkovitosti
-- **[Povzetek slabih kosov](Analiza/PovzetekSlabihKosov.md)** – porazdelitev slabih kosov po kategorijah
-- **[Zastoji organizacijskih enot](Analiza/ZastojiOrganizacijskihEnot.md)** – analiza zastojev po organizacijskih enotah
-- **[Slabi kosi organizacijskih enot](Analiza/SlabiKosiOrganizacijskihEnot.md)** – analiza slabih kosov po organizacijskih enotah
-- **[Izvajalni časi organizacijskih enot](Analiza/IzvajalniCasiOrganizacijskihEnot.md)** – zabeleženi izvajalni časi po organizacijskih enotah.
-- **[Analiza stroškov verzije](Analiza/AnalizaStroskaVerzije.md)** – analiza stroškov po verzijah procesov
-
-Ti vpogledi podpirajo planiranje proizvodnje, stalne izboljšave
-in operativno odločanje.
-
 ## Upravljanje
 
 Razdelek **Upravljanje** vsebuje konfiguracijo, definicije procesov
@@ -133,7 +111,28 @@ Ti elementi določajo delovanje proizvodnje: razpoložljivost virov, strukturo p
 > [!TIP]
 > Oglejte si celoten seznam upravljanja: **[Kazalo upravljanja](../../KazaloUpravljanja.md)**.
 
-## Življenjski cikel proizvodnega procesa
+## Analiza
+
+Razdelek **Analiza** omogoča vpogled v uspešnost proizvodnje, zastoje,
+kakovost, porazdelitev izgub in OEE.
+
+![Analiza proizvodnje](Images/ProductionDomainAnalyticsSL.png "Analiza proizvodnje")
+
+Na voljo so naslednji analitični pregledi:
+
+- **[Povzetek zastojev](Analiza/PovzetekZastojev.md)** – pregled vzrokov zastojev, trajanj in vpliva
+- **[Povzetek stroja](Analiza/PovzetekStroja.md)** – razpoložljivost, čas obratovanja in izkoriščenost strojev
+- **[Kazalniki proizvodnje](Analiza/KazalnikiProizvodnje.md)** – pretok, izmet, čas cikla in kazalniki učinkovitosti
+- **[Povzetek slabih kosov](Analiza/PovzetekSlabihKosov.md)** – porazdelitev slabih kosov po kategorijah
+- **[Zastoji organizacijskih enot](Analiza/ZastojiOrganizacijskihEnot.md)** – analiza zastojev po organizacijskih enotah
+- **[Slabi kosi organizacijskih enot](Analiza/SlabiKosiOrganizacijskihEnot.md)** – analiza slabih kosov po organizacijskih enotah
+- **[Izvajalni časi organizacijskih enot](Analiza/IzvajalniCasiOrganizacijskihEnot.md)** – zabeleženi izvajalni časi po organizacijskih enotah.
+- **[Analiza stroškov verzije](Analiza/AnalizaStroskaVerzije.md)** – analiza stroškov po verzijah procesov
+
+Ti vpogledi podpirajo planiranje proizvodnje, stalne izboljšave
+in operativno odločanje.
+
+## Tipičen potek dela
 
 Proizvodne aktivnosti običajno sledijo naslednjemu zaporedju:
 

@@ -9,19 +9,19 @@ The **Knowledge** domain provides a centralized **knowledge base library** used 
 
 This domain is typically used for **internal documentation**, onboarding materials, operational instructions, and reference content.
 
-To access this domain, navigate to **Knowledge** in the [navigation](../../Common/UI/Navigation.md).
+To access the Knowledge domain, navigate to **Knowledge** in the [navigation](../../Common/UI/Navigation.md).
 
 ![Knowledge Domain](Images/KnowledgeDomainSitemap.png "Knowledge Domain")
 
-> [!NOTE]  
+> [!NOTE]
 > The available domains depend on each company’s configuration and business model.
 
 ## What is included in the Knowledge domain?
 
 The domain is organized into two main functional areas:
 
-- **[Knowledge base](KnowledgeBase/KnowledgeBase.md)** – end-user access to published articles and documentation  
-- **[Management](#management)** – configuration and content structure setup  
+- **[Knowledge base](KnowledgeBase/KnowledgeBase.md)** – end-user access to published articles and documentation
+- **[Management](#management)** – configuration and content structure setup
 
 ![Knowledge Domain Overview](Images/KnowledgeDomainOverview.png "Knowledge Domain Overview")
 
@@ -38,10 +38,10 @@ It is intended for:
 
 Typical usage includes:
 
-- Reading internal procedures and work instructions  
-- Browsing guidelines and best practices  
-- Searching for documentation by keyword or tag  
-- Reviewing announcements or reference materials  
+- Reading internal procedures and work instructions
+- Browsing guidelines and best practices
+- Searching for documentation by keyword or tag
+- Reviewing announcements or reference materials
 
 Articles in the **Knowledge base** may include:
 
@@ -91,34 +91,40 @@ Tags are commonly used to:
 
 Directory tags are shared across the Knowledge domain and reused by multiple directories and articles. See [Directory tags](Management/DirectoryTags.md).
 
-## Knowledge workflow
+## Typical workflow
 
 The Knowledge domain typically follows this lifecycle:
 
-### **1. Structure setup**
+### 1. Structure setup
 Directories and directory tags are defined in **Management**.
 
-### **2. Content creation**
+### 2. Content creation
 [Articles](Management/Articles.md) are created and assigned to directories, optionally tagged and enriched with attachments.
 
-### **3. Publishing**
+### 3. Publishing
 Articles are published and become visible in the **Knowledge base** according to their status and validity settings.
 
-### **4. Usage**
+### 4. Usage
 Users browse, search, read, and comment on articles in the **Knowledge base**.
 
-### **5. Maintenance**
+### 5. Maintenance
 Content is updated, disabled, or archived as processes and documentation evolve.
+
+## Knowledge and other domains
+
+| Area | Interaction |
+|------|-------------|
+| **[Customers](../Customers/README.md)** | Documentation and knowledge base entries support issue resolution. |
 
 ## Summary
 
 The **Knowledge base** serves as the **central documentation hub** of the system.  
 It ensures that:
 
-- Internal knowledge is structured and accessible  
-- Procedures and guidelines are easy to find  
-- Documentation is maintained in a controlled and centralized way  
-- Employees have a single source of truth for internal instructions  
+- Internal knowledge is structured and accessible
+- Procedures and guidelines are easy to find
+- Documentation is maintained in a controlled and centralized way
+- Employees have a single source of truth for internal instructions
 
 It complements operational domains by supporting them with **clear, accessible documentation**.
 
