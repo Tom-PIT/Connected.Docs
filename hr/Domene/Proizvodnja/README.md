@@ -99,15 +99,16 @@ Dostupne postavke i šifrarnici:
 - **[Sistematizacija radnih mjesta](Upravljanje/SistematizacijaRadnihMjesta.md)** – uloge i radna mjesta osoblja u pogonu.
 - **[Mjerne jedinice](../../Zajednicko/Upravljanje/MjerneJedinice.md)** – jedinstvene mjerne jedinice u proizvodnji.
 - **[Organizacijske jedinice](Upravljanje/OrganizacijskeJedinice.md)** – hijerarhijske proizvodne jedinice za planiranje i analitiku.
-- **[Procesi](Upravljanje/Procesi.md)** i **[Operacije](Upravljanje/Operacije.md)** – definicije proizvodnih procesa, verzija, operacija, unosa i izlaza.
-- **[Pravilnici za operacije](Upravljanje/PravilniciZaOperacije.md)** – predlošci za protokole operacija korak po korak.
+- **[Procesi](Upravljanje/Procesi.md)** – definicije proizvodnih procesa i verzija
+  - **[Operacije](Upravljanje/Operacije.md)** – definicije operacija unutar procesa
+    - **[Unosi](Upravljanje/Unosi.md)** – ulazni materijali i definicije potrošnje za operacije.
+    - **[Izlazi](Upravljanje/Izlazi.md)** – proizvedeni artikli i nusproizvodi definirani po operaciji.
+    - **[Troškovi operacije](Upravljanje/TroskoviOperacije.md)** – kategorije troškova i obračun troškova za operacije.
+    - **[Kontrolni popisi izvođenja](Upravljanje/KontrolniPopisiKvalitete.md)** – kontrolni popisi i kontrole kvalitete specifični za proizvodnju.
+    - **[Ljudski resursi](Upravljanje/LjudskiResursi.md)** – osobe i uloge dodijeljene operaciji.
+    - **[Fizički resursi](Upravljanje/FizickiResursi.md)** – strojevi, alati i oprema dodijeljeni operaciji.
+  - **[Pravilnici za operacije](Upravljanje/PravilniciZaOperacije.md)** – predlošci za protokole operacija korak po korak.
 - **[Resursi](../Resursi/Upravljanje/Resursi.md)** – ljudski i fizički resursi koji se koriste u proizvodnji.
-- **[Ljudski resursi](Upravljanje/LjudskiResursi.md)** – osobe i uloge dodijeljene proizvodnim operacijama.
-- **[Fizički resursi](Upravljanje/FizickiResursi.md)** – strojevi, alati i oprema koji se koriste u proizvodnim operacijama.
-- **[Unosi](Upravljanje/Unosi.md)** – ulazni materijali i definicije potrošnje za operacije.
-- **[Izlazi](Upravljanje/Izlazi.md)** – proizvedeni artikli i nusproizvodi definirani po operaciji.
-- **[Troškovi operacije](Upravljanje/TroskoviOperacije.md)** – kategorije troškova i obračun troškova za operacije.
-- **[Kontrolni popisi izvođenja](Upravljanje/KontrolniPopisiKvalitete.md)** – kontrolni popisi i kontrole kvalitete specifični za proizvodnju.
 - **[Skladišne lokacije](Upravljanje/SkladisneLokacije.md)** – logističke lokacije za pripremu i skladištenje u proizvodnji.
 
 Ti elementi određuju ponašanje proizvodnje: dostupnost resursa, strukturu procesa, postavke operacija, kontrole kvalitete i klasifikaciju za analitiku.

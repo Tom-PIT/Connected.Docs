@@ -113,18 +113,17 @@ Na voljo so naslednje nastavitve in šifranti:
 - **[Sistematizacija delovnih mest](../../Skupno/Upravljanje/NaziviDelovnihMest.md)** – delovna mesta v proizvodnji
 - **[Merske enote](../../Skupno/Upravljanje/MerskeEnote.md)** – poenotene merske enote
 - **[Organizacijske enote](../../Skupno/Upravljanje/PoslovneEnote.md)** – hierarhija organizacijskih enot
-- **[Procesi](Upravljanje/Procesi.md)** – definicije procesov, verzij, operacij, vhodov in izhodov
-- **[Predloge za operacije](Upravljanje/PredlogeZaOperacije.md)** – predloge protokolov operacij
- - **[Procesi](Upravljanje/Procesi.md)** in **[Operacije](Upravljanje/Operacije.md)** – definicije procesov, verzij, operacij, vhodov in izhodov
- - **[Predloge za operacije](Upravljanje/PredlogeZaOperacije.md)** – predloge protokolov operacij
- - **[Viri](../Viri/Upravljanje/Viri.md)** – človeški in nečloveški viri v proizvodnji
- - **[Človeški viri](Upravljanje/CloveskiViri.md)** – ljudje in vloge, dodeljene proizvodnim nalogam
- - **[Nečloveški viri](Upravljanje/StvarniViri.md)** – stroji, orodja in oprema v proizvodnji
- - **[Vhodi](Upravljanje/Vhodi.md)** – materialni vhodi in definicije porabe za operacije
- - **[Izhodi](Upravljanje/Izhodi.md)** – proizvedeni artikli in stranski produkti, definirani za operacije
- - **[Stroški operacije](Upravljanje/StroskiOperacije.md)** – kategorizacija stroškov in odhodkov operacij
- - **[Kvaliteta - kontrolne liste](Upravljanje/KvalitetaKontrolneListe.md)** – kontrolni seznami in proizvodni ukrepi za kakovost
- - **[Skladiščne lokacije](Upravljanje/SkladiscneLokacije.md)** – lokacije za proizvodnjo in logistiko
+- **[Procesi](Upravljanje/Procesi.md)** – definicije procesov in verzij
+  - **[Operacije](Upravljanje/Operacije.md)** – definicije operacij znotraj procesa
+    - **[Vhodi](Upravljanje/Vhodi.md)** – materialni vhodi in definicije porabe za operacije
+    - **[Izhodi](Upravljanje/Izhodi.md)** – proizvedeni artikli in stranski produkti, definirani za operacije
+    - **[Stroški operacije](Upravljanje/StroskiOperacije.md)** – kategorizacija stroškov in odhodkov operacij
+    - **[Kvaliteta – kontrolne liste](Upravljanje/KvalitetaKontrolneListe.md)** – kontrolni seznami in proizvodni ukrepi za kakovost
+    - **[Človeški viri](Upravljanje/CloveskiViri.md)** – ljudje in vloge, dodeljene operacijam
+    - **[Nečloveški viri](Upravljanje/StvarniViri.md)** – stroji, orodja in oprema, dodeljeni operacijam
+  - **[Predloge za operacije](Upravljanje/PredlogeZaOperacije.md)** – predloge protokolov operacij
+- **[Viri](../Viri/Upravljanje/Viri.md)** – človeški in nečloveški viri v proizvodnji
+- **[Skladiščne lokacije](Upravljanje/SkladiscneLokacije.md)** – lokacije za proizvodnjo in logistiko
 
 Ti elementi določajo delovanje proizvodnje: razpoložljivost virov, strukturo procesov, nastavitev operacij, preverjanje kakovosti in analitično klasifikacijo.
 
