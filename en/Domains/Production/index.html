@@ -33279,10 +33279,38 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#documents" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Documents
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Documents">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
   <a href="#material-requests" class="md-nav__link">
     <span class="md-ellipsis">
       
         Material requests
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#management" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Management
       
     </span>
   </a>
@@ -33301,26 +33329,15 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#management" class="md-nav__link">
+  <a href="#typical-workflow" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Management
+        Typical workflow
       
     </span>
   </a>
   
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#production-process-lifecycle" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Production process lifecycle
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Production process lifecycle">
+    <nav class="md-nav" aria-label="Typical workflow">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
@@ -33479,14 +33496,14 @@
 
 
 <!-- app_route: /sitemap/production -->
-<!-- app_label: Production -->
+<!-- app_label: Production domain -->
 <!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/en/Domains/Production/ -->
-<!-- canonical_source_title: Production -->
+<!-- canonical_source_title: Production domain -->
 
 <h1 id="production">Production<a class="headerlink" href="#production" title="Permanent link">&para;</a></h1>
 <p>The <strong>Production</strong> domain manages all processes related to manufacturing, shop-floor execution, and production analysis. It includes tools for planning and issuing production orders, executing operations, tracking consumption and production, and reviewing performance analytics.</p>
 <p>Where the <strong><a href="../Supply/">Supply</a></strong> domain ensures material availability, the Production domain ensures that these materials are transformed into finished or semi-finished goods through controlled and traceable workflows.</p>
-<p>To access Production, navigate to <strong>Production</strong> in the <a href="../../Common/UI/Navigation/">navigation</a>.</p>
+<p>To access the Production domain, navigate to <strong>Production</strong> in the <a href="../../Common/UI/Navigation/">navigation</a>.</p>
 <p><img alt="Production Domain" src="Images/ProductionDomainSitemap.png" title="Production Domain" /></p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
@@ -33495,13 +33512,13 @@
 <h2 id="what-is-included-in-the-production-domain">What is included in the Production domain?<a class="headerlink" href="#what-is-included-in-the-production-domain" title="Permanent link">&para;</a></h2>
 <p>The domain is organized into the following functional areas:</p>
 <ul>
-<li><strong><a href="Documents/ProductionOrders/">Production orders</a></strong> – definition and execution of manufacturing work  </li>
-<li><strong><a href="Documents/Execution/">Execution</a></strong> – real-time shop-floor activity reporting  </li>
-<li><strong><a href="Documents/Cooperators/">Cooperators</a></strong> – issuing and receiving materials for operations performed by external cooperators  </li>
-<li><strong><a href="Documents/Requirements/">Requirements</a></strong> – aggregated material needs for planned production  </li>
-<li><strong><a href="Documents/MaterialRequests/">Material request</a></strong> – ask the warehouse for materials. Does not change stock; inter warehouse documents created from it move the materials.  </li>
-<li><strong><a href="#analytics">Analytics</a></strong> – insights into downtime, performance, loss, OEE, and KPIs  </li>
-<li><strong><a href="#management">Management</a></strong> – configuration, process design, and master data  </li>
+<li><strong><a href="Documents/ProductionOrders/">Production orders</a></strong> – definition and execution of manufacturing work</li>
+<li><strong><a href="Documents/Execution/">Execution</a></strong> – real-time shop-floor activity reporting</li>
+<li><strong><a href="Documents/Cooperators/">Cooperators</a></strong> – issuing and receiving materials for operations performed by external cooperators</li>
+<li><strong><a href="Documents/Requirements/">Requirements</a></strong> – aggregated material needs for planned production</li>
+<li><a href="#documents"><strong>Documents</strong></a> – production documents, including <a href="Documents/MaterialRequests/"><strong>Material requests</strong></a> to ask the warehouse for materials</li>
+<li><strong><a href="#analytics">Analytics</a></strong> – insights into downtime, performance, loss, OEE, and KPIs</li>
+<li><strong><a href="#management">Management</a></strong> – configuration, process design, and master data</li>
 </ul>
 <p><img alt="Production Overview" src="Images/ProductionDomainOverview.png" title="Production Overview" /></p>
 <h2 id="production-orders">Production orders<a class="headerlink" href="#production-orders" title="Permanent link">&para;</a></h2>
@@ -33521,12 +33538,49 @@
 <h2 id="requirements">Requirements<a class="headerlink" href="#requirements" title="Permanent link">&para;</a></h2>
 <p>The <strong><a href="Documents/Requirements/">Requirements</a></strong> page aggregates all planned material inputs across production orders within a selected period. It displays:</p>
 <ul>
-<li>Required vs. available material quantities  </li>
-<li>Requirements grouped by material  </li>
-<li>Direct links to production orders and operations that consume those materials  </li>
+<li>Required vs. available material quantities</li>
+<li>Requirements grouped by material</li>
+<li>Direct links to production orders and operations that consume those materials</li>
 </ul>
-<h2 id="material-requests">Material requests<a class="headerlink" href="#material-requests" title="Permanent link">&para;</a></h2>
+<h2 id="documents">Documents<a class="headerlink" href="#documents" title="Permanent link">&para;</a></h2>
+<p>The <strong>Documents</strong> section contains production documents. It includes the <strong><a href="Documents/MaterialRequests/">Material requests</a></strong> described below.</p>
+<h3 id="material-requests">Material requests<a class="headerlink" href="#material-requests" title="Permanent link">&para;</a></h3>
 <p>A <strong><a href="Documents/MaterialRequests/">Material request</a></strong> asks the warehouse for the materials a production area needs. It is created from a production order, and it does not change stock. The <a href="../Logistics/Documents/InterWarehouse/"><strong>Inter warehouse</strong></a> documents created from it move the materials, and a request can be filled in several transfers.</p>
+<h2 id="management">Management<a class="headerlink" href="#management" title="Permanent link">&para;</a></h2>
+<p>The <strong>Management</strong> section contains configuration, process definitions, and production-related code lists required for smooth operation.</p>
+<p><img alt="Production management" src="Images/ProductionDomainManagement.png" title="Production Management" /></p>
+<p>Available configuration and code lists include:</p>
+<ul>
+<li><strong><a href="Management/ProductionConfiguration/">Configuration</a></strong> – Global production settings for numbering and behavior.</li>
+<li><strong><a href="../Quality/Management/Checklists/">Checklists</a></strong> – Quality and process checklists used during execution.</li>
+<li><strong><a href="Management/DowntimeTags/">Downtime tags</a></strong> – Classification of downtime reasons for analysis.</li>
+<li><strong><a href="Management/LossClassificationTags/">Loss classification tags</a></strong> – Standard categories for loss recording and reporting.</li>
+<li><strong><a href="Management/JobPositions/">Job positions</a></strong> – Roles and positions for shop-floor personnel.</li>
+<li><strong><a href="../../Common/Management/MeasureUnits/">Measure units</a></strong> – Unified measurement units across production.</li>
+<li><strong><a href="Management/OrganizationUnits/">Organization units</a></strong> – Hierarchical production units used for planning and analytics.</li>
+<li><strong><a href="Management/Processes/">Processes</a></strong> – Definitions of production processes and versions.</li>
+<li><strong><a href="Management/Operations/">Operations</a></strong> – Definitions of the operations within a process.<ul>
+<li><strong><a href="Management/Inputs/">Inputs</a></strong> – Material inputs and consumption definitions for operations.</li>
+<li><strong><a href="Management/Outputs/">Outputs</a></strong> – Produced items and by-products configured per operation.</li>
+<li><strong><a href="Management/OperationExpenses/">Operation expenses</a></strong> – Costing and expense categories for operations.</li>
+<li><strong><a href="Management/QualityChecklists/">Quality checklists</a></strong> – Production-specific checklists and quality controls.</li>
+<li><strong><a href="Management/HumanResources/">Human resources</a></strong> – People and roles assigned to the operation.</li>
+<li><strong><a href="Management/NonHumanResources/">Non-human resources</a></strong> – Machines, tools and equipment assigned to the operation.</li>
+</ul>
+</li>
+<li><strong><a href="Management/ProtocolOperationsInstanceTemplates/">Protocol operation instance templates</a></strong> – Templates for step-by-step operation protocols.</li>
+<li><strong><a href="../Resources/Management/Resources/">Resources</a></strong> – Human and non-human resources used in production.</li>
+<li><strong><a href="Management/WarehouseLocations/">Warehouse locations</a></strong> – Logistics-backed staging and storage locations for production.</li>
+</ul>
+<p>These elements define how production behaves: resource availability, process structure, operation setup, quality checks, and analytics classification.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>For a step-by-step overview of the configuration required to start production, see the <a href="Management/ProcessCreate/"><strong>How to create a production process</strong></a> guide.</p>
+</div>
+<div class="admonition tip">
+<p class="admonition-title">Tip</p>
+<p>See all management entries in the <strong><a href="../../ManagementIndex/">Management Index</a></strong>.</p>
+</div>
 <h2 id="analytics">Analytics<a class="headerlink" href="#analytics" title="Permanent link">&para;</a></h2>
 <p>The <strong>Analytics</strong> section provides insight into production performance, downtime, quality, loss distribution, and OEE.</p>
 <p><img alt="Analytics" src="Images/ProductionDomainAnalytics.png" title="Production Analytics" /></p>
@@ -33542,49 +33596,17 @@
 <li><strong><a href="Analytics/VersionCostView/">Version cost view</a></strong> – Estimated production cost per item for a specific process version, including materials, effort, and expenses.
 These insights support production planning, continuous improvement, and operational decision-making.</li>
 </ul>
-<h2 id="management">Management<a class="headerlink" href="#management" title="Permanent link">&para;</a></h2>
-<p>The <strong>Management</strong> section contains configuration, process definitions, and production-related code lists required for smooth operation.</p>
-<p><img alt="Production management" src="Images/ProductionDomainManagement.png" title="Production Management" /></p>
-<p>Available configuration and code lists include:</p>
-<ul>
-<li><strong><a href="Management/ProductionConfiguration/">Configuration</a></strong> – Global production settings for numbering and behavior.</li>
-<li><strong><a href="../Quality/Management/Checklists/">Checklists</a></strong> – Quality and process checklists used during execution.</li>
-<li><strong><a href="Management/DowntimeTags/">Downtime tags</a></strong> – Classification of downtime reasons for analysis.</li>
-<li><strong><a href="Management/LossClassificationTags/">Loss classification tags</a></strong> – Standard categories for loss recording and reporting.</li>
-<li><strong><a href="Management/JobPositions/">Job positions</a></strong> – Roles and positions for shop-floor personnel.</li>
-<li><strong><a href="../../Common/Management/MeasureUnits/">Measure units</a></strong> – Unified measurement units across production.</li>
-<li><strong><a href="Management/OrganizationUnits/">Organization units</a></strong> – Hierarchical production units used for planning and analytics.</li>
-<li><strong><a href="Management/Processes/">Processes</a></strong> and <strong><a href="Management/Operations/">Operations</a></strong> – Definitions of production processes, versions, operations, inputs, and outputs.</li>
-<li><strong><a href="Management/ProtocolOperationsInstanceTemplates/">Protocol operation instance templates</a></strong> – Templates for step-by-step operation protocols.</li>
-<li><strong><a href="../Resources/Management/Resources/">Resources</a></strong> – Human and non-human resources used in production.</li>
-<li><strong><a href="Management/HumanResources/">Human resources</a></strong> – People and roles assigned to production operations.</li>
-<li><strong><a href="Management/NonHumanResources/">Non-human resources</a></strong> – Machines, tools and equipment used in production operations.</li>
-<li><strong><a href="Management/Inputs/">Inputs</a></strong> – Material inputs and consumption definitions for operations.</li>
-<li><strong><a href="Management/Outputs/">Outputs</a></strong> – Produced items and by-products configured per operation.</li>
-<li><strong><a href="Management/OperationExpenses/">Operation expenses</a></strong> – Costing and expense categories for operations.</li>
-<li><strong><a href="Management/QualityChecklists/">Quality checklists</a></strong> – Production-specific checklists and quality controls.</li>
-<li><strong><a href="Management/WarehouseLocations/">Warehouse locations</a></strong> – Logistics-backed staging and storage locations for production.</li>
-</ul>
-<p>These elements define how production behaves: resource availability, process structure, operation setup, quality checks, and analytics classification.</p>
-<div class="admonition note">
-<p class="admonition-title">Note</p>
-<p>For a step-by-step overview of the configuration required to start production, see the <a href="Management/ProcessCreate/"><strong>How to create a production process</strong></a> guide.</p>
-</div>
-<div class="admonition tip">
-<p class="admonition-title">Tip</p>
-<p>See all management entries in the <strong><a href="../../ManagementIndex/">Management Index</a></strong>.</p>
-</div>
-<h2 id="production-process-lifecycle">Production process lifecycle<a class="headerlink" href="#production-process-lifecycle" title="Permanent link">&para;</a></h2>
+<h2 id="typical-workflow">Typical workflow<a class="headerlink" href="#typical-workflow" title="Permanent link">&para;</a></h2>
 <p>Production activities typically follow this sequence:</p>
-<h3 id="1-process-design"><strong>1. Process design</strong><a class="headerlink" href="#1-process-design" title="Permanent link">&para;</a></h3>
+<h3 id="1-process-design">1. Process design<a class="headerlink" href="#1-process-design" title="Permanent link">&para;</a></h3>
 <p>Processes and versions are configured, including operations, inputs, outputs, resources, and checklists.</p>
-<h3 id="2-production-order-creation"><strong>2. Production order creation</strong><a class="headerlink" href="#2-production-order-creation" title="Permanent link">&para;</a></h3>
+<h3 id="2-production-order-creation">2. Production order creation<a class="headerlink" href="#2-production-order-creation" title="Permanent link">&para;</a></h3>
 <p>A production order is created based on product demand or planning.</p>
-<h3 id="3-execution"><strong>3. Execution</strong><a class="headerlink" href="#3-execution" title="Permanent link">&para;</a></h3>
+<h3 id="3-execution">3. Execution<a class="headerlink" href="#3-execution" title="Permanent link">&para;</a></h3>
 <p>Workers report real-time progress, downtimes, losses, and material consumption.</p>
-<h3 id="4-completion"><strong>4. Completion</strong><a class="headerlink" href="#4-completion" title="Permanent link">&para;</a></h3>
+<h3 id="4-completion">4. Completion<a class="headerlink" href="#4-completion" title="Permanent link">&para;</a></h3>
 <p>Operations finish, results are recorded, and the production order closes.</p>
-<h3 id="5-analysis"><strong>5. Analysis</strong><a class="headerlink" href="#5-analysis" title="Permanent link">&para;</a></h3>
+<h3 id="5-analysis">5. Analysis<a class="headerlink" href="#5-analysis" title="Permanent link">&para;</a></h3>
 <p>Analytics provide insight into efficiency, quality, downtime causes, and resource performance.</p>
 <h2 id="production-and-other-domains">Production and other domains<a class="headerlink" href="#production-and-other-domains" title="Permanent link">&para;</a></h2>
 <p>Production integrates with several other operational domains:</p>

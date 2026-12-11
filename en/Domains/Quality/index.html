@@ -33243,21 +33243,9 @@
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="What is included in the Quality domain?">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#management" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Management
-      
-    </span>
-  </a>
-  
 </li>
-        
-          <li class="md-nav__item">
+      
+        <li class="md-nav__item">
   <a href="#views" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -33267,9 +33255,26 @@
   </a>
   
 </li>
-        
-      </ul>
-    </nav>
+      
+        <li class="md-nav__item">
+  <a href="#management" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Management
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#quality-and-other-domains" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Quality and other domains
+      
+    </span>
+  </a>
   
 </li>
       
@@ -33358,9 +33363,9 @@
 
 
 <!-- app_route: /sitemap/quality -->
-<!-- app_label: Quality -->
+<!-- app_label: Quality domain -->
 <!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/en/Domains/Quality/ -->
-<!-- canonical_source_title: Quality -->
+<!-- canonical_source_title: Quality domain -->
 
 <h1 id="quality">Quality<a class="headerlink" href="#quality" title="Permanent link">&para;</a></h1>
 <p>The <strong>Quality</strong> domain provides a focused workspace to visualize and manage operational <strong>checklists</strong> used across production and maintenance. It centralizes how checklists are defined (via templates), executed by operators, and reviewed for compliance and traceability.</p>
@@ -33369,7 +33374,7 @@
 - Review and analyze completed checklists for compliance and continuous improvement
 - Access and maintain the checklist definitions used in day-to-day operations</p>
 <p>To access the Quality domain, navigate to <strong>Quality</strong> in the <a href="../../Common/UI/Navigation/">navigation</a>.</p>
-<p><img alt="Quality Sitemap" src="Images/QualitySitemap.png" /></p>
+<p><img alt="Quality Sitemap" src="Images/QualitySitemap.png" title="Quality Sitemap" /></p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
 <p>The available domains depend on each company’s configuration and business model.</p>
@@ -33377,29 +33382,48 @@
 <h2 id="what-is-included-in-the-quality-domain">What is included in the Quality domain?<a class="headerlink" href="#what-is-included-in-the-quality-domain" title="Permanent link">&para;</a></h2>
 <p><img alt="Quality Domain Overview" src="Images/QualityDomainOverview.png" title="Quality Domain overview" /></p>
 <p>The domain is structured into two functional areas:
-- <strong>Management</strong> - Configure and maintain checklist definitions used by production and maintenance.
-- <strong>Views</strong> - Operate and analyze real-time and historical checklist executions.</p>
+- <strong>Views</strong> – Operate and analyze real-time and historical checklist executions.
+- <strong>Management</strong> – Configure and maintain checklist definitions used by production and maintenance.</p>
 <div class="admonition tip">
 <p class="admonition-title">Tip</p>
 <p>See <a href="Management/ChecklistCreate/"><strong>How to create a quality checklist</strong></a> for a step-by-step guide of the creation of these documents.</p>
 </div>
-<h3 id="management">Management<a class="headerlink" href="#management" title="Permanent link">&para;</a></h3>
+<h2 id="views">Views<a class="headerlink" href="#views" title="Permanent link">&para;</a></h2>
+<p>The views section focuses on monitoring active and completed quality executions</p>
+<ul>
+<li><a href="Views/ActiveChecklists/"><strong>Active checklists</strong></a> – View all checklists currently in progress or awaiting completion. Typical columns include checklist name, process/asset, assignee, start time, due date, and status. Common actions: open the record, continue execution, or mark as completed (subject to permissions).</li>
+<li><a href="Views/CompletedChecklists/"><strong>Completed checklists</strong></a> – Review finished checklists with outcomes, timestamps, responsible users, and any recorded nonconformities. Supports filtering (date ranges, processes, business units, results) and exporting for audits.</li>
+</ul>
+<p><img alt="Quality Domain Views" src="Images/QualityDomainViews.png" title="Quality Domain views" /></p>
+<h2 id="management">Management<a class="headerlink" href="#management" title="Permanent link">&para;</a></h2>
 <ul>
 <li>The <a href="Management/Checklists/"><strong>Checklists</strong></a> code list lets you manage checklist templates (structure, steps, criteria, and thresholds).</li>
 <li>The <a href="../../Common/Management/MeasureUnits/"><strong>Measure units</strong></a> code list allows you to define units of measure used in checklist criteria (for example, temperature in °C, pressure in bar). </li>
 </ul>
-<p><img alt="Projects Domain Management" src="Images/QualityDomainManagementV2.png" /></p>
+<p><img alt="Quality Domain Management" src="Images/QualityDomainManagementV2.png" title="Quality Domain Management" /></p>
 <div class="admonition tip">
 <p class="admonition-title">Tip</p>
 <p>See all management entries in the <strong><a href="../../ManagementIndex/">Management Index</a></strong>.</p>
 </div>
-<h3 id="views">Views<a class="headerlink" href="#views" title="Permanent link">&para;</a></h3>
-<p>The views section focuses on monitoring active and completed quality executions</p>
-<ul>
-<li><a href="Views/ActiveChecklists/"><strong>Active checklists</strong></a> — View all checklists currently in progress or awaiting completion. Typical columns include checklist name, process/asset, assignee, start time, due date, and status. Common actions: open the record, continue execution, or mark as completed (subject to permissions).</li>
-<li><a href="Views/CompletedChecklists/"><strong>Completed checklists</strong></a> — Review finished checklists with outcomes, timestamps, responsible users, and any recorded nonconformities. Supports filtering (date ranges, processes, business units, results) and exporting for audits.</li>
-</ul>
-<p><img alt="Quality Domain Views" src="Images/QualityDomainViews.png" title="Quality Domain views" /></p>
+<h2 id="quality-and-other-domains">Quality and other domains<a class="headerlink" href="#quality-and-other-domains" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Area</th>
+<th>Interaction</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong><a href="../Maintenance/">Maintenance</a></strong></td>
+<td>Checklists are used during maintenance operations.</td>
+</tr>
+<tr>
+<td><strong><a href="../Production/">Production</a></strong></td>
+<td>Quality and process checklists are used during execution.</td>
+</tr>
+</tbody>
+</table>
 
 
 

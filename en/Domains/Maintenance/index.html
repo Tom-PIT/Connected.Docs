@@ -33246,6 +33246,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#documents" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Documents
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#management" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -33268,10 +33279,82 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#lifecycle-and-execution" class="md-nav__link">
+  <a href="#typical-workflow" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Lifecycle and execution
+        Typical workflow
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Typical workflow">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-planning" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Planning
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-order-creation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Order creation
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-execution" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Execution
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4-completion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Completion
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#5-analysis" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Analysis
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#maintenance-and-other-domains" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Maintenance and other domains
       
     </span>
   </a>
@@ -33363,9 +33446,9 @@
 
 
 <!-- app_route: /sitemap/maintenance -->
-<!-- app_label: Maintenance -->
+<!-- app_label: Maintenance domain -->
 <!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/en/Domains/Maintenance/ -->
-<!-- canonical_source_title: Maintenance -->
+<!-- canonical_source_title: Maintenance domain -->
 
 <h1 id="maintenance">Maintenance<a class="headerlink" href="#maintenance" title="Permanent link">&para;</a></h1>
 <p>The <strong>Maintenance</strong> domain provides a dedicated workspace to plan, execute, and analyze equipment maintenance. It centralizes how maintenance processes are defined, how orders are created and carried out, and how performance is measured for continuous improvement.</p>
@@ -33375,7 +33458,7 @@
 - Track operations, resources, inputs, and checklists during maintenance
 - Review indicators to assess reliability and responsiveness</p>
 <p>To access the Maintenance domain, navigate to <strong>Maintenance</strong> in the <a href="../../Common/UI/Navigation/">navigation</a>.</p>
-<p><img alt="Maintenance Domain Sitemap" src="Images/MaintenanceDomainSitemap.png" /></p>
+<p><img alt="Maintenance Domain Sitemap" src="Images/MaintenanceDomainSitemap.png" title="Maintenance Domain Sitemap" /></p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
 <p>The available domains depend on each company’s configuration and business model.</p>
@@ -33384,13 +33467,19 @@
 <p><img alt="Maintenance Domain Overview" src="Images/MaintenanceDomainOverviewV2.png" title="Maintenance Domain overview" /></p>
 <p>The domain is structured into functional areas for daily work and analysis:</p>
 <ul>
-<li><strong>Documents</strong> – Create and manage maintenance activities and their lifecycle</li>
-<li><strong><a href="Documents/MaintenanceOrders/">Maintenance orders</a></strong> — Define and execute planned or curative maintenance based on a selected maintenance process and version. Supports operations, resources, inputs, and quality checks.</li>
-<li><strong><a href="Documents/MaintenanceExecution/">Maintenance execution</a></strong> — Perform active maintenance operations, record work performed and material consumption, complete quality checks, record effort, and view instructions.</li>
-<li><strong><a href="Documents/MaintenanceSchedule/">Maintenance schedule</a></strong> — Configure recurring execution patterns (time- or counter-based) that automatically generate maintenance orders.</li>
-<li><strong><a href="Documents/ReportedMalfunctions/">Reported malfunctions</a></strong> — Capture equipment issues from the field; curative maintenance orders are created from reported malfunctions.</li>
-<li><strong><a href="Documents/MaintenanceCalendar/">Maintenance calendar</a></strong> — Calendar view of planned and active maintenance, with filters by organization unit, resource, and order status.</li>
-<li><strong><a href="Documents/ResourceWorkHours%26Counters/">Resource work hours &amp; counters</a></strong> — Configure working hours windows and usage counters (for example, pieces, meters, grams, hours) used by schedules and count-based maintenance.</li>
+<li><a href="#documents"><strong>Documents</strong></a> – Create and manage maintenance activities and their lifecycle</li>
+<li><a href="#management"><strong>Management</strong></a> – Configure shared structures and code lists used by maintenance</li>
+<li><a href="#analytics"><strong>Analytics</strong></a> – Monitor performance and reliability using built-in analytics</li>
+</ul>
+<h2 id="documents">Documents<a class="headerlink" href="#documents" title="Permanent link">&para;</a></h2>
+<p>The <strong>Documents</strong> section contains the maintenance activities and their lifecycle:</p>
+<ul>
+<li><strong><a href="Documents/MaintenanceOrders/">Maintenance orders</a></strong> – Define and execute planned or curative maintenance based on a selected maintenance process and version. Supports operations, resources, inputs, and quality checks.</li>
+<li><strong><a href="Documents/MaintenanceExecution/">Maintenance execution</a></strong> – Perform active maintenance operations, record work performed and material consumption, complete quality checks, record effort, and view instructions.</li>
+<li><strong><a href="Documents/MaintenanceSchedule/">Maintenance schedule</a></strong> – Configure recurring execution patterns (time- or counter-based) that automatically generate maintenance orders.</li>
+<li><strong><a href="Documents/ReportedMalfunctions/">Reported malfunctions</a></strong> – Capture equipment issues from the field; curative maintenance orders are created from reported malfunctions.</li>
+<li><strong><a href="Documents/MaintenanceCalendar/">Maintenance calendar</a></strong> – Calendar view of planned and active maintenance, with filters by organization unit, resource, and order status.</li>
+<li><strong><a href="Documents/ResourceWorkHours%26Counters/">Resource work hours &amp; counters</a></strong> – Configure working hours windows and usage counters (for example, pieces, meters, grams, hours) used by schedules and count-based maintenance.</li>
 </ul>
 <div class="admonition tip">
 <p class="admonition-title">Tip</p>
@@ -33400,10 +33489,14 @@
 <p>Configure shared structures used by maintenance. The Maintenance domain leverages common code lists that are shared with <a href="../Production/"><strong>Production</strong></a>.</p>
 <p><img alt="Maintenance Domain Management" src="Images/MaintenanceDomainManagement.png" title="Maintenance Domain management" /></p>
 <ul>
-<li><strong><a href="../Production/Management/Processes/">Processes</a></strong> — Define process steps and versions used to execute maintenance operations.</li>
-<li><strong><a href="../Production/Management/OrganizationUnits/">Organization units</a></strong> — Define operational units (for example, maintenance departments, service teams).</li>
-<li><strong><a href="../Resources/Management/Resources/">Resources</a></strong> — Manage human and non-human resources (technicians, tools, equipment).</li>
-<li><strong><a href="../Quality/Management/Checklists/">Checklists</a></strong> — Create and categorize checklists used during maintenance operations.</li>
+<li><strong><a href="../Production/Management/Processes/">Processes</a></strong> – Define process steps and versions used to execute maintenance operations.</li>
+<li><strong><a href="../Production/Management/OrganizationUnits/">Organization units</a></strong> – Define operational units (for example, maintenance departments, service teams).</li>
+<li><strong><a href="../Resources/Management/Resources/">Resources</a></strong> – Manage human and non-human resources (technicians, tools, equipment).</li>
+<li><strong><a href="../Quality/Management/Checklists/">Checklists</a></strong> – Create and categorize checklists used during maintenance operations.</li>
+<li><strong><a href="Management/MaintenanceConfiguration/">Configuration</a></strong> – Maintenance settings, such as document numbering.</li>
+<li><strong><a href="../Production/Management/JobPositions/">Job positions</a></strong> – Roles that employees can perform in maintenance and production workflows.</li>
+<li><strong><a href="../../Common/Management/MeasureUnits/">Measure units</a></strong> – Units of measure used across maintenance.</li>
+<li><strong><a href="../Production/Management/ProtocolOperationsInstanceTemplates/">Protocol operation instance templates</a></strong> – Reusable operation templates that can be inserted into maintenance processes.</li>
 </ul>
 <p>Use these code lists to drive maintenance workflows and execution across orders and schedules.</p>
 <div class="admonition tip">
@@ -33414,19 +33507,58 @@
 <p>Monitor performance and reliability using built-in analytics.</p>
 <p><img alt="Maintenance Domain Analytics" src="Images/MaintenanceDomainAnalytics.png" title="Maintenance Domain analytics" /></p>
 <ul>
-<li><strong><a href="Analytics/MaintenanceKPIs/">Maintenance KPIs</a></strong> — KPI cards and detailed lists for MTBF, detection time, repair time, effort, and workload breakdown.</li>
+<li><strong><a href="Analytics/MaintenanceKPIs/">Maintenance KPIs</a></strong> – KPI cards and detailed lists for MTBF, detection time, repair time, effort, and workload breakdown.</li>
 </ul>
-<h2 id="lifecycle-and-execution">Lifecycle and execution<a class="headerlink" href="#lifecycle-and-execution" title="Permanent link">&para;</a></h2>
-<ul>
-<li>Status flow: <strong>Pending → Active → Closed</strong></li>
-<li>Execution: Operators execute operations per the selected process.</li>
-<li>Traceability: Effort, inputs, non-human resources, and checklists are recorded.</li>
-<li>Triggers: Reported malfunctions initiate curative work; schedules generate planned orders automatically.</li>
-</ul>
+<h2 id="typical-workflow">Typical workflow<a class="headerlink" href="#typical-workflow" title="Permanent link">&para;</a></h2>
+<h3 id="1-planning">1. Planning<a class="headerlink" href="#1-planning" title="Permanent link">&para;</a></h3>
+<p>Schedules generate planned maintenance orders automatically. Reported malfunctions start curative work.</p>
+<h3 id="2-order-creation">2. Order creation<a class="headerlink" href="#2-order-creation" title="Permanent link">&para;</a></h3>
+<p>A maintenance order is created from a maintenance process and version.</p>
+<h3 id="3-execution">3. Execution<a class="headerlink" href="#3-execution" title="Permanent link">&para;</a></h3>
+<p>Operators execute operations per the selected process. Effort, inputs, non-human resources and checklists are recorded.</p>
+<h3 id="4-completion">4. Completion<a class="headerlink" href="#4-completion" title="Permanent link">&para;</a></h3>
+<p>Orders move through <strong>Pending → Active → Closed</strong>.</p>
+<h3 id="5-analysis">5. Analysis<a class="headerlink" href="#5-analysis" title="Permanent link">&para;</a></h3>
+<p>Maintenance KPIs show reliability and responsiveness, such as MTBF and repair time.</p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
 <p>Detailed chapters for each page (orders, schedule, malfunctions, calendar, indicators) are available and provide step-by-step guidance. This page serves as the domain overview.</p>
 </div>
+<h2 id="maintenance-and-other-domains">Maintenance and other domains<a class="headerlink" href="#maintenance-and-other-domains" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Area</th>
+<th>Interaction</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong><a href="../Customers/">Customers</a></strong></td>
+<td>Support tickets can be linked to maintenance orders or issues.</td>
+</tr>
+<tr>
+<td><strong><a href="../Logistics/">Logistics</a></strong></td>
+<td>Spare parts and maintenance stock flow through logistics.</td>
+</tr>
+<tr>
+<td><strong><a href="../Production/">Production</a></strong></td>
+<td>Shares processes, organization units, resources, and checklists.</td>
+</tr>
+<tr>
+<td><strong><a href="../Quality/">Quality</a></strong></td>
+<td>Checklists are used during maintenance operations.</td>
+</tr>
+<tr>
+<td><strong><a href="../Resources/">Resources</a></strong></td>
+<td>Maintenance activities consume resource time and availability.</td>
+</tr>
+<tr>
+<td><strong><a href="../System/">System</a></strong></td>
+<td>Provides access control and shared configuration.</td>
+</tr>
+</tbody>
+</table>
 
 
 

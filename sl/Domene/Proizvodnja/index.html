@@ -33279,10 +33279,38 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#dokumenti" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dokumenti
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Dokumenti">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
   <a href="#zahtevki-za-material" class="md-nav__link">
     <span class="md-ellipsis">
       
         Zahtevki za material
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#upravljanje" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Upravljanje
       
     </span>
   </a>
@@ -33301,26 +33329,15 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#upravljanje" class="md-nav__link">
+  <a href="#tipicen-potek-dela" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Upravljanje
+        Tipičen potek dela
       
     </span>
   </a>
   
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#zivljenjski-cikel-proizvodnega-procesa" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Življenjski cikel proizvodnega procesa
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Življenjski cikel proizvodnega procesa">
+    <nav class="md-nav" aria-label="Tipičen potek dela">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
@@ -33479,9 +33496,9 @@
 
 
 <!-- app_route: /sitemap/production -->
-<!-- app_label: Proizvodnja -->
+<!-- app_label: Domena Proizvodnja -->
 <!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/sl/Domene/Proizvodnja/ -->
-<!-- canonical_source_title: Proizvodnja -->
+<!-- canonical_source_title: Domena Proizvodnja -->
 
 <h1 id="proizvodnja">Proizvodnja<a class="headerlink" href="#proizvodnja" title="Permanent link">&para;</a></h1>
 <p>Domena <strong>Proizvodnja</strong> upravlja vse procese, povezane s proizvodnjo, izvajanjem na proizvodnih linijah
@@ -33490,8 +33507,7 @@ izvajanje operacij, sledenje porabi in proizvodnji ter pregled analitičnih kaza
 <p>Medtem ko domena <strong><a href="../Nabava/">Nabava</a></strong> zagotavlja razpoložljivost materialov,
 domena Proizvodnja skrbi, da se ti materiali pretvorijo v končne ali polizdelke
 prek nadzorovanih in sledljivih delovnih tokov.</p>
-<p>Do domene Proizvodnja dostopate prek <strong>Proizvodnja</strong> v
-<a href="../../Skupno/UI/Navigacija/">navigaciji</a>.</p>
+<p>Za dostop do domene <strong>Proizvodnja</strong> pojdite na <strong>Proizvodnja</strong> v <a href="../../Skupno/UI/Navigacija/">navigaciji</a>.</p>
 <p><img alt="Zemljevid domene proizvodnje" src="Images/ProductionDomainSitemapSL.png" title="Zemljevid domene proizvodnje" /></p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
@@ -33505,9 +33521,9 @@ procesov in nastavitev virov v podjetju.</p>
 <li><strong><a href="Dokumenti/Izvedba/">Izvedba</a></strong> – sprotno poročanje o dejavnostih na proizvodnih linijah</li>
 <li><strong><a href="Dokumenti/Kooperanti/">Kooperanti</a></strong> – izdaja in prevzem materiala za operacije, ki jih izvajajo zunanji kooperanti</li>
 <li><strong><a href="Dokumenti/Zahteve/">Zahteve</a></strong> – agregirane materialne potrebe za planirano proizvodnjo</li>
-<li><strong><a href="Dokumenti/ZahteveZaMaterial/">Zahtevek za material</a></strong> – zahteva skladišču za materiale. Ne spremeni zaloge; iz njega ustvarjeni dokumenti med-skladiščnega prometa materiale premaknejo.</li>
-<li><strong><a href="#analiza">Analiza</a></strong> – vpogled v zastoje, uspešnost, izgube, OEE in kazalnike</li>
+<li><a href="#dokumenti"><strong>Dokumenti</strong></a> – proizvodni dokumenti, vključno z <a href="Dokumenti/ZahteveZaMaterial/"><strong>zahtevki za material</strong></a>, s katerimi skladišču zahtevate materiale</li>
 <li><strong><a href="#upravljanje">Upravljanje</a></strong> – konfiguracija, zasnova procesov in šifranti</li>
+<li><strong><a href="#analiza">Analiza</a></strong> – vpogled v zastoje, uspešnost, izgube, OEE in kazalnike</li>
 </ul>
 <p><img alt="Pregled domene proizvodnje" src="Images/ProductionDomainOverviewSL.png" title="Pregled domene proizvodnje" /></p>
 <h2 id="proizvodni-nalogi">Proizvodni nalogi<a class="headerlink" href="#proizvodni-nalogi" title="Permanent link">&para;</a></h2>
@@ -33536,8 +33552,47 @@ za proizvodne naloge v izbranem obdobju. Prikazuje:</p>
 <li>neposredne povezave do proizvodnih nalogov in operacij,
   ki te materiale porabljajo</li>
 </ul>
-<h2 id="zahtevki-za-material">Zahtevki za material<a class="headerlink" href="#zahtevki-za-material" title="Permanent link">&para;</a></h2>
+<h2 id="dokumenti">Dokumenti<a class="headerlink" href="#dokumenti" title="Permanent link">&para;</a></h2>
+<p>Razdelek <strong>Dokumenti</strong> vsebuje proizvodne dokumente. Vključuje tudi
+<strong><a href="Dokumenti/ZahteveZaMaterial/">zahtevke za material</a></strong>, opisane spodaj.</p>
+<h3 id="zahtevki-za-material">Zahtevki za material<a class="headerlink" href="#zahtevki-za-material" title="Permanent link">&para;</a></h3>
 <p><strong><a href="Dokumenti/ZahteveZaMaterial/">Zahtevek za material</a></strong> skladišču zahteva materiale za proizvodni nalog. Ustvari se iz proizvodnega naloga in ne spremeni zaloge. Med-skladiščni promet, ustvarjen iz zahtevka, materiale premakne, en zahtevek pa lahko izpolnite v več prenosih.</p>
+<h2 id="upravljanje">Upravljanje<a class="headerlink" href="#upravljanje" title="Permanent link">&para;</a></h2>
+<p>Razdelek <strong>Upravljanje</strong> vsebuje konfiguracijo, definicije procesov
+in proizvodne šifrante, potrebne za nemoteno delovanje.</p>
+<p><img alt="Upravljanje proizvodnje" src="Images/ProductionDomainManagementSL.png" title="Upravljanje proizvodnje" /></p>
+<p>Na voljo so naslednje nastavitve in šifranti:</p>
+<ul>
+<li><strong><a href="Upravljanje/KonfiguracijaProizvodnje/">Konfiguracija</a></strong> – splošne nastavitve proizvodnje</li>
+<li><strong><a href="../Kvaliteta/Upravljanje/KontrolneListe/">Kontrolne liste</a></strong> – kontrolni seznami za kakovost in procese</li>
+<li><strong><a href="Upravljanje/OznakeZastojev/">Oznake zastojev</a></strong> – klasifikacija razlogov za zastoje</li>
+<li><strong><a href="Upravljanje/OznakeKlasifikacijeSlabegaKosa/">Oznake klasifikacije slabega kosa</a></strong> – standardne kategorije izgub</li>
+<li><strong><a href="../../Skupno/Upravljanje/NaziviDelovnihMest/">Sistematizacija delovnih mest</a></strong> – delovna mesta v proizvodnji</li>
+<li><strong><a href="../../Skupno/Upravljanje/MerskeEnote/">Merske enote</a></strong> – poenotene merske enote</li>
+<li><strong><a href="../../Skupno/Upravljanje/PoslovneEnote/">Organizacijske enote</a></strong> – hierarhija organizacijskih enot</li>
+<li><strong><a href="Upravljanje/Procesi/">Procesi</a></strong> – definicije procesov in verzij</li>
+<li><strong><a href="Upravljanje/Operacije/">Operacije</a></strong> – definicije operacij znotraj procesa<ul>
+<li><strong><a href="Upravljanje/Vhodi/">Vhodi</a></strong> – materialni vhodi in definicije porabe za operacije</li>
+<li><strong><a href="Upravljanje/Izhodi/">Izhodi</a></strong> – proizvedeni artikli in stranski produkti, definirani za operacije</li>
+<li><strong><a href="Upravljanje/StroskiOperacije/">Stroški operacije</a></strong> – kategorizacija stroškov in odhodkov operacij</li>
+<li><strong><a href="Upravljanje/KvalitetaKontrolneListe/">Kvaliteta – kontrolne liste</a></strong> – kontrolni seznami in proizvodni ukrepi za kakovost</li>
+<li><strong><a href="Upravljanje/CloveskiViri/">Človeški viri</a></strong> – ljudje in vloge, dodeljene operacijam</li>
+<li><strong><a href="Upravljanje/StvarniViri/">Nečloveški viri</a></strong> – stroji, orodja in oprema, dodeljeni operacijam</li>
+</ul>
+</li>
+<li><strong><a href="Upravljanje/PredlogeZaOperacije/">Predloge za operacije</a></strong> – predloge protokolov operacij</li>
+<li><strong><a href="../Viri/Upravljanje/Viri/">Viri</a></strong> – človeški in nečloveški viri v proizvodnji</li>
+<li><strong><a href="Upravljanje/SkladiscneLokacije/">Skladiščne lokacije</a></strong> – lokacije za proizvodnjo in logistiko</li>
+</ul>
+<p>Ti elementi določajo delovanje proizvodnje: razpoložljivost virov, strukturo procesov, nastavitev operacij, preverjanje kakovosti in analitično klasifikacijo.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Za pregled vseh korakov konfiguracije, potrebnih za začetek proizvodnje, si oglejte vodič <a href="Upravljanje/ProcesUstvarjanje/"><strong>Kako ustvariti proces</strong></a>.</p>
+</div>
+<div class="admonition tip">
+<p class="admonition-title">Tip</p>
+<p>Oglejte si celoten seznam upravljanja: <strong><a href="../../KazaloUpravljanja/">Kazalo upravljanja</a></strong>.</p>
+</div>
 <h2 id="analiza">Analiza<a class="headerlink" href="#analiza" title="Permanent link">&para;</a></h2>
 <p>Razdelek <strong>Analiza</strong> omogoča vpogled v uspešnost proizvodnje, zastoje,
 kakovost, porazdelitev izgub in OEE.</p>
@@ -33555,42 +33610,7 @@ kakovost, porazdelitev izgub in OEE.</p>
 </ul>
 <p>Ti vpogledi podpirajo planiranje proizvodnje, stalne izboljšave
 in operativno odločanje.</p>
-<h2 id="upravljanje">Upravljanje<a class="headerlink" href="#upravljanje" title="Permanent link">&para;</a></h2>
-<p>Razdelek <strong>Upravljanje</strong> vsebuje konfiguracijo, definicije procesov
-in proizvodne šifrante, potrebne za nemoteno delovanje.</p>
-<p><img alt="Upravljanje proizvodnje" src="Images/ProductionDomainManagementSL.png" title="Upravljanje proizvodnje" /></p>
-<p>Na voljo so naslednje nastavitve in šifranti:</p>
-<ul>
-<li><strong><a href="Upravljanje/KonfiguracijaProizvodnje/">Konfiguracija</a></strong> – splošne nastavitve proizvodnje</li>
-<li><strong><a href="../Kvaliteta/Upravljanje/KontrolneListe/">Kontrolne liste</a></strong> – kontrolni seznami za kakovost in procese</li>
-<li><strong><a href="Upravljanje/OznakeZastojev/">Oznake zastojev</a></strong> – klasifikacija razlogov za zastoje</li>
-<li><strong><a href="Upravljanje/OznakeKlasifikacijeSlabegaKosa/">Oznake klasifikacije slabega kosa</a></strong> – standardne kategorije izgub</li>
-<li><strong><a href="../../Skupno/Upravljanje/NaziviDelovnihMest/">Sistematizacija delovnih mest</a></strong> – delovna mesta v proizvodnji</li>
-<li><strong><a href="../../Skupno/Upravljanje/MerskeEnote/">Merske enote</a></strong> – poenotene merske enote</li>
-<li><strong><a href="../../Skupno/Upravljanje/PoslovneEnote/">Organizacijske enote</a></strong> – hierarhija organizacijskih enot</li>
-<li><strong><a href="Upravljanje/Procesi/">Procesi</a></strong> – definicije procesov, verzij, operacij, vhodov in izhodov</li>
-<li><strong><a href="Upravljanje/PredlogeZaOperacije/">Predloge za operacije</a></strong> – predloge protokolov operacij</li>
-<li><strong><a href="Upravljanje/Procesi/">Procesi</a></strong> in <strong><a href="Upravljanje/Operacije/">Operacije</a></strong> – definicije procesov, verzij, operacij, vhodov in izhodov</li>
-<li><strong><a href="Upravljanje/PredlogeZaOperacije/">Predloge za operacije</a></strong> – predloge protokolov operacij</li>
-<li><strong><a href="../Viri/Upravljanje/Viri/">Viri</a></strong> – človeški in nečloveški viri v proizvodnji</li>
-<li><strong><a href="Upravljanje/CloveskiViri/">Človeški viri</a></strong> – ljudje in vloge, dodeljene proizvodnim nalogam</li>
-<li><strong><a href="Upravljanje/StvarniViri/">Nečloveški viri</a></strong> – stroji, orodja in oprema v proizvodnji</li>
-<li><strong><a href="Upravljanje/Vhodi/">Vhodi</a></strong> – materialni vhodi in definicije porabe za operacije</li>
-<li><strong><a href="Upravljanje/Izhodi/">Izhodi</a></strong> – proizvedeni artikli in stranski produkti, definirani za operacije</li>
-<li><strong><a href="Upravljanje/StroskiOperacije/">Stroški operacije</a></strong> – kategorizacija stroškov in odhodkov operacij</li>
-<li><strong><a href="Upravljanje/KvalitetaKontrolneListe/">Kvaliteta - kontrolne liste</a></strong> – kontrolni seznami in proizvodni ukrepi za kakovost</li>
-<li><strong><a href="Upravljanje/SkladiscneLokacije/">Skladiščne lokacije</a></strong> – lokacije za proizvodnjo in logistiko</li>
-</ul>
-<p>Ti elementi določajo delovanje proizvodnje: razpoložljivost virov, strukturo procesov, nastavitev operacij, preverjanje kakovosti in analitično klasifikacijo.</p>
-<div class="admonition note">
-<p class="admonition-title">Note</p>
-<p>Za pregled vseh korakov konfiguracije, potrebnih za začetek proizvodnje, si oglejte vodič <a href="Upravljanje/ProcesUstvarjanje/"><strong>Kako ustvariti proces</strong></a>.</p>
-</div>
-<div class="admonition tip">
-<p class="admonition-title">Tip</p>
-<p>Oglejte si celoten seznam upravljanja: <strong><a href="../../KazaloUpravljanja/">Kazalo upravljanja</a></strong>.</p>
-</div>
-<h2 id="zivljenjski-cikel-proizvodnega-procesa">Življenjski cikel proizvodnega procesa<a class="headerlink" href="#zivljenjski-cikel-proizvodnega-procesa" title="Permanent link">&para;</a></h2>
+<h2 id="tipicen-potek-dela">Tipičen potek dela<a class="headerlink" href="#tipicen-potek-dela" title="Permanent link">&para;</a></h2>
 <p>Proizvodne aktivnosti običajno sledijo naslednjemu zaporedju:</p>
 <h3 id="1-nacrtovanje-procesov">1. Načrtovanje procesov<a class="headerlink" href="#1-nacrtovanje-procesov" title="Permanent link">&para;</a></h3>
 <p>Procesi in verzije so konfigurirani z operacijami, vhodi, izhodi,

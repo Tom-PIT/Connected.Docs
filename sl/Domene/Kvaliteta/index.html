@@ -33245,6 +33245,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#kvaliteta-in-druge-domene" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Kvaliteta in druge domene
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -33330,9 +33341,9 @@
 
 
 <!-- app_route: /sitemap/quality -->
-<!-- app_label: Kvaliteta -->
+<!-- app_label: Domena Kvaliteta -->
 <!-- canonical_source_url: https://tom-pit.github.io/Connected.Docs/sl/Domene/Kvaliteta/ -->
-<!-- canonical_source_title: Kvaliteta -->
+<!-- canonical_source_title: Domena Kvaliteta -->
 
 <h1 id="kvaliteta">Kvaliteta<a class="headerlink" href="#kvaliteta" title="Permanent link">&para;</a></h1>
 <p>Domena <strong>Kvaliteta</strong> zagotavlja osredotočen delovni prostor za vizualizacijo in upravljanje operativnih <strong>kontrolnih listov</strong>, ki se uporabljajo v proizvodnji in vzdrževanju. Združuje način definiranja kontrolnih listov (prek predlog), njihovo izvajanje s strani operaterjev ter pregled skladnosti in sledljivosti.</p>
@@ -33340,8 +33351,8 @@
 - spremljanje aktivnih izvajanj kontrolnih listov v proizvodnji ali vzdrževanju
 - pregled in analizo zaključenih kontrolnih listov za zagotavljanje skladnosti in stalne izboljšave
 - dostop do in vzdrževanje definicij kontrolnih listov, ki se uporabljajo v vsakodnevnem delovanju</p>
-<p>Za dostop do domene <strong>Kvaliteta</strong> se pomaknite na <strong>Kvaliteta</strong> v <a href="../../Skupno/UI/Navigacija/">navigaciji</a>.</p>
-<p><img alt="Zemljevid domene Kvaliteta" src="Images/QualityDomainSitemapSL.png" /></p>
+<p>Za dostop do domene <strong>Kvaliteta</strong> pojdite na <strong>Kvaliteta</strong> v <a href="../../Skupno/UI/Navigacija/">navigaciji</a>.</p>
+<p><img alt="Zemljevid domene Kvaliteta" src="Images/QualityDomainSitemapSL.png" title="Zemljevid domene Kvaliteta" /></p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
 <p>Razpoložljive domene so odvisne od konfiguracije in poslovnega modela posameznega podjetja.</p>
@@ -33350,9 +33361,15 @@
 <p><img alt="Pregled domene Kvaliteta" src="Images/QualityDomainOverviewSL.png" title="Pregled domene Kvaliteta" /></p>
 <p>Domena je strukturirana v dve funkcionalni področji:</p>
 <ul>
+<li><strong>Pogledi</strong> – upravljanje in analiza izvajanj kontrolnih listov v realnem času ter zgodovinskih podatkov.</li>
+<li><a href="Pregledi/AktivneKontrolneListe/"><strong>Aktivne kontrolne liste</strong></a> – pregled vseh kontrolnih listov, ki so trenutno v teku ali čakajo na zaključek. Tipični stolpci vključujejo ime kontrolnega lista, proces/sredstvo, odgovorno osebo, čas začetka, rok in status. Pogosta dejanja: odpiranje zapisa, nadaljevanje izvajanja ali označitev kot zaključenega (glede na dovoljenja).</li>
+<li><a href="Pregledi/ZakljuceneKontrolneListe/"><strong>Zaključene kontrolne liste</strong></a> – pregled zaključenih kontrolnih listov z rezultati, časovnimi žigi, odgovornimi uporabniki in morebitnimi zabeleženimi neskladnostmi. Podpira filtriranje (časovna obdobja, procesi, organizacijske enote, rezultati) in izvoz za potrebe revizij.</li>
+</ul>
+<p><img alt="Pogledi domene Kvaliteta" src="Images/QualityDomainViewsSL.png" title="Pogledi domene Kvaliteta" /></p>
+<ul>
 <li><strong>Upravljanje</strong> – konfiguracija in vzdrževanje definicij kontrolnih listov, ki se uporabljajo v proizvodnji in vzdrževanju.</li>
-<li><a href="Upravljanje/KontrolneListe/"><strong>Kontrolne liste</strong></a> — upravljanje predlog kontrolnih listov (struktura, koraki, kriteriji in mejne vrednosti). Gre za isti šifrant, ki je na voljo v domenah<a href="../Proizvodnja/"><strong>Proizvodnja</strong></a> in <a href="../Vzdrzevanje/"><strong>Vzdrževanje</strong></a> in se tam tudi centralno vzdržuje.</li>
-<li><a href="../../Skupno/Upravljanje/MerskeEnote/"><strong>Merske enote</strong></a> — upravljanje merskih enot, ki se uporabljajo v kriterijih kontrolnih listov (npr. temperatura v °C, tlak v bar). Ta šifrant je del skupnih nastavitev in je dostopen tudi v drugih domenah.</li>
+<li><a href="Upravljanje/KontrolneListe/"><strong>Kontrolne liste</strong></a> – upravljanje predlog kontrolnih listov (struktura, koraki, kriteriji in mejne vrednosti). Gre za isti šifrant, ki je na voljo v domenah<a href="../Proizvodnja/"><strong>Proizvodnja</strong></a> in <a href="../Vzdrzevanje/"><strong>Vzdrževanje</strong></a> in se tam tudi centralno vzdržuje.</li>
+<li><a href="../../Skupno/Upravljanje/MerskeEnote/"><strong>Merske enote</strong></a> – upravljanje merskih enot, ki se uporabljajo v kriterijih kontrolnih listov (npr. temperatura v °C, tlak v bar). Ta šifrant je del skupnih nastavitev in je dostopen tudi v drugih domenah.</li>
 </ul>
 <p><img alt="Upravljanje domene Kvaliteta" src="Images/QualityDomainManagementSL.png" title="Upravljanje domene Kvaliteta" /></p>
 <div class="admonition tip">
@@ -33363,12 +33380,25 @@
 <p class="admonition-title">Tip</p>
 <p>Oglejte si <a href="Upravljanje/KontrolniListUstvarjanje/"><strong>Kako ustvariti kontrolni list</strong></a> za vodnik po korakih za ustvarjanje teh dokumentov.</p>
 </div>
-<ul>
-<li><strong>Pogledi</strong> – upravljanje in analiza izvajanj kontrolnih listov v realnem času ter zgodovinskih podatkov.</li>
-<li><a href="Pregledi/AktivneKontrolneListe/"><strong>Aktivne kontrolne liste</strong></a> — pregled vseh kontrolnih listov, ki so trenutno v teku ali čakajo na zaključek. Tipični stolpci vključujejo ime kontrolnega lista, proces/sredstvo, odgovorno osebo, čas začetka, rok in status. Pogosta dejanja: odpiranje zapisa, nadaljevanje izvajanja ali označitev kot zaključenega (glede na dovoljenja).</li>
-<li><a href="Pregledi/ZakljuceneKontrolneListe/"><strong>Zaključene kontrolne liste</strong></a> — pregled zaključenih kontrolnih listov z rezultati, časovnimi žigi, odgovornimi uporabniki in morebitnimi zabeleženimi neskladnostmi. Podpira filtriranje (časovna obdobja, procesi, organizacijske enote, rezultati) in izvoz za potrebe revizij.</li>
-</ul>
-<p><img alt="Pogledi domene Kvaliteta" src="Images/QualityDomainViewsSL.png" title="Pogledi domene Kvaliteta" /></p>
+<h2 id="kvaliteta-in-druge-domene">Kvaliteta in druge domene<a class="headerlink" href="#kvaliteta-in-druge-domene" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Območje</th>
+<th>Interakcija</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong><a href="../Vzdrzevanje/">Vzdrževanje</a></strong></td>
+<td>Kontrolni seznami, ki se uporabljajo med vzdrževalnimi operacijami.</td>
+</tr>
+<tr>
+<td><strong><a href="../Proizvodnja/">Proizvodnja</a></strong></td>
+<td>Kontrolni seznami kakovosti in procesov, ki se uporabljajo med izvedbo.</td>
+</tr>
+</tbody>
+</table>
 
 
 
