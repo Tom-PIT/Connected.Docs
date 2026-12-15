@@ -11,13 +11,19 @@ From the repository root, create the junctions:
 ```cmd
 mklink /J docs\en en
 mklink /J docs\sl sl
+mklink /J docs\hr hr
 ```
 
-After this setup, changes made in `en/` or `sl/` are immediately visible to MkDocs through `docs/en` and `docs/sl`.
+After this setup, changes made in `en/`, `sl/` or `hr/` are immediately visible to MkDocs through `docs/en`, `docs/sl` and `docs/hr`.
 
 > **Note**
 >
-> Directory junctions are local filesystem objects and are not recreated automatically by Git. If the repository is cloned on another Windows machine, these commands must be run once before building or serving the website.
+> **These commands are a one-time setup per clone, not something you repeat for each change.** Junctions are local filesystem links and Git does not store them. Run them again only when:
+>
+> * the repository is cloned onto another machine, or
+> * one of the `docs\en`, `docs\sl` or `docs\hr` junctions is missing (check with `dir docs`; each one should show as `<JUNCTION>`).
+>
+> Deleting a junction with `rmdir docs\en` is safe. A recursive delete that goes through it, such as `rm -r docs\en`, deletes the real files in `en\`. Do not use it.
 
 ## Publishing workflow
 
@@ -39,15 +45,15 @@ Open:
 http://127.0.0.1:8000/
 ```
 
-5. Build the website:
+5. Build the website. Always use `--strict`: it turns warnings into errors, including the translation check described in [Translation table](#translation-table).
 
 ```cmd
-python -m mkdocs build
+python -m mkdocs build --strict
 ```
 
-Verify that there are no build errors or unexpected warnings.
+The build must finish with no errors and no warnings.
 
-6. Commit and push any website-specific changes on the **`docs-mkdocs`** branch.
+6. Commit and push any website-specific changes on the **`docs-mkdocs`** branch. The website configuration lives only on this branch: `mkdocs.yml`, `hooks/`, `overrides/` and `docs/stylesheets/`. Do not merge these files back into `main`.
 
 7. Publish the website:
 
@@ -59,16 +65,41 @@ This command builds the site and publishes it to the `gh-pages` branch used by G
 
 ## Navigation
 
-The `nav` in `mkdocs.yml` is curated and does not list every page.
+The `nav` in `mkdocs.yml` lists every page in each language: English, Slovenian and Croatian. A page that is missing from the `nav` is still built, but it does not appear in the sidebar, so readers can only reach it through search or a direct link.
 
-* The `nav` contains only the domain landing pages (`README.md`) and the main documents of each domain.
-* Every other page must be linked from its domain landing page, from the Common landing page, or from the Management index (`ManagementIndex.md` / `KazaloUpravljanja.md`).
+When you add a new page:
 
-When you add a new page, add a link to it on the corresponding landing page. Add it to the `nav` only if it is one of the main pages of the domain.
+1. Add it to the `nav` of its language in `mkdocs.yml`, in the same domain or section as its siblings.
+2. Add a link to it on the corresponding landing page (the domain `README.md`, the Common landing page, or the Management index `ManagementIndex.md` / `KazaloUpravljanja.md` / `IndeksUpravljanja.md`).
+3. Add it to the [translation table](#translation-table).
+
+## Translation table
+
+The language switch in the header links each page to the same page in the other languages. The links come from `hooks/i18n-map.yml`, which lists each English page with its Slovenian and Croatian pages:
+
+```yaml
+en/Domains/Production/Management/Outputs.md:
+  sl: sl/Domene/Proizvodnja/Upravljanje/Izhodi.md
+  hr: hr/Domene/Proizvodnja/Upravljanje/Izlazi.md
+```
+
+When a page has no translation, write `null` for that language. The switch then links to that language's home page.
+
+```yaml
+en/Domains/System/Settings/ProductionOrderConfiguration.md:
+  sl: sl/Domene/Sistem/Nastavitve/KonfiguracijaProizvodnihNalogov.md
+  hr: null
+```
+
+Every page must have an entry. `mkdocs build --strict` fails with an `i18n check` warning for:
+
+* an English page with no entry, or a Slovenian or Croatian page that is not linked to an English page;
+* an entry with a missing `sl:` or `hr:` line;
+* an entry that points to a page that does not exist.
 
 ## Troubleshooting
 
-If the build lists only `index.md` and reports that the `nav` pages are not found, the `docs\en` and `docs\sl` junctions are missing. Recreate them as described in [One-time setup](#one-time-setup).
+If the build lists only `index.md` and reports that the `nav` pages are not found, the `docs\en`, `docs\sl` or `docs\hr` junctions are missing. Recreate them as described in [One-time setup](#one-time-setup).
 
 ## Branches
 
@@ -76,7 +107,7 @@ If the build lists only `index.md` and reports that the `nav` pages are not foun
 | ------------- | ------------------------------------------------------------- |
 | `main`        | Stable source of truth for the documentation                  |
 | `docs/drafts` | Daily documentation work                                      |
-| `docs-mkdocs` | MkDocs website source                                         |
+| `docs-mkdocs` | MkDocs website source, including the website configuration (`mkdocs.yml`, `hooks/`, `overrides/`, `docs/stylesheets/`) |
 | `gh-pages`    | Generated website managed automatically by `mkdocs gh-deploy` |
 
 ## GitHub Pages
