@@ -88,7 +88,7 @@ Na voljo so naslednje nastavitve in šifranti:
 - **[Kontrolne liste](../Kvaliteta/Upravljanje/KontrolneListe.md)** – kontrolni seznami za kakovost in procese
 - **[Oznake zastojev](Upravljanje/OznakeZastojev.md)** – klasifikacija razlogov za zastoje
 - **[Oznake klasifikacije slabega kosa](Upravljanje/OznakeKlasifikacijeSlabegaKosa.md)** – standardne kategorije izgub
-- **[Sistematizacija delovnih mest](../../Skupno/Upravljanje/NaziviDelovnihMest.md)** – delovna mesta v proizvodnji
+- **[Sistematizacija delovnih mest](Upravljanje/SistematizacijaDelovnihMest.md)** – delovna mesta v proizvodnji
 - **[Merske enote](../../Skupno/Upravljanje/MerskeEnote.md)** – poenotene merske enote
 - **[Organizacijske enote](../../Skupno/Upravljanje/PoslovneEnote.md)** – hierarhija organizacijskih enot
 - **[Procesi](Upravljanje/Procesi.md)** – definicije procesov in verzij
