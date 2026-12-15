@@ -749,7 +749,7 @@ en/Domains/System/Settings/Configuration.md:
   hr: hr/Domene/Sustav/Postavke/PostavkeSustava.md
 en/Domains/System/Settings/ProductionOrderConfiguration.md:
   sl: sl/Domene/Sistem/Nastavitve/KonfiguracijaProizvodnihNalogov.md
-  hr: null
+  hr: hr/Domene/Sustav/Postavke/KonfiguracijaProizvodnihNaloga.md
 en/Domains/System/Settings/ResourcesSettings.md:
   sl: sl/Domene/Sistem/Nastavitve/NastavitveVirov.md
   hr: hr/Domene/Sustav/Postavke/PostavkeResursa.md
