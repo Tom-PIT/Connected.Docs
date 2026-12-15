@@ -27,7 +27,7 @@ theme:
         name: Switch to light mode
 
   features:
-    - navigation.tabs
+    # navigation.tabs removed: the language tabs are gone; the header switch replaces them
     # - navigation.expand
     - navigation.indexes
     - navigation.top
@@ -40,6 +40,9 @@ copyright: Copyright &copy; 2026 Tom PIT d.o.o. All rights reserved.
 plugins:
   - search
   - callouts
+
+hooks:
+  - hooks/lang_switch.py
 
 markdown_extensions:
   - md_in_html
@@ -82,7 +85,21 @@ nav:
               - Execution: en/GettingStarted/ExecutionQuickUserGuide.md
               - Maintenance execution: en/GettingStarted/MaintenanceExecutionQuickUserGuide.md 
       - Navigation: en/Common/UI/Navigation.md
-      - Common: en/Common/README.md
+      - Common:
+          - en/Common/README.md
+          - Concepts:
+              - "Attachments": en/Common/Concepts/Attachments.md
+              - "Document details": en/Common/Concepts/DocumentDetails.md
+              - "Linked documents": en/Common/Concepts/LinkedDocuments.md
+              - "Menu actions": en/Common/Concepts/MenuActions.md
+          - UI:
+              - "Action button": en/Common/UI/ActionButton.md
+              - "Document codes": en/Common/UI/DocumentCodes.md
+              - "Login": en/Common/UI/Login.md
+          - Management:
+              - "Bank accounts": en/Common/Management/BankAccounts.md
+              - "Business units": en/Common/Management/BusinessUnits.md
+              - "Contacts": en/Common/Management/Contacts.md
       - Management index: en/ManagementIndex.md
 
       - Domains:
@@ -98,6 +115,13 @@ nav:
                   - Instructions: en/Domains/Production/Documents/Instructions.md
                   - Quality: en/Domains/Production/Documents/Quality.md
                   - Requirements: en/Domains/Production/Documents/Requirements.md
+                  - "Production orders - Expenses": en/Domains/Production/Documents/ProductionOrderExpenses.md
+                  - "Production orders - Quality": en/Domains/Production/Documents/ProductionOrderQuality.md
+                  - "Consumed": en/Domains/Production/Documents/Consumed.md
+                  - "Cooperators": en/Domains/Production/Documents/Cooperators.md
+                  - "Downtime": en/Domains/Production/Documents/Downtime.md
+                  - "Effort": en/Domains/Production/Documents/Effort.md
+                  - "Loss": en/Domains/Production/Documents/Loss.md
 
               - Analytics:
                   - Production KPIs: en/Domains/Production/Analytics/ProductionKPIs.md
@@ -128,6 +152,7 @@ nav:
                   - Quality checklists: en/Domains/Production/Management/QualityChecklists.md
                   - Resources: en/Domains/Resources/Management/Resources.md
                   - Warehouse locations: en/Domains/Production/Management/WarehouseLocations.md
+                  - "Operation expenses": en/Domains/Production/Management/OperationExpenses.md
 
           - Assets:
               - en/Domains/Assets/README.md
@@ -168,6 +193,7 @@ nav:
 
               - Management:
                   - Supply configuration: en/Domains/Supply/Management/SupplyConfiguration.md
+                  - "Supplier materials": en/Domains/Supply/Management/SupplierMaterials.md
 
           - Logistics:
               - en/Domains/Logistics/README.md
@@ -220,6 +246,8 @@ nav:
 
               - Analytics:
                   - Maintenance KPIs: en/Domains/Maintenance/Analytics/MaintenanceKPIs.md
+              - Management:
+                  - "Maintenance configuration": en/Domains/Maintenance/Management/MaintenanceConfiguration.md
 
 
 
@@ -238,11 +266,13 @@ nav:
               - Management:
                   - Directories: en/Domains/Knowledge/Management/Directories.md
                   - Directory tags: en/Domains/Knowledge/Management/DirectoryTags.md
+                  - "Table of contents": en/Domains/Knowledge/Management/TableOfContents.md
 
           - Customers:
               - en/Domains/Customers/README.md
               - Tickets: en/Domains/Customers/Tickets/Tickets.md
               - Resolved tickets: en/Domains/Customers/Tickets/ResolvedTickets.md
+              - "SLA tickets": en/Domains/Customers/Tickets/SLATickets.md
               - Visitors: en/Domains/Customers/Visitors/VisitorsManagement.md
               - Management:
                   - Notifications settings: en/Domains/Customers/Management/NotificationsSettings.md
@@ -251,6 +281,16 @@ nav:
                   - Institutional sectors: en/Domains/Customers/Management/InstitutionalSectors.md
                   - Job titles: en/Common/Management/JobTitles.md
 
+          - Projects:
+              - en/Domains/Projects/README.md
+              - Documents:
+                  - "Projects": en/Domains/Projects/Documents/Projects.md
+                  - "Tasks": en/Domains/Projects/Documents/Tasks.md
+              - Views:
+                  - "My calendar": en/Domains/Projects/Views/MyCalendar.md
+                  - "My tasks": en/Domains/Projects/Views/MyTasks.md
+              - Management:
+                  - "Project Management": en/Domains/Projects/Management/ProjectsManagement.md
           - Documents:
               - en/Domains/Documents/README.md
               - Documents:
@@ -345,6 +385,7 @@ nav:
                       - External code sets: en/Domains/Sales/Management/ExternalCodeSets.md
                       - Cost centers: en/Common/Management/CostCenters.md
                   - Intrastat:
+                      - "Intrastat": en/Domains/Accounting/Management/Intrastat/Index.md
                       - Nature of transactions: en/Domains/Accounting/Management/Intrastat/NatureOfTransactions.md
                       - Delivery terms: en/Common/Management/DeliveryTerms.md
                       - Mode of transport: en/Common/Management/ModeOfTransport.md
@@ -408,6 +449,7 @@ nav:
               - Management:
                   - Checklists: en/Domains/Quality/Management/Checklists.md
                   - Check points: en/Domains/Quality/Management/CheckPoints.md
+                  - "How to create a quality checklist": en/Domains/Quality/Management/ChecklistCreate.md
 
           - System:
               - en/Domains/System/README.md
@@ -436,7 +478,20 @@ nav:
               - Izvedba: sl/Uvod/IzvedbaHitriVodnik.md
               - Izvedba vzdrževanja: sl/Uvod/IzvedbaVzdrzevanjaHitriVodnik.md
       - Navigacija: sl/Skupno/UI/Navigacija.md
-      - Skupno: sl/Skupno/Skupno.md
+      - Skupno:
+          - sl/Skupno/Skupno.md
+          - Koncepti:
+              - "Dejanja menija": sl/Skupno/Koncepti/MeniDejanja.md
+              - "Postavke dokumenta": sl/Skupno/Koncepti/PostavkeDokumenta.md
+              - "Povezani dokumenti": sl/Skupno/Koncepti/PovezaniDokumenti.md
+              - "Priponke": sl/Skupno/Koncepti/Priponke.md
+          - UI:
+              - "Akcijski gumb": sl/Skupno/UI/AkcijskiGumb.md
+              - "Prijava": sl/Skupno/UI/Prijava.md
+              - "Šifre dokumentov": sl/Skupno/UI/SifreDokumentov.md
+          - Upravljanje:
+              - "Kontakti": sl/Skupno/Upravljanje/Kontakti.md
+              - "Poslovne enote": sl/Skupno/Upravljanje/PoslovneEnote.md
       - Kazalo upravljanja: sl/KazaloUpravljanja.md
 
       - Domene:
@@ -452,6 +507,13 @@ nav:
                   - Kvaliteta: sl/Domene/Proizvodnja/Dokumenti/Kvaliteta.md
                   - Zahteve: sl/Domene/Proizvodnja/Dokumenti/Zahteve.md
                   - Zahteve za material: sl/Domene/Proizvodnja/Dokumenti/ZahteveZaMaterial.md
+                  - "Delo": sl/Domene/Proizvodnja/Dokumenti/Delo.md
+                  - "Kooperanti": sl/Domene/Proizvodnja/Dokumenti/Kooperanti.md
+                  - "Poraba": sl/Domene/Proizvodnja/Dokumenti/Poraba.md
+                  - "Proizvodni nalogi - Kvaliteta": sl/Domene/Proizvodnja/Dokumenti/ProizvodniNalogiKvaliteta.md
+                  - "Proizvodni nalogi - Stroški": sl/Domene/Proizvodnja/Dokumenti/ProizvodniNalogiStroski.md
+                  - "Slabi kosi": sl/Domene/Proizvodnja/Dokumenti/SlabiKosi.md
+                  - "Zastoj": sl/Domene/Proizvodnja/Dokumenti/Zastoj.md
 
               - Analiza:
                   - Kazalniki proizvodnje: sl/Domene/Proizvodnja/Analiza/KazalnikiProizvodnje.md
@@ -483,6 +545,7 @@ nav:
                   - Stvarni viri: sl/Domene/Proizvodnja/Upravljanje/StvarniViri.md
                   - Vhodi: sl/Domene/Proizvodnja/Upravljanje/Vhodi.md
                   - Viri: sl/Domene/Viri/Upravljanje/Viri.md
+                  - "Stroski operacije": sl/Domene/Proizvodnja/Upravljanje/StroskiOperacije.md
 
           - Sredstva:
               - sl/Domene/Sredstva/README.md
@@ -582,6 +645,8 @@ nav:
 
               - Analiza:
                   - Kazalniki vzdrževanja: sl/Domene/Vzdrzevanje/Analiza/KazalnikiVzdrzevanja.md
+              - Upravljanje:
+                  - "Konfiguracija vzdrževanja": sl/Domene/Vzdrzevanje/Upravljanje/KonfiguracijaVzdrzevanja.md
 
 
 
@@ -600,11 +665,13 @@ nav:
               - Upravljanje:
                   - Imeniki: sl/Domene/Znanje/Upravljanje/Imeniki.md
                   - Oznake imenika: sl/Domene/Znanje/Upravljanje/OznakeImenika.md
+                  - "Kazalo": sl/Domene/Znanje/Upravljanje/Kazalo.md
 
           - Stranke:
               - sl/Domene/Stranke/README.md
               - Prijave: sl/Domene/Stranke/Prijave/Prijave.md
               - Rešene prijave: sl/Domene/Stranke/Prijave/ResenePrijave.md
+              - "SLA prijave": sl/Domene/Stranke/Prijave/SLAPrijave.md
               - Urejanje obiskov: sl/Domene/Stranke/Obiskovalci/UrejanjeObiskov.md
               - Upravljanje:
                   - NastavitveObvestil: sl/Domene/Stranke/Upravljanje/NastavitveObvestil.md
@@ -613,6 +680,16 @@ nav:
                   - Institucionalni sektorji: sl/Domene/Stranke/Upravljanje/InstitucionalniSektorji.md
                   - Nazivi delovnih mest: sl/Skupno/Upravljanje/NaziviDelovnihMest.md
 
+          - Projekti:
+              - sl/Domene/Projekti/README.md
+              - Dokumenti:
+                  - "Opravila": sl/Domene/Projekti/Dokumenti/Opravila.md
+                  - "Projekti": sl/Domene/Projekti/Dokumenti/Projekti.md
+              - Pregledi:
+                  - "Moj koledar": sl/Domene/Projekti/Pregledi/MojKoledar.md
+                  - "Moja opravila": sl/Domene/Projekti/Pregledi/MojaOpravila.md
+              - Upravljanje:
+                  - "Upravljanje projektov": sl/Domene/Projekti/Upravljanje/UpravljanjeProjektov.md
           - Dokumenti:
               - sl/Domene/Dokumenti/README.md
               - Dokumenti:
@@ -662,6 +739,8 @@ nav:
                   - Vrsta transporta: sl/Skupno/Upravljanje/VrstaTransporta.md
                   - Poštne številke: sl/Skupno/Upravljanje/PostneStevilke.md
                   - Davčne stopnje: sl/Skupno/Upravljanje/DavcneStopnje.md
+                  - "Bančni računi organizacije": sl/Domene/Prodaja/Upravljanje/BancniRacuniOrganizacije.md
+                  - "Menjalni tečaji": sl/Domene/Prodaja/Upravljanje/MenjalniTecaji.md
 
           - Računovodstvo:
               - sl/Domene/Racunovodstvo/README.md
@@ -751,6 +830,7 @@ nav:
                   - Tipi bolniških odsotnosti: sl/Domene/Viri/Upravljanje/TipiBolniskihOdsotnosti.md
                   - Tipi dela: sl/Domene/Viri/Upravljanje/TipiDela.md
                   - Tipi planov razpoložljivosti: sl/Domene/Viri/Upravljanje/TipiPlanovRazpolozljivosti.md
+                  - "Kategorije opomnikov": sl/Domene/Viri/Upravljanje/KategorijeOpomnikov.md
 
           - Kvaliteta:
               - sl/Domene/Kvaliteta/README.md
@@ -761,6 +841,7 @@ nav:
               - Upravljanje:
                   - Kontrolne liste: sl/Domene/Kvaliteta/Upravljanje/KontrolneListe.md
                   - Kontrolne točke: sl/Domene/Kvaliteta/Upravljanje/KontrolneTocke.md
+                  - "Kako ustvariti kontrolno listo kakovosti": sl/Domene/Kvaliteta/Upravljanje/KontrolniListUstvarjanje.md
 
           - Sistem:
               - sl/Domene/Sistem/README.md
@@ -789,7 +870,34 @@ nav:
               - Izvedba: hr/Uvod/IzvedbaBrziVodic.md
               - Nalog za održavanje: hr/Uvod/IzvodenjeOdrzavanjaBrziVodic.md
       - Navigacija: hr/Zajednicko/UI/Navigacija.md
-      - Zajedničko: hr/Zajednicko/README.md
+      - Zajedničko:
+          - hr/Zajednicko/README.md
+          - Koncepti:
+              - Povezani dokumenti: hr/Zajednicko/Koncepti/PovezaniDokumenti.md
+              - E-računi: hr/Zajednicko/Koncepti/ERacuni.md
+              - Privici: hr/Zajednicko/Koncepti/Privici.md
+              - Radnje izbornika: hr/Zajednicko/Koncepti/RadnjeIzbornika.md
+              - Stavke: hr/Zajednicko/Koncepti/Stavke.md
+          - UI:
+              - Akcijski gumb: hr/Zajednicko/UI/AkcijskiGumb.md
+              - Oznake dokumenata: hr/Zajednicko/UI/OznakeDokumenata.md
+              - Prijava: hr/Zajednicko/UI/Prijava.md
+          - Upravljanje:
+              - Banke: hr/Zajednicko/Upravljanje/Banke.md
+              - Bankovni računi: hr/Zajednicko/Upravljanje/BankovniRacuni.md
+              - Države: hr/Zajednicko/Upravljanje/Drzave.md
+              - Kontakti: hr/Zajednicko/Upravljanje/Kontakti.md
+              - Mjerne jedinice: hr/Zajednicko/Upravljanje/MjerneJedinice.md
+              - Mjesta troška: hr/Zajednicko/Upravljanje/MjestaTroska.md
+              - Nazivi radnih mjesta: hr/Zajednicko/Upravljanje/NaziviRadnihMjesta.md
+              - Porezne stope: hr/Zajednicko/Upravljanje/PorezneStope.md
+              - Poslovne jedinice: hr/Zajednicko/Upravljanje/PoslovneJedinice.md
+              - Poslovni imenik: hr/Zajednicko/Upravljanje/PoslovniImenik.md
+              - Poštanski brojevi: hr/Zajednicko/Upravljanje/PostanskiBrojevi.md
+              - Unaprijed pripremljeni tekstovi: hr/Zajednicko/Upravljanje/UnaprijedPripremljeniTekstovi.md
+              - Uvjeti isporuke: hr/Zajednicko/Upravljanje/UvjetiIsporuke.md
+              - Valute: hr/Zajednicko/Upravljanje/Valute.md
+              - Vrsta transporta: hr/Zajednicko/Upravljanje/VrstaTransporta.md
       - Kazalo upravljanja: hr/IndeksUpravljanja.md
 
       - Domene:
@@ -1101,30 +1209,3 @@ nav:
               - Upravljanje:
                   - Upravljanje projektima: hr/Domene/Projekti/Upravljanje/UpravljanjeProjektima.md
 
-      - Zajedničko:
-          - Koncepti:
-              - Povezani dokumenti: hr/Zajednicko/Koncepti/PovezaniDokumenti.md
-              - E-računi: hr/Zajednicko/Koncepti/ERacuni.md
-              - Privici: hr/Zajednicko/Koncepti/Privici.md
-              - Radnje izbornika: hr/Zajednicko/Koncepti/RadnjeIzbornika.md
-              - Stavke: hr/Zajednicko/Koncepti/Stavke.md
-          - UI:
-              - Akcijski gumb: hr/Zajednicko/UI/AkcijskiGumb.md
-              - Oznake dokumenata: hr/Zajednicko/UI/OznakeDokumenata.md
-              - Prijava: hr/Zajednicko/UI/Prijava.md
-          - Upravljanje:
-              - Banke: hr/Zajednicko/Upravljanje/Banke.md
-              - Bankovni računi: hr/Zajednicko/Upravljanje/BankovniRacuni.md
-              - Države: hr/Zajednicko/Upravljanje/Drzave.md
-              - Kontakti: hr/Zajednicko/Upravljanje/Kontakti.md
-              - Mjerne jedinice: hr/Zajednicko/Upravljanje/MjerneJedinice.md
-              - Mjesta troška: hr/Zajednicko/Upravljanje/MjestaTroska.md
-              - Nazivi radnih mjesta: hr/Zajednicko/Upravljanje/NaziviRadnihMjesta.md
-              - Porezne stope: hr/Zajednicko/Upravljanje/PorezneStope.md
-              - Poslovne jedinice: hr/Zajednicko/Upravljanje/PoslovneJedinice.md
-              - Poslovni imenik: hr/Zajednicko/Upravljanje/PoslovniImenik.md
-              - Poštanski brojevi: hr/Zajednicko/Upravljanje/PostanskiBrojevi.md
-              - Unaprijed pripremljeni tekstovi: hr/Zajednicko/Upravljanje/UnaprijedPripremljeniTekstovi.md
-              - Uvjeti isporuke: hr/Zajednicko/Upravljanje/UvjetiIsporuke.md
-              - Valute: hr/Zajednicko/Upravljanje/Valute.md
-              - Vrsta transporta: hr/Zajednicko/Upravljanje/VrstaTransporta.md

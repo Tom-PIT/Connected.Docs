@@ -1,0 +1,797 @@
+# Page equivalents for the language switcher (en path -> sl and hr paths).
+# Generated from the reviewed mapping; edit by hand when pages are added or renamed.
+en/Common/Concepts/Attachments.md:
+  sl: sl/Skupno/Koncepti/Priponke.md
+  hr: hr/Zajednicko/Koncepti/Privici.md
+en/Common/Concepts/DocumentDetails.md:
+  sl: sl/Skupno/Koncepti/PostavkeDokumenta.md
+  hr: hr/Zajednicko/Koncepti/Stavke.md
+en/Common/Concepts/E-Invoices.md:
+  sl: sl/Skupno/Koncepti/E-Racuni.md
+  hr: hr/Zajednicko/Koncepti/ERacuni.md
+en/Common/Concepts/LinkedDocuments.md:
+  sl: sl/Skupno/Koncepti/PovezaniDokumenti.md
+  hr: hr/Zajednicko/Koncepti/PovezaniDokumenti.md
+en/Common/Concepts/MenuActions.md:
+  sl: sl/Skupno/Koncepti/MeniDejanja.md
+  hr: hr/Zajednicko/Koncepti/RadnjeIzbornika.md
+en/Common/Management/BankAccounts.md:
+  sl: sl/Skupno/Upravljanje/BancniRacuni.md
+  hr: hr/Zajednicko/Upravljanje/BankovniRacuni.md
+en/Common/Management/Banks.md:
+  sl: sl/Skupno/Upravljanje/Banke.md
+  hr: hr/Zajednicko/Upravljanje/Banke.md
+en/Common/Management/BusinessDirectory.md:
+  sl: sl/Skupno/Upravljanje/PoslovniImenik.md
+  hr: hr/Zajednicko/Upravljanje/PoslovniImenik.md
+en/Common/Management/BusinessUnits.md:
+  sl: sl/Skupno/Upravljanje/PoslovneEnote.md
+  hr: hr/Zajednicko/Upravljanje/PoslovneJedinice.md
+en/Common/Management/Contacts.md:
+  sl: sl/Skupno/Upravljanje/Kontakti.md
+  hr: hr/Zajednicko/Upravljanje/Kontakti.md
+en/Common/Management/CostCenters.md:
+  sl: sl/Skupno/Upravljanje/StroskovnaMesta.md
+  hr: hr/Zajednicko/Upravljanje/MjestaTroska.md
+en/Common/Management/Countries.md:
+  sl: sl/Skupno/Upravljanje/Drzave.md
+  hr: hr/Zajednicko/Upravljanje/Drzave.md
+en/Common/Management/Currencies.md:
+  sl: sl/Skupno/Upravljanje/Valute.md
+  hr: hr/Zajednicko/Upravljanje/Valute.md
+en/Common/Management/DeliveryTerms.md:
+  sl: sl/Skupno/Upravljanje/PogojiDobave.md
+  hr: hr/Zajednicko/Upravljanje/UvjetiIsporuke.md
+en/Common/Management/JobTitles.md:
+  sl: sl/Skupno/Upravljanje/NaziviDelovnihMest.md
+  hr: hr/Zajednicko/Upravljanje/NaziviRadnihMjesta.md
+en/Common/Management/MeasureUnits.md:
+  sl: sl/Skupno/Upravljanje/MerskeEnote.md
+  hr: hr/Zajednicko/Upravljanje/MjerneJedinice.md
+en/Common/Management/ModeOfTransport.md:
+  sl: sl/Skupno/Upravljanje/VrstaTransporta.md
+  hr: hr/Zajednicko/Upravljanje/VrstaTransporta.md
+en/Common/Management/PostalCodes.md:
+  sl: sl/Skupno/Upravljanje/PostneStevilke.md
+  hr: hr/Zajednicko/Upravljanje/PostanskiBrojevi.md
+en/Common/Management/PredefinedTexts.md:
+  sl: sl/Skupno/Upravljanje/VnaprejDolocenaBesedila.md
+  hr: hr/Zajednicko/Upravljanje/UnaprijedPripremljeniTekstovi.md
+en/Common/Management/TaxRates.md:
+  sl: sl/Skupno/Upravljanje/DavcneStopnje.md
+  hr: hr/Zajednicko/Upravljanje/PorezneStope.md
+en/Common/README.md:
+  sl: sl/Skupno/Skupno.md
+  hr: hr/Zajednicko/README.md
+en/Common/UI/ActionButton.md:
+  sl: sl/Skupno/UI/AkcijskiGumb.md
+  hr: hr/Zajednicko/UI/AkcijskiGumb.md
+en/Common/UI/DocumentCodes.md:
+  sl: sl/Skupno/UI/SifreDokumentov.md
+  hr: hr/Zajednicko/UI/OznakeDokumenata.md
+en/Common/UI/Login.md:
+  sl: sl/Skupno/UI/Prijava.md
+  hr: hr/Zajednicko/UI/Prijava.md
+en/Common/UI/Navigation.md:
+  sl: sl/Skupno/UI/Navigacija.md
+  hr: hr/Zajednicko/UI/Navigacija.md
+en/Domains/Accounting/Documents/BankStatements.md:
+  sl: sl/Domene/Racunovodstvo/Dokumenti/BancniIzpiski.md
+  hr: hr/Domene/Racunovodstvo/Dokumenti/BankovniIzvodi.md
+en/Domains/Accounting/Documents/DoubleEntryAccountancy.md:
+  sl: sl/Domene/Racunovodstvo/Dokumenti/DvostavnoKnjigovodstvo.md
+  hr: hr/Domene/Racunovodstvo/Dokumenti/DvojnoKnjigovodstvo.md
+en/Domains/Accounting/Documents/FixedAssets.md:
+  sl: sl/Domene/Racunovodstvo/Dokumenti/OsnovnaSredstva.md
+  hr: hr/Domene/Racunovodstvo/Dokumenti/OsnovnaSredstva.md
+en/Domains/Accounting/Documents/InvoicesIndex.md:
+  sl: sl/Domene/Racunovodstvo/Dokumenti/KazaloRacunov.md
+  hr: hr/Domene/Racunovodstvo/Dokumenti/IndeksRacuna.md
+en/Domains/Accounting/Documents/PaymentOrders.md:
+  sl: sl/Domene/Racunovodstvo/Dokumenti/PlacilniNalogi.md
+  hr: hr/Domene/Racunovodstvo/Dokumenti/PlatniNalozi.md
+en/Domains/Accounting/Documents/ReceivedInvoices.md:
+  sl: sl/Domene/Racunovodstvo/Dokumenti/PrejetiRacuni.md
+  hr: hr/Domene/Racunovodstvo/Dokumenti/UlazniRacuni.md
+en/Domains/Accounting/Documents/ReceivedInvoicesCreate.md:
+  sl: sl/Domene/Racunovodstvo/Dokumenti/PrejetiRacuniUstvarjanje.md
+  hr: hr/Domene/Racunovodstvo/Dokumenti/UlazniRacuniIzrada.md
+en/Domains/Accounting/Documents/StatisticalReports.md:
+  sl: sl/Domene/Racunovodstvo/Dokumenti/StatisticnaPorocila.md
+  hr: hr/Domene/Racunovodstvo/Dokumenti/StatistickaIzvjesca.md
+en/Domains/Accounting/Documents/TaxReturns.md:
+  sl: sl/Domene/Racunovodstvo/Dokumenti/ObracunDDV.md
+  hr: hr/Domene/Racunovodstvo/Dokumenti/ObracunPdv.md
+en/Domains/Accounting/Management/Intrastat/Index.md:
+  sl: sl/Domene/Racunovodstvo/Upravljanje/Intrastat/Index.md
+  hr: hr/Domene/Racunovodstvo/Upravljanje/Intrastat/Index.md
+en/Domains/Accounting/Management/Intrastat/NatureOfTransactions.md:
+  sl: sl/Domene/Racunovodstvo/Upravljanje/Intrastat/VrstaPosla.md
+  hr: hr/Domene/Racunovodstvo/Upravljanje/Intrastat/VrstaTransakcije.md
+en/Domains/Accounting/Management/Intrastat/PlaceOfDelivery.md:
+  sl: sl/Domene/Racunovodstvo/Upravljanje/Intrastat/LegaKraja.md
+  hr: hr/Domene/Racunovodstvo/Upravljanje/Intrastat/MjestoIsporuke.md
+en/Domains/Accounting/Management/Intrastat/SupplementaryUnits.md:
+  sl: sl/Domene/Racunovodstvo/Upravljanje/Intrastat/IntrastatMerskeEnote.md
+  hr: hr/Domene/Racunovodstvo/Upravljanje/Intrastat/PomocneJedinice.md
+en/Domains/Accounting/Management/Intrastat/Tariffs.md:
+  sl: sl/Domene/Racunovodstvo/Upravljanje/Intrastat/Tarife.md
+  hr: hr/Domene/Racunovodstvo/Upravljanje/Intrastat/Tarife.md
+en/Domains/Accounting/Management/Invoices/AssetAccountConnections.md:
+  sl: sl/Domene/Racunovodstvo/Upravljanje/Racuni/PovezaveSredstevInKontov.md
+  hr: hr/Domene/Racunovodstvo/Upravljanje/Racuni/PoveznicaRobeIKonta.md
+en/Domains/Accounting/Management/Invoices/InvoicesConfiguration.md:
+  sl: sl/Domene/Racunovodstvo/Upravljanje/Racuni/KonfiguracijaRacunov.md
+  hr: hr/Domene/Racunovodstvo/Upravljanje/Racuni/KonfiguracijaRacuna.md
+en/Domains/Accounting/Management/Ledger/AOP.md:
+  sl: sl/Domene/Racunovodstvo/Upravljanje/GlavnaKnjiga/AOP.md
+  hr: hr/Domene/Racunovodstvo/Upravljanje/GlavnaKnjiga/AOP.md
+en/Domains/Accounting/Management/Ledger/AccountDefaults.md:
+  sl: sl/Domene/Racunovodstvo/Upravljanje/GlavnaKnjiga/PrivzetiKonti.md
+  hr: hr/Domene/Racunovodstvo/Upravljanje/GlavnaKnjiga/ZadaneKonta.md
+en/Domains/Accounting/Management/Ledger/ChartOfAccounts.md:
+  sl: sl/Domene/Racunovodstvo/Upravljanje/GlavnaKnjiga/Konti.md
+  hr: hr/Domene/Racunovodstvo/Upravljanje/GlavnaKnjiga/KontniPlan.md
+en/Domains/Accounting/Management/Ledger/DepreciationGroups.md:
+  sl: sl/Domene/Racunovodstvo/Upravljanje/GlavnaKnjiga/AmortizacijskeSkupine.md
+  hr: hr/Domene/Racunovodstvo/Upravljanje/GlavnaKnjiga/GrupeAmortizacije.md
+en/Domains/Accounting/Management/Ledger/DocumentTypes.md:
+  sl: sl/Domene/Racunovodstvo/Upravljanje/GlavnaKnjiga/TipiDokumentov.md
+  hr: hr/Domene/Racunovodstvo/Upravljanje/GlavnaKnjiga/TipoviDokumenata.md
+en/Domains/Accounting/Management/Ledger/JournalEntryTemplates.md:
+  sl: sl/Domene/Racunovodstvo/Upravljanje/GlavnaKnjiga/PredlogeZaTemeljnice.md
+  hr: hr/Domene/Racunovodstvo/Upravljanje/GlavnaKnjiga/PredlosciZaTemeljnice.md
+en/Domains/Accounting/Management/Ledger/LedgerConfiguration.md:
+  sl: sl/Domene/Racunovodstvo/Upravljanje/GlavnaKnjiga/KonfiguracijaGlavneKnjige.md
+  hr: hr/Domene/Racunovodstvo/Upravljanje/GlavnaKnjiga/Konfiguracija.md
+en/Domains/Accounting/Management/Ledger/LedgerLocations.md:
+  sl: sl/Domene/Racunovodstvo/Upravljanje/GlavnaKnjiga/LokacijeGlavneKnjige.md
+  hr: hr/Domene/Racunovodstvo/Upravljanje/GlavnaKnjiga/Lokacije.md
+en/Domains/Accounting/Management/Ledger/StockInitialStates.md:
+  sl: sl/Domene/Racunovodstvo/Upravljanje/GlavnaKnjiga/ZacetnaStanjaZaloge.md
+  hr: hr/Domene/Racunovodstvo/Upravljanje/GlavnaKnjiga/PocetnaStanjaZalihe.md
+en/Domains/Accounting/README.md:
+  sl: sl/Domene/Racunovodstvo/README.md
+  hr: hr/Domene/Racunovodstvo/README.md
+en/Domains/Accounting/Views/AccountCard.md:
+  sl: sl/Domene/Racunovodstvo/Pregledi/KontoKartica.md
+  hr: hr/Domene/Racunovodstvo/Pregledi/KarticaKonta.md
+en/Domains/Accounting/Views/AccountSummary.md:
+  sl: sl/Domene/Racunovodstvo/Pregledi/BrutoBilanca.md
+  hr: hr/Domene/Racunovodstvo/Pregledi/BrutoBilanca.md
+en/Domains/Accounting/Views/IntrastatEntries.md:
+  sl: sl/Domene/Racunovodstvo/Pregledi/IntrastatPostavke.md
+  hr: hr/Domene/Racunovodstvo/Pregledi/IntrastatStavke.md
+en/Domains/Accounting/Views/IssuedInvoicesSupplyOfGoods.md:
+  sl: sl/Domene/Racunovodstvo/Pregledi/KnjIzdRacZaDobaveBlagaZnotrajSkupnosti.md
+  hr: hr/Domene/Racunovodstvo/Pregledi/IssuedInvoicesSupplyOfGoods.md
+en/Domains/Accounting/Views/IssuedInvoicesTaxBook.md:
+  sl: sl/Domene/Racunovodstvo/Pregledi/KnjigaIzdanihRacunov.md
+  hr: hr/Domene/Racunovodstvo/Pregledi/IssuedInvoicesTaxBook.md
+en/Domains/Accounting/Views/LedgerStock.md:
+  sl: sl/Domene/Racunovodstvo/Pregledi/ZalogaGlavneKnjige.md
+  hr: hr/Domene/Racunovodstvo/Pregledi/LedgerStock.md
+en/Domains/Accounting/Views/OpenItems.md:
+  sl: sl/Domene/Racunovodstvo/Pregledi/OdprtePostavke.md
+  hr: hr/Domene/Racunovodstvo/Pregledi/OtvoreneStavke.md
+en/Domains/Accounting/Views/Postings.md:
+  sl: sl/Domene/Racunovodstvo/Pregledi/Knjizbe.md
+  hr: hr/Domene/Racunovodstvo/Pregledi/Knjizenja.md
+en/Domains/Accounting/Views/ReceivedInvoicesSupplyOfGoods.md:
+  sl: sl/Domene/Racunovodstvo/Pregledi/KnjPreRacZaPridobitveBlagaZnotrajSkupnosti.md
+  hr: hr/Domene/Racunovodstvo/Pregledi/ReceivedInvoicesSupplyOfGoods.md
+en/Domains/Accounting/Views/ReceivedInvoicesTaxBook.md:
+  sl: sl/Domene/Racunovodstvo/Pregledi/KnjigaPrejetihRacunov.md
+  hr: hr/Domene/Racunovodstvo/Pregledi/ReceivedInvoicesTaxBook.md
+en/Domains/Accounting/Views/StockAgeStructure.md:
+  sl: sl/Domene/Racunovodstvo/Pregledi/StarostnaStrukturaZaloge.md
+  hr: hr/Domene/Racunovodstvo/Pregledi/StockAgeStructure.md
+en/Domains/Assets/Assets/AssetPriceLists.md:
+  sl: sl/Domene/Sredstva/Sredstva/CenikiSredstev.md
+  hr: hr/Domene/RobaIUsluge/RobaIUsluge/CjeniciStavki.md
+en/Domains/Assets/Assets/Assets.md:
+  sl: sl/Domene/Sredstva/Sredstva/Sredstva.md
+  hr: hr/Domene/RobaIUsluge/RobaIUsluge/RobaIUsluge.md
+en/Domains/Assets/Materials/AlternativeMeasureUnits.md:
+  sl: sl/Domene/Sredstva/Materiali/AlternativneMerskeEnote.md
+  hr: hr/Domene/RobaIUsluge/Materijali/ZamjenskeMjerneJedinice.md
+en/Domains/Assets/Materials/ImportMaterials.md:
+  sl: sl/Domene/Sredstva/Materiali/UvozMaterialov.md
+  hr: hr/Domene/RobaIUsluge/Materijali/UvozMaterijala.md
+en/Domains/Assets/Materials/MaterialPriceLists.md:
+  sl: sl/Domene/Sredstva/Materiali/CenikiMaterialov.md
+  hr: hr/Domene/RobaIUsluge/Materijali/CjeniciMaterijala.md
+en/Domains/Assets/Materials/Packaging.md:
+  sl: sl/Domene/Sredstva/Materiali/Pakiranje.md
+  hr: hr/Domene/RobaIUsluge/Materijali/Pakiranje.md
+en/Domains/Assets/Materials/Products.md:
+  sl: sl/Domene/Sredstva/Materiali/Izdelki.md
+  hr: hr/Domene/RobaIUsluge/Materijali/Proizvodi.md
+en/Domains/Assets/Materials/README.md:
+  sl: sl/Domene/Sredstva/Materiali/README.md
+  hr: hr/Domene/RobaIUsluge/Materijali/README.md
+en/Domains/Assets/Materials/RawMaterials.md:
+  sl: sl/Domene/Sredstva/Materiali/Surovine.md
+  hr: hr/Domene/RobaIUsluge/Materijali/Sirovine.md
+en/Domains/Assets/Materials/ReproMaterials.md:
+  sl: sl/Domene/Sredstva/Materiali/ReproMateriali.md
+  hr: hr/Domene/RobaIUsluge/Materijali/PomocniProizvodi.md
+en/Domains/Assets/Materials/SemiProducts.md:
+  sl: sl/Domene/Sredstva/Materiali/Polizdelki.md
+  hr: hr/Domene/RobaIUsluge/Materijali/Poluproizvodi.md
+en/Domains/Assets/Materials/Sets.md:
+  sl: sl/Domene/Sredstva/Materiali/Garniture.md
+  hr: hr/Domene/RobaIUsluge/Materijali/Setovi.md
+en/Domains/Assets/README.md:
+  sl: sl/Domene/Sredstva/README.md
+  hr: hr/Domene/RobaIUsluge/README.md
+en/Domains/Customers/Management/Desks.md:
+  sl: sl/Domene/Stranke/Upravljanje/Podrocja.md
+  hr: hr/Domene/KorisnickaPodrska/Upravljanje/Podrucja.md
+en/Domains/Customers/Management/InstitutionalSectors.md:
+  sl: sl/Domene/Stranke/Upravljanje/InstitucionalniSektorji.md
+  hr: hr/Domene/KorisnickaPodrska/Upravljanje/InstitucionalniSektori.md
+en/Domains/Customers/Management/NotificationsSettings.md:
+  sl: sl/Domene/Stranke/Upravljanje/NastavitveObvestil.md
+  hr: hr/Domene/KorisnickaPodrska/Upravljanje/PostavkeObavijesti.md
+en/Domains/Customers/README.md:
+  sl: sl/Domene/Stranke/README.md
+  hr: hr/Domene/KorisnickaPodrska/README.md
+en/Domains/Customers/Tickets/ResolvedTickets.md:
+  sl: sl/Domene/Stranke/Prijave/ResenePrijave.md
+  hr: hr/Domene/KorisnickaPodrska/Prijave/RijesenePrijave.md
+en/Domains/Customers/Tickets/SLATickets.md:
+  sl: sl/Domene/Stranke/Prijave/SLAPrijave.md
+  hr: hr/Domene/KorisnickaPodrska/Prijave/SLAPrijave.md
+en/Domains/Customers/Tickets/Tickets.md:
+  sl: sl/Domene/Stranke/Prijave/Prijave.md
+  hr: hr/Domene/KorisnickaPodrska/Prijave/Prijave.md
+en/Domains/Customers/Visitors/VisitorsManagement.md:
+  sl: sl/Domene/Stranke/Obiskovalci/UrejanjeObiskov.md
+  hr: hr/Domene/KorisnickaPodrska/Posjetitelji/UpravljanjePosjetiteljima.md
+en/Domains/Documents/Documents/Containers.md:
+  sl: sl/Domene/Dokumenti/Dokumenti/Vsebniki.md
+  hr: hr/Domene/Dokumenti/Dokumenti/Spremnici.md
+en/Domains/Documents/README.md:
+  sl: sl/Domene/Dokumenti/README.md
+  hr: hr/Domene/Dokumenti/README.md
+en/Domains/Knowledge/KnowledgeBase/KnowledgeBase.md:
+  sl: sl/Domene/Znanje/BazaZnanja/BazaZnanja.md
+  hr: hr/Domene/Znanje/BazaZnanja/BazaZnanja.md
+en/Domains/Knowledge/Management/Articles.md:
+  sl: sl/Domene/Znanje/Upravljanje/Clanki.md
+  hr: hr/Domene/Znanje/Upravljanje/Clanci.md
+en/Domains/Knowledge/Management/Directories.md:
+  sl: sl/Domene/Znanje/Upravljanje/Imeniki.md
+  hr: hr/Domene/Znanje/Upravljanje/Imenici.md
+en/Domains/Knowledge/Management/DirectoryTags.md:
+  sl: sl/Domene/Znanje/Upravljanje/OznakeImenika.md
+  hr: hr/Domene/Znanje/Upravljanje/OznakeImenika.md
+en/Domains/Knowledge/Management/TableOfContents.md:
+  sl: sl/Domene/Znanje/Upravljanje/Kazalo.md
+  hr: hr/Domene/Znanje/Upravljanje/Kazalo.md
+en/Domains/Knowledge/README.md:
+  sl: sl/Domene/Znanje/README.md
+  hr: hr/Domene/Znanje/README.md
+en/Domains/Logistics/Documents/Consumptions.md:
+  sl: sl/Domene/Logistika/Dokumenti/Porabe.md
+  hr: hr/Domene/Logistika/Dokumenti/Potrosnje.md
+en/Domains/Logistics/Documents/Containers.md:
+  sl: sl/Domene/Logistika/Dokumenti/Vsebniki.md
+  hr: hr/Domene/Logistika/Dokumenti/Spremnici.md
+en/Domains/Logistics/Documents/Corrections.md:
+  sl: sl/Domene/Logistika/Dokumenti/Korekcije.md
+  hr: hr/Domene/Logistika/Dokumenti/Corrections.md
+en/Domains/Logistics/Documents/Disassemblies.md:
+  sl: sl/Domene/Logistika/Dokumenti/Demontaze.md
+  hr: hr/Domene/Logistika/Dokumenti/Razdvajanja.md
+en/Domains/Logistics/Documents/InterWarehouse.md:
+  sl: sl/Domene/Logistika/Dokumenti/MedSkladiscniPromet.md
+  hr: hr/Domene/Logistika/Dokumenti/MeduskladisniPromet.md
+en/Domains/Logistics/Documents/Inventories.md:
+  sl: sl/Domene/Logistika/Dokumenti/Inventure.md
+  hr: hr/Domene/Logistika/Dokumenti/Inventure.md
+en/Domains/Logistics/Documents/Issues.md:
+  sl: sl/Domene/Logistika/Dokumenti/Izdajnice.md
+  hr: hr/Domene/Logistika/Dokumenti/Izdatnica.md
+en/Domains/Logistics/Documents/Loans.md:
+  sl: sl/Domene/Logistika/Dokumenti/Posoje.md
+  hr: hr/Domene/Logistika/Dokumenti/Posudbe.md
+en/Domains/Logistics/Documents/MaterialAnalysis.md:
+  sl: sl/Domene/Logistika/Dokumenti/AnalizaMaterialov.md
+  hr: hr/Domene/Logistika/Dokumenti/AnalizaMaterijala.md
+en/Domains/Logistics/Documents/MoveContainer.md:
+  sl: sl/Domene/Logistika/Dokumenti/PremikVsebnika.md
+  hr: hr/Domene/Logistika/Dokumenti/PremjestajSpreminka.md
+en/Domains/Logistics/Documents/MoveSerial.md:
+  sl: sl/Domene/Logistika/Dokumenti/PremakniSerijskoStevilko.md
+  hr: hr/Domene/Logistika/Dokumenti/PremjestajSpremnika.md
+en/Domains/Logistics/Documents/Productions.md:
+  sl: sl/Domene/Logistika/Dokumenti/Proizvodnje.md
+  hr: hr/Domene/Logistika/Dokumenti/Proizvodnje.md
+en/Domains/Logistics/Documents/Receives.md:
+  sl: sl/Domene/Logistika/Dokumenti/Prevzemi.md
+  hr: hr/Domene/Logistika/Dokumenti/Primke.md
+en/Domains/Logistics/Documents/Reversals.md:
+  sl: sl/Domene/Logistika/Dokumenti/Storno.md
+  hr: hr/Domene/Logistika/Dokumenti/Storno.md
+en/Domains/Logistics/Documents/SimpleReceive.md:
+  sl: sl/Domene/Logistika/Dokumenti/PoenostavljenPrevzem.md
+  hr: hr/Domene/Logistika/Dokumenti/SimpleReceive.md
+en/Domains/Logistics/Documents/Writeoffs.md:
+  sl: sl/Domene/Logistika/Dokumenti/Odpisi.md
+  hr: hr/Domene/Logistika/Dokumenti/Otpisi.md
+en/Domains/Logistics/Management/Locations.md:
+  sl: sl/Domene/Logistika/Upravljanje/Lokacije.md
+  hr: hr/Domene/Logistika/Upravljanje/Lokacije.md
+en/Domains/Logistics/Management/LogisticsConfiguration.md:
+  sl: sl/Domene/Logistika/Upravljanje/KonfiguracijaLogistike.md
+  hr: hr/Domene/Logistika/Upravljanje/KonfiguracijaLogistike.md
+en/Domains/Logistics/Management/MaterialAnalysisManagement.md:
+  sl: sl/Domene/Logistika/Upravljanje/AnalizaMaterialov.md
+  hr: hr/Domene/Logistika/Upravljanje/UpravljanjeAnalizamaMaterijala.md
+en/Domains/Logistics/Management/StockBoundaries.md:
+  sl: sl/Domene/Logistika/Upravljanje/MejeZaloge.md
+  hr: hr/Domene/Logistika/Upravljanje/GraniceZalihe.md
+en/Domains/Logistics/Management/Warehouses.md:
+  sl: sl/Domene/Logistika/Upravljanje/Skladisca.md
+  hr: hr/Domene/Logistika/Upravljanje/Skladista.md
+en/Domains/Logistics/README.md:
+  sl: sl/Domene/Logistika/README.md
+  hr: hr/Domene/Logistika/README.md
+en/Domains/Logistics/Views/ConsumptionDetails.md:
+  sl: sl/Domene/Logistika/Pregledi/PostavkePorabe.md
+  hr: hr/Domene/Logistika/Pogledi/ConsumptionDetails.md
+en/Domains/Logistics/Views/Dashboard.md:
+  sl: sl/Domene/Logistika/Pregledi/NadzornaPlosca.md
+  hr: hr/Domene/Logistika/Pogledi/NadzornaPloca.md
+en/Domains/Logistics/Views/IssueDetails.md:
+  sl: sl/Domene/Logistika/Pregledi/PostavkeIzdaj.md
+  hr: hr/Domene/Logistika/Pogledi/IssueDetails.md
+en/Domains/Logistics/Views/Stock.md:
+  sl: sl/Domene/Logistika/Pregledi/Zaloga.md
+  hr: hr/Domene/Logistika/Pogledi/Zaliha.md
+en/Domains/Logistics/Views/StockViewByLocation.md:
+  sl: sl/Domene/Logistika/Pregledi/PogledZalogePoLokacijah.md
+  hr: hr/Domene/Logistika/Pogledi/PogledNaZalihePremaLokacijama.md
+en/Domains/Maintenance/Analytics/MaintenanceKPIs.md:
+  sl: sl/Domene/Vzdrzevanje/Analiza/KazalnikiVzdrzevanja.md
+  hr: hr/Domene/Odrzavanje/Analiza/KljucniPokazateljiOdrzavanja.md
+en/Domains/Maintenance/Documents/MaintenanceCalendar.md:
+  sl: sl/Domene/Vzdrzevanje/Dokumenti/KoledarVzdrzevanja.md
+  hr: hr/Domene/Odrzavanje/Dokumenti/KalendarOdrzavanja.md
+en/Domains/Maintenance/Documents/MaintenanceExecution.md:
+  sl: sl/Domene/Vzdrzevanje/Dokumenti/IzvedbaVzdrzevanja.md
+  hr: hr/Domene/Odrzavanje/Dokumenti/IzvodenjeOdrzavanja.md
+en/Domains/Maintenance/Documents/MaintenanceOrderCreate.md:
+  sl: sl/Domene/Vzdrzevanje/Dokumenti/VzdrzevalniNalogiUstvarjanje.md
+  hr: hr/Domene/Odrzavanje/Dokumenti/NaloziZaOdrzavanjeIzrada.md
+en/Domains/Maintenance/Documents/MaintenanceOrders.md:
+  sl: sl/Domene/Vzdrzevanje/Dokumenti/VzdrzevalniNalogi.md
+  hr: hr/Domene/Odrzavanje/Dokumenti/NaloziZaOdrzavanje.md
+en/Domains/Maintenance/Documents/MaintenanceSchedule.md:
+  sl: sl/Domene/Vzdrzevanje/Dokumenti/UrnikiVzdrzevanja.md
+  hr: hr/Domene/Odrzavanje/Dokumenti/RasporedOdrzavanja.md
+en/Domains/Maintenance/Documents/ReportedMalfunctions.md:
+  sl: sl/Domene/Vzdrzevanje/Dokumenti/PrijavljeneNapake.md
+  hr: hr/Domene/Odrzavanje/Dokumenti/PrijavljeniKvarovi.md
+en/Domains/Maintenance/Documents/ResourceWorkHours&Counters.md:
+  sl: sl/Domene/Vzdrzevanje/Dokumenti/StanjaStevcev.md
+  hr: hr/Domene/Odrzavanje/Dokumenti/RadnoVrijemeIBrojaci.md
+en/Domains/Maintenance/Management/MaintenanceConfiguration.md:
+  sl: sl/Domene/Vzdrzevanje/Upravljanje/KonfiguracijaVzdrzevanja.md
+  hr: hr/Domene/Odrzavanje/Upravljanje/KonfiguracijaOdrzavanja.md
+en/Domains/Maintenance/README.md:
+  sl: sl/Domene/Vzdrzevanje/README.md
+  hr: hr/Domene/Odrzavanje/README.md
+en/Domains/Planning/README.md:
+  sl: sl/Domene/Planiranje/README.md
+  hr: hr/Domene/Planiranje/README.md
+en/Domains/Planning/Views/Planning.md:
+  sl: sl/Domene/Planiranje/Pregledi/Planiranje.md
+  hr: hr/Domene/Planiranje/Pogledi/Planiranje.md
+en/Domains/Production/Analytics/DowntimeSummary.md:
+  sl: sl/Domene/Proizvodnja/Analiza/PovzetekZastojev.md
+  hr: hr/Domene/Proizvodnja/Analiza/SazetakZastoja.md
+en/Domains/Production/Analytics/EquipmentSummary.md:
+  sl: sl/Domene/Proizvodnja/Analiza/PovzetekStroja.md
+  hr: hr/Domene/Proizvodnja/Analiza/SazetakStroja.md
+en/Domains/Production/Analytics/LossSummary.md:
+  sl: sl/Domene/Proizvodnja/Analiza/PovzetekSlabihKosov.md
+  hr: hr/Domene/Proizvodnja/Analiza/SazetakGubitka.md
+en/Domains/Production/Analytics/OrganizationUnitDowntime.md:
+  sl: sl/Domene/Proizvodnja/Analiza/ZastojiOrganizacijskihEnot.md
+  hr: hr/Domene/Proizvodnja/Analiza/OrganizationUnitDowntime.md
+en/Domains/Production/Analytics/OrganizationUnitLoss.md:
+  sl: sl/Domene/Proizvodnja/Analiza/SlabiKosiOrganizacijskihEnot.md
+  hr: hr/Domene/Proizvodnja/Analiza/OrganizationUnitLoss.md
+en/Domains/Production/Analytics/OrganizationUnitRunningTimes.md:
+  sl: sl/Domene/Proizvodnja/Analiza/IzvajalniCasiOrganizacijskihEnot.md
+  hr: hr/Domene/Proizvodnja/Analiza/OrganizationUnitRunningTimes.md
+en/Domains/Production/Analytics/ProductionKPIs.md:
+  sl: sl/Domene/Proizvodnja/Analiza/KazalnikiProizvodnje.md
+  hr: hr/Domene/Proizvodnja/Analiza/KljucniPokazateljiProizvodnje.md
+en/Domains/Production/Analytics/VersionCostView.md:
+  sl: sl/Domene/Proizvodnja/Analiza/AnalizaStroskaVerzije.md
+  hr: hr/Domene/Proizvodnja/Analiza/TrosakVerzije.md
+en/Domains/Production/Documents/Consumed.md:
+  sl: sl/Domene/Proizvodnja/Dokumenti/Poraba.md
+  hr: hr/Domene/Proizvodnja/Dokumenti/Potroseno.md
+en/Domains/Production/Documents/Cooperators.md:
+  sl: sl/Domene/Proizvodnja/Dokumenti/Kooperanti.md
+  hr: hr/Domene/Proizvodnja/Dokumenti/Kooperanti.md
+en/Domains/Production/Documents/Downtime.md:
+  sl: sl/Domene/Proizvodnja/Dokumenti/Zastoj.md
+  hr: hr/Domene/Proizvodnja/Dokumenti/Zastoj.md
+en/Domains/Production/Documents/Effort.md:
+  sl: sl/Domene/Proizvodnja/Dokumenti/Delo.md
+  hr: hr/Domene/Proizvodnja/Dokumenti/Rad.md
+en/Domains/Production/Documents/Execution.md:
+  sl: sl/Domene/Proizvodnja/Dokumenti/Izvedba.md
+  hr: hr/Domene/Proizvodnja/Dokumenti/Izvedba.md
+en/Domains/Production/Documents/Instructions.md:
+  sl: sl/Domene/Proizvodnja/Dokumenti/Navodila.md
+  hr: hr/Domene/Proizvodnja/Dokumenti/Upute.md
+en/Domains/Production/Documents/Loss.md:
+  sl: sl/Domene/Proizvodnja/Dokumenti/SlabiKosi.md
+  hr: hr/Domene/Proizvodnja/Dokumenti/LosiKomadi.md
+en/Domains/Production/Documents/MaterialRequests.md:
+  sl: sl/Domene/Proizvodnja/Dokumenti/ZahteveZaMaterial.md
+  hr: hr/Domene/Proizvodnja/Dokumenti/MaterialRequests.md
+en/Domains/Production/Documents/ProductionOrderCreate.md:
+  sl: sl/Domene/Proizvodnja/Dokumenti/ProizvodniNalogiUstvarjanje.md
+  hr: hr/Domene/Proizvodnja/Dokumenti/ProizvodniNaloziIzrada.md
+en/Domains/Production/Documents/ProductionOrderExpenses.md:
+  sl: sl/Domene/Proizvodnja/Dokumenti/ProizvodniNalogiStroski.md
+  hr: hr/Domene/Proizvodnja/Dokumenti/ProizvodniNaloziTroskovi.md
+en/Domains/Production/Documents/ProductionOrderQuality.md:
+  sl: sl/Domene/Proizvodnja/Dokumenti/ProizvodniNalogiKvaliteta.md
+  hr: hr/Domene/Proizvodnja/Dokumenti/ProizvodniNaloziKvaliteta.md
+en/Domains/Production/Documents/ProductionOrders.md:
+  sl: sl/Domene/Proizvodnja/Dokumenti/ProizvodniNalogi.md
+  hr: hr/Domene/Proizvodnja/Dokumenti/ProizvodniNalozi.md
+en/Domains/Production/Documents/Quality.md:
+  sl: sl/Domene/Proizvodnja/Dokumenti/Kvaliteta.md
+  hr: hr/Domene/Proizvodnja/Dokumenti/Kvaliteta.md
+en/Domains/Production/Documents/Requirements.md:
+  sl: sl/Domene/Proizvodnja/Dokumenti/Zahteve.md
+  hr: hr/Domene/Proizvodnja/Dokumenti/Zahtjevi.md
+en/Domains/Production/Management/DowntimeTags.md:
+  sl: sl/Domene/Proizvodnja/Upravljanje/OznakeZastojev.md
+  hr: hr/Domene/Proizvodnja/Upravljanje/OznakeZastoja.md
+en/Domains/Production/Management/HumanResources.md:
+  sl: sl/Domene/Proizvodnja/Upravljanje/CloveskiViri.md
+  hr: hr/Domene/Proizvodnja/Upravljanje/LjudskiResursi.md
+en/Domains/Production/Management/Inputs.md:
+  sl: sl/Domene/Proizvodnja/Upravljanje/Vhodi.md
+  hr: hr/Domene/Proizvodnja/Upravljanje/Unosi.md
+en/Domains/Production/Management/JobPositions.md:
+  sl: sl/Domene/Proizvodnja/Upravljanje/SistematizacijaDelovnihMest.md
+  hr: hr/Domene/Proizvodnja/Upravljanje/SistematizacijaRadnihMjesta.md
+en/Domains/Production/Management/LossClassificationTags.md:
+  sl: sl/Domene/Proizvodnja/Upravljanje/OznakeKlasifikacijeSlabegaKosa.md
+  hr: hr/Domene/Proizvodnja/Upravljanje/OznakeKlasifikacijeGubitka.md
+en/Domains/Production/Management/NonHumanResources.md:
+  sl: sl/Domene/Proizvodnja/Upravljanje/StvarniViri.md
+  hr: hr/Domene/Proizvodnja/Upravljanje/FizickiResursi.md
+en/Domains/Production/Management/OperationExpenses.md:
+  sl: sl/Domene/Proizvodnja/Upravljanje/StroskiOperacije.md
+  hr: hr/Domene/Proizvodnja/Upravljanje/TroskoviOperacije.md
+en/Domains/Production/Management/Operations.md:
+  sl: sl/Domene/Proizvodnja/Upravljanje/Operacije.md
+  hr: hr/Domene/Proizvodnja/Upravljanje/Operacije.md
+en/Domains/Production/Management/OrganizationUnits.md:
+  sl: sl/Domene/Proizvodnja/Upravljanje/OrganizacijskeEnote.md
+  hr: hr/Domene/Proizvodnja/Upravljanje/OrganizacijskeJedinice.md
+en/Domains/Production/Management/Outputs.md:
+  sl: sl/Domene/Proizvodnja/Upravljanje/Izhodi.md
+  hr: hr/Domene/Proizvodnja/Upravljanje/Izlazi.md
+en/Domains/Production/Management/ProcessCreate.md:
+  sl: sl/Domene/Proizvodnja/Upravljanje/ProcesUstvarjanje.md
+  hr: hr/Domene/Proizvodnja/Upravljanje/ProcesiIzrada.md
+en/Domains/Production/Management/ProcessImport.md:
+  sl: sl/Domene/Proizvodnja/Upravljanje/UvozProcesov.md
+  hr: hr/Domene/Proizvodnja/Upravljanje/UvozProcesa.md
+en/Domains/Production/Management/Processes.md:
+  sl: sl/Domene/Proizvodnja/Upravljanje/Procesi.md
+  hr: hr/Domene/Proizvodnja/Upravljanje/Procesi.md
+en/Domains/Production/Management/ProductionConfiguration.md:
+  sl: sl/Domene/Proizvodnja/Upravljanje/KonfiguracijaProizvodnje.md
+  hr: hr/Domene/Proizvodnja/Upravljanje/KonfiguracijaProizvodnje.md
+en/Domains/Production/Management/ProtocolOperationsInstanceTemplates.md:
+  sl: sl/Domene/Proizvodnja/Upravljanje/PredlogeZaOperacije.md
+  hr: hr/Domene/Proizvodnja/Upravljanje/PravilniciZaOperacije.md
+en/Domains/Production/Management/QualityChecklists.md:
+  sl: sl/Domene/Proizvodnja/Upravljanje/KvalitetaKontrolneListe.md
+  hr: hr/Domene/Proizvodnja/Upravljanje/KontrolniPopisiKvalitete.md
+en/Domains/Production/Management/WarehouseLocations.md:
+  sl: sl/Domene/Proizvodnja/Upravljanje/SkladiscneLokacije.md
+  hr: hr/Domene/Proizvodnja/Upravljanje/SkladisneLokacije.md
+en/Domains/Production/README.md:
+  sl: sl/Domene/Proizvodnja/README.md
+  hr: hr/Domene/Proizvodnja/README.md
+en/Domains/Projects/Documents/Projects.md:
+  sl: sl/Domene/Projekti/Dokumenti/Projekti.md
+  hr: hr/Domene/Projekti/Dokumenti/Projekti.md
+en/Domains/Projects/Documents/Tasks.md:
+  sl: sl/Domene/Projekti/Dokumenti/Opravila.md
+  hr: hr/Domene/Projekti/Dokumenti/Zadaci.md
+en/Domains/Projects/Management/ProjectsManagement.md:
+  sl: sl/Domene/Projekti/Upravljanje/UpravljanjeProjektov.md
+  hr: hr/Domene/Projekti/Upravljanje/UpravljanjeProjektima.md
+en/Domains/Projects/README.md:
+  sl: sl/Domene/Projekti/README.md
+  hr: hr/Domene/Projekti/README.md
+en/Domains/Projects/Views/MyCalendar.md:
+  sl: sl/Domene/Projekti/Pregledi/MojKoledar.md
+  hr: hr/Domene/Projekti/Pregledi/MojKalendar.md
+en/Domains/Projects/Views/MyTasks.md:
+  sl: sl/Domene/Projekti/Pregledi/MojaOpravila.md
+  hr: hr/Domene/Projekti/Pregledi/MojiZadaci.md
+en/Domains/Quality/Management/CheckPoints.md:
+  sl: sl/Domene/Kvaliteta/Upravljanje/KontrolneTocke.md
+  hr: hr/Domene/Kvaliteta/Upravljanje/KontrolneTocke.md
+en/Domains/Quality/Management/ChecklistCreate.md:
+  sl: sl/Domene/Kvaliteta/Upravljanje/KontrolniListUstvarjanje.md
+  hr: hr/Domene/Kvaliteta/Upravljanje/KontrolniPopisiIzrada.md
+en/Domains/Quality/Management/Checklists.md:
+  sl: sl/Domene/Kvaliteta/Upravljanje/KontrolneListe.md
+  hr: hr/Domene/Kvaliteta/Upravljanje/KontrolniPopisi.md
+en/Domains/Quality/README.md:
+  sl: sl/Domene/Kvaliteta/README.md
+  hr: hr/Domene/Kvaliteta/README.md
+en/Domains/Quality/Views/ActiveChecklists.md:
+  sl: sl/Domene/Kvaliteta/Pregledi/AktivneKontrolneListe.md
+  hr: hr/Domene/Kvaliteta/Pregledi/AktivniKontrolniPopisi.md
+en/Domains/Quality/Views/CompletedChecklists.md:
+  sl: sl/Domene/Kvaliteta/Pregledi/ZakljuceneKontrolneListe.md
+  hr: hr/Domene/Kvaliteta/Pregledi/GotoviKontrolniPopisi.md
+en/Domains/README.md:
+  sl: sl/Domene/README.md
+  hr: hr/Domene/README.md
+en/Domains/Resources/Analytics/WorkTimeAnalysis.md:
+  sl: sl/Domene/Viri/Analiza/AnalizaOpravil.md
+  hr: hr/Domene/Resursi/Analiza/AnalizaRadnogZadatka.md
+en/Domains/Resources/Documents/TravelOrders.md:
+  sl: sl/Domene/Viri/Dokumenti/PotniNalogi.md
+  hr: hr/Domene/Resursi/Dokumenti/PutniNalozi.md
+en/Domains/Resources/Management/AvailabilityPlanTypes.md:
+  sl: sl/Domene/Viri/Upravljanje/TipiPlanovRazpolozljivosti.md
+  hr: hr/Domene/Resursi/Upravljanje/TipoviRaspolozivosti.md
+en/Domains/Resources/Management/CompetenceMatrixes.md:
+  sl: sl/Domene/Viri/Upravljanje/MatrikeKompetenc.md
+  hr: hr/Domene/Resursi/Upravljanje/MatriceKompetencija.md
+en/Domains/Resources/Management/EffortTypes.md:
+  sl: sl/Domene/Viri/Upravljanje/TipiDela.md
+  hr: hr/Domene/Resursi/Upravljanje/TipoviRada.md
+en/Domains/Resources/Management/ReminderCategories.md:
+  sl: sl/Domene/Viri/Upravljanje/KategorijeOpomnikov.md
+  hr: hr/Domene/Resursi/Upravljanje/KategorijePodsjetnika.md
+en/Domains/Resources/Management/Resources.md:
+  sl: sl/Domene/Viri/Upravljanje/Viri.md
+  hr: hr/Domene/Resursi/Upravljanje/Resursi.md
+en/Domains/Resources/Management/ResourcesConfiguration.md:
+  sl: sl/Domene/Viri/Upravljanje/KonfiguracijaVirov.md
+  hr: hr/Domene/Resursi/Upravljanje/Konfiguracija.md
+en/Domains/Resources/Management/ResourcesCosts.md:
+  sl: sl/Domene/Viri/Upravljanje/PostavkeVirov.md
+  hr: hr/Domene/Resursi/Upravljanje/TroskoviResursa.md
+en/Domains/Resources/Management/SickLeaveTypes.md:
+  sl: sl/Domene/Viri/Upravljanje/TipiBolniskihOdsotnosti.md
+  hr: hr/Domene/Resursi/Upravljanje/VrstaBolovanja.md
+en/Domains/Resources/Management/SubsistenceAllowances.md:
+  sl: sl/Domene/Viri/Upravljanje/Dnevnice.md
+  hr: hr/Domene/Resursi/Upravljanje/Dnevnice.md
+en/Domains/Resources/Management/Timesheets.md:
+  sl: sl/Domene/Viri/Upravljanje/CasovniPlani.md
+  hr: hr/Domene/Resursi/Upravljanje/RadniListoviUpravljanje.md
+en/Domains/Resources/Management/TravelDestinations.md:
+  sl: sl/Domene/Viri/Upravljanje/Relacije.md
+  hr: hr/Domene/Resursi/Upravljanje/Odredista.md
+en/Domains/Resources/Management/TravelOrderReasons.md:
+  sl: sl/Domene/Viri/Upravljanje/RazlogiZaPotovanje.md
+  hr: hr/Domene/Resursi/Upravljanje/RazloziPutovanja.md
+en/Domains/Resources/README.md:
+  sl: sl/Domene/Viri/README.md
+  hr: hr/Domene/Resursi/README.md
+en/Domains/Resources/Views/AvailabilityPlans.md:
+  sl: sl/Domene/Viri/Pregledi/PlaniRazpolozljivosti.md
+  hr: hr/Domene/Resursi/Pogledi/PlanoviDostupnosti.md
+en/Domains/Resources/Views/Reminders.md:
+  sl: sl/Domene/Viri/Pregledi/Opomniki.md
+  hr: hr/Domene/Resursi/Pogledi/Podsjetnici.md
+en/Domains/Resources/Views/ResourceView.md:
+  sl: sl/Domene/Viri/Pregledi/PogledVira.md
+  hr: hr/Domene/Resursi/Pogledi/PogledNaResurse.md
+en/Domains/Resources/Views/TimeLogs.md:
+  sl: sl/Domene/Viri/Pregledi/DnevnikPrisotnosti.md
+  hr: hr/Domene/Resursi/Pogledi/DnevnikPrisutnosti.md
+en/Domains/Resources/Views/TimeLogsAttendanceAtWork.md:
+  sl: sl/Domene/Viri/Pregledi/DnevnikPrisotnostiPrisotnostNaDelu.md
+  hr: hr/Domene/Resursi/Pogledi/PrisutnostNaPoslu.md
+en/Domains/Resources/Views/TimeLogsManage.md:
+  sl: sl/Domene/Viri/Pregledi/DnevnikPrisotnostiUpravljaj.md
+  hr: hr/Domene/Resursi/Pogledi/UpravljanjePrisutnoscu.md
+en/Domains/Resources/Views/TimeLogsManagePaidLeave.md:
+  sl: sl/Domene/Viri/Pregledi/DnevnikPrisotnostiProsnjeZaDopust.md
+  hr: hr/Domene/Resursi/Pogledi/UpravljanjeSaGodisnjimOdmorom.md
+en/Domains/Resources/Views/TimeLogsView.md:
+  sl: sl/Domene/Viri/Pregledi/DnevnikPrisotnostiPregled.md
+  hr: hr/Domene/Resursi/Pogledi/Pregled.md
+en/Domains/Resources/Views/WorkItemsCosts.md:
+  sl: sl/Domene/Viri/Pregledi/StroskiOpravil.md
+  hr: hr/Domene/Resursi/Pogledi/TroskoviZadataka.md
+en/Domains/Resources/Views/Worksheets.md:
+  sl: sl/Domene/Viri/Pregledi/DelovniListi.md
+  hr: hr/Domene/Resursi/Pogledi/RadniListovi.md
+en/Domains/Sales/Documents/CreditNotes.md:
+  sl: sl/Domene/Prodaja/Dokumenti/Dobropisi.md
+  hr: hr/Domene/Prodaja/Dokumenti/Odobrenja.md
+en/Domains/Sales/Documents/DebitNotes.md:
+  sl: sl/Domene/Prodaja/Dokumenti/Bremepisi.md
+  hr: hr/Domene/Prodaja/Dokumenti/Terecenja.md
+en/Domains/Sales/Documents/DeliveryNotes.md:
+  sl: sl/Domene/Prodaja/Dokumenti/Dobavnice.md
+  hr: hr/Domene/Prodaja/Dokumenti/Otpremnice.md
+en/Domains/Sales/Documents/IssuedInvoices.md:
+  sl: sl/Domene/Prodaja/Dokumenti/IzdaniRacuni.md
+  hr: hr/Domene/Prodaja/Dokumenti/IzlazniRacuni.md
+en/Domains/Sales/Documents/IssuedInvoicesCreate.md:
+  sl: sl/Domene/Prodaja/Dokumenti/IzdaniRacuniUstvarjanje.md
+  hr: hr/Domene/Prodaja/Dokumenti/IzlazniRacuniIzrada.md
+en/Domains/Sales/Documents/Offers.md:
+  sl: sl/Domene/Prodaja/Dokumenti/Ponudbe.md
+  hr: hr/Domene/Prodaja/Dokumenti/Ponude.md
+en/Domains/Sales/Documents/OverdueReminders.md:
+  sl: sl/Domene/Prodaja/Dokumenti/Opomini.md
+  hr: hr/Domene/Prodaja/Dokumenti/Opomene.md
+en/Domains/Sales/Documents/Prepayments.md:
+  sl: sl/Domene/Prodaja/Dokumenti/AvansniRacuni.md
+  hr: hr/Domene/Prodaja/Dokumenti/Predujmovi.md
+en/Domains/Sales/Documents/ProformaInvoices.md:
+  sl: sl/Domene/Prodaja/Dokumenti/Predracuni.md
+  hr: hr/Domene/Prodaja/Dokumenti/AvansniRacuni.md
+en/Domains/Sales/Documents/RetailIssuedInvoices.md:
+  sl: sl/Domene/Prodaja/Dokumenti/MaloprodajniRacuni.md
+  hr: hr/Domene/Prodaja/Dokumenti/MaloprodajniRacuni.md
+en/Domains/Sales/Documents/RetailProformaInvoices.md:
+  sl: sl/Domene/Prodaja/Dokumenti/MaloprodajnaAvansniRacuni.md
+  hr: hr/Domene/Prodaja/Dokumenti/MaloprodajniRacuniZaPredujam.md
+en/Domains/Sales/Documents/SalesOrders.md:
+  sl: sl/Domene/Prodaja/Dokumenti/NarocilaStrank.md
+  hr: hr/Domene/Prodaja/Dokumenti/NarudzbeKupca.md
+en/Domains/Sales/Documents/SalesOrdersCreate.md:
+  sl: sl/Domene/Prodaja/Dokumenti/NarocilaStrankUstvarjanje.md
+  hr: hr/Domene/Prodaja/Dokumenti/NarudzbeKupcaIzrada.md
+en/Domains/Sales/Management/ClauseTemplatesDeliveryNotes.md:
+  sl: sl/Domene/Prodaja/Upravljanje/PredlogeKlavzulZaDobavnice.md
+  hr: hr/Domene/Prodaja/Upravljanje/PredlosciKlauzulaZaOtpremnice.md
+en/Domains/Sales/Management/ClauseTemplatesIssuedInvoices.md:
+  sl: sl/Domene/Prodaja/Upravljanje/PredlogeKlavzulZaIzdaneRacune.md
+  hr: hr/Domene/Prodaja/Upravljanje/PredlosciKlauzulaZaIzdaneRacune.md
+en/Domains/Sales/Management/ExchangeRates.md:
+  sl: sl/Domene/Prodaja/Upravljanje/MenjalniTecaji.md
+  hr: hr/Domene/Prodaja/Upravljanje/DevizniTecajevi.md
+en/Domains/Sales/Management/ExternalCodeSets.md:
+  sl: sl/Domene/Prodaja/Upravljanje/KodeNamenovPlacil.md
+  hr: hr/Domene/Prodaja/Upravljanje/OznakeSvrhaPlacanja.md
+en/Domains/Sales/Management/OrganizationBankAccounts.md:
+  sl: sl/Domene/Prodaja/Upravljanje/BancniRacuniOrganizacije.md
+  hr: hr/Domene/Prodaja/Upravljanje/BankovniRacuniOrganizacije.md
+en/Domains/Sales/Management/PaymentMethods.md:
+  sl: sl/Domene/Prodaja/Upravljanje/NacinPlacila.md
+  hr: hr/Domene/Prodaja/Upravljanje/NaciniPlacanja.md
+en/Domains/Sales/Management/SalesConfiguration.md:
+  sl: sl/Domene/Prodaja/Upravljanje/KonfiguracijaProdaje.md
+  hr: hr/Domene/Prodaja/Upravljanje/KonfiguracijaProdaje.md
+en/Domains/Sales/README.md:
+  sl: sl/Domene/Prodaja/README.md
+  hr: hr/Domene/Prodaja/README.md
+en/Domains/Sales/Views/CompanyCards.md:
+  sl: sl/Domene/Prodaja/Pregledi/PoslovneKartice.md
+  hr: hr/Domene/Prodaja/Pogledi/KarticeTvrtke.md
+en/Domains/Sales/Views/DeliveryNoteDetails.md:
+  sl: sl/Domene/Prodaja/Pregledi/PostavkeDobavnic.md
+  hr: hr/Domene/Prodaja/Pogledi/StavkeOtpremnica.md
+en/Domains/Sales/Views/DeliveryNoteReports.md:
+  sl: sl/Domene/Prodaja/Pregledi/PorocilaDobavnic.md
+  hr: hr/Domene/Prodaja/Pogledi/IzvjescaOOtpremnicama.md
+en/Domains/Sales/Views/FiscalInvoices.md:
+  sl: sl/Domene/Prodaja/Pregledi/DavcnoPotrjeniRacuni.md
+  hr: hr/Domene/Prodaja/Pogledi/FiskalniRacuni.md
+en/Domains/Sales/Views/SalesOrderDetails.md:
+  sl: sl/Domene/Prodaja/Pregledi/PostavkeNarocilStrank.md
+  hr: hr/Domene/Prodaja/Pogledi/StavkeNarudzbi.md
+en/Domains/Sales/Views/SalesOrderReport.md:
+  sl: sl/Domene/Prodaja/Pregledi/PorocilaNarocilStrank.md
+  hr: hr/Domene/Prodaja/Pogledi/IzvjesceONarudzbamaKupcu.md
+en/Domains/Supply/Documents/Inquiries.md:
+  sl: sl/Domene/Nabava/Dokumenti/Povprasevanja.md
+  hr: hr/Domene/Nabava/Dokumenti/Upiti.md
+en/Domains/Supply/Documents/SupplyOrders.md:
+  sl: sl/Domene/Nabava/Dokumenti/NabavniNalogi.md
+  hr: hr/Domene/Nabava/Dokumenti/Narudzbenice.md
+en/Domains/Supply/Documents/SupplyOrdersCreate.md:
+  sl: sl/Domene/Nabava/Dokumenti/NabavniNalogiUstvarjanje.md
+  hr: hr/Domene/Nabava/Dokumenti/NarudzbeniceIzrada.md
+en/Domains/Supply/Documents/SupplyStockBoundariesPlanning.md:
+  sl: sl/Domene/Nabava/Dokumenti/PlaniranjeNabavePoMejahZaloge.md
+  hr: hr/Domene/Nabava/Dokumenti/PlaniranjeNabavke.md
+en/Domains/Supply/Documents/SupplyStockBoundariesPlanningBySales.md:
+  sl: sl/Domene/Nabava/Dokumenti/PlaniranjeNabavePoNarocilihStrank.md
+  hr: hr/Domene/Nabava/Dokumenti/PlaniranjeNabavePoNarudzbamaKupaca.md
+en/Domains/Supply/Management/Expenses.md:
+  sl: sl/Domene/Nabava/Upravljanje/Stroski.md
+  hr: hr/Domene/Nabava/Upravljanje/Troskovi.md
+en/Domains/Supply/Management/SupplierMaterials.md:
+  sl: sl/Domene/Nabava/Upravljanje/MaterialiDobaviteljev.md
+  hr: hr/Domene/Nabava/Upravljanje/MaterijaliDobavljaca.md
+en/Domains/Supply/Management/SupplyConfiguration.md:
+  sl: sl/Domene/Nabava/Upravljanje/KonfiguracijaNabave.md
+  hr: hr/Domene/Nabava/Upravljanje/KonfiguracijaNabave.md
+en/Domains/Supply/README.md:
+  sl: sl/Domene/Nabava/README.md
+  hr: hr/Domene/Nabava/README.md
+en/Domains/Supply/Views/SupplyOrderDetails.md:
+  sl: sl/Domene/Nabava/Pregledi/PostavkeNabavnihNalogov.md
+  hr: hr/Domene/Nabava/Pregledi/StavkeNarudzbenica.md
+en/Domains/Supply/Views/SupplyOrdersReport.md:
+  sl: sl/Domene/Nabava/Pregledi/PorociloNabavnihNalogov.md
+  hr: hr/Domene/Nabava/Pregledi/IzvjesceONarudzbama.md
+en/Domains/System/Management/Users.md:
+  sl: sl/Domene/Sistem/Upravljanje/Uporabniki.md
+  hr: hr/Domene/Sustav/Upravljanje/Korisnici.md
+en/Domains/System/README.md:
+  sl: sl/Domene/Sistem/README.md
+  hr: hr/Domene/Sustav/README.md
+en/Domains/System/Settings/Configuration.md:
+  sl: sl/Domene/Sistem/Nastavitve/KonfiguracijaSistema.md
+  hr: hr/Domene/Sustav/Postavke/PostavkeSustava.md
+en/Domains/System/Settings/ProductionOrderConfiguration.md:
+  sl: sl/Domene/Sistem/Nastavitve/KonfiguracijaProizvodnihNalogov.md
+  hr: null
+en/Domains/System/Settings/ResourcesSettings.md:
+  sl: sl/Domene/Sistem/Nastavitve/NastavitveVirov.md
+  hr: hr/Domene/Sustav/Postavke/PostavkeResursa.md
+en/Domains/System/Settings/SalesRetailsSISettings.md:
+  sl: sl/Domene/Sistem/Nastavitve/KonfiguracijaMaloprodajaSI.md
+  hr: hr/Domene/Sustav/Postavke/SalesRetailsSISettings.md
+en/Domains/System/Settings/WarehouseConfiguration.md:
+  sl: sl/Domene/Sistem/Nastavitve/KonfiguracijaSkladisca.md
+  hr: hr/Domene/Sustav/Postavke/KonfiguracijaSkladista.md
+en/GettingStarted/CreateAndMaintainKnowledgeBase.md:
+  sl: sl/Uvod/UstvarjanjeInVzdrzevanjeBazeZnanja.md
+  hr: hr/Uvod/IzradaIOdrzavanjeBazeZnanja.md
+en/GettingStarted/Efficiency.md:
+  sl: sl/Uvod/Ucinkovitost.md
+  hr: hr/Uvod/PoboljsanjeUcinkovitostiProizvodnje.md
+en/GettingStarted/ExecutionQuickUserGuide.md:
+  sl: sl/Uvod/IzvedbaHitriVodnik.md
+  hr: hr/Uvod/IzvedbaBrziVodic.md
+en/GettingStarted/GettingStarted.md:
+  sl: sl/Uvod/Uvod.md
+  hr: hr/Uvod/PocetakRada.md
+en/GettingStarted/MaintenanceExecutionQuickUserGuide.md:
+  sl: sl/Uvod/IzvedbaVzdrzevanjaHitriVodnik.md
+  hr: hr/Uvod/IzvodenjeOdrzavanjaBrziVodic.md
+en/GettingStarted/Prerequisites.md:
+  sl: sl/Uvod/Predpogoji.md
+  hr: hr/Uvod/Preduvjeti.md
+en/GettingStarted/RestockOrProduce.md:
+  sl: sl/Uvod/NabavaAliProizvodnja.md
+  hr: hr/Uvod/PonovnaNabavaIliProizvodnja.md
+en/GettingStarted/SalesProcessWithPrepayment.md:
+  sl: sl/Uvod/ProdajniProcesSAvansnimRacunom.md
+  hr: hr/Uvod/ProdajniProcesSPredujmom.md
+en/GettingStarted/SalesProcessWithoutPrepayment.md:
+  sl: sl/Uvod/ProdajniProcesBrezAvansnegaRacuna.md
+  hr: hr/Uvod/ProdajniProcesBezPredujma.md
+en/GettingStarted/TwoFactorAuthentication.md:
+  sl: sl/Uvod/DvofaktorskaAvtentikacija.md
+  hr: hr/Uvod/DvofaktorskaAutentifikacija.md
+en/ManagementIndex.md:
+  sl: sl/KazaloUpravljanja.md
+  hr: hr/IndeksUpravljanja.md
+en/README.md:
+  sl: sl/README.md
+  hr: hr/README.md
