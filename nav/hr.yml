@@ -90,6 +90,8 @@ Hrvatski:
       - Skladišne lokacije: hr/Domene/Proizvodnja/Upravljanje/SkladisneLokacije.md
       - Troškovi operacije: hr/Domene/Proizvodnja/Upravljanje/TroskoviOperacije.md
       - Mjerne jedinice: hr/Zajednicko/Upravljanje/MjerneJedinice.md
+      - Kontrolni popisi: hr/Domene/Kvaliteta/Upravljanje/KontrolniPopisi.md
+      - Resursi: hr/Domene/Resursi/Upravljanje/Resursi.md
   - Kvaliteta:
     - hr/Domene/Kvaliteta/README.md
     - Pregledi:
@@ -122,6 +124,7 @@ Hrvatski:
       - Države: hr/Zajednicko/Upravljanje/Drzave.md
       - Mjerne jedinice: hr/Zajednicko/Upravljanje/MjerneJedinice.md
       - Porezne stope: hr/Zajednicko/Upravljanje/PorezneStope.md
+      - Granice zalihe: hr/Domene/Logistika/Upravljanje/GraniceZalihe.md
   - Logistika:
     - hr/Domene/Logistika/README.md
     - Dokumenti:
@@ -171,6 +174,12 @@ Hrvatski:
     - Upravljanje:
       - Konfiguracija održavanja: hr/Domene/Odrzavanje/Upravljanje/KonfiguracijaOdrzavanja.md
       - Mjerne jedinice: hr/Zajednicko/Upravljanje/MjerneJedinice.md
+      - Procesi: hr/Domene/Proizvodnja/Upravljanje/Procesi.md
+      - Organizacijske jedinice: hr/Domene/Proizvodnja/Upravljanje/OrganizacijskeJedinice.md
+      - Resursi: hr/Domene/Resursi/Upravljanje/Resursi.md
+      - Kontrolni popisi: hr/Domene/Kvaliteta/Upravljanje/KontrolniPopisi.md
+      - Radna mjesta: hr/Domene/Proizvodnja/Upravljanje/SistematizacijaRadnihMjesta.md
+      - Pravilnici za operacije: hr/Domene/Proizvodnja/Upravljanje/PravilniciZaOperacije.md
   - Planiranje:
     - hr/Domene/Planiranje/README.md
     - Pogled planiranja: hr/Domene/Planiranje/Pogledi/Planiranje.md
@@ -293,6 +302,11 @@ Hrvatski:
       - Porezne stope: hr/Zajednicko/Upravljanje/PorezneStope.md
       - Uvjeti isporuke: hr/Zajednicko/Upravljanje/UvjetiIsporuke.md
       - Vrsta transporta: hr/Zajednicko/Upravljanje/VrstaTransporta.md
+      - Predlošci klauzula za izdane račune: hr/Domene/Prodaja/Upravljanje/PredlosciKlauzulaZaIzdaneRacune.md
+      - Troškovi: hr/Domene/Nabava/Upravljanje/Troskovi.md
+      - Oznake svrha plaćanja: hr/Domene/Prodaja/Upravljanje/OznakeSvrhaPlacanja.md
+      - Bankovni računi: hr/Domene/Prodaja/Upravljanje/BankovniRacuniOrganizacije.md
+      - Devizni tečajevi: hr/Domene/Prodaja/Upravljanje/DevizniTecajevi.md
   - Resursi:
     - hr/Domene/Resursi/README.md
     - Dokumenti:
@@ -324,6 +338,8 @@ Hrvatski:
       - Trošak resursa: hr/Domene/Resursi/Upravljanje/TroskoviResursa.md
       - Vrsta bolovanja: hr/Domene/Resursi/Upravljanje/VrstaBolovanja.md
       - Valute: hr/Zajednicko/Upravljanje/Valute.md
+      - Sistematizacija radnih mjesta: hr/Domene/Proizvodnja/Upravljanje/SistematizacijaRadnihMjesta.md
+      - Organizacijske jedinice: hr/Domene/Proizvodnja/Upravljanje/OrganizacijskeJedinice.md
   - Roba i usluge:
     - hr/Domene/RobaIUsluge/README.md
     - Materijali:

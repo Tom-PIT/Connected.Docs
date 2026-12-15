@@ -92,6 +92,7 @@ Slovenščina:
       - Stroski operacije: sl/Domene/Proizvodnja/Upravljanje/StroskiOperacije.md
       - Merske enote: sl/Skupno/Upravljanje/MerskeEnote.md
       - Organizacijske enote: sl/Skupno/Upravljanje/PoslovneEnote.md
+      - Kontrolne liste: sl/Domene/Kvaliteta/Upravljanje/KontrolneListe.md
   - Sredstva:
     - sl/Domene/Sredstva/README.md
     - Sredstva:
@@ -134,6 +135,7 @@ Slovenščina:
       - Države: sl/Skupno/Upravljanje/Drzave.md
       - Merske enote: sl/Skupno/Upravljanje/MerskeEnote.md
       - Davčne stopnje: sl/Skupno/Upravljanje/DavcneStopnje.md
+      - Meje zaloge: sl/Domene/Logistika/Upravljanje/MejeZaloge.md
   - Logistika:
     - sl/Domene/Logistika/README.md
     - Dokumenti:
@@ -183,6 +185,12 @@ Slovenščina:
     - Upravljanje:
       - Konfiguracija vzdrževanja: sl/Domene/Vzdrzevanje/Upravljanje/KonfiguracijaVzdrzevanja.md
       - Merske enote: sl/Skupno/Upravljanje/MerskeEnote.md
+      - Procesi: sl/Domene/Proizvodnja/Upravljanje/Procesi.md
+      - Organizacijske enote: sl/Domene/Proizvodnja/Upravljanje/OrganizacijskeEnote.md
+      - Viri: sl/Domene/Viri/Upravljanje/Viri.md
+      - Kontrolni seznami: sl/Domene/Kvaliteta/Upravljanje/KontrolneListe.md
+      - Sistematizacija delovnih mest: sl/Domene/Proizvodnja/Upravljanje/SistematizacijaDelovnihMest.md
+      - Predloge za operacije: sl/Domene/Proizvodnja/Upravljanje/PredlogeZaOperacije.md
   - Planiranje:
     - sl/Domene/Planiranje/README.md
     - Pogled planiranja: sl/Domene/Planiranje/Pregledi/Planiranje.md
@@ -314,6 +322,9 @@ Slovenščina:
       - Davčne stopnje: sl/Skupno/Upravljanje/DavcneStopnje.md
       - Pogoji dobave: sl/Skupno/Upravljanje/PogojiDobave.md
       - Vrsta transporta: sl/Skupno/Upravljanje/VrstaTransporta.md
+      - Stroški: sl/Domene/Nabava/Upravljanje/Stroski.md
+      - Kode namenov plačil: sl/Domene/Prodaja/Upravljanje/KodeNamenovPlacil.md
+      - Menjalni tečaji: sl/Domene/Prodaja/Upravljanje/MenjalniTecaji.md
   - Viri:
     - sl/Domene/Viri/README.md
     - Dokumenti:
@@ -344,6 +355,8 @@ Slovenščina:
       - Tipi planov razpoložljivosti: sl/Domene/Viri/Upravljanje/TipiPlanovRazpolozljivosti.md
       - Kategorije opomnikov: sl/Domene/Viri/Upravljanje/KategorijeOpomnikov.md
       - Valute: sl/Skupno/Upravljanje/Valute.md
+      - Delovna mesta: sl/Domene/Proizvodnja/Upravljanje/SistematizacijaDelovnihMest.md
+      - Organizacijske enote: sl/Domene/Proizvodnja/Upravljanje/OrganizacijskeEnote.md
   - Kvaliteta:
     - sl/Domene/Kvaliteta/README.md
     - Pregledi:
