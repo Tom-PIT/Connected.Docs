@@ -51,6 +51,7 @@ Pogledajte:
 * [**Skladište**](Postavke/KonfiguracijaSkladista.md)
 * [**Postavke resursa**](Postavke/PostavkeResursa.md)
 * [**Postavke Sales Retail SI**](Postavke/SalesRetailsSISettings.md)
+* [**Konfiguracija proizvodnih naloga**](Postavke/KonfiguracijaProizvodnihNaloga.md)
 
 ## Korisnici
 
