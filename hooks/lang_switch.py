@@ -21,6 +21,19 @@ _by_page = None  # any page path -> {lang: path} for its whole equivalence group
 _sections = {}   # lang code -> top-level nav section of that language (from mkdocs.yml)
 
 
+NAV_DIR = os.path.join(os.path.dirname(HERE), 'nav')  # nav/en.yml, nav/sl.yml, nav/hr.yml
+
+
+def on_config(config, **kwargs):
+    """Build the site nav from the per-language files in nav/ (mkdocs.yml has no nav block)."""
+    nav = []
+    for code in LANGS:
+        with open(os.path.join(NAV_DIR, f'{code}.yml'), encoding='utf-8') as f:
+            nav.append(yaml.safe_load(f))
+    config['nav'] = nav
+    return config
+
+
 def on_nav(nav, config, files):
     """Remember each language's top-level section; the sidebar shows only the current one."""
     _sections.clear()

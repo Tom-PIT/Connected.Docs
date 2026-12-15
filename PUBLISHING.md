@@ -65,11 +65,11 @@ This command builds the site and publishes it to the `gh-pages` branch used by G
 
 ## Navigation
 
-The `nav` in `mkdocs.yml` lists every page in each language: English, Slovenian and Croatian. A page that is missing from the `nav` is still built, but it does not appear in the sidebar, so readers can only reach it through search or a direct link.
+The navigation lives in `nav/en.yml`, `nav/sl.yml` and `nav/hr.yml`, one file per language. `hooks/lang_switch.py` loads them at build time, so `mkdocs.yml` has no `nav` block. Together they list every page in each language: English, Slovenian and Croatian. A page that is missing from the `nav` is still built, but it does not appear in the sidebar, so readers can only reach it through search or a direct link.
 
 When you add a new page:
 
-1. Add it to the `nav` of its language in `mkdocs.yml`, in the same domain or section as its siblings.
+1. Add it to the nav file of its language (`nav/en.yml`, `nav/sl.yml` or `nav/hr.yml`), in the same domain or section as its siblings.
 2. Add a link to it on the corresponding landing page (the domain `README.md`, the Common landing page, or the Management index `ManagementIndex.md` / `KazaloUpravljanja.md` / `IndeksUpravljanja.md`).
 3. Add it to the [translation table](#translation-table).
 
