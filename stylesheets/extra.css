@@ -1,3 +1,6 @@
+/* Open Sans is the platform's font; loaded here for the header language switch */
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap");
+
 /* Special styling for diagrams only */
 .md-content img[src$=".svg"] {
     display: block;
@@ -86,6 +89,101 @@
 
 .md-tabs__item:nth-child(3) .md-tabs__link::before {
     background-image: url("https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/1f1ed-1f1f7.svg");
+}
+
+/* Header language switch: flag + code pills; the current language is filled */
+.lang-switch-header {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 0 0.8rem;
+  white-space: nowrap;
+}
+
+.lang-switch-header__item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.3rem 0.6rem;
+  border-radius: 4px;
+  font-family: "Open Sans", sans-serif;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.85);
+  text-decoration: none;
+  line-height: 1;
+  transition: background-color 0.15s ease;
+}
+
+a.lang-switch-header__item:hover,
+a.lang-switch-header__item:focus-visible {
+  background-color: rgba(255, 255, 255, 0.15);
+  color: #ffffff;
+  text-decoration: none;
+}
+
+/* Platform accent: link blue on a white chip with the platform's soft shadow */
+.lang-switch-header__item--current {
+  background-color: #ffffff;
+  color: #2196F3;
+  box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.075);
+}
+
+.lang-flag {
+  display: inline-block;
+  width: 1.4em;
+  height: 1em;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  border-radius: 2px;
+}
+
+.lang-flag--en {
+  background-image: url("https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/1f1ec-1f1e7.svg");
+}
+
+.lang-flag--sl {
+  background-image: url("https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/1f1f8-1f1ee.svg");
+}
+
+.lang-flag--hr {
+  background-image: url("https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/1f1ed-1f1f7.svg");
+}
+
+@media screen and (max-width: 76.1875em) {
+  .lang-switch-header {
+    margin: 0 0.4rem;
+  }
+  .lang-switch-header__item {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.8rem;
+  }
+}
+
+/* Previous/next bar at the bottom of each page: light, platform colours (light mode only) */
+[data-md-color-scheme="default"] .md-footer {
+  background-color: #fafafa;
+  border-top: 1px solid #e0e0e0;
+}
+
+[data-md-color-scheme="default"] .md-footer__inner,
+[data-md-color-scheme="default"] .md-footer__title,
+[data-md-color-scheme="default"] .md-footer__direction {
+  color: #424242;
+}
+
+[data-md-color-scheme="default"] .md-footer__button {
+  color: #2196F3;
+}
+
+[data-md-color-scheme="default"] .md-footer__link:hover .md-footer__title,
+[data-md-color-scheme="default"] .md-footer__link:focus-visible .md-footer__title {
+  color: #2196F3;
+}
+
+[data-md-color-scheme="default"] .md-footer__direction {
+  opacity: 0.7;
 }
 
 
