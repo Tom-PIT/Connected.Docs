@@ -1,4 +1,5 @@
 site_name: Connected documentation
+site_description: "User documentation for the Tom PIT Connected business platform: production, supply, sales, logistics, accounting, maintenance, quality and more."
 
 # repo_url: https://github.com/Tom-PIT/Connected.Docs/tree/main
 
@@ -67,3 +68,8 @@ extra_javascript:
   - https://cdn.jsdelivr.net/npm/mermaid@11.4.1/dist/mermaid.min.js
   - javascripts/nav-open.js
   - javascripts/image-lightbox.js
+extra:
+  descriptions:
+    en: "User documentation for the Tom PIT Connected business platform: production, supply, sales, logistics, accounting, maintenance, quality and more."
+    sl: "Uporabniška dokumentacija za poslovno platformo Tom PIT Connected: proizvodnja, nabava, prodaja, logistika, računovodstvo, vzdrževanje, kakovost in drugo."
+    hr: "Korisnička dokumentacija za poslovnu platformu Tom PIT Connected: proizvodnja, nabava, prodaja, logistika, računovodstvo, održavanje, kvaliteta i ostalo."

@@ -34,6 +34,16 @@ def on_config(config, **kwargs):
     return config
 
 
+def on_page_markdown(markdown, page, config, files):
+    """Give each page the site description in its own language (unless the page sets its own)."""
+    parts = page.file.src_path.replace('\\', '/').split('/')
+    lang = parts[0] if parts[0] in LANGS else None
+    descriptions = (config.get('extra') or {}).get('descriptions') or {}
+    if lang in descriptions and not page.meta.get('description'):
+        page.meta['description'] = descriptions[lang]
+    return markdown
+
+
 def on_nav(nav, config, files):
     """Remember each language's top-level section; the sidebar shows only the current one."""
     _sections.clear()
