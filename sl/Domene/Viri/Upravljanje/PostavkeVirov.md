@@ -24,6 +24,7 @@ Razširite vir za prikaz njegove **zgodovine postavk** in hitrih dejanj.
 ### Filtri
 
 Uporabite filtre na levi strani za zoženje nabora virov:
+
 - **Tip vira** — Človeški vir / Nečloveški vir
 
 ## Polja

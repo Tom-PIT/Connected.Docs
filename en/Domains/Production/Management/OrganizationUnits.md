@@ -25,6 +25,7 @@ The list shows the organization unit **Code** and **Name** and displays tags and
 ![Organization units list](../Images/OrganizationUnitsList2.png "Organization units list")
 
 Each record includes a status indicator to the left of its name:
+
 - **Blue** indicates the organization unit is active
 - **Gray** indicates the organization unit is inactive
 
@@ -66,9 +67,9 @@ Organization units can have [**quality checklists**](../../Quality/Management/Ch
 1. In the organization units list, click **Quality** on the desired organization unit.
 2. Click the action button to add a new checklist.
 3. Select:
-   - **Checklist** (configured in [Checklists](../../Quality/Management/Checklists.md))
-   - **Mode** (currently **On first login**)
-   - **Ordinal** (order in which checklists are shown)
+    - **Checklist** (configured in [Checklists](../../Quality/Management/Checklists.md))
+    - **Mode** (currently **On first login**)
+    - **Ordinal** (order in which checklists are shown)
 4. Click **Add** to save or **Cancel** to discard.
 
 ![Add quality checklist](../Images/OrganizationUnitsQualityNew.png)

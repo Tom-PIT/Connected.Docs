@@ -42,9 +42,9 @@ To add a new document type:
 1. Click the [action button](../../../../Common/UI/ActionButton.md) to create a new entry
 2. Enter:
 
-   * **Code**
-   * **Name**
-   * **Active** (enabled by default)
+    * **Code**
+    * **Name**
+    * **Active** (enabled by default)
 3. Click **Add** to save the document type or **Cancel** to discard the entry
 
 ![Document types – new](../../Images/DocumentTypesNew.png "Document types – new")

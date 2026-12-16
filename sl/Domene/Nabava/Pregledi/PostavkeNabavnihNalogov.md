@@ -34,7 +34,7 @@ Vsaka vrstica v seznamu predstavlja **eno posamezno postavko nabavnega naloga**,
 - **Podatki o dobavi** – Dobavitelj in predviden datum dobave
 - **Količina** – Naročena količina
 - **Dostavljena količina** – Prikaz potrjene in nepotrjene dobave  
-  - Primer: *50 m (Potrjeno: 50 m / Nepotrjeno: 0 m)*
+    - Primer: *50 m (Potrjeno: 50 m / Nepotrjeno: 0 m)*
 
 ![Vrstica postavke nabavnega naloga](../Images/SupplyOrderDetailsViewRowSL.png "Vrstica postavke nabavnega naloga")
 
@@ -47,13 +47,13 @@ Leva stranska vrstica vsebuje filtre, ki omogočajo analizo in lažje iskanje po
 - **Datum dobave** – Filtriranje po predvidenem datumu dobave
 - **Datumi dokumentov** – Filtriranje po časovnem obdobju datumov nabavnih nalogov
 - **Stanje postavke**  
-  - *Vsi*  
-  - *Na voljo*  
-  - *V zaključevanju*  
-  - *Zaključen*
+    - *Vsi*  
+    - *Na voljo*  
+    - *V zaključevanju*  
+    - *Zaključen*
 - **Stanje dokumenta**  
-  - *Na voljo*  
-  - *Zaključen*
+    - *Na voljo*  
+    - *Zaključen*
 - **Dobavitelj** – Filtriranje postavk po dobavitelju
 
 Ti filtri omogočajo zoženje rezultatov na materiale, dobavne roke in statuse, ki so relevantni za vaše planiranje.

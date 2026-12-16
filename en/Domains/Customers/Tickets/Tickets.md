@@ -14,6 +14,7 @@ To access this screen, go to **Customers / Tickets** in the [navigation](../../.
 ## Tickets list
 
 The list displays **New** and **Active** tickets. At the top of the list, summary cards show:
+
 - **My tickets**
 - **Unassigned tickets**
 - **High priority tickets**
@@ -36,8 +37,8 @@ Tickets can be filtered using the left panel:
 
 - **Desk**
 - **View**
-  - New
-  - Active
+    - New
+    - Active
 - **Tags**
 - **Last activity**
 - **Days ago**
@@ -85,6 +86,7 @@ In the second step, ticket details are entered or edited.
 ![Create ticket – details](../Images/TicketsNewStep2.png)
 
 Click the [action button](../../../Common/UI/ActionButton.md) to:
+
 - Publish as **New**
 - Publish as **Active**
 - Publish as **New** or **Active**, and immediately **create a new ticket**
@@ -100,6 +102,7 @@ Click on a ticket title to open the full ticket view.
 ![Ticket detail](../Images/TicketActiveView.png)
 
 The ticket view shows:
+
 - Ticket information
 - Status timestamps
 - Attachments
@@ -112,11 +115,13 @@ Tickets support ongoing communication through comments.
 ![Comment section](../Images/TicketCommentSection.png)
 
 When adding a comment:
+
 - It can be directed to a specific user
 - It can be marked as **Private**
 - Files can be attached
 
 To save a comment, the ticket must be updated by:
+
 - Saving it as **New** or **Active**
 - Or changing its status (for example, resolving it)
 
@@ -149,6 +154,7 @@ Click on the [action button](../../../Common/UI/ActionButton.md) to open the men
 ![Tickets Move Tickets Button](../Images/TicketsMoveTicketsButton.png)
 
 When a ticket is resolved:
+
 - Its status is set to **Resolved**
 - It is removed from the active list
 - It appears in the **[Resolved tickets](ResolvedTickets.md)** screen

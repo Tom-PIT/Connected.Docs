@@ -16,6 +16,7 @@ Do ovog ekrana dolazite tako da u [navigaciji](../../../Zajednicko/UI/Navigacija
 Prikaz popisa prikazuje sve definirane institucionalne sektore.
 
 Značajke prikaza popisa:
+
 - prikazuje **Oznaku** i **Naziv** svakog sektora
 - podržava **pretraživanje** radi brzog filtriranja
 - klik na redak otvara sektor za uređivanje
@@ -37,8 +38,8 @@ Radnje su dostupne preko [gumba radnji](../../../Zajednicko/UI/AkcijskiGumb.md).
 
 1. Kliknite [gumb radnji](../../../Zajednicko/UI/AkcijskiGumb.md) da biste stvorili novi sektor.
 2. Unesite:
-   - **Oznaka** – kratki identifikator (primjerice `NPO`)
-   - **Naziv** – puni naziv sektora (primjerice *Non-profit organization*)
+    - **Oznaka** – kratki identifikator (primjerice `NPO`)
+    - **Naziv** – puni naziv sektora (primjerice *Non-profit organization*)
 3. Kliknite **Dodaj** da biste spremili.
 
 ![Dodavanje institucionalnog sektora](../Images/InstitutionalSectorsNewHR.png "Dodavanje institucionalnog sektora")

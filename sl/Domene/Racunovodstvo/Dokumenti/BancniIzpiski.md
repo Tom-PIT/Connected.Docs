@@ -24,8 +24,8 @@ Seznam prikazuje vse bančne izpiske.
 Na voljo so naslednji filtri:
 
 - **Pogled**
-  - *Osnutek*
-  - *Objavljeno*
+    - *Osnutek*
+    - *Objavljeno*
 
 Objavljeni bančni izpiski so vizualno označeni, kar pomeni, da so že knjiženi v glavno knjigo.
 

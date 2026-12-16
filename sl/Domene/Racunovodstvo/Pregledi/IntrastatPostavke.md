@@ -35,8 +35,8 @@ Levi stranski meni omogoča filtriranje Intrastat postavk:
   Izbira obdobja poročanja (od–do).
 
 - **Tok blaga**  
-  - **Izdaja** – blago poslano v drugo državo članico EU  
-  - **Prejem** – blago prejeto iz druge države članice EU  
+    - **Izdaja** – blago poslano v drugo državo članico EU  
+    - **Prejem** – blago prejeto iz druge države članice EU  
 
 Ti filtri vplivajo tako na seznam kot tudi na prikazane agregirane vrednosti.
 

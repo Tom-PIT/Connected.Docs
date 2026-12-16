@@ -35,7 +35,7 @@ Each line in the list represents a **single supply order item**, including:
 - **Delivery details** – Vendor and expected delivery date
 - **Quantity** – Ordered quantity
 - **Delivered quantity** – Shows confirmed vs. unconfirmed delivery  
-  - Example: *50 m (Confirmed: 50 m / Unconfirmed: 0 m)*
+    - Example: *50 m (Confirmed: 50 m / Unconfirmed: 0 m)*
 
 ![Supply order row](../Images/SupplyOrderDetailsViewRow.png "Supply order row")
 
@@ -48,13 +48,13 @@ The left sidebar contains filtering options to help analyze and locate supply or
 - **Supply date** – Filter by expected supply date
 - **Document dates** – Filter by supply order document date range
 - **Detail status**  
-  - *All*  
-  - *Available*  
-  - *In completion*  
-  - *Completed*
+    - *All*  
+    - *Available*  
+    - *In completion*  
+    - *Completed*
 - **Document status**  
-  - *Available*  
-  - *Completed*
+    - *Available*  
+    - *Completed*
 - **Vendor** – Filter supply items by supplier
 
 These filters allow you to narrow results to only the materials, delivery dates, and statuses relevant to your planning.

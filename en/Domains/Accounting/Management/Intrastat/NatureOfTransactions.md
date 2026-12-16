@@ -14,12 +14,14 @@ To access this screen, go to **Accounting / Management / Intrastat / Nature of t
 The list view displays all defined nature-of-transaction codes.
 
 Each row shows:
+
 - **Code**
 - **Description**
 
 The list can be searched using the search field in the top-right corner.
 
 Typical examples include:
+
 - Direct sales or purchases
 - Returns of goods
 - Replacement of goods (for example under warranty)
@@ -40,10 +42,11 @@ Typical examples include:
 ### Add a nature of transaction
 
 To create a new nature-of-transaction entry:
+
 1. Click the [action button](../../../../Common/UI/ActionButton.md)
 2. Enter:
-   - **Code**
-   - **Description**
+    - **Code**
+    - **Description**
 3. Click **Add** to save the entry
 
 ![Add nature of transaction](../../Images/NatureOfTransactionsNew.png)

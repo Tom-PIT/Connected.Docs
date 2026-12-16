@@ -8,6 +8,7 @@
 Corrections are logistics documents used to adjust inventory when physical stock does not match system records (for example, counting differences, wrong material, or labeling errors). Publishing a correction updates warehouse balances to reflect the actual quantities and properties of materials.
 
 Use Corrections to:
+
 - Increase or decrease on-hand quantity for specific serials or items
 - Update attributes like best-before dates when mislabeled
 - Fix location discrepancies after physical counts
@@ -66,10 +67,10 @@ Create a Correction when the counted stock differs from system stock.
 3. Fill the **Document** section.
 
 4. Add items into the details section. Type or scan a **serial number**, **EAN**, or **material name** into the Details bar.  
-   - The system displays **all matching materials and serial numbers**. If multiple matches exist, select the correct one from the list.
-   - Edit the details section, change the **Material**. **Serial number** or **Quantity** as required.
+    - The system displays **all matching materials and serial numbers**. If multiple matches exist, select the correct one from the list.
+    - Edit the details section, change the **Material**. **Serial number** or **Quantity** as required.
 
-   ![Corrections New Details Edit](../Images/CorrectionsNewDetailsEdit.png)
+    ![Corrections New Details Edit](../Images/CorrectionsNewDetailsEdit.png)
  
 5. Click **Save** the confirm added details. Repeat step 4 to add more items.
 

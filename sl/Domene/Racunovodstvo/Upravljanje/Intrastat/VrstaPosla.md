@@ -14,12 +14,14 @@ Do tega zaslona dostopate preko **Računovodstvo / Upravljanje / Intrastat / Vrs
 Seznam prikazuje vse definirane šifre vrste posla.
 
 Vsaka vrstica vsebuje:
+
 - **Šifro**
 - **Opis**
 
 Seznam je mogoče filtrirati z iskalnim poljem v zgornjem desnem kotu.
 
 Tipični primeri vključujejo:
+
 - Neposredno prodajo ali nakup
 - Vračilo blaga
 - Zamenjavo blaga (npr. v okviru garancije)
@@ -40,10 +42,11 @@ Tipični primeri vključujejo:
 ### Ustvariti vrsto posla
 
 Za dodajanje nove vrste posla:
+
 1. Kliknite [akcijski gumb](../../../../Skupno/UI/AkcijskiGumb.md)
 2. Vnesite:
-   - **Šifro**
-   - **Opis**
+    - **Šifro**
+    - **Opis**
 3. Kliknite **Dodaj** za shranjevanje vnosa
 
 ![Dodaj vrsto posla](../../Images/NatureOfTransactionNewSL.png)

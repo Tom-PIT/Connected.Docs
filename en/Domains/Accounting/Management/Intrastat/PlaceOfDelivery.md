@@ -14,12 +14,14 @@ To access this screen, go to **Accounting / Management / Intrastat / Place of de
 The list view displays all defined place-of-delivery codes.
 
 Each row shows:
+
 - **Code**
 - **Description**
 
 The list can be searched using the search field in the top-right corner.
 
 Example values include:
+
 - Delivery within your own country
 - Delivery to another EU Member State
 - Delivery outside the European Union
@@ -38,10 +40,11 @@ Example values include:
 ### Add a place of delivery
 
 To create a new place-of-delivery entry:
+
 1. Click the [action button](../../../../Common/UI/ActionButton.md)
 2. Enter:
-   - **Code**
-   - **Description**
+    - **Code**
+    - **Description**
 3. Click **Add** to save the entry
 
 ![Add place of delivery](../../Images/PlaceOfDeliveryNew.png)

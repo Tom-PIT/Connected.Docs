@@ -21,6 +21,7 @@ Seznam prikazuje vsa ustvarjena statistična poročila.
 ![Seznam statističnih poročil](../Images/StatisticalReportsListSL.png)
 
 Vsak vnos prikazuje:
+
 - **Tip statističnega poročila** (*Bilanca stanja* ali *Izkaz poslovnega izida*)
 - **Šifro dokumenta**
 - **Datum**
@@ -41,6 +42,7 @@ Za ustvarjanje novega statističnega poročila kliknite **Dodaj statistično por
 ![Novo statistično poročilo](../Images/StatisticalReportsNewSL.png)
 
 Izberite **tip statističnega poročila** (npr. *Bilanca stanja*) in določite primerjalna obdobja:
+
 - **Trenutno leto od / do**
 - **Prejšnje leto od / do**
 
@@ -53,6 +55,7 @@ Kliknite **Dodaj** za ustvarjanje poročila ali **Prekliči** za opustitev sprem
 Ob odprtju statističnega poročila se prikaže podroben pregled po **AOP postavkah**.
 
 Za vsako AOP postavko so prikazani:
+
 - **AOP šifra**
 - **Ime AOP**
 - **Znesek – trenutno obdobje**

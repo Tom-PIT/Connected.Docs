@@ -22,8 +22,8 @@ Each line represents a **single sales order item**, including:
 - **Quantity** – Ordered quantity  
 - **Stock** – Current warehouse stock  
 - **Delivered quantity** – Shows confirmed vs. unconfirmed delivery  
-  - Example: *0 pc (Confirmed 0 / Unconfirmed 0)*  
-  - This helps monitor fulfillment progress
+    - Example: *0 pc (Confirmed 0 / Unconfirmed 0)*  
+    - This helps monitor fulfillment progress
 
 This makes it easy to track **which items still need to be delivered**, independently of the sales order document.
 
@@ -33,13 +33,13 @@ The left sidebar includes filters for monitoring fulfillment performance:
 
 - **Delivery date** – Select a delivery time window  
 - **Detail status**  
-  - *All*  
-  - *Available*  
-  - *In completion*  
-  - *Completed*  
+    - *All*  
+    - *Available*  
+    - *In completion*  
+    - *Completed*  
 - **Document status**  
-  - *Available*  
-  - *Completed*  
+    - *Available*  
+    - *Completed*  
 - **Company** – Filter by customer  
 
 ## Purpose

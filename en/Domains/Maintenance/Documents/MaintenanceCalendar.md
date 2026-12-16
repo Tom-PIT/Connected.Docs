@@ -20,6 +20,7 @@ You can optionally include **pending** orders by enabling the **Pending** filter
 The calendar supports different time scales to suit planning and review needs.
 
 When hovering over a calendar entry, a tooltip displays additional information such as:
+
 - Equipment to be maintained
 - Maintenance order code
 - Scheduled time

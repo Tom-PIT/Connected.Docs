@@ -70,19 +70,19 @@ Stvorite dokument **Razdvajanje** kako biste rastavili set na njegove komponente
 
 4. Dodajte stavke u odjeljak **Stavke**. U polje za unos upišite ili skenirajte **serijski broj**, **EAN** ili **naziv materijala**.
 
-   - Sustav prikazuje **sve odgovarajuće materijale i serijske brojeve**. Ako postoji više rezultata, odaberite odgovarajući set.
+    - Sustav prikazuje **sve odgovarajuće materijale i serijske brojeve**. Ako postoji više rezultata, odaberite odgovarajući set.
 
-   ![Disassemblies New Details Multiple](../Images/DisassembliesNewDetailsMultipleHR.png)
+    ![Disassemblies New Details Multiple](../Images/DisassembliesNewDetailsMultipleHR.png)
 
-   - Unesite **Količinu** setova koje želite razdvojiti.
+    - Unesite **Količinu** setova koje želite razdvojiti.
 
-   ![Disassemblies New Details Edit](../Images/DisassembliesNewDetailsEditHR.png)
+    ![Disassemblies New Details Edit](../Images/DisassembliesNewDetailsEditHR.png)
 
 5. Kliknite **Spremi** kako biste spremili stavku. Ponovite korak 4 za dodavanje dodatnih stavki.
 
-   Nakon spremanja stavke kliknite strelicu za proširenje retka kako biste prikazali komponente koje će biti izdvojene iz seta te njihove izračunate količine.
+    Nakon spremanja stavke kliknite strelicu za proširenje retka kako biste prikazali komponente koje će biti izdvojene iz seta te njihove izračunate količine.
 
-   ![Disassemblies New Details Saved](../Images/DisassembliesNewDetailsSavedHR.png)
+    ![Disassemblies New Details Saved](../Images/DisassembliesNewDetailsSavedHR.png)
 
 6. Kliknite **Objavi** kako biste dovršili razdvajanje. Dokument se premješta u prikaz **Obrađeno**.
 

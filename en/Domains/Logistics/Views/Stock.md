@@ -75,9 +75,9 @@ This view includes:
 - **Available stock**
 - A **visual bar scale** showing stock relative to min/max levels  
 - A **storage-level breakdown**, including:
-  - Warehouse and location  
-  - Serial numbers (if applicable)  
-  - Quantities  
+    - Warehouse and location  
+    - Serial numbers (if applicable)  
+    - Quantities  
 - A **Histogram** section, showing how stock levels changed across selected dates.
 
 A search field is available for filtering within the selected material.

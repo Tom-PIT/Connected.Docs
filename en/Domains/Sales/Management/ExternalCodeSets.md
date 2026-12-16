@@ -19,6 +19,7 @@ To access this screen, go to **Sales / Management / External code sets** in the 
 The list view displays all defined external code sets.
 
 Each row shows:
+
 - **Code**
 - **Name**
 
@@ -38,6 +39,7 @@ The list supports searching by code or name.
 ### Create external code set
 
 To create a new external code set:
+
 1. Click the **Add** action button.
 2. Enter a **Code** and **Name**.
 3. Click **Add** to save the entry.

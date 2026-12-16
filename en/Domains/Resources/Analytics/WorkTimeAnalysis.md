@@ -30,6 +30,7 @@ These values automatically update based on the active filters.
 Below the summary indicators, the screen displays a list of work items with their total recorded duration.
 
 Each entry shows:
+
 - **Work item type** (Project, Production order, Maintenance order, etc.)
 - **Work item reference** (code or name)
 - **Total duration** recorded for the selected period
@@ -52,10 +53,10 @@ The panel on the left allows refining the analysis using the following filters:
 
 - **Work item type**  
   Filter by:
-  - Desk
-  - Maintenance order
-  - Production order
-  - Project
+    - Desk
+    - Maintenance order
+    - Production order
+    - Project
 
 - **Work item**  
   Limit the analysis to a specific work item.

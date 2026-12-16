@@ -16,6 +16,7 @@ Seznam prikazuje vsa prednastavljena besedila skupaj z **entiteto**, **šifro** 
 ![Prednastavljena besedila](../Images/PredefinedTextsSL.png "Seznam prednastavljenih besedil")
 
 Vsak zapis vključuje indikator stanja levo od imena:
+
 - **Modra** označuje, da je besedilo aktivno
 - **Siva** označuje, da je besedilo neaktivno
 

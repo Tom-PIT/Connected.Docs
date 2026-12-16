@@ -96,9 +96,9 @@ Tablicu možete pripremiti ili izmijeniti u uređivaču tablica:
 
     ![Uvoz materijala – pregled podataka](../Images/ImportMaterialsPreviewHR.png "Uvoz materijala – pregled podataka")
    
-   Preporučuje se da prvo izvedete **Test import** kako biste osigurali da je struktura podataka ispravna i da biste spriječili probleme prije primjene uvoza. Ispod područja za učitavanje nalazi se popis svih prethodno učitanih datoteka. Retci s greškama označeni su **crvenom** bojom, a ispravni retci **zelenom** bojom u stupcu **Status**.
+    Preporučuje se da prvo izvedete **Test import** kako biste osigurali da je struktura podataka ispravna i da biste spriječili probleme prije primjene uvoza. Ispod područja za učitavanje nalazi se popis svih prethodno učitanih datoteka. Retci s greškama označeni su **crvenom** bojom, a ispravni retci **zelenom** bojom u stupcu **Status**.
 
-   ![Uvoz materijala – pregled grešaka](../Images/ImportMaterialsResultsHR.png "Uvoz materijala – pregled grešaka")
+    ![Uvoz materijala – pregled grešaka](../Images/ImportMaterialsResultsHR.png "Uvoz materijala – pregled grešaka")
 
 3. Da biste dovršili cijeli uvoz nakon provjere podataka s **Test import**, ponovno učitajte tablicu i odaberite **Uvoz**.
 

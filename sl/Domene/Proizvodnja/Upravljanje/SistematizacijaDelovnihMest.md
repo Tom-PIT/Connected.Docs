@@ -20,6 +20,7 @@ Seznam prikazuje vsa evidentirana delovna mesta z njihovim **Nazivom** in **Šif
 ![Seznam delovnih mest](../Images/JobPositionsListSL.png)
 
 Vsak zapis ima na levi strani indikator stanja:
+
 - **Modra** barva pomeni, da je delovno mesto aktivno  
 - **Siva** barva pomeni, da je delovno mesto neaktivno  
 

@@ -41,7 +41,7 @@ Za dodavanje nove stavke:
 
 1. U traku za unos stavki upišite ili skenirajte **serijski broj**, **EAN** ili **naziv robe ili usluge** (ili pregledajte unaprijed popunjenu vrijednost). Sustav prikazuje **sve odgovarajuće materijale i serijske brojeve**. Ako postoji više rezultata, odaberite odgovarajući s popisa.
 
-   ![Narudžba kupca – Dodavanje stavke](../Images/SalesOrdersNewDetailsHR.png)
+    ![Narudžba kupca – Dodavanje stavke](../Images/SalesOrdersNewDetailsHR.png)
 
 2. Po potrebi prilagodite **Količinu**, **Datum isporuke** ili ostala polja.
 3. Kliknite **Spremi** kako biste potvrdili dodanu stavku.

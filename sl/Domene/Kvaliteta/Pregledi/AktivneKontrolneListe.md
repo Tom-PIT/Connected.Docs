@@ -18,17 +18,19 @@ Ta pogled ponuja seznam vseh trenutno aktivnih (nedokončanih) kontrolnih list v
 ![Seznam aktivnih kontrolnih list](../Images/ActiveChecklistsListSL.png "Seznam aktivnih kontrolnih list")
 
 Na vrhu strani dva kazalnika povzemata trenutno stanje:
+
 - **Aktivne kontrolne liste** — skupno število aktivnih izvajanj kontrolnih list.
 - **Moje kontrolne liste** — število aktivnih izvajanj kontrolnih list, dodeljenih trenutno prijavljenemu uporabniku.
 
 ## Filtri
 
 Uporabite filtre za zoženje seznama:
+
 - **Datumi kontrolnih list** — filtriranje po datumu začetka, roku ali časovnem obdobju aktivnosti.
 - **Tip dokumenta** — omejitev rezultatov na določen izvorni dokument:
-  - [Vzdrževalni nalog](../../Vzdrzevanje/Dokumenti/VzdrzevalniNalogi.md)
-  - [Proizvodni nalog](../../Proizvodnja/Dokumenti/ProizvodniNalogi.md)
-  - [Analiza materialov](../../Logistika/Dokumenti/AnalizaMaterialov.md)
+    - [Vzdrževalni nalog](../../Vzdrzevanje/Dokumenti/VzdrzevalniNalogi.md)
+    - [Proizvodni nalog](../../Proizvodnja/Dokumenti/ProizvodniNalogi.md)
+    - [Analiza materialov](../../Logistika/Dokumenti/AnalizaMaterialov.md)
 <!-- TODO: confirm the Slovenian label of the Organization unit filter with a capture -->
 - [**Organizacijska enota**](../../Proizvodnja/Upravljanje/OrganizacijskeEnote.md) — omejitev na kontrolne liste, dodeljene določeni organizacijski enoti. Na primer kontrolne liste, ki se začnejo, ko se delavec iz te enote prijavi na postajo.
 
@@ -36,8 +38,8 @@ Uporabite filtre za zoženje seznama:
 
 - Kliknite **šifro kontrolne liste**, da odprete izvajanje kontrolne liste na strani [Pregled kontrolne liste](#podrobnosti-kontrolne-liste).
 - Kliknite **šifro dokumenta**, da odprete povezani dokument:
-  - [Proizvodni nalog](../../Proizvodnja/Dokumenti/ProizvodniNalogi.md), kadar je vrsta dokumenta Proizvodni nalog
-  - [Vzdrževalni nalog](../../Vzdrzevanje/Dokumenti/VzdrzevalniNalogi.md), kadar je vrsta dokumenta Vzdrževalni nalog
+    - [Proizvodni nalog](../../Proizvodnja/Dokumenti/ProizvodniNalogi.md), kadar je vrsta dokumenta Proizvodni nalog
+    - [Vzdrževalni nalog](../../Vzdrzevanje/Dokumenti/VzdrzevalniNalogi.md), kadar je vrsta dokumenta Vzdrževalni nalog
 - Kliknite **šifro operacije**, da odprete stran [Izvedba](../../Proizvodnja/Dokumenti/Izvedba.md), osredotočeno na trenutno izvajanje.
 
 ## Podrobnosti kontrolne liste

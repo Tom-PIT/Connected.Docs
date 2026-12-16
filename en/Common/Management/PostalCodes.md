@@ -31,6 +31,7 @@ Use the **Enabled / Disabled** filters on the left to show active or inactive po
 ## Actions
 
 Click on the [action button](../UI/ActionButton.md) to display the following actions:
+
 - **Import**
 - **New**
 
@@ -52,6 +53,7 @@ To create a new postal code, follow these steps:
 The action button also includes an **Import** option, allowing bulk upload of postal codes from a CSV file.  This is useful when setting up a new country with many postal code entries.
 
 To import postal codes, follow these steps:
+
 1. Click on the [action button](../UI/ActionButton.md) and select **Import**.
 2. Choose a CSV file containing the postal codes to import.
 
@@ -68,6 +70,7 @@ To edit an existing postal code, follow these steps:
 ### Delete a postal code
 
 To delete a postal code, follow these steps:
+
 1. Go to the [**Countries**](Countries.md) list.
 2. Click the **Postal codes** tag.  
 3. Select a postal code from the list by clicking its number.

@@ -33,10 +33,10 @@ Seznam prikazuje vsa osnovna sredstva.
 Na voljo so naslednji filtri:
 
 - **Pogled**
-  - Osnutek
-  - Še ni v uporabi
-  - Aktiviran
-  - Amortiziran
+    - Osnutek
+    - Še ni v uporabi
+    - Aktiviran
+    - Amortiziran
 
 Trenutno stanje posameznega sredstva odraža njegov življenjski cikel.
 

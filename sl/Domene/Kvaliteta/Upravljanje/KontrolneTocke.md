@@ -42,15 +42,15 @@ Za iskanje uporabite iskalno polje, ki omogoča filtriranje po nazivu ali šifri
 
 1. Kliknite **[akcijski gumb](../../../Skupno/UI/AkcijskiGumb.md)** v spodnjem desnem kotu.  
 2. Izpolnite polja, opisana v shemi:  
-   - **Naziv** (obvezno)  
-   - **Opis** (neobvezno)  
-   - **Vrstni red** – določa zaporedje v kontrolnem seznamu  
-   - **Kategorija** – po potrebi  
-   - **Neobvezno** – označite, če kontrolna točka ni obvezna  
-   - **Tip** – izberite vrsto vnosa  
-   - **Navodila** – navodila za izvajanje kontrole  
+    - **Naziv** (obvezno)  
+    - **Opis** (neobvezno)  
+    - **Vrstni red** – določa zaporedje v kontrolnem seznamu  
+    - **Kategorija** – po potrebi  
+    - **Neobvezno** – označite, če kontrolna točka ni obvezna  
+    - **Tip** – izberite vrsto vnosa  
+    - **Navodila** – navodila za izvajanje kontrole  
 
-   ![Dodajanje kontrolne točke](../Images/CheckpointNew.png)
+    ![Dodajanje kontrolne točke](../Images/CheckpointNew.png)
 
 3. Kliknite **Dodaj**, da shranite kontrolno točko.
 
@@ -94,12 +94,13 @@ Pri izbiri tipa **Seznam** se prikažejo dodatne nastavitve:
 Uporabnik lahko dodaja vrednosti seznama:
 
 - Klik na **Dodaj novo vrednost** odpre vnos:
-  - **Besedilo** - polje za vnos besedila, ki predstavlja vrednost seznama
-  - **Veljavno** (checkbox) - označuje, ali je ta vrednost veljavna ali ne. To je uporabno za kontrole kakovosti, kjer so določeni pogoji lahko označeni kot neveljavni, za **eno** vrsto je lahko veljavna samo ena vrednost.
+    - **Besedilo** - polje za vnos besedila, ki predstavlja vrednost seznama
+    - **Veljavno** (checkbox) - označuje, ali je ta vrednost veljavna ali ne. To je uporabno za kontrole kakovosti, kjer so določeni pogoji lahko označeni kot neveljavni, za **eno** vrsto je lahko veljavna samo ena vrednost.
 
 - Klik na **Dodaj** shrani vrednost v seznam
 
 Dodane vrednosti so prikazane v tabeli:
+
 - **Besedilo**
 - **Veljavno**
 

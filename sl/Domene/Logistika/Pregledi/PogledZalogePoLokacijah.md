@@ -24,9 +24,9 @@ Pogled zaloge po lokacijah sestavljajo:
 - **Izbira skladišča**
 - **Izbira lokacije**
 - **Trije kazalniki:**  
-  - **Skupaj** – vse enote, shranjene na lokaciji  
-  - **Rezervirano** – enote, dodeljene odprtim dokumentom  
-  - **Na voljo** – enote, ki jih je mogoče izdati ali premakniti  
+    - **Skupaj** – vse enote, shranjene na lokaciji  
+    - **Rezervirano** – enote, dodeljene odprtim dokumentom  
+    - **Na voljo** – enote, ki jih je mogoče izdati ali premakniti  
 - **Seznam materialov**, shranjenih na izbrani lokaciji
 
 ## Izbira skladišča in lokacije
@@ -43,6 +43,7 @@ Ko izberete lokacijo, sistem naloži pripadajoče stanje zaloge:
 ## Kazalniki
 
 Zgornji del zaslona prikazuje tri ključne kazalnike:
+
 - Skupno
 - Rezervirano
 - Na voljo

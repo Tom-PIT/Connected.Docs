@@ -66,14 +66,17 @@ To edit a worksheet, **double-click on the event in the calendar**. The edit dia
 Worksheets can be deleted from the **edit dialog**.
 
 To delete a worksheet:
+
 1. Double-click the worksheet event in the calendar to open the edit screen.
 2. Click **Delete**.
 3. Confirm the deletion.
 
 If the worksheet uses a **Multiple** execution pattern, an additional confirmation is shown:
+
 - **“Do you wish to remove all future entries as well?”**
 
 After this step, a final confirmation dialog is displayed:
+
 - **“Are you sure you want to delete worksheet detail?”**
 
 Once confirmed, the worksheet is permanently removed.

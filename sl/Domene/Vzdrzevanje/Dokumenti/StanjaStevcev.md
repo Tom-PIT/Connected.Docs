@@ -23,11 +23,13 @@ Vsaka vrstica predstavlja **števec**, povezan z določeno **opremo** in določe
 **mersko enoto**.
 
 Seznam prikazuje:
+
 - **Oprema** – Oprema, za katero se spremlja uporaba
 - **Zadnja sprememba** – Datum in čas zadnje spremembe vrednosti
 - **Števec** – Trenutna vrednost števca
 
 Filtri na levi strani omogočajo zoženje seznama po:
+
 - **Merska enota**
 - **Kategorije virov**
 
@@ -40,6 +42,7 @@ Kliknite [akcijski gumb](../../../Skupno/UI/AkcijskiGumb.md), da ustvarite novo 
 ![Dodaj stanje števca](../Images/ResourceWorkHoursCountersNewSL.png)
 
 Vnesite naslednje podatke:
+
 - **Merska enota** – Enota, uporabljena za števec (npr. *Piece*, *Hour*, *Liter*)
 - **Oprema** – Oprema, za katero se vodi števec
 - **Števec** – Začetna vrednost števca
@@ -56,6 +59,7 @@ Kliknite **DODAJ**, da ustvarite novo stanje števca.
 Vrednosti števcev je mogoče posodabljati neposredno v seznamu.
 
 Za urejanje vrednosti:
+
 1. Kliknite **številčno vrednost v stolpcu Števec**
 2. Vnesite novo vrednost
 3. Potrdite spremembo
@@ -70,6 +74,7 @@ Polje **Zadnja sprememba** se samodejno posodobi ob vsaki spremembi vrednosti.
 **urniki vzdrževanja na podlagi števcev**.
 
 Ko je vzdrževalni nalog konfiguriran z:
+
 - **Tip urnika** = Števec
 - **Vzorec izvedbe** = Na podlagi merske enote in vrednosti
 
@@ -81,17 +86,17 @@ določi, kdaj je treba ustvariti nov vzdrževalni nalog.
 Naslednji primer prikazuje uporabo števcev za sprožanje vzdrževalnih nalogov:
 
 1. Za opremo je definiran števec:
-   - **Oprema**: Spray booth
-   - **Merska enota**: Piece
-   - **Števec**: 643
+    - **Oprema**: Spray booth
+    - **Merska enota**: Piece
+    - **Števec**: 643
 
 2. Ustvarjen je vzdrževalni nalog z urnikom na podlagi števca:
-   - **Tip urnika**: Števec
-   - **Vsakih**: 200 kosov
+    - **Tip urnika**: Števec
+    - **Vsakih**: 200 kosov
 
 3. Sistem primerja vrednost števca z urnikom:
-   - Pragovi vzdrževanja: 200, 400, 600, 800 kosov
-   - Trenutna vrednost (643) presega 600, zato je naslednje vzdrževanje
+    - Pragovi vzdrževanja: 200, 400, 600, 800 kosov
+    - Trenutna vrednost (643) presega 600, zato je naslednje vzdrževanje
      predvideno pri 800 kosih
 
 4. Ko je vrednost števca posodobljena na **800 ali več**, sistem samodejno

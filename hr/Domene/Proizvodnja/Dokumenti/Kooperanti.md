@@ -39,6 +39,7 @@ Na vrhu zaslona Kooperanti nalaze se dva glavna pokazatelja:
 - **Za zaprimanje** – operacije koje čekaju povrat od kooperanta
 
 Klikom na pokazatelj prikazuje se odgovarajući popis. Za sužavanje popisa koristite filtre na lijevoj bočnoj traci:
+
 - razdoblje
 - operacija
 - kooperant (vanjska tvrtka)
@@ -66,8 +67,8 @@ Tipičan tijek rada:
 2. Na lijevoj bočnoj traci odaberite **Kooperanta** (iz [**Poslovnog imenika**](../../../Zajednicko/Upravljanje/PoslovniImenik.md)).
 3. Kliknite [akcijski gumb](../../../Zajednicko/UI/AkcijskiGumb.md).
 4. Odaberite jednu od dostupnih radnji:
-   - **Kreiraj otpremnicu** ([Otpremnica](../../Prodaja/Dokumenti/Otpremnice.md))
-   - **Add to existing delivery note** (dodavanje u postojeću [otpremnicu](../../Prodaja/Dokumenti/Otpremnice.md))
+    - **Kreiraj otpremnicu** ([Otpremnica](../../Prodaja/Dokumenti/Otpremnice.md))
+    - **Add to existing delivery note** (dodavanje u postojeću [otpremnicu](../../Prodaja/Dokumenti/Otpremnice.md))
 
 Nakon odabira nastavlja se standardni tijek:
 
@@ -104,11 +105,13 @@ Nakon zaprimanja materijala operacija više ne čeka.
 ## Dovršetak operacije
 
 Kada je vraćeni materijal dostupan:
+
 - operater može otvoriti operaciju u modulu **[Izvedba](Izvedba.md)** i nastaviti uobičajeno (evidentirati proizvodnju, gubitke i zastoje, potvrditi kontrolne popise).
 - po završetku može zaustaviti i dovršiti operaciju.
 
 
 Nakon dovršetka:
+
 - operacija više nije vidljiva na zaslonu **Kooperanti**.
 - tijek rada s kooperantom za tu operaciju je završen.
 

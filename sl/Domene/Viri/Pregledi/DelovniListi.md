@@ -67,14 +67,17 @@ Za urejanje **dvokliknite dogodek v koledarju**. Odpre se pogovorno okno za urej
 Delovne liste je mogoče izbrisati iz **pogovornega okna za urejanje**.
 
 Postopek brisanja:
+
 1. Dvokliknite dogodek delovnega lista v koledarju, da odprete zaslon za urejanje.
 2. Kliknite **Izbriši**.
 3. Potrdite brisanje.
 
 Če delovni list uporablja vzorec **Večkrat**, je prikazano dodatno potrditveno vprašanje:
+
 - **»Ali želite odstraniti vse prihodnje vnose?«**
 
 Nato se prikaže še končno potrditveno pogovorno okno:
+
 - **»Ali ste prepričani, da želite izbrisati delovni list?«**
 
 Po potrditvi je delovni list trajno odstranjen iz sistema.

@@ -14,7 +14,7 @@ Open **Instructions** from the [**Execution**](Execution.md) screen via the acti
 
 1. Open the **Instructions** page from the [**Execution action menu**](Execution.md#action-menu-and-activities).  
 
-   ![Instructions](../Images/ExecutionInstructionsV2.png "Operation instructions")
+    ![Instructions](../Images/ExecutionInstructionsV2.png "Operation instructions")
 
 4. Read, zoom images, and follow the guidance.  
 5. Return to the [**Execution**](Execution.md) screen via Action button → Produced when done. 

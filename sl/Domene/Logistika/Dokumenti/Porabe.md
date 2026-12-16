@@ -19,8 +19,8 @@ Stran **Porabe** prikazuje vse dokumente porabe, ustvarjene med izvajanjem proiz
 
 - **Datumih dokumentov**
 - **Pogledu**
-  - *Osnutek* — poraba je še v teku (beleženje še ni zaključeno)
-  - *Potrjeno* — zaključen dokument porabe
+    - *Osnutek* — poraba je še v teku (beleženje še ni zaključeno)
+    - *Potrjeno* — zaključen dokument porabe
 - **Avtor**
 - **Skladišče**
 
@@ -55,6 +55,7 @@ Stran **Porabe** prikazuje vse dokumente porabe, ustvarjene med izvajanjem proiz
 Dokumentov porabe **ni mogoče ustvariti ročno** na tej strani (ni [akcijskega gumba](../../../Skupno/UI/AkcijskiGumb.md)). Ustvarijo se iz modula [**Izvajanje**](../../Proizvodnja/Dokumenti/Izvedba.md) med beleženjem porabe za proizvodni nalog.
 
 Delovni tok:
+
 - Ko proizvodni delavec začne beležiti porabo, se samodejno ustvari **osnutek** dokumenta porabe.
 - Ko je postopek **Izvajanja** zaključen, se dokument premakne v stanje **Objavljeno** in je na voljo za pregled.
 

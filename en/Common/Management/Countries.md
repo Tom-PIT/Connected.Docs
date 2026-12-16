@@ -22,6 +22,7 @@ To open the list, go to **Management / Countries** in one of the following domai
 The user interface contains a list of countries. If no record exists yet, the list is empty.
 
 Each record includes a status indicator to the left of its name:
+
 - **Blue** indicates the country is active
 - **Gray** indicates the country is inactive
 

@@ -37,6 +37,7 @@ Scan the container barcode or type the **Container** code. The UI shows containe
 ### Step 2 — Select destination
 
 Choose the **To location**. You can:
+
 - Scan the destination location label, or
 - Enter the location manually.
 
@@ -53,6 +54,7 @@ Review the summary (container, from/to locations) and click **Finish**. The syst
 ![Move Container Step3](../Images/MoveContainerStep3.png)
 
 After confirmation:
+
 - The container’s location changes to the destination.
 - All items inside the container are shown at the destination in stock views.
 - All details can be reviewed in the **[Inter warehouse](InterWarehouse.md)** page.

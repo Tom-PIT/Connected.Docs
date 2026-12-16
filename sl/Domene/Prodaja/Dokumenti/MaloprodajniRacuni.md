@@ -26,6 +26,7 @@ Maloprodajni računi so namenjeni hitri prodaji »na licu mesta«:
 Maloprodajni računi **ne zmanjšujejo zaloge**, ne glede na stanje plačila.
 
 Za prilagoditev zaloge:
+
 - ustvarite dokument [**Izdaja**](../../Logistika/Dokumenti/Izdajnice.md), ali  
 - ustvarite [**Dobavnico**](Dobavnice.md) in nato [**Izdajo**](../../Logistika/Dokumenti/Izdajnice.md).
 
@@ -56,12 +57,14 @@ Maloprodajni računi prehajajo skozi naslednja stanja:
 ![Seznam maloprodajnih računov](../Images/RetailIssuedInvoiceListSL.png "Seznam maloprodajnih računov")
 
 Seznam je mogoče filtrirati po:
+
 - **Datumih dokumentov**
 - **Pogledu** (Osnutki, Obdelan, Neplačani, Delno plačani, Plačani)
 - **Stranki**
 - **Načinu plačila**
 
 Vsaka vrstica prikazuje:
+
 - Ime stranke  
 - Šifro dokumenta  
 - Datum dokumenta  
@@ -163,25 +166,25 @@ Maloprodajne račune je mogoče ustvariti **samo ročno**.
 
 1. Kliknite [akcijski gumb](../../../Skupno/UI/AkcijskiGumb.md) za ustvarjanje novega osnutka.
 
-   ![Nov maloprodajni račun](../Images/RetailIssuedInvoiceNewSL.png "Nov maloprodajni račun")
+    ![Nov maloprodajni račun](../Images/RetailIssuedInvoiceNewSL.png "Nov maloprodajni račun")
 
 2. Izberite **Stranko**. Na voljo so le zapisi z oznakama **Stranka** in **Oseba**.
 
-   ![Klasifikacija stranke](../../../Skupno/Images/BusinessDirectoryCustomerPersonSL.png "Klasifikacija stranke")
+    ![Klasifikacija stranke](../../../Skupno/Images/BusinessDirectoryCustomerPersonSL.png "Klasifikacija stranke")
 
 3. Izpolnite obvezna polja, kot so **Datum zapadlosti**, **Tip reference** in **Bančni račun organizacije**.
 
 4. V razdelku **Postavke** dodajte postavke z vnosom ali skeniranjem naziva ali šifre sredstva.
 
-   ![Urejanje postavke](../Images/RetailProformaInvoiceNewDetailsEditSL.png "Urejanje postavke")
+    ![Urejanje postavke](../Images/RetailProformaInvoiceNewDetailsEditSL.png "Urejanje postavke")
 
-   Za informacije o delu s postavkami dokumenta glejte [**Postavke dokumenta**](../../../Skupno/Koncepti/PostavkeDokumenta.md).
+    Za informacije o delu s postavkami dokumenta glejte [**Postavke dokumenta**](../../../Skupno/Koncepti/PostavkeDokumenta.md).
 
 5. Shranite postavke in preverite izračune.
 
 6. Dodajte **Načine plačila** na dnu dokumenta.
 
-   ![Načini plačila](../Images/RetailInvoiceNewBottomSL.png "Načini plačila")
+    ![Načini plačila](../Images/RetailInvoiceNewBottomSL.png "Načini plačila")
 
 7. Kliknite **Objavi**.  
    Dokument preide v stanje **Neplačani**.
@@ -239,11 +242,13 @@ Plačila se evidentirajo z gumbom **Plačilo** na vrhu dokumenta.
 ![Plačilo maloprodajnega računa](../Images/RetailIssueInvoicePaymentScreenSL.png "Plačilo")
 
 V oknu za plačilo so prikazani:
+
 - **Skupni znesek**  
 - **Plačilo** – znesek in datum trenutnega plačila  
 - **Preostali znesek**
 
 Možno je evidentirati več plačil. Sistem samodejno posodablja stanje dokumenta:
+
 - **Neplačani**
 - **Delno plačani**
 - **V celoti plačani**
@@ -256,6 +261,7 @@ Možno je evidentirati več plačil. Sistem samodejno posodablja stanje dokument
 Maloprodajni računi v stanju **Osnutek** se lahko izbrišejo le, če **ne vsebujejo postavk**.
 
 Če osnutek vsebuje postavke:
+
 1. Kliknite postavko za urejanje.  
 2. Kliknite **Izbriši** v oknu urejanja.  
 3. Postopek ponovite za vse postavke.

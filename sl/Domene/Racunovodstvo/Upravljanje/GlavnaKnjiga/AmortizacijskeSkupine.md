@@ -59,13 +59,13 @@ Za ustvarjanje nove amortizacijske skupine:
 
 1. Kliknite [akcijski gumb](../../../../Skupno/UI/AkcijskiGumb.md) za dodajanje novega zapisa
 2. Vnesite:
-   - **Šifro**
-   - **Ime**
-   - **Amortizacijsko stopnjo (%)**
+    - **Šifro**
+    - **Ime**
+    - **Amortizacijsko stopnjo (%)**
 3. Izberite ustrezne konte:
-   - **Konto nabavne vrednosti**
-   - **Konto popravka vrednosti**
-   - **Konto stroška amortizacije**
+    - **Konto nabavne vrednosti**
+    - **Konto popravka vrednosti**
+    - **Konto stroška amortizacije**
 4. Kliknite **Dodaj** za shranjevanje ali **Prekliči** za opustitev vnosa
 
 ![Nova amortizacijska skupina](../../Images/DepreciationGroupsNewSL.png "Nova amortizacijska skupina")

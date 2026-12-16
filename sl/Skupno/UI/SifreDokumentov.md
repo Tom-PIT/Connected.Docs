@@ -50,6 +50,7 @@ Primeri:
 
 ### Finančni / skladiščni dokumenti  
 (če je na voljo)
+
 - `PAY` – Plačila  
 - `STK` – Premiki zalog  
 - `CMP` – Zaključene proizvodne ali montažne serije  

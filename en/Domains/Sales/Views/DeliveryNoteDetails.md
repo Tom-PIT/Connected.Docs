@@ -38,14 +38,14 @@ The left sidebar includes the following filters:
 
 - **Delivery date** – Select a delivery time window.
 - **Detail status** – Filters the items by sending progress.
-  - *All*
-  - *Available* – No items have been sent.
-  - *In completion* – Some items have been sent, but not all. For example, 1 of 4 items.
-  - *Completed* – All items have been sent.
+    - *All*
+    - *Available* – No items have been sent.
+    - *In completion* – Some items have been sent, but not all. For example, 1 of 4 items.
+    - *Completed* – All items have been sent.
 - **Document status** – Shows the completion state of the delivery note.
-  - *All*
-  - *Available* – The delivery note is not completed.
-  - *Completed* – The delivery note has been completed and saved.
+    - *All*
+    - *Available* – The delivery note is not completed.
+    - *Completed* – The delivery note has been completed and saved.
 - **Company** – Filter by customer.
 
 ### Overdue delivery notes

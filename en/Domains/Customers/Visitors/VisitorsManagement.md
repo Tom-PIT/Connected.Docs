@@ -28,11 +28,11 @@ Available filters:
 
 - **Visit date**  
 - **Visit status**
-  - All
-  - Announced
-  - On location
-  - Completed
-  - Cancelled
+    - All
+    - Announced
+    - On location
+    - Completed
+    - Cancelled
 - **Department**
 
 Each row shows the visitor, company, visited locations, and visit date/time.
@@ -138,6 +138,7 @@ The visit is moved to the **Cancelled** state and shown accordingly in the list 
 Visits can be deleted if they were created in error or are no longer needed on the edit screen.
 
 To delete a visit:
+
 1. Open the visit record.
 2. Click **Delete** and confirm the action.
 

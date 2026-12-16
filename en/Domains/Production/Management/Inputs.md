@@ -51,7 +51,7 @@ The menu in the top-right corner of the screen provides quick access to the foll
 
 2. Fill in the required fields.
 
-   ![Add input](../Images/InputsNew.png "Add input")
+    ![Add input](../Images/InputsNew.png "Add input")
 
 3. Click **Add** to save the new input.
 

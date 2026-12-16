@@ -32,11 +32,13 @@ Predračuni imajo lahko status **Osnutek** ali **Potrjeno**.
 ### Seznam
 
 Seznam predračunov je mogoče filtrirati po:
+
 - **Datumih dokumentov**
 - **Pogledu** (Osnutek / Potrjeno)
 - **Stranki**
 
 Vsaka vrstica prikazuje:
+
 - Stranko  
 - Kodo dokumenta  
 - Datum dokumenta  
@@ -131,24 +133,24 @@ Koraki:
 
 1. Ustvarite osnutek predračuna z akcijskim gumbom ali prek povezanih dokumentov.  
 2. Izpolnite ali preverite:
-   - **Stranko**  
-   - **Datum dokumenta**  
-   - **Datum veljavnosti**  
-   - **Rabat** (neobvezno)  
-   - **Tip reference / Sklic**  
-   - **Bančni račun organizacije**
+    - **Stranko**  
+    - **Datum dokumenta**  
+    - **Datum veljavnosti**  
+    - **Rabat** (neobvezno)  
+    - **Tip reference / Sklic**  
+    - **Bančni račun organizacije**
 
-   ![Nov predračun – zgornji del](../Images/ProformaInvoiceNewTopSL.png "Nov predračun – zgornji del")
+    ![Nov predračun – zgornji del](../Images/ProformaInvoiceNewTopSL.png "Nov predračun – zgornji del")
 
 3. V razdelku **Postavke** dodajte postavke z vnosom ali skeniranjem **serijske številke**, **EAN** ali **naziva sredstva**.
 
-   ![Urejanje postavk predračuna](../Images/ProformaInvoiceNewDetailsEditSL.png "Urejanje postavk predračuna")
+    ![Urejanje postavk predračuna](../Images/ProformaInvoiceNewDetailsEditSL.png "Urejanje postavk predračuna")
 
-   Za informacije o delu s postavkami dokumenta glejte [**Postavke dokumenta**](../../../Skupno/Koncepti/PostavkeDokumenta.md).
+    Za informacije o delu s postavkami dokumenta glejte [**Postavke dokumenta**](../../../Skupno/Koncepti/PostavkeDokumenta.md).
 
 4. Shranite postavko.
 
-   ![Shranjena postavka predračuna](../Images/ProformaInvoiceNewDetailsSavedSL.png "Shranjena postavka predračuna")
+    ![Shranjena postavka predračuna](../Images/ProformaInvoiceNewDetailsSavedSL.png "Shranjena postavka predračuna")
 
 5. Ko je dokument pripravljen, kliknite **Objavi**.
 
@@ -182,8 +184,10 @@ Razdelek **Povezani dokumenti** omogoča ustvarjanje nadaljnjih dokumentov in pr
 Za podrobnosti o povezavah med dokumenti, sledljivosti in ustvarjanju povezanih dokumentov glejte [**Povezani dokumenti**](../../../Skupno/Koncepti/PovezaniDokumenti.md).
 
 Pogosta dejanja:
+
 - **[+ Avansni račun](AvansniRacuni.md)** – ustvari avansni račun iz potrjenega predračuna  
   Zaloga: brez vpliva. Finance: evidentiranje avansnega plačila.
+
 - **Predračun** – kopira vsebino v nov predračun  
 - **[Ponudba](Ponudbe.md)** – prikaže izvorno ponudbo (če obstaja); omogoča sledljivost od ponudbe → predračun.
 

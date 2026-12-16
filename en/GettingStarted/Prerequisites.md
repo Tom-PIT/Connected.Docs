@@ -30,12 +30,16 @@ These shared code lists are required by **[Sales](../Domains/Sales/README.md)**,
 
 - **[Countries](../Common/Management/Countries.md)** — list of countries used for addresses, localization, and document formatting  
   Go to: **Sales / Management / Countries**
+
 - **[Currencies](../Common/Management/Currencies.md)** — currencies available for pricing, documents, and financial reports  
   Go to: **Sales / Management / Currencies**
+
 - **[Tax rates](../Common/Management/TaxRates.md)** — VAT and other tax definitions applied on sales and supply documents  
   Go to: **Sales / Management / Tax rates**
+
 - **[Measure units](../Common/Management/MeasureUnits.md)** — base units (kilograms, meters, pieces, etc.) used for quantities and calculations  
   Go to: **Sales / Management / Measure units**
+
 - **[Banks](../Common/Management/Banks.md)** — list of banks used to register organization and partner bank accounts  
   Go to: **Sales / Management / Banks**
 
@@ -52,10 +56,11 @@ These shared code lists are required by **[Sales](../Domains/Sales/README.md)**,
 ### 2. Configure System settings
 
 Set the organization and global defaults used across all modules:
+
 - **[System configuration](../Domains/System/Settings/Configuration.md)** — organization identity, legal data, footer; default country and currency  
   Go to: **System / Configuration**
-  - Configure Organization (identity, legal details, footer)
-  - Set Common Types (default Country, default Currency)
+    - Configure Organization (identity, legal details, footer)
+    - Set Common Types (default Country, default Currency)
 
 <!-- app_route: /sitemap/sales.management -->
 <!-- app_label: Sales Management -->
@@ -63,8 +68,10 @@ Set the organization and global defaults used across all modules:
 ### 3. Configure payment settings (Sales)
 
 If your scenarios include Sales documents, configure payment data:
+
 - **[Payment methods](../Domains/Sales/Management/PaymentMethods.md)** — supported customer payment types (bank transfer, card, cash, etc.)  
   Go to: **Sales / Management / Payment methods**
+
 - **[Organization bank accounts](../Domains/Sales/Management/OrganizationBankAccounts.md)** — company bank accounts shown on invoices and used for payments  
   Go to: **Sales / Management / Organization bank accounts**
 
@@ -77,6 +84,7 @@ If your scenarios include Sales documents, configure payment data:
 ### 4. Add business partners (Business directory)
 
 Add business partners (customers, vendors, cooperators) to use them across procurement, sales, and logistics:
+
 - **[Business directory](../Common/Management/BusinessDirectory.md)** — centralized list of customers, suppliers, and partner entities  
   Go to: **Sales / Management / Business directory**
 
@@ -89,17 +97,19 @@ Add business partners (customers, vendors, cooperators) to use them across procu
 ### 5. Materials and Assets
 
 Add materials and assets that will be used in documents and stock operations according to your use-case:
+
 - Material types:
-  - **[Products](../Domains/Assets/Materials/Products.md)** — finished goods you sell or stock
-  - **[Semi products](../Domains/Assets/Materials/SemiProducts.md)** — intermediate goods used in production
-  - **[Raw materials](../Domains/Assets/Materials/RawMaterials.md)** — base materials consumed in production
-  - **[Repro materials](../Domains/Assets/Materials/ReproMaterials.md)** — consumables and auxiliary materials (screws, glue, varnish)
+    - **[Products](../Domains/Assets/Materials/Products.md)** — finished goods you sell or stock
+    - **[Semi products](../Domains/Assets/Materials/SemiProducts.md)** — intermediate goods used in production
+    - **[Raw materials](../Domains/Assets/Materials/RawMaterials.md)** — base materials consumed in production
+    - **[Repro materials](../Domains/Assets/Materials/ReproMaterials.md)** — consumables and auxiliary materials (screws, glue, varnish)
   
-  Go to: **Assets / Materials**
+    Go to: **Assets / Materials**
+
 - Packaging:
-  - **[Packaging](../Domains/Assets/Materials/Packaging.md)** — defines how a material is packaged (quantity, weight, dimensions, optional alternative measure units)
+    - **[Packaging](../Domains/Assets/Materials/Packaging.md)** — defines how a material is packaged (quantity, weight, dimensions, optional alternative measure units)
 - Assets:
-  - **[Assets](../Domains/Assets/Assets/Assets.md)** — catalog of goods and services with pricing and tax info.  
+    - **[Assets](../Domains/Assets/Assets/Assets.md)** — catalog of goods and services with pricing and tax info.  
     Go to: **Assets / Assets**
 
 > [!WARNING]
@@ -111,12 +121,16 @@ Add materials and assets that will be used in documents and stock operations acc
 ### 6. Set up warehouses and locations (if applicable)
 
 For logistics or production scenarios involving stock:
+
 - **[Warehouses](../Domains/Logistics/Management/Warehouses.md)** — storage sites where stock is held  
   Go to: **Logistics / Management / Warehouses**
+
 - **[Locations](../Domains/Logistics/Management/Locations.md)** — bin/shelf locations inside warehouses for precise placement  
   Go to: **Logistics / Management / Locations**
+
 - **[Organization units](../Domains/Production/Management/OrganizationUnits.md)** — production areas, lines, or cells used for planning and execution  
   Go to: **Production / Management / Organization units**
+
 - **[Warehouse locations](../Domains/Production/Management/WarehouseLocations.md)** —  links organization units to physical warehouse locations for staging inputs/outputs  
   Go to: **Production / Management / Warehouse locations**
 
@@ -125,11 +139,13 @@ For logistics or production scenarios involving stock:
 
 ## Conclusion
 You have now added the minimum required data to carry out a standard business process. With core code lists, system defaults, payment setup, partners, items, and storage locations in place:
+
 - Forms and dropdown menus resolve correctly across domains
 - Documents can be created without missing mandatory values
 - Stock movements and invoices can be executed end-to-end
 
 ### Next steps
 Explore end-to-end scenarios to see how these prerequisites fit into workflows:
+
 - **[Sales process (with prepayment)](SalesProcessWithPrepayment.md)**
 - **[Sales process (without prepayment)](SalesProcessWithoutPrepayment.md)**

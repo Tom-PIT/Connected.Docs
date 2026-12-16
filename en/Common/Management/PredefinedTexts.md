@@ -18,6 +18,7 @@ The list displays all predefined texts together with the **entity**, **code**, a
 ![Predefined texts](../Images/PredefinedTexts.png "Predefined texts list")
 
 Each record includes a status indicator to the left of its name:
+
 - **Blue** indicates the predefined text is active
 - **Gray** indicates the predefined text is inactive
 

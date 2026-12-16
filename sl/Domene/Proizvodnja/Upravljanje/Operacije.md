@@ -9,6 +9,7 @@
 Operacije predstavljajo **posamezne korake znotraj verzije procesa**. Vsaka verzija procesa vsebuje eno ali več operacij, ki se izvajajo zaporedno ali glede na določene pogoje. Operacije določajo **katere vire se uporablja**, **katere vhode in izhode obravnavajo**, **koliko časa korak traja** ter **katere organizacijske enote ali stroški se upoštevajo**.
 
 Za dostop do operacij:
+
 1. Pojdite na **Proizvodnja / Upravljanje / Procesi** in izberite **Proces**
 2. Izberite **Verzijo**
 3. Kliknite **Operacije**
@@ -21,16 +22,17 @@ Za dostop do operacij:
 ## Seznam operacij
 
 Seznam prikazuje vse operacije, definirane znotraj izbrane verzije procesa. Vsaka vrstica vključuje:
+
 - Šifro in naziv operacije  
 - Pogoj za začetek  
 - Vrstni red  
 - Gumb za hiter dostop do:  
-  - **[Vhodi](Vhodi.md)** – materiali ali elementi, ki se porabijo v operaciji  
-  - **[Človeški viri](CloveskiViri.md)** – delavci ali delovna mesta  
-  - **[Stvarni viri](StvarniViri.md)** – stroji ali oprema  
-  - **[Izhodi](Izhodi.md)** – materiali ali elementi, ki nastanejo v operaciji  
-  - **[Stroški](StroskiOperacije.md)** – stroški, povezani z operacijo  
-  - **[Kvaliteta](KvalitetaKontrolneListe.md)** – dodeljene kontrolne liste in zahteve kakovosti  
+    - **[Vhodi](Vhodi.md)** – materiali ali elementi, ki se porabijo v operaciji  
+    - **[Človeški viri](CloveskiViri.md)** – delavci ali delovna mesta  
+    - **[Stvarni viri](StvarniViri.md)** – stroji ali oprema  
+    - **[Izhodi](Izhodi.md)** – materiali ali elementi, ki nastanejo v operaciji  
+    - **[Stroški](StroskiOperacije.md)** – stroški, povezani z operacijo  
+    - **[Kvaliteta](KvalitetaKontrolneListe.md)** – dodeljene kontrolne liste in zahteve kakovosti  
 
 ![Seznam operacij](../Images/OperationsListSL.png "Seznam operacij")
 
@@ -68,22 +70,23 @@ Meni v zgornjem desnem kotu seznama omogoča dejanja za vse operacije v različi
 Korak za korakom primer ustvarjanja celotnega procesa, vključno z operacijami, najdete v vodiču [Kako ustvariti proces](ProcesUstvarjanje.md).
 
 1. Kliknite [akcijski gumb](../../../Skupno/UI/AkcijskiGumb.md) in izberite:
-   - **Novo**
-   - **Po predlogi** – če so predloge na voljo v [**Predlogah za operacije**](PredlogeZaOperacije.md#uporaba-predlog-pri-ustvarjanju-operacij)
-   - **Kopiraj obstoječo**
+    - **Novo**
+    - **Po predlogi** – če so predloge na voljo v [**Predlogah za operacije**](PredlogeZaOperacije.md#uporaba-predlog-pri-ustvarjanju-operacij)
+    - **Kopiraj obstoječo**
 
-   ![Akcijski gumb operacije](../Images/OperationsActionButtonSL.png)
+    ![Akcijski gumb operacije](../Images/OperationsActionButtonSL.png)
 
 2. Izpolnite polja:
 
-   ![Operacija – novo (zgoraj)](../Images/OperationsNewTopSL.png "Operacija – novo (zgoraj)")  
-   ![Operacija – novo (spodaj)](../Images/OperationsNewBottomSL.png "Operacija – novo (spodaj)")
+    ![Operacija – novo (zgoraj)](../Images/OperationsNewTopSL.png "Operacija – novo (zgoraj)")  
+    ![Operacija – novo (spodaj)](../Images/OperationsNewBottomSL.png "Operacija – novo (spodaj)")
 
 3. Kliknite **Dodaj**, da ustvarite operacijo.
 
 ## Urediti operacijo
 
 Za urejanje operacije:
+
 1. Kliknite operacijo v seznamu.  
 2. Spremenite želena polja.  
 3. Kliknite **Shrani** za potrditev sprememb.
@@ -93,6 +96,7 @@ Operacije je mogoče **omogočiti ali onemogočiti**, kar vpliva na njihov prika
 ## Pogoji zaključevanja in zaporedje
 
 Operacije se izvajajo v zaporedju, določenem z **Vrstnim redom**, razen če je to spremenjeno s **Pogojem za začetek**. Primeri:
+
 - **Predhodnik zaključen** → čaka, da se prejšnji korak zaključi  
 - **Kadarkoli** → lahko se izvaja neodvisno  
 - **Predhodnik aktiviran** → začne se ob začetku prejšnje operacije  
@@ -102,6 +106,7 @@ Ta pravila določajo vedenje procesa v proizvodnji.
 ## Povezani razdelki operacije
 
 Vsaka operacija vsebuje več podstrani, vsaka s svojim seznamom in zasloni. Ti so dokumentirani ločeno:
+
 - **[Vhodi](Vhodi.md)**
 - **[Človeški viri](CloveskiViri.md)**
 - **[Stvarni viri](StvarniViri.md)**
@@ -115,6 +120,7 @@ Do njih dostopate iz vnosa operacije:
 ## Izbrisati operacijo
 
 Operacije je **mogoče izbrisati** na strani za urejanje, vendar le, če:
+
 - Niso uporabljene kot nadrejene drugim operacijam  
 - Niso uporabljene v aktivnih proizvodnih nalogih  
 

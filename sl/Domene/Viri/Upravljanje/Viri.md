@@ -26,9 +26,11 @@ Za dostop do tega zaslona odprite domeno **Proizvodnja**, **Viri** ali **Vzdrže
 Viri so prikazani v **drevesnem pogledu**. Elementi so lahko v mapah ali samostojni.
 
 Primeri:
+
 - **Assembly stations** (mapa)  
   • Assembly station 1 (stvarni vir)  
   • Assembly station 2 (stvarni vir)
+
 - **Janez Novak** (človeški vir)
 - **Ana Kovač** (človeški vir)
 - **Spray booth + spray guns** (stvarni vir brez mape)
@@ -89,10 +91,10 @@ Tabela spodaj prikazuje dodatna polja, specifična za človeške vire, ki zajema
 ## Ustvariti nov vir
 
 1. V orodni vrstici izberite:
-   - **Dodaj mapo**
-   - **Dodaj človeški vir**
-   - **Dodaj stvarni vir**
-   - **Dodaj ekipo**
+    - **Dodaj mapo**
+    - **Dodaj človeški vir**
+    - **Dodaj stvarni vir**
+    - **Dodaj ekipo**
 2. Izpolnite polja, opisana v ustrezni shemi.
 3. Kliknite **Dodaj** ali **Shrani** za potrditev.
 

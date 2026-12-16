@@ -23,8 +23,8 @@ Vsaka vrstica v seznamu predstavlja **eno posamezno postavko naročila stranke**
 - **Količina** – Naročena količina  
 - **Zaloga** – Trenutna zaloga v skladišču  
 - **Dostavljena količina** – Prikaz potrjene in nepotrjene dobave  
-  - Primer: *0 kos (Potrjeno: 0 / Nepotrjeno: 0)*  
-  - To omogoča spremljanje napredka izpolnjevanja naročila
+    - Primer: *0 kos (Potrjeno: 0 / Nepotrjeno: 0)*  
+    - To omogoča spremljanje napredka izpolnjevanja naročila
 
 Na ta način je mogoče enostavno preveriti, **katere postavke še čakajo na dobavo**, neodvisno od samega dokumenta naročila stranke.
 
@@ -34,13 +34,13 @@ Leva stranska vrstica vsebuje filtre za spremljanje uspešnosti dobav:
 
 - **Datum prodaje** – Izbira časovnega obdobja dobave  
 - **Stanje postavke**  
-  - *Vsi*  
-  - *Na voljo*  
-  - *V zaključevanju*  
-  - *Zaključen*  
+    - *Vsi*  
+    - *Na voljo*  
+    - *V zaključevanju*  
+    - *Zaključen*  
 - **Stanje dokumenta**  
-  - *Na voljo*  
-  - *Zaključen*  
+    - *Na voljo*  
+    - *Zaključen*  
 - **Stranka** – Filtriranje po stranki  
 
 Filtri omogočajo hiter vpogled v stanje dobav in odprte obveznosti.

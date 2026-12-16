@@ -48,7 +48,7 @@ Za stvaranje nove matrice kompetencija:
 3. Po želji unesite **Opis**.
 4. (Neobavezno) Odaberite **Nadređeni** da biste kompetenciju smjestili u hijerarhiju.
 
-   ![Odabir nadređene kompetencije](../Images/CompetenceMatrixesNewParentHR.png "Odabir nadređene kompetencije")
+    ![Odabir nadređene kompetencije](../Images/CompetenceMatrixesNewParentHR.png "Odabir nadređene kompetencije")
 
 5. Uključite **Status** ako kompetencija treba biti aktivna.
 6. Uključite **Vremenska valjanost** ako kompetencija istječe nakon određenog datuma.
@@ -92,16 +92,17 @@ Dodijeljeni korisnici smatraju se kompetentnima za to područje, po želji na od
 Matrice kompetencija podržavaju **ugniježđene strukture**, što omogućuje modeliranje stvarnih skupina vještina.
 
 Primjeri:
+
 - *Zaštita na radu*
-  - Obuka o sigurnosti na radu
-  - Postupci u hitnim slučajevima
+    - Obuka o sigurnosti na radu
+    - Postupci u hitnim slučajevima
 - *Upravljanje strojevima*
-  - CNC machine operation
+    - CNC machine operation
     - Basic
     - Independent
     - Advanced
 - *Upravljanje viljuškarom*
-  - Certified operator
+    - Certified operator
 
 Ta struktura jasno organizira kompetencije i olakšava njihovo upravljanje u većem opsegu.
 
@@ -110,6 +111,7 @@ Ta struktura jasno organizira kompetencije i olakšava njihovo upravljanje u ve�
 Matrice kompetencija i slojevi mogu se obrisati iz njihovih ekrana za uređivanje. Kliknite naziv matrice ili sloja na popisu da biste otvorili njezine pojedinosti, zatim kliknite **Izbriši** i potvrdite radnju.
 
 Obrisane kompetencije:
+
 - se uklanjaju iz hijerarhije
 - više nisu dostupne za dodjelu korisnicima
 - ne utječu na povijesne zapise

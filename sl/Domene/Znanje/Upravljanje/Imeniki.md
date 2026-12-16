@@ -21,12 +21,14 @@ Za dostop do tega zaslona pojdite na **Znanje / Upravljanje / Imeniki** v [navig
 Seznamski pogled prikazuje vse konfigurirane imenike.
 
 Vsaka vrstica prikazuje:
+
 - **Imenik** – ime imenika
 - **Povezave** za upravljanje:
-  - **[Kazalo](Kazalo.md)**
-  - **[Članki](Clanki.md)**
+    - **[Kazalo](Kazalo.md)**
+    - **[Članki](Clanki.md)**
 
 Levo od imena imenika je prikazan indikator stanja:
+
 - **Modra** – omogočen / aktiven imenik
 - **Siva** – onemogočen / neaktiven imenik
 
@@ -80,6 +82,7 @@ Po ustvarjanju imenika so na voljo dodatne možnosti neposredno iz seznama:
 Kliknite ime imenika, da odprete zaslon za urejanje.
 
 Na voljo so:
+
 - sprememba imena, ključa ali opisa
 - omogočanje ali onemogočanje imenika
 - posodobitev slike imenika

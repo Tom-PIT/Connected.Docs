@@ -62,9 +62,9 @@ Nalozi za održavanje mogu prikazivati vizualne pokazatelje koji brzo daju infor
 - **Crvena točka** – kurativni nalog za održavanje
 - **Oznaka Kasni** – nalog je prekoračio rok
 - **Oznake prioriteta**
-  - **crvena strelica prema gore** – visoki prioritet
-  - **bez strelice** – normalni prioritet
-  - **plava strelica prema dolje** – niski prioritet
+    - **crvena strelica prema gore** – visoki prioritet
+    - **bez strelice** – normalni prioritet
+    - **plava strelica prema dolje** – niski prioritet
 
 ![Nalog za održavanja s oznakom Kasni](../Images/MaintenanceOrdersPendingListHR.png "Nalog za održavanje s oznakom Kasni")
 
@@ -72,12 +72,12 @@ Nalozi za održavanje mogu prikazivati vizualne pokazatelje koji brzo daju infor
 
 - **Planirani početak** – filtriranje naloga po rasponu datuma planiranog početka
 - **Pogled** – filtriranje po statusu životnog ciklusa:
-  - **U redu čekanja** – izrađen i spreman za aktivaciju
-  - **Aktivan** – trenutno se izvodi
-  - **Zatvoren** – dovršeni nalozi za održavanje
+    - **U redu čekanja** – izrađen i spreman za aktivaciju
+    - **Aktivan** – trenutno se izvodi
+    - **Zatvoren** – dovršeni nalozi za održavanje
 - **Vrsta naloga**
-  - **Zakazano** – planirano preventivno održavanje
-  - **Kurativa** – korektivno održavanje
+    - **Zakazano** – planirano preventivno održavanje
+    - **Kurativa** – korektivno održavanje
 - **Prioritet**
 - **Organizacijska jedinica**
 - **Kategorije resursa**

@@ -18,6 +18,7 @@ Seznam prikazuje opravila, ki so vam dodeljena in ustrezajo izbranim filtrom.
 ![Seznam mojih opravil](../Images/MyTasksListSL.png "Seznam mojih opravil")
 
 Vsaka kartica opravila prikazuje:
+
 - **Ime opravila**
 - **Stranko**
 - **Projekt**
@@ -30,9 +31,9 @@ S klikom na opravilo se odpre **pregled opravila**, kjer lahko pregledate podrob
 Levi panel omogoča filtriranje opravil po:
 
 - **Status**
-  - V obdelavi
-  - Aktivno
-  - Zaprto
+    - V obdelavi
+    - Aktivno
+    - Zaprto
 - **Projekt**
 - **Datumi**
 - **Oznake**
@@ -56,5 +57,6 @@ Na zaslonu **Moja opravila** lahko:
 Izvajanje opravil in delo z njimi poteka popolnoma enako kot v splošnem pogledu **Opravila**.
 
 Za podrobnejše informacije o strukturi opravil, njihovem življenjskem ciklu in beleženju časa glejte:
+
 - **[Opravila](../Dokumenti/Opravila.md)** — podrobno izvajanje in sledenje opravil
 - **[Upravljanje projektov](../Upravljanje/UpravljanjeProjektov.md)** — nastavitev in upravljanje projektov

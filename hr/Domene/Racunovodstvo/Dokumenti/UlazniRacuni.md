@@ -40,9 +40,9 @@ Dostupni filtri:
 * **Datum izdavanja**
 * **Datum isporuke**
 * **Pogled**
-  * Nacrt
-  * Dostupno
-  * Dovršen
+    * Nacrt
+    * Dostupno
+    * Dovršen
 * **Tvrtka**
 * **Način plaćanja**
 

@@ -31,7 +31,7 @@ Stvorite komercijalnu ponudu radi potvrde cijena, količina i roka valjanosti s 
 4. Po potrebi ispunite i ostala neobavezna polja.
 5. Kliknite **Objavi** da biste potvrdili dokument.
 
-   ![Objava ponude](Images/OfferDraftHR.png "Objava ponude")
+    ![Objava ponude](Images/OfferDraftHR.png "Objava ponude")
 
 <!-- app_route: /sales/documents/proforma-invoices -->
 <!-- app_label: Avansni računi -->
@@ -42,12 +42,12 @@ Pretvorite dogovorenu ponudu u avansni račun radi traženja predujma i dijeljen
 
 1. Iz potvrđene ponude odaberite **Povezani dokumenti → [+ Avansni račun](../Domene/Prodaja/Dokumenti/AvansniRacuni.md)**.
 
-   ![Avansni račun iz ponude](Images/OfferPrepaymentHR.png "Stvaranje avansnog računa iz ponude")
+    ![Avansni račun iz ponude](Images/OfferPrepaymentHR.png "Stvaranje avansnog računa iz ponude")
 
 2. Prilagodite **Tip poziva na broj** i **Poziv na broj**, **Bankovni račun organizacije**, **Datum valjanosti** i ostala neobavezna polja prema potrebi.
 3. Prilagodite količine proizvoda prema iznosu koji je kupac dogovorio unaprijed platiti. Kliknite redak proizvoda da biste otvorili odjeljak za uređivanje i postavili količinu koja će se platiti unaprijed; ukupni iznosi se ažuriraju u skladu s tim.
 
-   ![Pojedinosti avansnog računa](Images/ProformaOpenDetailsHR.png "Otvorite pojedinosti za prilagodbu količina po potrebi")
+    ![Pojedinosti avansnog računa](Images/ProformaOpenDetailsHR.png "Otvorite pojedinosti za prilagodbu količina po potrebi")
 
 4. Kliknite **Objavi**.
 
@@ -60,7 +60,7 @@ Evidentirajte predujam kupca kako bi narudžba bila financijski pokrivena prije 
 
 1. Iz objavljenog avansnog računa odaberite **Povezani dokumenti → [+ Predujam](../Domene/Prodaja/Dokumenti/Predujmovi.md)**.
 
-   ![Poveznica predujma s avansnim računom](Images/ProformaLinkPrepaymentHR.png)
+    ![Poveznica predujma s avansnim računom](Images/ProformaLinkPrepaymentHR.png)
 
 2. Ispunite:
     1. **Datum dospijeća**
@@ -79,7 +79,7 @@ Stvorite narudžbu kupca radi rezervacije zaliha i planiranja isporuke.
 
 1. Vratite se na ranije potvrđenu ponudu i odaberite **Povezani dokumenti → [+ Narudžba kupca](../Domene/Prodaja/Dokumenti/NarudzbeKupcaIzrada.md)**.
 
-   ![Narudžba kupca iz ponude](Images/OfferSalesOrderHR.png "Stvaranje narudžbe kupca iz ponude")
+    ![Narudžba kupca iz ponude](Images/OfferSalesOrderHR.png "Stvaranje narudžbe kupca iz ponude")
 
 2. Potvrdite količine i podatke o isporuci te kliknite **Objavi**.
 
@@ -91,6 +91,7 @@ Stvorite narudžbu kupca radi rezervacije zaliha i planiranja isporuke.
 Ako artikli nisu dostupni, pogledajte [**Ponovnu nabavu ili proizvodnju**](PonovnaNabavaIliProizvodnja.md) za mogućnosti nabave ili izrade prije isporuke.
 
 Za proizvodne tvrtke brz način stvaranja proizvodnog naloga je iz objavljene narudžbe kupca:
+
 - **Povezani dokumenti → [+ Proizvodni nalog](../Domene/Proizvodnja/Dokumenti/ProizvodniNaloziIzrada.md)**
 
 Time se stvara nacrt proizvodnog naloga koji se kasnije može potvrditi u [**domeni Proizvodnja**](../Domene/Proizvodnja/README.md).
@@ -106,13 +107,16 @@ Slijedite ove korake za izuzimanje zaliha iz skladišta:
 
 1. Iz narudžbe kupca otvorite **Povezani dokumenti → [+ Otpremnica](../Domene/Prodaja/Dokumenti/Otpremnice.md)**.  
    Provjerite kupca i adresu isporuke te dodajte stavke za isporuku. Količine možete prilagoditi ako se isporučuje samo dio narudžbe.
+
 2. U otpremnici otvorite **Povezani dokumenti → [+ Popunjena izdatnica](../Domene/Logistika/Dokumenti/Izdatnica.md)**.
 
-   ![Popunjena izdatnica iz otpremnice](Images/DeliveryNoteFullIssueHR.png "Stvaranje popunjene izdatnice iz otpremnice")
+    ![Popunjena izdatnica iz otpremnice](Images/DeliveryNoteFullIssueHR.png "Stvaranje popunjene izdatnice iz otpremnice")
 
-   Odaberite **Skladište** i **Lokacije** te potvrdite količine za izuzimanje.
+    Odaberite **Skladište** i **Lokacije** te potvrdite količine za izuzimanje.
+
 3. Kliknite **Objavi** da biste potvrdili izdatnicu.  
    Time se zalihe izuzimaju iz našeg skladišta i ažuriraju stanja zaliha.
+
 4. (Neobavezno) Provjerite promjenu u [**pregledu zaliha po lokacijama**](../Domene/Logistika/Pogledi/PogledNaZalihePremaLokacijama.md).
 
 <!-- app_route: /sales/documents/issued-invoices -->
@@ -125,12 +129,12 @@ Izdajte konačni račun za isporučenu robu, primijenite predujam i naplatite ev
 1. Iz otpremnice ili narudžbe kupca otvorite **Povezani dokumenti → [+ Izlazni račun](../Domene/Prodaja/Dokumenti/IzlazniRacuniIzrada.md)**.
 2. Povežite ranije evidentirani predujam putem **Povezani dokumenti → [Predujam](../Domene/Prodaja/Dokumenti/Predujmovi.md)** kako biste smanjili iznos za plaćanje.
 
-   ![Poveznica izlaznog računa s predujmom](Images/IssuedInvoiceLinkPrepaymentHR.png "Povežite račun s evidentiranim predujmom")
+    ![Poveznica izlaznog računa s predujmom](Images/IssuedInvoiceLinkPrepaymentHR.png "Povežite račun s evidentiranim predujmom")
 
 3. Provjerite konačne iznose i po potrebi dodajte **načine plaćanja**.
 4. Kliknite **Objavi** i evidentirajte preostala plaćanja pomoću gumba **Plaćanje** da biste dovršili transakciju.
 
-   ![Gumb za plaćanje izlaznog računa](Images/IssuedInvoicesPaymentButtonHR.png)
+    ![Gumb za plaćanje izlaznog računa](Images/IssuedInvoicesPaymentButtonHR.png)
 
 > [!TIP]
 > - Koristite **Povezane dokumente** za korak po korak kretanje kroz svaku fazu i provjerite automatski popunjene podatke (kupac, stavke).

@@ -8,6 +8,7 @@
 Prikaz **Planiranje nabavke** pomaže u proaktivnom planiranju nabave jer prepoznaje materijale čija je zaliha pala ispod definirane minimalne razine. Na ovom zaslonu za te materijale možete izravno izraditi [**Narudžbenice**](Narudzbenice.md) ili [**Upite**](Upiti.md), s većinom podataka unaprijed popunjenih.
 
 Ova je stranica usko povezana sa:
+
 - **[Granicama zalihe](../../Logistika/Upravljanje/GraniceZalihe.md)** – u kojima se definiraju minimalne i maksimalne količine
 - **[Materijalima dobavljača](../Upravljanje/MaterijaliDobavljaca.md)** – u kojima se materijali dodjeljuju dobavljačima
 
@@ -37,6 +38,7 @@ Glavni popis prikazuje materijale koji zahtijevaju pozornost, sa sljedećim stup
 ### Filtri
 
 Bočna traka na lijevoj strani omogućuje sužavanje rezultata prema:
+
 - **Dobavljaču**
 - **Materijalu**
 
@@ -45,6 +47,7 @@ Prikazuju se samo materijali koji odgovaraju odabranim filtrima i uvjetima plani
 ### Detalji retka
 
 Svaki redak može se proširiti kako bi prikazao dobavljače kojima je materijal dodijeljen, sa sljedećim podacima:
+
 - **Dobavljač**
 - **Vrijeme isporuke** – broj dana do isporuke
 - **Cijena** – jedinična cijena iz [Materijala dobavljača](../Upravljanje/MaterijaliDobavljaca.md)
@@ -59,19 +62,19 @@ Narudžbenice i upiti izrađuju se izravno na ovom zaslonu.
 
 1. Potvrdnim okvirom odaberite jedan ili više materijala i po potrebi izravno na popisu prilagodite **Naručenu količinu**.
 
-   ![Odabir materijala](../Images/SupplyStockBoundariesPlanningSelectHR.png "Odabir materijala")
+    ![Odabir materijala](../Images/SupplyStockBoundariesPlanningSelectHR.png "Odabir materijala")
 
 2. Kliknite [akcijski gumb](../../../Zajednicko/UI/AkcijskiGumb.md) i odaberite:
-   - **Kreiraj novu narudžbenicu** ([narudžbenica](Narudzbenice.md)) ili
-   - **[Upit](Upiti.md)**
+    - **Kreiraj novu narudžbenicu** ([narudžbenica](Narudzbenice.md)) ili
+    - **[Upit](Upiti.md)**
 
-   ![Akcijski gumb](../Images/SupplyStockBoundariesPlanningActionButtonHR.png "Akcijski gumb")
+    ![Akcijski gumb](../Images/SupplyStockBoundariesPlanningActionButtonHR.png "Akcijski gumb")
 
 3. Otvara se dijaloški okvir u kojem potvrđujete:
-   - **Dobavljača**
-   - **Datum nabave**
+    - **Dobavljača**
+    - **Datum nabave**
 
-   ![Odabir dobavljača i datuma nabave](../Images/SupplyStockBoundariesPlanningDialogHR.png "Odabir dobavljača i datuma nabave")
+    ![Odabir dobavljača i datuma nabave](../Images/SupplyStockBoundariesPlanningDialogHR.png "Odabir dobavljača i datuma nabave")
 
 4. Kliknite **Kreiraj** za nastavak.
 

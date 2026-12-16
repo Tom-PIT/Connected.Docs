@@ -19,6 +19,7 @@ The list shows tasks across all projects that match the selected filters.
 ![Tasks list](../Images/TasksList.png "Tasks list")
 
 Each task card displays:
+
 - **Task name**
 - **Customer**
 - **Project**
@@ -31,12 +32,12 @@ Click a task to open its **task detail view**.
 The left panel allows filtering tasks by:
 
 - **Status**
-  - Pending
-  - Active
-  - Closed
+    - Pending
+    - Active
+    - Closed
 - **Responsibility**
-  - Assigned
-  - Open
+    - Assigned
+    - Open
 - **Assigned**
 - **Project**
 - **Dates**
@@ -74,6 +75,7 @@ Click a task to open the **task detail screen**, where users can review informat
 Tasks are created **from within a project**, not from the task list.
 
 To create a task:
+
 1. Open a project from the [**Projects**](Projects.md) screen 
 2. Click the [action button](../../../Common/UI/ActionButton.md)
 3. Fill in the task details and create the task  
@@ -101,12 +103,14 @@ Each task has a **Status** field.
 The available status values come from the **Kanban columns defined for the project**.
 
 Typical examples:
+
 - To do
 - In preparation
 - In process
 - Done
 
 As work progresses, the worker updates the task by:
+
 1. Selecting a new **Status** from the dropdown
 2. Saving the task
 
@@ -120,9 +124,10 @@ While working on a task, users can record the time spent on it.
 Effort tracking is **optional** and depends on company-specific rules.
 
 To record effort:
+
 1. Open the **Effort** section from the task detail view using the action menu
    
-   ![Effort button](../Images/TasksEffortButton.png "Open effort section")
+    ![Effort button](../Images/TasksEffortButton.png "Open effort section")
 
 2. Choose a recording method  
 3. Save the effort entry  
@@ -140,6 +145,7 @@ The time interval is recorded when you click **Stop**.
 #### Manual entry
 
 Users can also enter effort manually by specifying:
+
 - Date
 - Start and end time *or* total duration
 - Tags (optional)
@@ -152,6 +158,7 @@ Multiple effort records can be added to the same task.
 ### 4. Collaborate during execution
 
 During task execution, users can:
+
 - Add comments to share updates or notes
 - Attach documents, images, or files
 - Mark comments as private or high priority
@@ -161,10 +168,12 @@ This keeps all task-related communication in one place.
 ### 5. Complete a task
 
 Once the work is finished:
+
 1. The worker updates the **Status** to the final Kanban column (for example *Done*)
 2. The worker or manager (depending on company policy) sets the task as **Closed**
 
 Closed tasks:
+
 - Remain visible when the **Closed** filter is enabled
 - Keep a full history of comments, attachments, and recorded effort
 

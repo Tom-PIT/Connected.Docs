@@ -28,10 +28,10 @@ The list view displays all fixed assets.
 Available filters:
 
 * **View**
-  * Draft
-  * Not yet in use
-  * Activated
-  * Depreciated
+    * Draft
+    * Not yet in use
+    * Activated
+    * Depreciated
 
 The current state of each asset reflects its lifecycle stage.
 

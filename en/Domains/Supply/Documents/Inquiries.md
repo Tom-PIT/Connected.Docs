@@ -60,11 +60,11 @@ Filters on the left help narrow down results by:
 
 - **Document dates**  
 - **View**  
-  - Drafts  
+    - Drafts  
 - **Committed**  
-  - Available  
-  - In completion  
-  - Completed  
+    - Available  
+    - In completion  
+    - Completed  
 - **Vendor**  
 - Search bar  
 
@@ -100,10 +100,10 @@ These filters allow quick navigation through vendor requests across different st
     ![New inquiry](../Images/InquiriesNew.png "New inquiry")
 
 3. Add items to the **Details** section. Type or scan a **serial number**, **EAN**, or **material name** into the Details bar.  
-   - The system displays **all matching materials and serial numbers**.  
-   - Adapt the quantity according to your requirement 
+    - The system displays **all matching materials and serial numbers**.  
+    - Adapt the quantity according to your requirement 
 
-   For information about working with document details, see [**Document details**](../../../Common/Concepts/DocumentDetails.md).
+    For information about working with document details, see [**Document details**](../../../Common/Concepts/DocumentDetails.md).
 
 4. Save the added details.
 
@@ -114,6 +114,7 @@ These filters allow quick navigation through vendor requests across different st
 Click any inquiry in the list to open it. Draft inquiries can be edited freely.
 
 The document contains several expandable sections:  
+
 - Linked documents  
 - Attachments  
 - Document  

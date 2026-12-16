@@ -20,12 +20,14 @@ Do ovog ekrana dolazite tako da u [navigaciji](../../../Zajednicko/UI/Navigacija
 Popis prikazuje sve konfigurirane imenike.
 
 Svaki redak prikazuje:
+
 - **Imenik** – naziv imenika
 - **poveznice** za upravljanje:
-  - **[Kazalo](Kazalo.md)**
-  - **[Članci](Clanci.md)**
+    - **[Kazalo](Kazalo.md)**
+    - **[Članci](Clanci.md)**
 
 S lijeve strane naziva svakog imenika prikazuje se oznaka statusa:
+
 - **plava** – omogućen (aktivan) imenik
 - **siva** – onemogućen (neaktivan) imenik
 
@@ -78,6 +80,7 @@ Do tih mogućnosti dolazite preko poveznica prikazanih ispod svakog imenika u po
 Kliknite naziv imenika da biste otvorili ekran za uređivanje.
 
 Na ekranu za uređivanje možete:
+
 - mijenjati podatke imenika (naziv, ključ, opis)
 - omogućiti ili onemogućiti imenik
 - promijeniti sliku imenika

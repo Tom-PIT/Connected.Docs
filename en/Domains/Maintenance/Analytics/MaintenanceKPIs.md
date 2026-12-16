@@ -37,8 +37,8 @@ Available filters include:
 
 - **Completion date** – Time range used to calculate indicators
 - **Order type**
-  - **Planned**
-  - **Curative**
+    - **Planned**
+    - **Curative**
 - **Organization unit**
 
 Changing any filter immediately recalculates the indicators and updates the list below.

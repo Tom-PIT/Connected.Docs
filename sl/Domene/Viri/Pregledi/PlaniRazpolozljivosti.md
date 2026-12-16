@@ -56,14 +56,17 @@ Prilagodite **datum**, **časovni razpon**, **tip** ali **vzorec izvajanja** in 
 Plane razpoložljivosti je mogoče izbrisati iz **pogovornega okna za urejanje**.
 
 Postopek brisanja:
+
 1. Dvokliknite dogodek plana v koledarju, da odprete zaslon za urejanje.
 2. Kliknite **Izbriši**.
 3. Potrdite brisanje.
 
 Če plan uporablja vzorec **Večkrat**, je prikazano dodatno potrditveno vprašanje:
+
 - **»Ali želite odstraniti vse prihodnje vnose?«**
 
 Nato se prikaže še končno potrditveno pogovorno okno:
+
 - **»Ali ste prepričani, da želite izbrisati plan razpoložljivosti?«**
 
 Po potrditvi je plan trajno odstranjen iz sistema.

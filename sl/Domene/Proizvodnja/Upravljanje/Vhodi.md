@@ -44,14 +44,14 @@ Meni v zgornjem desnem kotu zaslona omogoča hiter dostop do naslednjih dejanj:
 
 1. Kliknite akcijski gumb v spodnjem desnem kotu in izberite eno od možnosti:
 
-   - **Kopiraj iz obstoječega vhoda** – Izberite obstoječi vhod iz druge operacije in ga uporabite za to operacijo.
-   - **Nov** – Ustvarite nov vhod od začetka.
+    - **Kopiraj iz obstoječega vhoda** – Izberite obstoječi vhod iz druge operacije in ga uporabite za to operacijo.
+    - **Nov** – Ustvarite nov vhod od začetka.
 
-   ![Akcijski gumb Vhodi](../Images/InputsActionButtonSL.png "Akcijski gumb Vhodi")
+    ![Akcijski gumb Vhodi](../Images/InputsActionButtonSL.png "Akcijski gumb Vhodi")
 
 2. Izpolnite zahtevana polja.
 
-   ![Dodajanje vhoda](../Images/InputsNewSL.png "Dodajanje vhoda")
+    ![Dodajanje vhoda](../Images/InputsNewSL.png "Dodajanje vhoda")
 
 3. Kliknite **Dodaj**, da shranite novi vhod.
 

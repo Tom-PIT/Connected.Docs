@@ -26,17 +26,18 @@ Izberite nadrejeni material, da si v glavnem seznamu ogledate njegove komponente
 ### Ustvariti garniture
 
 1. Ustvarite nadrejeni material v njegovi kategoriji:
-   - Pojdite na **Sredstva / Materiali / Izdelki** in dodajte nov izdelek (npr. **Garnitura iz borovega lesa**).
+    - Pojdite na **Sredstva / Materiali / Izdelki** in dodajte nov izdelek (npr. **Garnitura iz borovega lesa**).
 2. Odprite **Sredstva / Materiali / Garniture** in v levi stranski vrstici izberite nadrejeni material:  
    **Izdelki → Garnitura iz borovega lesa**.
+
 3. Kliknite **[akcijski gumb](../../../Skupno/UI/AkcijskiGumb.md)** za dodajanje komponent v garnituro (vsaka komponenta mora že obstajati):
-   - Primer komponent: **Borova miza** (1), **Borov stol** (4)
+    - Primer komponent: **Borova miza** (1), **Borov stol** (4)
 
        ![Nova garnitura](../Images/SetsNewSL.png "Nova garnitura")
 
 4. Shranite. **Garnitura iz borovega lesa** zdaj referencira vse komponente z določenimi količinami.
 
-   ![Seznam garnitur](../Images/SetsListSL.png "Seznam garnitur")
+    ![Seznam garnitur](../Images/SetsListSL.png "Seznam garnitur")
 
 ### Urediti garniture
 

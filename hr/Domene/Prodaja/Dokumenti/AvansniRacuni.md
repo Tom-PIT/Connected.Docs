@@ -139,7 +139,7 @@ Avansni računi mogu se kreirati na dva načina:
 - Izravno sa zaslona **Avansni računi** pomoću [akcijskog gumba](../../../Zajednicko/UI/AkcijskiGumb.md).
 - Iz potvrđene [**Ponude**](Ponude.md), putem **Povezani dokumenti → + Predračun**.
 
-  U tom slučaju polja poput kupca, datuma valjanosti i stavki automatski su unaprijed popunjena.
+    U tom slučaju polja poput kupca, datuma valjanosti i stavki automatski su unaprijed popunjena.
 
 ![Povezani dokumenti ponude](../Images/ProformaInvoiceLinkedDocumentsHR.png)
 
@@ -149,24 +149,24 @@ Nakon što započnete novi avansni račun:
 
 2. Ispunite (ili uredite) potrebna zaglavlja dokumenta:
 
-   - [**Kupac**](../../../Zajednicko/Upravljanje/PoslovniImenik.md)
-   - **Datum dokumenta**
-   - **Datum valjanosti**
-   - **Rabat** (nije obavezno)
-   - **Tip poziva na broj** / **Poziv na broj**
-   - [**Bankovni račun organizacije**](../Upravljanje/BankovniRacuniOrganizacije.md)
+    - [**Kupac**](../../../Zajednicko/Upravljanje/PoslovniImenik.md)
+    - **Datum dokumenta**
+    - **Datum valjanosti**
+    - **Rabat** (nije obavezno)
+    - **Tip poziva na broj** / **Poziv na broj**
+    - [**Bankovni račun organizacije**](../Upravljanje/BankovniRacuniOrganizacije.md)
 
-   ![Novi avansni račun](../Images/ProformaInvoiceNewTopHR.png)
+    ![Novi avansni račun](../Images/ProformaInvoiceNewTopHR.png)
 
 3. Dodajte stavke u odjeljku **Stavke** unosom ili skeniranjem **serijskog broja**, **EAN-a** ili **naziva artikla**. Sustav prikazuje sve odgovarajuće rezultate.
 
-   ![Uređivanje stavke avansnog računa](../Images/ProformaInvoiceNewDetailsEditHR.png)
+    ![Uređivanje stavke avansnog računa](../Images/ProformaInvoiceNewDetailsEditHR.png)
 
 4. Spremite dodanu stavku.
 
-   ![Spremljena stavka avansnog računa](../Images/ProformaInvoiceNewDetailsSavedHR.png)
+    ![Spremljena stavka avansnog računa](../Images/ProformaInvoiceNewDetailsSavedHR.png)
 
-   Za više informacija o radu sa stavkama pogledajte [**Stavke dokumenata**](../../../Zajednicko/Koncepti/Stavke.md).
+    Za više informacija o radu sa stavkama pogledajte [**Stavke dokumenata**](../../../Zajednicko/Koncepti/Stavke.md).
 
 5. Kada je dokument spreman, kliknite **Objavi**.
 

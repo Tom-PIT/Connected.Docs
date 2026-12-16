@@ -14,6 +14,7 @@ This guide shows the **essential steps** to carry out maintenance work using the
 ## 1. Select your maintenance order
 
 When you open **Maintenance execution**:
+
 - Make sure the correct organization unit is selected at the top of the screen.
 - Check that the maintenance order and operation shown are the ones you will work on.
 
@@ -84,6 +85,7 @@ Press **Start** → carry out the work → press **Stop**.
 ### Manual:
 
 Open **Effort**, then enter:
+
 - Date
 - Start and end time or duration
 - Notes (optional)

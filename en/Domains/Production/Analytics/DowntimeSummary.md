@@ -18,6 +18,7 @@ Use the filters on the left to refine the displayed data.
 
 ### Type
 Determines how downtime data is aggregated:
+
 - **Count** — number of downtime events
 - **Duration** — total downtime duration
 
@@ -51,9 +52,11 @@ The downtime summary displays two key indicators:
 | **Average** | Average downtime per event |
 
 Below the indicators, a graph displays downtime classifications (for example, electrical failure, mechanical issue) with:
+
 - **Values** — actual downtime per reason
 - **Cumulative percentage** — contribution to total downtime
 At the bottom, a detailed list shows:
+
 - Downtime **classification name**
 - Corresponding **count or duration**
 
@@ -62,12 +65,13 @@ At the bottom, a detailed list shows:
 ![Downtime summary](../Images/DowntimeSummaryExample.png "Downtime summary")
 
 In the example above:
+
 - **Duration** mode is selected
 - Total downtime within the chosen interval is **52 min 13 s**
 - Average downtime per event is **17 min 24 s**
 - Downtime is split across three types:
-  - **Cleaning** — **25 min 52 s**
-  - **Electrical failure** — **13 min 37 s**
-  - **Machine failure** — **12 min 42 s**
+    - **Cleaning** — **25 min 52 s**
+    - **Electrical failure** — **13 min 37 s**
+    - **Machine failure** — **12 min 42 s**
 - The chart and list reflect the same breakdown by downtime type (including the cumulative percentage line)
 

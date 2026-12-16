@@ -28,8 +28,8 @@ Klik na karticu filtrira popis.
 ### Dostupni filtri
 
 - **Pogled**
-  - **Nov** – novoprijavljeni kvarovi
-  - **U redu čekanja** – kvarovi koji se pregledavaju ili čekaju radnju
+    - **Nov** – novoprijavljeni kvarovi
+    - **U redu čekanja** – kvarovi koji se pregledavaju ili čekaju radnju
 - **Prioritet** – filtriranje kvarova prema prioritetu
 
 Pretraživanje radi po šifri kvara ili nazivu opreme.

@@ -31,6 +31,7 @@ Uporabite filtre **Omogočeno / Onemogočeno** na levi strani za prikaz aktivnih
 ## Dejanja
 
 Kliknite [akcijski gumb](../UI/AkcijskiGumb.md) za prikaz naslednjih dejanj:
+
 - **Uvoz**
 - **Nov**
 
@@ -48,6 +49,7 @@ Za dodajanje nove poštne številke:
 
 1. Kliknite [akcijski gumb](../UI/AkcijskiGumb.md) in izberite **Nov**.
 2.Izpolnite vsa obvezna polja. Neobvezna polja izpolnite, če so relevantna. 
+
 3. Kliknite **Dodaj**, da shranite novo poštno številko.
 
 ![Dodaj poštno številko](../Images/PostalCodesNewSL.png)

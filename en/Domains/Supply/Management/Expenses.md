@@ -20,6 +20,7 @@ The list displays all defined expenses along with their default net item price.
 ![Expenses list](../Images/ExpensesListV3.png "Expenses list")
 
 Each record includes a status indicator to the left of its name:  
+
 - **Blue** indicates the expense is **enabled**  
 - **Gray** indicates the expense is **disabled**
 
@@ -112,6 +113,7 @@ After entering the information, click **Add** to save the record or **Cancel** t
 In this section we assign the expense to the appropriate ledger account. See [**Chart of Accounts**](../../Accounting/Management/Ledger/ChartOfAccounts.md).
 
 The options available in this section determine how the expense is handled in financial postings and reporting. They include:
+
 - **Deduct tax**
 - **Self taxing**
 - **Ignore for financial stock**

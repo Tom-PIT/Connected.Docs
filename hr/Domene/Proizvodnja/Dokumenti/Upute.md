@@ -13,7 +13,7 @@ Aktivnost **Upute** otvorite sa zaslona [**Izvedba**](Izvedba.md) putem izbornik
 
 1. Otvorite stranicu **Upute** iz [**izbornika aktivnosti**](Izvedba.md#izbornik-aktivnosti).  
 
-   ![Upute](../Images/ExecutionInstructionsHR.png "Upute za operaciju")
+    ![Upute](../Images/ExecutionInstructionsHR.png "Upute za operaciju")
 
 2. Pročitajte upute, po potrebi uvećajte slike i slijedite smjernice.  
 3. Kada završite, vratite se na zaslon [**Izvedba**](Izvedba.md) putem akcijskog gumba → **Proizvodnja**. 

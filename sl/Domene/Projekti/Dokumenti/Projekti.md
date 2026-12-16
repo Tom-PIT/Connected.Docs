@@ -15,6 +15,7 @@ Za dostop do projektov pojdite na **Projekti / Projekti** v [navigaciji](../../.
 ## Življenjski cikel projekta
 
 Projekt je lahko v enem izmed naslednjih stanj:
+
 - **V obdelavi** — projekt je načrtovan, vendar še ni aktiven
 - **Aktiven** — projekt se izvaja
 - **Zaprt** — projekt je zaključen
@@ -28,6 +29,7 @@ Stran **Projekti** prikazuje vse razpoložljive projekte v obliki kartic.
 ![Seznam projektov](../Images/ProjectsListSL.png "Seznam projektov")
 
 Vsaka kartica projekta prikazuje:
+
 - **Ime projekta**
 - **Kratek opis**
 - **Načrtovano časovno obdobje**
@@ -41,9 +43,9 @@ S klikom na kartico projekta se odpre **pregled projekta**.
 Na levi strani lahko s filtri omejite seznam projektov:
 
 - **Status**
-  - V obdelavi
-  - Aktiven
-  - Zaprt
+    - V obdelavi
+    - Aktiven
+    - Zaprt
 - **Datumi**
 - **Vodja projekta**
 - **Oznake**
@@ -59,6 +61,7 @@ S klikom na projekt se odpre **pregled projekta**, ki ponuja celovit vpogled v s
 ![Pregled projekta](../Images/ProjectsProjectViewSL.png "Pregled projekta")
 
 Pregled projekta je razdeljen na tri glavne dele:
+
 - Pregled projekta in kazalniki
 - Opravila (seznam in zaključena opravila)
 - Opombe in priponke
@@ -68,6 +71,7 @@ Pregled projekta je razdeljen na tri glavne dele:
 Na vrhu pregleda projekta so prikazani ključni kazalniki, ki omogočajo hiter vpogled v stanje izvajanja.
 
 Vsi kazalniki so **klikabilni** in odpirajo dodatne poglede ali podrobnosti:
+
 - **Kumulativni diagram poteka** prikaže vizualni potek opravil skozi čas
 - **Končano delo** prikazuje napredek glede na zaključena opravila
 - **Zamujena opravila** označujejo opravila, ki so prekoračila rok
@@ -84,6 +88,7 @@ Opravila se vedno ustvarjajo **znotraj projekta** in predstavljajo dejansko delo
 ![Opravila projekta](../Images/ProjectsProjectViewSL.png "Pregled opravil projekta")
 
 V tem pogledu lahko uporabniki:
+
 - pregledajo vsa opravila projekta
 - preverijo status in prioriteto opravil
 - odprejo posamezno opravilo
@@ -101,6 +106,7 @@ Kliknite akcijski gumb v pregledu projekta in odprite obrazec **Dodaj opravilo**
 ![Novo opravilo projekta](../Images/ProjectsNewTaskSL.png "Novo opravilo projekta")
 
 Obrazec za ustvarjanje opravila vsebuje:
+
 - **Ime**
 - **Opis**
 - **Status**
@@ -128,6 +134,7 @@ Vsak projekt vključuje razdelek **Opombe**, namenjen komunikaciji in dokumentir
 ![Opombe projekta](../Images/ProjectsNotesSL.png "Opombe projekta")
 
 V tem razdelku lahko uporabniki:
+
 - dodajajo opombe, povezane s projektom
 - označijo opombe kot visoko prioritetne
 - dodajajo priponke in dokumente

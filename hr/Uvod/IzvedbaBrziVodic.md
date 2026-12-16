@@ -14,6 +14,7 @@ Ovaj vodič prikazuje **osnovne korake** za izvođenje proizvodnje na zaslonu **
 ## 1. Odaberite proizvodni nalog
 
 Kad otvorite **Izvedbu**:
+
 - provjerite je li odabrana ispravna organizacijska jedinica
 - odaberite proizvodni nalog i operaciju na kojoj ćete raditi
 
@@ -40,8 +41,8 @@ Pritiskom na **Proizvedi** operacija se **automatski pokreće**, čak i ako ne m
 1. Unesite broj proizvedenih artikala (npr. **1**).
 2. Pritisnite **Proizvedi**.
 3. Sustav ažurira:
-   - proizvedenu količinu
-   - preostalu količinu
+    - proizvedenu količinu
+    - preostalu količinu
 
 ![Izvedba, korak 1](../Domene/Proizvodnja/Images/ExecutionStep1HR.png "Izvedba, korak 1")
 
@@ -57,7 +58,7 @@ Ponovite kad se završi još artikala.
 
 1. Slijedite korake prikazane na zaslonu.
 
-   ![Kontrolni popis kvalitete](../Domene/Kvaliteta/Images/ChecklistExampleExecutionHR.png "Kontrolni popis kvalitete")
+    ![Kontrolni popis kvalitete](../Domene/Kvaliteta/Images/ChecklistExampleExecutionHR.png "Kontrolni popis kvalitete")
 
 2. Dovršite svaki korak. Kad ste gotovi, dodirnite **Završi**.
 3. Ako kontrolni popis treba ponovno ispuniti:
@@ -111,6 +112,7 @@ Dodirnite **Pokreni** → radite → dodirnite **Zaustavi**.
 ### Ručno
 
 Otvorite **Rad**, zatim unesite:
+
 - datum
 - početak i kraj ili trajanje
 - napomene (neobavezno)

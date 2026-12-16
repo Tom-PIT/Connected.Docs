@@ -58,6 +58,7 @@ Razdelek **Upravljanje** se uporablja za nastavitev in vzdrževanje strukture do
 ![Upravljanje Znanja](Images/KnowledgeDomainManagementSL.png "Upravljanje Znanja")
 
 Upravljanje vključuje naslednja konfiguracijska področja:
+
 - **[Imeniki](Upravljanje/Imeniki.md)** – organizacijski vsebniki za članke
 - **[Oznake](Upravljanje/OznakeImenika.md)** – klasifikacija in filtriranje člankov
 

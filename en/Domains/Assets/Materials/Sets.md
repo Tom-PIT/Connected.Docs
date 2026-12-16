@@ -35,16 +35,16 @@ The left sidebar lists parent materials grouped by [**Material type**](../README
 ### Create a set
 
 1. Create the parent material in its category:
-   - Go to **Assets / Materials / Products** and add a new product (for example, **Pine Wood Furniture Set**).
+    - Go to **Assets / Materials / Products** and add a new product (for example, **Pine Wood Furniture Set**).
 2. Open **Assets / Materials / Sets** and select the parent on the left sidebar: **Products → Pine Wood Furniture Set**.
 3. Click the [action button](../../../Common/UI/ActionButton.md) to add components to the set (each component must exist already):
-   - Example components: **Pine Wood Table** (1), **Pine Wood Chair** (4)
+    - Example components: **Pine Wood Table** (1), **Pine Wood Chair** (4)
 
-   ![New set](../Images/SetsNewV2.png "New set")
+    ![New set](../Images/SetsNewV2.png "New set")
 
 4. Save. The **Pine Wood Furniture Set** now references all components with their quantities.
 
-   ![Sets list](../Images/SetsList.png "Sets list")
+    ![Sets list](../Images/SetsList.png "Sets list")
 
 ### Edit a set
 

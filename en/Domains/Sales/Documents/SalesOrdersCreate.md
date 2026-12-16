@@ -24,7 +24,7 @@ Create a new draft sales order using one of the following methods:
 - Directly from the **Sales orders** screen using the [action button](../../../Common/UI/ActionButton.md)
 - From a published [offer](Offers.md), via **Linked documents → + Sales order**. In this case, most fields — such as the customer, delivery information, and detail items — are automatically pre-filled based on the offer.
 
-  ![Create sales order from offer](../Images/SalesOrdersOfferLink.png "Create sales order from offer")
+    ![Create sales order from offer](../Images/SalesOrdersOfferLink.png "Create sales order from offer")
 
 ## Step 2 — Fill in header information
   
@@ -42,7 +42,7 @@ To add a new item:
 
 1. Type or scan a **serial number**, **EAN**, or **material name** into the Details bar (or review them if pre-filled). The system displays **all matching materials and serial numbers**. If multiple matches exist, select the correct one from the list.
 
-   ![Sales order – Add detail](../Images/SalesOrdersNewDetails.png)
+    ![Sales order – Add detail](../Images/SalesOrdersNewDetails.png)
 
 2. Adjust the **Quantity**, **Delivery date**, or other fields as needed.  
 3. Click **Save** to confirm the added details. 
@@ -57,6 +57,7 @@ Saved detail:
 ### Intrastat details
 
 When Intrastat is enabled, additional fields appear in the details section, such as: 
+
 - **Tariff**
 - **Country of origin**
 - **Net weight** 

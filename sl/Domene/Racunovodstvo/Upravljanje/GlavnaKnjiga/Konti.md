@@ -16,6 +16,7 @@ Za dostop do tega zaslona pojdite na **Računovodstvo / Glavna knjiga / Upravlja
 V večini držav EU kontni plan sledi **strukturiranemu in hierarhičnemu modelu**, ki je pogosto definiran ali močno vplivan z nacionalnimi računovodskimi predpisi.
 
 To običajno vključuje:
+
  - Razrede kontov (npr. 1–9), ki predstavljajo visokonivojske finančne kategorije
  - Sintetične (zbirne) konte, uporabljene za strukturo in poročanje
  - Analitične konte, uporabljene za operativna knjiženja
@@ -83,6 +84,7 @@ Nadrejene konte je mogoče razširiti za prikaz podrejenih kontov. Seznam je mog
 ## Dejanja
 
 Kliknite [akcijski gumb](../../../../Skupno/UI/AkcijskiGumb.md) za dostop do razpoložljivih dejanj:
+
 - **Novo**
 - **Uvoz**
 

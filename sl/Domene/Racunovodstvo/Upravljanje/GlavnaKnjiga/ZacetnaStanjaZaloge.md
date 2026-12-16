@@ -18,6 +18,7 @@ Seznam prikazuje po en dokument začetnega stanja na skladišče, v stanju **Osn
 ![Seznam začetnih stanj zaloge](../../Images/StockInitialStatesListSL.png "Seznam začetnih stanj zaloge")
 
 Vsaka vrstica prikazuje:
+
 - **Šifro**
 - **Skladišče**
 - **Datum dokumenta**
@@ -53,7 +54,7 @@ Za ustvarjanje novega začetnega stanja zaloge:
 1. Kliknite [akcijski gumb](../../../../Skupno/UI/AkcijskiGumb.md).
 2. Izberite **Skladišče**.
 
-   ![Izbira skladišča](../../Images/StockInitialStatesWarehouseSL.png "Izbira skladišča")
+    ![Izbira skladišča](../../Images/StockInitialStatesWarehouseSL.png "Izbira skladišča")
 
 3. Kliknite **Ustvari**.
 

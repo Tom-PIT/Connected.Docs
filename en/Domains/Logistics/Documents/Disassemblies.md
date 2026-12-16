@@ -70,19 +70,19 @@ Create a Disassembly to split sets into their parts.
 3. Fill the **Document** section.
 
 4. Add items into the details section. Type or scan a **serial number**, **EAN**, or **material name** into the Details bar.  
-   - The system displays **all matching materials and serial numbers**. If multiple matches exist, select the correct one from the list.
+    - The system displays **all matching materials and serial numbers**. If multiple matches exist, select the correct one from the list.
    
-   ![Disassemblies New Details Multiple](../Images/DisassembliesNewDetailsMultiple.png)
+    ![Disassemblies New Details Multiple](../Images/DisassembliesNewDetailsMultiple.png)
 
-   - Enter the **Quantity** of sets to disassemble.
+    - Enter the **Quantity** of sets to disassemble.
 
     ![Disassemblies New Details Edit](../Images/DisassembliesNewDetailsEdit.png)
 
  
 5. Click **Save** the confirm added details. Repeat step 4 to add more items.
-   - After saving a detail, click the arrow to expand and see the list of parts that will be disassembled, with their calculated quantities. 
+    - After saving a detail, click the arrow to expand and see the list of parts that will be disassembled, with their calculated quantities. 
 
-   ![Disassemblies New Details Saved](../Images/DisassembliesNewDetailsSaved.png)
+    ![Disassemblies New Details Saved](../Images/DisassembliesNewDetailsSaved.png)
 
 6. Click **Publish** to commit the disassembly. The document is available for review in the committed list.
 
@@ -92,6 +92,7 @@ Create a Disassembly to split sets into their parts.
 ### Alternative creation path (from Receives)
 
 If you already published a **[Receive](Receives.md)**, you can create a disassembly directly from it:
+
 - Open the committed Receive.
 - Use **Document connections → + Disassemble**.
 

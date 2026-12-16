@@ -19,6 +19,7 @@ Za omejitev prikazanih podatkov uporabite filtre na levi strani.
 
 ### Tip
 Določa način združevanja podatkov o zastojih:
+
 - **Število** — število zabeleženih zastojev
 - **Trajanje** — skupno trajanje zastojev
 
@@ -52,10 +53,12 @@ Povzetek zastojev prikazuje dva ključna kazalnika:
 | **Povprečno** | Povprečno trajanje posameznega zastoja |
 
 Pod kazalniki je prikazan graf z razvrstitvijo zastojev (npr. električna okvara, mehanska okvara), ki vključuje:
+
 - **Vrednosti** — dejansko trajanje zastojev po razlogih
 - **Kumulativni odstotek** — delež posameznega razloga v skupnem času zastojev
 
 Na dnu strani je podroben seznam, ki prikazuje:
+
 - **naziv klasifikacije zastoja**
 - pripadajoče **trajanje ali število**
 
@@ -64,11 +67,12 @@ Na dnu strani je podroben seznam, ki prikazuje:
 ![Primer povzetka zastojev](../Images/DowntimeSummaryExampleSL.png "Primer povzetka zastojev")
 
 V zgornjem primeru:
+
 - izbran je način **Trajanje**
 - skupni čas zastojev v izbranem obdobju znaša **52 min 13 s**
 - povprečno trajanje posameznega zastoja je **17 min 24 s**
 - zastoji so razdeljeni na tri tipe:
-  - **Čiščenje (Cleaning)** — **25 min 52 s**
-  - **Električna okvara (Electrical Failure)** — **13 min 37 s**
-  - **Okvara stroja (Machine Failure)** — **12 min 42 s**
+    - **Čiščenje (Cleaning)** — **25 min 52 s**
+    - **Električna okvara (Electrical Failure)** — **13 min 37 s**
+    - **Okvara stroja (Machine Failure)** — **12 min 42 s**
 - graf in seznam prikazujeta enako razčlenitev po tipih zastojev (vključno s kumulativnim odstotkom)

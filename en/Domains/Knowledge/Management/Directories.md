@@ -20,12 +20,14 @@ To access this screen, go to **Knowledge / Management / Directories** in the [na
 The list view displays all configured directories.
 
 Each row shows:
+
 - **Directory** – directory name
 - **Links** to manage:
-  - **[Table of contents](TableOfContents.md)**
-  - **[Articles](Articles.md)**
+    - **[Table of contents](TableOfContents.md)**
+    - **[Articles](Articles.md)**
 
 A status indicator appears to the left of each directory name:
+
 - **Blue** – enabled/active directory
 - **Gray** – disabled/inactive directory
 
@@ -80,6 +82,7 @@ These options are accessed via the links shown below each directory in the list.
 Click a directory name to open its edit screen.
 
 From the edit screen you can:
+
 - Modify directory metadata (name, key, description)
 - Enable or disable the directory
 - Update the directory image

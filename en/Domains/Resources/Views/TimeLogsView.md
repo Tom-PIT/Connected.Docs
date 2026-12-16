@@ -28,8 +28,8 @@ On the left sidebar, the following filters and selectors are available:
 
 - **Date range** – Select the period to display (for example, a full month)
 - **Worker** – Select the worker whose time logs are shown  
-  - This selector is visible only to approved users  
-  - Workers see the same screen without the worker selector
+    - This selector is visible only to approved users  
+    - Workers see the same screen without the worker selector
 
 Changing any of these values refreshes the displayed time logs and summary indicators.
 

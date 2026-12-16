@@ -41,11 +41,11 @@ Odredite kako i kada treba izvršiti nalog za održavanje. Dostupna su dva nači
 
 - **Vrijeme** – zakazivanje održavanja za određeni datum ili ponavljajući interval
 
-  ![Nalozi za održavanje, korak 3, vrijeme](../Images/MaintenanceOrdersNewStep3HR.png "Kreiraj nalog za održavanje, korak 3, vrijeme")
+    ![Nalozi za održavanje, korak 3, vrijeme](../Images/MaintenanceOrdersNewStep3HR.png "Kreiraj nalog za održavanje, korak 3, vrijeme")
 
 - **Brojač** – zakazivanje održavanja prema korištenju ili brojačima
 
-  ![Nalozi za održavanje, korak 3, brojač](../Images/MaintenanceOrdersNewStep3CountHR.png "Kreiraj nalog za održavanje, korak 3, brojač")
+    ![Nalozi za održavanje, korak 3, brojač](../Images/MaintenanceOrdersNewStep3CountHR.png "Kreiraj nalog za održavanje, korak 3, brojač")
 
 > [!NOTE]
 > Rasporedi temeljeni na korištenju oslanjaju se na brojače opreme i resursa (npr. komadi, metri, grami, sati). Za konfiguriranje brojača pogledajte [**Radno vrijeme resursa i brojači**](RadnoVrijemeIBrojaci.md).

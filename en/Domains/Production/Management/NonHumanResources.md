@@ -43,7 +43,7 @@ Use the **Search** bar to filter by resource name.
 1. Click the [action button](../../../Common/UI/ActionButton.md) in the bottom-right corner and choose **New** (or a copy option, if available).
 2. Fill in the fields:
 
-   ![Add non-human resource](../Images/NonHumanResourcesNew.png "Add non-human resource")
+    ![Add non-human resource](../Images/NonHumanResourcesNew.png "Add non-human resource")
 
 3. Click **Add** to save the entry.
 

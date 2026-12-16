@@ -22,7 +22,7 @@ You can expand an item row to view the **individual issue documents** that contr
 The list is structured as follows:
 
 - **Item** – material or finished product and total quantity issued  
-  - **Issue document** – individual issue entry  
+    - **Issue document** – individual issue entry  
     - **Source** – warehouse and location where the item was issued from  
     - **Quantity** – quantity issued in that document  
 

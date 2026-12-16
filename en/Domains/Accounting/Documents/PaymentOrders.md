@@ -24,9 +24,9 @@ Available filters:
 * **Document date**
 * **View**
 
-  * Draft
-  * Unpaid
-  * Paid
+    * Draft
+    * Unpaid
+    * Paid
 * **Organization bank account**
 
 Each row shows the document identifier, recipient, date, and amount.
@@ -36,17 +36,17 @@ Payment orders follow a simple lifecycle:
 
 1. **Draft**
 
-   * Payment order is being prepared
-   * Fields can be edited
+    * Payment order is being prepared
+    * Fields can be edited
 
 2. **Unpaid**
 
-   * Payment order has been published
-   * Payment is pending
+    * Payment order has been published
+    * Payment is pending
 
 3. **Paid**
 
-   * Payment has been completed
+    * Payment has been completed
 
 ## Fields
 <details open markdown="1">
@@ -96,7 +96,7 @@ Payment orders follow a simple lifecycle:
 2. Enter the required document, payer, and recipient information
 3. Click **Publish** to move the payment order from *Draft* to *Unpaid*
 
-   ![Payment order – draft](../Images/PaymentOrderNew.png "Payment order – draft")
+    ![Payment order – draft](../Images/PaymentOrderNew.png "Payment order – draft")
 
 ### Edit a payment order
 You can edit a payment order while it is in **Draft** status.
@@ -114,7 +114,7 @@ When a payment order is in **Unpaid** status, it can be marked as paid.
 2. Click **Mark as paid**
 3. The payment order status changes to **Paid**
 
-   ![Payment order – unpaid](../Images/PaymentOrderUnpaid.png "Payment order – unpaid")
+    ![Payment order – unpaid](../Images/PaymentOrderUnpaid.png "Payment order – unpaid")
 
 ## Delete a payment order
 

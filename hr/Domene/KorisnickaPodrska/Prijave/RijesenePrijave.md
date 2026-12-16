@@ -16,6 +16,7 @@ Popis prikazuje sve prijave sa statusom **Riješeno**.
 ![Popis riješenih prijava](../Images/ResolvedTicketsListHR.png "Popis riješenih prijava")
 
 Svaki redak prikazuje:
+
 - broj i predmet prijave
 - datum rješavanja
 - područje kojem prijava pripada
@@ -34,6 +35,7 @@ Riješene prijave mogu se filtrirati pomoću lijevog panela:
 ## Pregled riješene prijave
 
 Otvaranje riješene prijave prikazuje isti detaljni prikaz kao i za aktivne prijave, uključujući:
+
 - podatke o prijavi
 - opis i priloge
 - cijelu povijest komentara
@@ -46,12 +48,14 @@ Većina polja je samo za čitanje. I dalje možete mijenjati odabrana polja (na 
 Iz prikaza prijave ponovno otvorite riješenu prijavu pomoću [gumba radnji](../../../Zajednicko/UI/AkcijskiGumb.md).
 
 Dostupne opcije:
+
 - **Spremi kao Aktivno**
 - **Spremi kao Novi**
 
 ![Opcije ponovnog otvaranja prijave](../Images/TicketsMoveTicketsButtonHR.png "Opcije ponovnog otvaranja prijave")
 
 Kada se prijava ponovno otvori:
+
 - uklanja se s popisa **Riješene prijave**
 - ponovno se pojavljuje na ekranu [**Prijave**](Prijave.md)
 - njezin se status ažurira u skladu s odabirom

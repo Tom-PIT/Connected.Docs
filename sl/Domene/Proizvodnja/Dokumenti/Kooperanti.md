@@ -72,8 +72,8 @@ Tipičen potek dela:
 2. V levi stranski vrstici izberite **Kooperanta** (iz [**Poslovnega imenika**](../../../Skupno/Upravljanje/PoslovniImenik.md)).
 3. Kliknite [akcijski gumb](../../../Skupno/UI/AkcijskiGumb.md).
 4. Izberite eno od razpoložljivih možnosti:
-   - **Ustvari [Dobavnico](../../Prodaja/Dokumenti/Dobavnice.md)**
-   - **Dodaj k obstoječi [Dobavnici](../../Prodaja/Dokumenti/Dobavnice.md)**
+    - **Ustvari [Dobavnico](../../Prodaja/Dokumenti/Dobavnice.md)**
+    - **Dodaj k obstoječi [Dobavnici](../../Prodaja/Dokumenti/Dobavnice.md)**
 
 Po izbiri se nadaljuje standardni tok:
 
@@ -123,5 +123,6 @@ Po zaključku:
 
 - **Povezave dokumentov:**  
   Uporabite razdelke *Povezano / Povezave* na **[Dobavnicah](../../Prodaja/Dokumenti/Dobavnice.md)**, **[Izdajah](../../Logistika/Dokumenti/Izdajnice.md)**, **[Nabavnih nalogih](../../Nabava/Dokumenti/NabavniNalogi.md)** in **[Prevzemih](../../Logistika/Dokumenti/Prevzemi.md)** za pregled celotne verige.
+
 - **Organizacijske enote:**  
   Prepričajte se, da je na nalogu izbrana pravilna **[Organizacijska enota](../Upravljanje/OrganizacijskeEnote.md)**, da delavci po prevzemu vidijo operacijo v pogledu **[Izvedba](Izvedba.md)**.

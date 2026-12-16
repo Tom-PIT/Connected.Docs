@@ -65,9 +65,9 @@ Vzdrževalni nalogi lahko vsebujejo vizualne indikatorje za hiter pregled stanja
 - **Rdeča pika** – Kurativni vzdrževalni nalog
 - **Oznaka zamude** – Označuje, da je nalog v zamudi
 - **Puščice prioritete:**
-  - **Rdeča puščica** navzgor – Visoka prioriteta
-  - **Brez puščice** – Normalna prioriteta
-  - **Modra puščica** navzdol – Nizka prioriteta
+    - **Rdeča puščica** navzgor – Visoka prioriteta
+    - **Brez puščice** – Normalna prioriteta
+    - **Modra puščica** navzdol – Nizka prioriteta
 
 ![Maintenance Orders List Item](../Images/MaintenanceOrdersListItemSL.png "Indikatorji v seznamu vzdrževalnih nalogov")
 
@@ -75,12 +75,12 @@ Vzdrževalni nalogi lahko vsebujejo vizualne indikatorje za hiter pregled stanja
 
 - **Planiran začetek** – Filtriranje nalogov po razponu planiranega začetka
 - **Pogled** – Filtriranje po statusu življenjskega cikla:
-  - **V obdelavi** — Ustvarjen in pripravljen za aktivacijo
-  - **Aktiven** — Trenutno v izvajanju
-  - **Zaprt** — Zaključen vzdrževalni nalog
+    - **V obdelavi** — Ustvarjen in pripravljen za aktivacijo
+    - **Aktiven** — Trenutno v izvajanju
+    - **Zaprt** — Zaključen vzdrževalni nalog
 - **Tip naloga**
-  - **Preventiva** — Planirano preventivno vzdrževanje
-  - **Kurativa** — Korektivno vzdrževanje
+    - **Preventiva** — Planirano preventivno vzdrževanje
+    - **Kurativa** — Korektivno vzdrževanje
 - **Prioriteta**
 - **Organizacijska enota**
 - **Kategorije virov**
@@ -96,12 +96,14 @@ Za ustvarjanje vzdrževalnega naloga uporabite [vodeni čarovnik](VzdrzevalniNal
 Novo ustvarjen vzdrževalni nalog se začne v stanju **V obdelavi**.
 
 V tem stanju je nalog mogoče:
+
 - pregledati
 - urejati (oprema, prioriteta, planirani datumi, proces in verzija)
 - izbrisati
 - pripraviti za izvedbo
 
 Iz tega stanja lahko:
+
 - pregledate operacije
 - pregledate zahtevane vire
 - dodate priloge ali opombe
@@ -122,6 +124,7 @@ Po aktivaciji vzdrževalni nalog preide v stanje **Aktiven**.
 ![Active Maintenance Order](../Images/MaintenanceOrdersNewActiveSL.png "Aktiven vzdrževalni nalog")
 
 Nalog prikazuje:
+
 - opremo in prioriteto
 - planiran začetek in konec
 - proces in verzijo
@@ -167,6 +170,7 @@ Po potrditvi se operacija ponovno aktivira in jo je mogoče ponovno izvesti na z
 
 Ko so vse operacije zaključene, vzdrževalni nalog preide v stanje **Zaprt**.
 Zaprti vzdrževalni nalogi:
+
 - so samo za branje
 - vsebujejo celotno zgodovino izvedbe
 - služijo kot evidenca vzdrževanja za opremo

@@ -42,13 +42,13 @@ Klik na posamezno vrstico odpre predlogo za urejanje.
 1. Kliknite akcijski gumb in izberite **Dodaj predlogo za operacijo**.
 
 2. Izpolnite naslednja polja:
-   - **Šifra**
-   - **Naziv**
-   - **Organizacijska enota**
-   - **Opis**
-   - **Vpliv časa**
-   - **Članek** (neobvezno)
-   - **Oznake**
+    - **Šifra**
+    - **Naziv**
+    - **Organizacijska enota**
+    - **Opis**
+    - **Vpliv časa**
+    - **Članek** (neobvezno)
+    - **Oznake**
 
 ![Nova predloga za operacijo](../Images/ProtocolOperationInstanceTemplateNewSL.png "Nova predloga za operacijo")
 
@@ -58,12 +58,12 @@ Klik na posamezno vrstico odpre predlogo za urejanje.
 
 1. Kliknite obstoječo predlogo v seznamu.
 2. Po potrebi posodobite:
-   - Naziv
-   - Organizacijsko enoto
-   - Opis
-   - Vpliv časa
-   - Članek
-   - Oznake
+    - Naziv
+    - Organizacijsko enoto
+    - Opis
+    - Vpliv časa
+    - Članek
+    - Oznake
 3. Kliknite **Shrani**, da uveljavite spremembe.
 
 ## Uporaba predlog pri ustvarjanju operacij

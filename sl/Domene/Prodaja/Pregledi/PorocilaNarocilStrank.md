@@ -29,6 +29,7 @@ Poročilo je hierarhično organizirano:
 - Vsaka vrstica sredstva združuje podatke iz vseh ustreznih [**Naročil strank**](../Dokumenti/NarocilaStrank.md)
 
 Za vsako sredstvo so prikazani:
+
 - Naročena **količina**  
 - **Povprečna cena**  
 - **Skupna cena**, vključno z neto vrednostjo in davkom  
@@ -50,9 +51,9 @@ Filtre je mogoče kombinirati za natančno analizo specifičnih naročilnih scen
 - **Količina** predstavlja skupno naročeno količino sredstva  
 - **Povprečna cena** je izračunana na podlagi vseh naročil istega sredstva za stranko  
 - **Skupna vrednost** vključuje:
-  - Neto vrednost  
-  - Znesek davka  
-  - Končno skupno vrednost  
+    - Neto vrednost  
+    - Znesek davka  
+    - Končno skupno vrednost  
 
 Vsi zneski temeljijo na podatkih iz [**Naročil strank**](../Dokumenti/NarocilaStrank.md), vključenih glede na izbrane filtre.
 

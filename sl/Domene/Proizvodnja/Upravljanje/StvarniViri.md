@@ -43,7 +43,7 @@ Za filtriranje po imenu vira uporabite iskalno polje **Iskanje**.
 1. Kliknite [akcijski gumb](../../../Skupno/UI/AkcijskiGumb.md) v spodnjem desnem kotu in izberite **Nov** (ali možnost kopiranja, če je na voljo).
 2. Izpolnite polja:
 
-   ![Dodaj stvarni vir](../Images/NonHumanResourcesNewSL.png "Dodaj stvarni vir")
+    ![Dodaj stvarni vir](../Images/NonHumanResourcesNewSL.png "Dodaj stvarni vir")
 
 3. Kliknite **Dodaj**, da shranite vnos.
 

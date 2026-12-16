@@ -17,11 +17,11 @@ Sales orders are one of the core steps in the sales chain:
 1. A quotation is prepared in an **[Offer](Offers.md)**.  
 2. When the customer confirms the offer, a **Sales order** is created from the offer (via [**Linked documents**](Offers.md#linked-documents)).  
 3. The sales order triggers downstream operational processes:
-   - [**Delivery notes**](DeliveryNotes.md)
-   - [**Production orders**](../../Production/Documents/ProductionOrders.md)
-   - [**Maintenance orders**](../../Maintenance/Documents/MaintenanceOrders.md)
-   - [**Supply orders**](../../Supply/Documents/SupplyOrders.md)
-   - [**Issued invoices**](IssuedInvoices.md)
+    - [**Delivery notes**](DeliveryNotes.md)
+    - [**Production orders**](../../Production/Documents/ProductionOrders.md)
+    - [**Maintenance orders**](../../Maintenance/Documents/MaintenanceOrders.md)
+    - [**Supply orders**](../../Supply/Documents/SupplyOrders.md)
+    - [**Issued invoices**](IssuedInvoices.md)
 
 Once the sales order is fulfilled and invoiced, it moves toward completion.
 
@@ -183,15 +183,15 @@ You can create production orders for the products of a sales order. Each product
 
 1. Open the sales order and click **+ Production order** in the Linked documents section. The dialog lists the products of the sales order with their quantities.
 
-   ![Production order dialog](../Images/SalesOrderProductionOrderList.png "Production order dialog")
+    ![Production order dialog](../Images/SalesOrderProductionOrderList.png "Production order dialog")
 
 2. Tick a product, or click its name. Step 1, **Select process**, opens. Each card shows the process code and name, the version and its creation date. Select the version and click **Next**.
 
-   ![Select process](../Images/SalesOrderProductionOrderProcess.png "Select process")
+    ![Select process](../Images/SalesOrderProductionOrderProcess.png "Select process")
 
 3. Step 2, **Provide additional information**, sets the **Production order mode** (for example **Standard**), the **Deadline date** and the **Planned start date**. The **Planned end** is calculated from them. Click **Finish**.
 
-   ![Provide additional information](../Images/SalesOrderProductionOrderDetails.png "Provide additional information")
+    ![Provide additional information](../Images/SalesOrderProductionOrderDetails.png "Provide additional information")
 
 4. The list opens again, with the product you configured ticked.
 5. Click **Create production orders**. You can create production orders for all products, or only for the ticked products.

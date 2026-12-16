@@ -54,10 +54,10 @@ Za dodavanje nove zadane vrijednosti:
 
 1. Kliknite [gumb radnji](../../../../Zajednicko/UI/AkcijskiGumb.md) za stvaranje novog unosa.
 2. Unesite:
-   * **Oznaku**
-   * **Ime**
-   * **Smjer knjiženja**
-   * **Konto**
+    * **Oznaku**
+    * **Ime**
+    * **Smjer knjiženja**
+    * **Konto**
 3. Kliknite **Dodaj** za spremanje zadane vrijednosti ili **Poništi** za odbacivanje unosa.
 
 ![Zadana konta – novi unos](../../Images/ZadanaKontaNovoHR.png "Zadana konta – novi unos")

@@ -62,6 +62,7 @@ Izbornik u gornjem desnom kutu omogućuje sljedeću radnju:
 2. Ispunite potrebna polja.
 
     ![Dodavanje unosa](../Images/InputsNewHR.png "Dodavanje unosa")
+
 3. Kliknite **Dodaj**.
 
 ## Uređivanje unosa

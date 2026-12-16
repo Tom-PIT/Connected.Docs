@@ -51,11 +51,13 @@ This includes:
 
 ### Incompliant  
 Shows defective pieces relative to total produced:
+
 - **Count** – defective / produced  
 - **Percentage** – defect rate
 
 ### Production  
 Shows production progress for the current operation:
+
 - **Produced / Planned**  
 - **Percentage completed**
 

@@ -8,6 +8,7 @@
 Measure units are how you count or measure items (for example: piece, kilogram, meter, liter). They make quantities consistent across documents, stock, and calculations and control rounding/formatting (for example, 2 pcs, 1.75 kg, 3.000 m) across all domains.
 
 Examples:
+
 - Finished products: Chairs in pieces (pcs), no decimals
 - Raw materials: Paint in liters with 2 decimals (for example, 1.25 L)
 - Components: Cable in meters with 3 decimals (for example, 12.375 m)
@@ -33,6 +34,7 @@ To open the list, go to **Management / Measure units** in one of the following d
 The user interface contains a list of measure units. If no record exists yet, the list is empty.
 
 Each record includes a status indicator to the left of its name:
+
 - **Blue** indicates the measure unit is active
 - **Gray** indicates the measure unit is inactive
 

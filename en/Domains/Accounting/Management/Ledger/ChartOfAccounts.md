@@ -16,6 +16,7 @@ To access this screen, go to **Accounting / Ledger / Management / Chart of accou
 In most EU countries, the chart of accounts follows a **structured and hierarchical model**, often defined or strongly influenced by national accounting regulations.
 
 This typically includes:
+
  - Account classes (for example 1–9) representing high-level financial categories
  - Synthetic (grouping) accounts used for structure and reporting
  - Analytical accounts used for operational postings
@@ -84,6 +85,7 @@ Synthetic accounts are typically defined by national accounting frameworks and d
 ## Actions
 
 Click the [action button](../../../../Common/UI/ActionButton.md) to access available actions:
+
 - **New**
 - **Import**
 

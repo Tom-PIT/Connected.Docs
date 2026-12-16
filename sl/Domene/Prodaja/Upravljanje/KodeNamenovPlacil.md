@@ -20,6 +20,7 @@ Za dostop do tega zaslona pojdite na **Prodaja / Upravljanje / Kode namenov plaÄ
 Seznam prikazuje vse definirane kode namenov plaÄil.
 
 Vsaka vrstica vsebuje:
+
 - **Kodo**
 - **Naziv**
 

@@ -42,9 +42,9 @@ Na voljo so naslednji filtri:
 - **Datum izdaje**
 - **Datum dobave**
 - **Pogled**
-  - Osnutek
-  - Na voljo
-  - Zaključeno
+    - Osnutek
+    - Na voljo
+    - Zaključeno
 - **Podjetje**
 - **Način plačila**
 
@@ -66,6 +66,7 @@ Do neusklajenosti pride, kadar znesek v glavi dokumenta ne ustreza vsoti postavk
 To se lahko zgodi, kadar je DDV vključen ali izključen nepravilno ali so zneski vneseni previsoko ali prenizko.
 
 Za odpravo:
+
 - z uporabo menija dokument **Vrnete v osnutek** in prilagodite glavo ali postavke (priporočeno),
 - pri dokumentu v stanju *Na voljo* je mogoče urejati samo razdelek **Postavke**.
 

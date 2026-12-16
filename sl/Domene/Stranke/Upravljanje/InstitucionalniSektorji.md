@@ -18,6 +18,7 @@ Za dostop do tega zaslona pojdite na **Stranke / Upravljanje / Institucionalni s
 Seznam prikazuje vse definirane institucionalne sektorje v sistemu.
 
 Značilnosti seznama:
+
 - prikaz **Šifre** in **Naziva** sektorja,
 - možnost **iskanja** za hitro filtriranje,
 - klik na vrstico odpre sektor v načinu urejanja.
@@ -42,8 +43,8 @@ Naslednja dejanja so na voljo prek [akcijskega gumba](../../../Skupno/UI/Akcijsk
 
 1. Kliknite [akcijski gumb](../../../Skupno/UI/AkcijskiGumb.md) in izberite **Nov**.
 2. Vnesite:
-   - **Šifra** – kratka oznaka (npr. `JAV`)
-   - **Naziv** – polni naziv sektorja (npr. *Javna uprava*)
+    - **Šifra** – kratka oznaka (npr. `JAV`)
+    - **Naziv** – polni naziv sektorja (npr. *Javna uprava*)
 3. Kliknite **DODAJ** za shranjevanje.
 
 ![Dodaj institucionalni sektor](../Images/InstitutionalSectorsNewSL.png)

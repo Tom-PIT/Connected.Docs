@@ -45,14 +45,14 @@ Use the **Search** bar to filter by resource name.
 1. Click the [action button](../../../Common/UI/ActionButton.md) in the bottom-right corner and choose **New** (or a copy option, if available).
 2. Fill in the fields:
 
-   - **Type** – Competence, Job position, or Resource  
-   - **Resource** – The specific item for the chosen type  
-   - **Calculation type** – How time should be calculated (for example, Dynamic)  
-   - **Quantity** – Planned duration (d / h / min / s / ms)  
-   - **Tags** – (Optional) classification tags  
-   - **Optional** – Enable if the resource is not mandatory
+    - **Type** – Competence, Job position, or Resource  
+    - **Resource** – The specific item for the chosen type  
+    - **Calculation type** – How time should be calculated (for example, Dynamic)  
+    - **Quantity** – Planned duration (d / h / min / s / ms)  
+    - **Tags** – (Optional) classification tags  
+    - **Optional** – Enable if the resource is not mandatory
 
-   ![Add human resource](../Images/HumanResourcesNew.png "Add human resource")
+    ![Add human resource](../Images/HumanResourcesNew.png "Add human resource")
 
 3. Click **Add** to save the entry.
 

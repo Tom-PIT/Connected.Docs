@@ -36,8 +36,8 @@ S pritiskom na **Proizvedi** se operacija **samodejno zažene**, tudi če ne spr
 1. Vnesite število proizvedenih kosov (npr. **1**).  
 2. Pritisnite **Proizvedi**.  
 3. Sistem posodobi:  
-   - proizvedeno količino  
-   - preostalo količino  
+    - proizvedeno količino  
+    - preostalo količino  
 
 ![Korak izvedbe 1](Images/ExecutionStep1SL.png)
 
@@ -53,13 +53,13 @@ Postopek ponovite vsakič, ko dokončate nove kose.
 
 1. Sledite korakom, prikazanim na zaslonu.  
 
-   ![Kontrolna lista kakovosti](Images/ExecutionStep1ChecklistSL.png "Kontrolna lista kakovosti")
+    ![Kontrolna lista kakovosti](Images/ExecutionStep1ChecklistSL.png "Kontrolna lista kakovosti")
 
 2. Dokončajte vse korake in pritisnite **Konec**.  
 3. Če morate kontrolno listo ponoviti:
-   1. Odprite akcijski meni z [akcijskim gumbom](../Skupno/UI/AkcijskiGumb.md).
-   2. Vstopite v razdelek **[Kakovost](../Domene/Proizvodnja/Dokumenti/Kvaliteta.md)**.
-   3. Pri želeni kontrolni listi pritisnite **Ponovi**.
+    1. Odprite akcijski meni z [akcijskim gumbom](../Skupno/UI/AkcijskiGumb.md).
+    2. Vstopite v razdelek **[Kakovost](../Domene/Proizvodnja/Dokumenti/Kvaliteta.md)**.
+    3. Pri želeni kontrolni listi pritisnite **Ponovi**.
 
 > [!NOTE]
 > Operacije ni mogoče ustaviti, če obvezna kontrolna lista ni dokončana.
@@ -105,6 +105,7 @@ Pritisnite **Začni** → delajte → pritisnite **Ustavi**.
 
 ### Ročno:
 Odprite **Delo** in vnesite:  
+
 - datum  
 - začetek/konec ali trajanje  
 - opis (neobvezno)  

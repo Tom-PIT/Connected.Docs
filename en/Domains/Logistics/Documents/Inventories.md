@@ -21,8 +21,8 @@ You can filter the list using the left sidebar, which includes:
 
 - **Document dates**
 - **View**  
-  - *Drafts* — documents created but not yet published  
-  - *Committed* — published inventory adjustments
+    - *Drafts* — documents created but not yet published  
+    - *Committed* — published inventory adjustments
 - **Author**
 - **Warehouse**
 
@@ -73,20 +73,20 @@ Click the action button to create a new inventory document.
 
 2. Select a warehouse and location. The system automatically loads all materials recorded at that location. 
 
-   ![InventoryNew](../Images/InventoryNew.png "New inventory document")
+    ![InventoryNew](../Images/InventoryNew.png "New inventory document")
 
 
 3. The **Summary** section displays the current inventory status:
 
-   - **Non allocated** — materials that have not yet been counted
-   - **Missing** — materials where the actual quantity is lower than the theoretical quantity
-   - **Excess** — materials where the actual quantity is higher than the theoretical quantity
+    - **Non allocated** — materials that have not yet been counted
+    - **Missing** — materials where the actual quantity is lower than the theoretical quantity
+    - **Excess** — materials where the actual quantity is higher than the theoretical quantity
 
 4. In the **Details** section, the **Actual** column shows **0** by default. Edit the values in this column to reflect the real number found physically at the location. When an actual value is lower or higher than the theoretical value, it will be reflected in the **Missing** and **Excess** sections of the **Summary**.
 
-   ![InventoryEdit](../Images/InventoryEdits.png)
+    ![InventoryEdit](../Images/InventoryEdits.png)
 
-   The **Theoretical** quantity is read-only. Only the **Actual** quantity can be edited.
+    The **Theoretical** quantity is read-only. Only the **Actual** quantity can be edited.
 
 5. Once all materials have been checked and actual values are entered, the **Non allocated** section of the **Summary** will turn green and show **0**.
 

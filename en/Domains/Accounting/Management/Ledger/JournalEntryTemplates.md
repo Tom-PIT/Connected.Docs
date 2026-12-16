@@ -67,8 +67,8 @@ To add a new journal entry template:
 2. Select a **Document type**
 3. Enter:
 
-   * **Code**
-   * **Name**
+    * **Code**
+    * **Name**
 4. Click **Add** to save the template or **Cancel** to discard the entry
 
 ![Journal entry templates – new](../../Images/JournalEntryTemplatesNew.png "Journal entry templates – new")
@@ -106,11 +106,11 @@ To add a new detail line to a journal entry template:
 1. Click **Add new journal entry template detail**
 2. Enter:
 
-   * **Code**
-   * **Account**
-   * **Posting direction**
-   * **Ordinal**
-   * **Description**
+    * **Code**
+    * **Account**
+    * **Posting direction**
+    * **Ordinal**
+    * **Description**
 3. Click **Add** to save the detail or **Cancel** to discard the entry
 
 ![Journal entry template details – new](../../Images/JournalEntryTemplatesDetailsNew.png "Journal entry template details – new")

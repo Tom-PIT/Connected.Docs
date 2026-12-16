@@ -6,6 +6,7 @@
 # Prevzemi
 
 Dokument **Prevzem** se uporablja za evidentiranje prihoda materialov v skladišče. Ko blago fizično prispe od dobavitelja ali iz druge lokacije, ustvarite prevzemni dokument, s katerim ga zabeležite v sistemu. Primeri prevzemov vključujejo:
+
 - [**Izdelke**](../../Sredstva/Materiali/Izdelki.md)  
 - [**Polizdelke**](../../Sredstva/Materiali/Polizdelki.md)  
 - [**Repro materiale**](../../Sredstva/Materiali/ReproMateriali.md)  
@@ -24,8 +25,8 @@ Stran **Prevzemi** prikazuje vse prevzemne dokumente. Dokument lahko poiščete 
 
 - **Datumi dokumentov**
 - **Pogled:**  
-  - *Osnutki* — dokumenti, ki še niso objavljeni  
-  - *Potrjeni* — dokončni in zaklenjeni dokumenti
+    - *Osnutki* — dokumenti, ki še niso objavljeni  
+    - *Potrjeni* — dokončni in zaklenjeni dokumenti
 - **Avtor**
 - **Skladišče**
 
@@ -109,15 +110,15 @@ Postopek ustvarjanja novega prevzema:
 
 1. Kliknite [akcijski gumb](../../../Skupno/UI/AkcijskiGumb.md) in izberite **Dobavitelja**.
 
-   ![Prevzemni dokument](../Images/ReceiveDocumentSL.png "Prevzemni dokument")
+    ![Prevzemni dokument](../Images/ReceiveDocumentSL.png "Prevzemni dokument")
 
 2. Skenirajte ali ročno vnesite **EAN šifro pakiranja**.
-   - Sistem prikaže **vse ujemajoče materiale in serijske številke**.
+    - Sistem prikaže **vse ujemajoče materiale in serijske številke**.
 3. Sistem samodejno pridobi podatke o pakiranju in izpolni ustrezna polja v razdelku **Postavke**.
 
-   ![Podrobnosti prevzema](../Images/ReceiveDocumentDetailsSL.png "Podrobnosti prevzema")
+    ![Podrobnosti prevzema](../Images/ReceiveDocumentDetailsSL.png "Podrobnosti prevzema")
 
-   Za informacije o delu s postavkami dokumenta glejte [**Postavke dokumenta**](../../../Skupno/Koncepti/PostavkeDokumenta.md).
+    Za informacije o delu s postavkami dokumenta glejte [**Postavke dokumenta**](../../../Skupno/Koncepti/PostavkeDokumenta.md).
 
 4. Po potrebi prilagodite količine, skladiščne lokacije ali druge vrednosti.
 5. Kliknite **Shrani**, da shranite postavko. Po potrebi dodajte nove postavke (ponovite od koraka 2).

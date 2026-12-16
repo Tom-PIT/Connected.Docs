@@ -24,6 +24,7 @@ The list view displays all recorded banks, including their **name**, **BIC**, an
 ![Banks](../Images/Banks.png "Banks list")
 
 Each record includes a status indicator to the left of its name:
+
 - **Blue** indicates the bank is active
 - **Gray** indicates the bank is inactive
 
@@ -44,6 +45,7 @@ You can use the **Search** bar to quickly filter payment methods by their code o
 ### Add a new bank
 
 To create a new bank entry, follow these steps:
+
 1. Click the [Action Button](../../Common/UI/ActionButton.md) to open the form to add a new bank entry.
 
 2. Fill in all required fields. Optional fields can be completed if relevant.

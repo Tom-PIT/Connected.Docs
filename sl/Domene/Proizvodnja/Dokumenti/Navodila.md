@@ -14,7 +14,7 @@ Aktivnost **Navodila** prikazuje članke iz baze znanja, povezane s trenutno ope
 
 1. Odprite stran **Navodila** prek [**menija aktivnosti v Izvedbi**](Izvedba.md#akcijski-meni-in-aktivnosti).
 
-   ![Navodila operacije](../Images/ExecutionInstructionsSL.png "Navodila operacije")
+    ![Navodila operacije](../Images/ExecutionInstructionsSL.png "Navodila operacije")
 
 2. Preberite vsebino, povečajte slike in sledite navodilom.  
 3. Ko končate, se vrnite na zaslon [**Izvedba**](Izvedba.md) prek akcijskega gumba → **Proizvedeno**.

@@ -32,6 +32,7 @@ Seznam opominov omogoča pregled vseh dokumentov, razdeljenih v skupini:
 ![Seznam opominov](../Images/OverdueRemindersListSL.png "Seznam opominov")
 
 Filtri na levi strani omogočajo omejevanje seznama po:
+
 - **Datumih dokumentov**
 - **Statusu**
 - **Stranki**
@@ -71,23 +72,23 @@ Filtri na levi strani omogočajo omejevanje seznama po:
 
 1. Uporabite [akcijski gumb](../../../Skupno/UI/AkcijskiGumb.md) za ustvarjanje novega opomina v statusu osnutka.
 
-   ![Nov opomin](../Images/OverdueRemindersNewSL.png "Nov opomin")
+    ![Nov opomin](../Images/OverdueRemindersNewSL.png "Nov opomin")
 
 2. Izpolnite polja **Stranka**, **Datum dokumenta** in po potrebi **Strošek opomina**.
 
 3. V razdelku **Postavke** dodajte zapadle postavke:
-   - Kliknite **Dodaj postavko**.
-   - Izberite zapadli **[izdani račun](IzdaniRacuni.md)**.
-   - Sistem samodejno vnese **odprti znesek** in upošteva morebiten strošek opomina.
-   - Po potrebi ročno vnesite **Obresti**.
+    - Kliknite **Dodaj postavko**.
+    - Izberite zapadli **[izdani račun](IzdaniRacuni.md)**.
+    - Sistem samodejno vnese **odprti znesek** in upošteva morebiten strošek opomina.
+    - Po potrebi ročno vnesite **Obresti**.
 
-   ![Dodaj postavko opomina](../Images/OverdueRemindersAddDetailSL.png "Dodaj postavko opomina")
+    ![Dodaj postavko opomina](../Images/OverdueRemindersAddDetailSL.png "Dodaj postavko opomina")
 
-   Za informacije o delu s postavkami dokumenta glejte [**Postavke dokumenta**](../../../Skupno/Koncepti/PostavkeDokumenta.md).
+    Za informacije o delu s postavkami dokumenta glejte [**Postavke dokumenta**](../../../Skupno/Koncepti/PostavkeDokumenta.md).
 
 4. Kliknite **Shrani**, da potrdite dodano postavko. Postopek ponovite za dodajanje več postavk.
 
-   ![Shranjena postavka opomina](../Images/OverdueRemindersNewDetailsSavedSL.png "Shranjena postavka opomina")
+    ![Shranjena postavka opomina](../Images/OverdueRemindersNewDetailsSavedSL.png "Shranjena postavka opomina")
 
 5. Ko je opomin pripravljen, kliknite **Objavi** na vrhu strani.
 

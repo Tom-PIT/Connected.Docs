@@ -100,10 +100,10 @@ Primeri:
 3. Kliknite [akcijski gumb](../Skupno/UI/AkcijskiGumb.md) za ustvarjanje novega članka.
 4. Vnesite:
 
-   * Naslov
-   * Ključ
-   * Vsebino
-   * Po želji:
+    * Naslov
+    * Ključ
+    * Vsebino
+    * Po želji:
 
      * Dodajte priponke.
      * Omogočite komentarje.
@@ -186,25 +186,25 @@ Proizvodno podjetje želi centralizirati dokumentacijo za delo v proizvodnji.
 
 1. Ustvarite oznake:
 
-   * Montaža
-   * Pakiranje
-   * Vzdrževanje
+    * Montaža
+    * Pakiranje
+    * Vzdrževanje
 
 2. Ustvarite imenik:
 
-   * Delovna navodila
+    * Delovna navodila
 
 3. Ustvarite članke:
 
-   * Sestavljanje okvirja mize
-   * Postopek pakiranja
-   * Dnevni pregled opreme
+    * Sestavljanje okvirja mize
+    * Postopek pakiranja
+    * Dnevni pregled opreme
 
 4. Zgradite kazalo:
 
-   * Montaža
-   * Pakiranje
-   * Vzdrževanje
+    * Montaža
+    * Pakiranje
+    * Vzdrževanje
 
 5. Preglejte imenik v bazi znanja.
 

@@ -16,6 +16,7 @@ To access this screen, go to **Customers / Management / Institutional sectors** 
 The list view displays all defined institutional sectors.
 
 Features of the list view:
+
 - Displays the **Code** and **Name** of each sector
 - Supports **search** for quick filtering
 - Clicking a row opens the sector in edit mode
@@ -32,6 +33,7 @@ Features of the list view:
 ## Actions
 
 The following actions are available via the [action button](../../../Common/UI/ActionButton.md):
+
 - **New** – Create a new institutional sector.
 - **Import** – Bulk import institutional sectors from a CSV spreadsheet file.
 
@@ -39,8 +41,8 @@ The following actions are available via the [action button](../../../Common/UI/A
 
 1. Click the [action button](../../../Common/UI/ActionButton.md) and select **New**.
 2. Enter:
-   - **Code** – a short identifier (for example `NPO`)
-   - **Name** – the full sector name (for example *Non-profit organization*)
+    - **Code** – a short identifier (for example `NPO`)
+    - **Name** – the full sector name (for example *Non-profit organization*)
 3. Click **ADD** to save.
 
 ![Add institutional sector](../Images/InstitutionalSectorsNew.png)

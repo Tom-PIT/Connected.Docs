@@ -37,9 +37,9 @@ Dokument tijekom svog životnog ciklusa prolazi kroz sljedeća stanja:
 * **Nacrt** – Dokument još nije objavljen. Sva polja mogu se uređivati.
 * **Obrađen** – Dokument je obrađen te ga više nije moguće obrisati niti slobodno uređivati.
 
-  * **Dostupno** – Dokument je spreman za daljnju obradu.
-  * **U tijeku je dovršavanje** – Dokument je djelomično obrađen.
-  * **Dovršen** – Sve aktivnosti povezane s dokumentom su završene.
+    * **Dostupno** – Dokument je spreman za daljnju obradu.
+    * **U tijeku je dovršavanje** – Dokument je djelomično obrađen.
+    * **Dovršen** – Sve aktivnosti povezane s dokumentom su završene.
 
 ### Pregled popisa
 
@@ -128,27 +128,27 @@ Primjer popisa **Dovršenih** ponuda:
 
 2. Ispunite polja **Kupac**, **Datum isteka valjanosti** i **Rabat** (nije obavezno).
 
-   ![Nova ponuda](../Images/OfferNewTopHR.png)
+    ![Nova ponuda](../Images/OfferNewTopHR.png)
 
 3. Dodajte stavke u odjeljak **Stavke**. Upišite ili skenirajte **serijski broj**, **EAN** ili **naziv robe**.
 
-   * Sustav prikazuje sve odgovarajuće robe i serijske brojeve. Ako postoji više rezultata, odaberite odgovarajući.
+    * Sustav prikazuje sve odgovarajuće robe i serijske brojeve. Ako postoji više rezultata, odaberite odgovarajući.
 
-   ![Dodavanje stavke](../Images/OfferNewDetailsHR.png)
+    ![Dodavanje stavke](../Images/OfferNewDetailsHR.png)
 
 4. Kliknite **Spremi** kako biste potvrdili dodavanje stavke. Ponovite prethodni korak za dodavanje novih stavki.
 
-   ![Spremljena stavka](../Images/OfferNewDetailsSavedHR.png)
+    ![Spremljena stavka](../Images/OfferNewDetailsSavedHR.png)
 
-   Za više informacija pogledajte [**Stavke dokumenta**](../../../Zajednicko/Koncepti/Stavke.md).
+    Za više informacija pogledajte [**Stavke dokumenta**](../../../Zajednicko/Koncepti/Stavke.md).
 
 5. Odaberite [**Način plaćanja**](../Upravljanje/NaciniPlacanja.md).
 
-   ![Načini plaćanja](../Images/OfferNewBottomHR.png)
+    ![Načini plaćanja](../Images/OfferNewBottomHR.png)
 
 6. Kada je dokument spreman, kliknite **Objavi** na vrhu stranice.
 
-   ![Dostupne ponude](../Images/OfferListAvailableHR.png)
+    ![Dostupne ponude](../Images/OfferListAvailableHR.png)
 
 > [!NOTE]
 > Klikom na **Objavi** dokument prelazi iz stanja **Nacrt** u stanje **Obrađen**, odnosno **Dostupno**.

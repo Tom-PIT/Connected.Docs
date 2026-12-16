@@ -32,10 +32,10 @@ Prikaz popisa prikazuje sva osnovna sredstva.
 Dostupni filtri:
 
 * **Pogled**
-  * Nacrt
-  * Još nije u upotrebi
-  * Aktiviran
-  * Amortiziran
+    * Nacrt
+    * Još nije u upotrebi
+    * Aktiviran
+    * Amortiziran
 
 Trenutno stanje svakog sredstva odražava njegovu fazu u životnom ciklusu.
 

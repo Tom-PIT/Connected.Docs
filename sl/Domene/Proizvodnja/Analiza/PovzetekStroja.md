@@ -51,11 +51,13 @@ Prikaz vključuje:
 
 ### Slabi kosi  
 Prikaz neustreznih kosov glede na celotno proizvodnjo:
+
 - **Količina** – slabi / proizvedeni  
 - **Odstotek** – delež slabih kosov
 
 ### Proizvodnja  
 Prikaz napredka proizvodnje za trenutno operacijo:
+
 - **Proizvedeno / Planirano**  
 - **Odstotek dokončanosti**
 

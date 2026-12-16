@@ -29,6 +29,7 @@ The report is organized hierarchically:
 - Each asset row aggregates data from all relevant [**Sales orders**](../Documents/SalesOrders.md)
 
 For each asset, the report shows:
+
 - Ordered **quantity**
 - **Average price**
 - **Total cost**, including net value and tax
@@ -50,9 +51,9 @@ Filters can be combined to focus on very specific ordering scenarios.
 - **Quantity** represents the total ordered quantity for the asset
 - **Average price** is calculated across all identical assets sold to the customer
 - **Total cost** shows:
-  - Net price
-  - Tax amount
-  - Final total value
+    - Net price
+    - Tax amount
+    - Final total value
 
 All amounts are calculated based on the [**Sales orders**](../Documents/SalesOrders.md) included by the selected filters.
 

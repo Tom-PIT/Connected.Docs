@@ -25,6 +25,7 @@ V praksi se ta zaslon uporablja ob zaključku davčnega obdobja (običajno mese�
 - izvoz poročil (PDF ali XML) za oddajo davčnim organom.
 
 Prikazani zneski predstavljajo **neto pozicijo DDV** za izbrano obdobje:
+
 - DDV, obračunan na prodaji  
 - zmanjšan za odbitni DDV pri nabavah
 
@@ -43,11 +44,13 @@ Na vrhu odprtega dokumenta obračuna DDV so na voljo hitra dejanja za poročila.
 ![Poročila obračuna DDV](../Images/TaxReturnsReportsSL.png)
 
 Na voljo so naslednji izvozi:
+
 - **Davčna knjiga izdanih računov**
 - **Davčna knjiga prejetih računov**
 - **Rekapitulacijsko poročilo** (PDF / XML)
 
 Ti izvozi se običajno uporabljajo za:
+
 - notranji pregled,
 - arhiviranje,
 - oddajo davčnim organom.

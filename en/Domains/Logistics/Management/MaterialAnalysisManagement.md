@@ -22,6 +22,7 @@ The list shows all defined analyses with their Type, Material, and Enabled statu
 ![Material Analysis Management List](../Images/MaterialAnalysisManagementList.png "Material Analysis Management List")
 
 Each record includes a status indicator to the left of its name:
+
 - **Blue** indicates the analysis is active
 - **Gray** indicates the analysis is inactive
 
@@ -40,15 +41,15 @@ Each record includes a status indicator to the left of its name:
 
 1. Click the [action button](../../../Common/UI/ActionButton.md) to add a new analysis.
 
-   ![Material Analysis Management New](../Images/MaterialAnalysisManagementNew.png "New Material Analysis")
+    ![Material Analysis Management New](../Images/MaterialAnalysisManagementNew.png "New Material Analysis")
 
 2. Fill in the form:
-   - **Type** – choose the analysis category.
-   - **Material** – select the target material.
-   - **Check type** – select **Default check** or **Checklist**.
-   - **Instructions** – for **Default check**, describe how to execute and evaluate the analysis.
-   - **Checklist** – for **Checklist**, select the checklist to use. This field replaces **Instructions**.
-   - **Enabled** – leave checked to make it available immediately.
+    - **Type** – choose the analysis category.
+    - **Material** – select the target material.
+    - **Check type** – select **Default check** or **Checklist**.
+    - **Instructions** – for **Default check**, describe how to execute and evaluate the analysis.
+    - **Checklist** – for **Checklist**, select the checklist to use. This field replaces **Instructions**.
+    - **Enabled** – leave checked to make it available immediately.
 
 3. Click **Add** to save or **Cancel** to return to the list.
 

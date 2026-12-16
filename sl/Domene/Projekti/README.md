@@ -33,6 +33,7 @@ Domena je organizirana v več funkcionalnih sklopov:
 Zaslon [**Projekti**](Dokumenti/Projekti.md) je osrednje mesto, kjer se projekti pregledujejo in upravljajo.
 
 Vsak projekt običajno predstavlja **ciljno usmerjeno pobudo** z:
+
 - opredeljenim obsegom
 - časovnico
 - dodeljenimi udeleženci
@@ -47,6 +48,7 @@ Projekti delujejo kot organizacijski sloj, ki združuje opravila, uporabnike in 
 Zaslon [**Opravila**](Dokumenti/Opravila.md) se osredotoča na **izvedbeni nivo** projektnega dela.
 
 Opravila predstavljajo posamezne enote dela, ki:
+
 - so dodeljene uporabnikom ali ekipam
 - imajo statuse in prioritete
 - se spremljajo skozi čas
@@ -67,6 +69,7 @@ Razpoložljivi pregledi vključujejo:
 - [**Moj koledar**](Pregledi/MojKoledar.md) – koledarski pogled opravil in rokov
 
 Ti pregledi so namenjeni temu, da uporabnikom pomagajo:
+
 - razvrščati delo po prioritetah
 - razumeti roke
 - učinkovito upravljati delovno obremenitev
@@ -80,6 +83,7 @@ Razdelek **Upravljanje** vsebuje nastavitve in osnovne podatke, ki določajo ved
 ![Upravljanje projektov](Images/ProjectsDomainManagementSL.png "Upravljanje projektov")
 
 Ta del običajno uporabljajo skrbniki ali napredni uporabniki za:
+
 - definiranje nastavitev, povezanih s projekti
 - konfiguracijo obnašanja opravil
 - upravljanje podpornih podatkov, ki se uporabljajo v projektih

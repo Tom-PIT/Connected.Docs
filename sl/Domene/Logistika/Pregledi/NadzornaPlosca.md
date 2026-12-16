@@ -40,6 +40,7 @@ Materiali, katerih količina zaloge je **nižja od blokiranega praga**.
 ## Iskanje in skeniranje
 
 Material lahko poiščete z vnosom:
+
 - **serijske številke**
 - **šifre materiala**
 - **imena materiala**

@@ -35,7 +35,7 @@ Svaki redak na popisu predstavlja **jednu stavku narudžbenice**, uključujući:
 - **Stavke isporuke** – dobavljač i očekivani datum isporuke
 - **Količina** – naručena količina
 - **Isporučena količina** – prikazuje potvrđenu i nepotvrđenu isporuku  
-  - Primjer: *12 pc (Potvrđeno: 12 pc / Nepotvrđeno: 0 pc)*
+    - Primjer: *12 pc (Potvrđeno: 12 pc / Nepotvrđeno: 0 pc)*
 
 ![Redak stavke narudžbenice](../Images/SupplyOrderDetailsViewRowHR.png "Redak stavke narudžbenice")
 
@@ -48,13 +48,13 @@ Bočna traka na lijevoj strani sadrži mogućnosti filtriranja koje pomažu u an
 - **Datum isporuke** – filtriranje prema očekivanom datumu isporuke
 - **Datumi dokumenata** – filtriranje prema razdoblju datuma narudžbenice
 - **Status stavke**  
-  - *Svi*  
-  - *Dostupno*  
-  - *U tijeku je dovršavanje*  
-  - *Dovršen*
+    - *Svi*  
+    - *Dostupno*  
+    - *U tijeku je dovršavanje*  
+    - *Dovršen*
 - **Status dokumenta**  
-  - *Raspoloživo*  
-  - *Dovršen*
+    - *Raspoloživo*  
+    - *Dovršen*
 - **Tvrtka** – filtriranje stavki prema dobavljaču
 
 Ti filtri omogućuju sužavanje rezultata samo na materijale, datume isporuke i statuse relevantne za vaše planiranje.

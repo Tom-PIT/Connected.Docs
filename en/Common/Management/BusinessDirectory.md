@@ -27,6 +27,7 @@ The user interface contains a list of entries in the business directory. Each en
 The card  displays the total number of entries in the business directory.
 
 Each record displays multiple tags representing **associated data**. Use these pages to add related data to each customer:
+
 - [**Contacts**](Contacts.md)
 - [**Bank accounts**](BankAccounts.md)
 - [**Business units**](BusinessUnits.md)
@@ -35,6 +36,7 @@ Each record displays multiple tags representing **associated data**. Use these p
 Filters on the left side allow you to narrow results by **View**, **Relation**, **Type**, and **Country**.
 
 The **Type** field determines the tax status of the entity. The available values are:
+
 - **Liable for tax** – The entity is a VAT-registered business. VAT handling applies on sales/purchase documents according to configured tax rules.
 - **Not liable for tax** – The entity does not charge or reclaim VAT (for example, small taxpayers or exempt entities). Documents typically use non-VAT tax rates or exemptions.
 - **Final customer** – A non-business end customer. VAT is typically included in prices and reported accordingly; business-to-consumer rules apply.
@@ -109,10 +111,10 @@ To create a new entry:
 
 1. Click the [action button](../UI/ActionButton.md) and select **New**. This opens the form for creating a new entry.
 2. Fill in all required fields.
-   - Select **Customer** if you want to create a customer.
-   - Select **Vendor** if you want to create a vendor.
-   - Select **Cooperator** if you want to create a cooperator.
-   - Select **Person** if the entry represents an individual.
+    - Select **Customer** if you want to create a customer.
+    - Select **Vendor** if you want to create a vendor.
+    - Select **Cooperator** if you want to create a cooperator.
+    - Select **Person** if the entry represents an individual.
 3. Click **Add** to save the new record or **Cancel** to return to the list without saving.
 
 > [!NOTE]
@@ -152,6 +154,7 @@ To edit an existing record, follow these steps:
 ### Delete an existing business directory entry
 
 To delete an existing record, follow these steps:
+
 1. Click the entry’s **Name** in the list. The interface switches to edit mode, displaying the existing data for modification.
 2. Click **Delete** on the edit screen to open a confirmation dialog.
 

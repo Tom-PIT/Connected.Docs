@@ -37,6 +37,7 @@ Seznam prikazuje osnovne podatke o skladiščih, vključno s **šifro** in **ime
 Kliknite [akcijski gumb](../../../Skupno/UI/AkcijskiGumb.md) za dodajanje novega skladišča.
 
 Obrazec vključuje naslednja polja:
+
 - **Šifra**
 - **Naziv**
 - **Opis**

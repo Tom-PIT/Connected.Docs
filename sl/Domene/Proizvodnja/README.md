@@ -92,14 +92,14 @@ Na voljo so naslednje nastavitve in šifranti:
 - **[Merske enote](../../Skupno/Upravljanje/MerskeEnote.md)** – poenotene merske enote
 - **[Organizacijske enote](../../Skupno/Upravljanje/PoslovneEnote.md)** – hierarhija organizacijskih enot
 - **[Procesi](Upravljanje/Procesi.md)** – definicije procesov in verzij
-  - **[Operacije](Upravljanje/Operacije.md)** – definicije operacij znotraj procesa
+    - **[Operacije](Upravljanje/Operacije.md)** – definicije operacij znotraj procesa
     - **[Vhodi](Upravljanje/Vhodi.md)** – materialni vhodi in definicije porabe za operacije
     - **[Izhodi](Upravljanje/Izhodi.md)** – proizvedeni artikli in stranski produkti, definirani za operacije
     - **[Stroški operacije](Upravljanje/StroskiOperacije.md)** – kategorizacija stroškov in odhodkov operacij
     - **[Kvaliteta – kontrolne liste](Upravljanje/KvalitetaKontrolneListe.md)** – kontrolni seznami in proizvodni ukrepi za kakovost
     - **[Človeški viri](Upravljanje/CloveskiViri.md)** – ljudje in vloge, dodeljene operacijam
     - **[Nečloveški viri](Upravljanje/StvarniViri.md)** – stroji, orodja in oprema, dodeljeni operacijam
-  - **[Predloge za operacije](Upravljanje/PredlogeZaOperacije.md)** – predloge protokolov operacij
+    - **[Predloge za operacije](Upravljanje/PredlogeZaOperacije.md)** – predloge protokolov operacij
 - **[Viri](../Viri/Upravljanje/Viri.md)** – človeški in nečloveški viri v proizvodnji
 - **[Skladiščne lokacije](Upravljanje/SkladiscneLokacije.md)** – lokacije za proizvodnjo in logistiko
 

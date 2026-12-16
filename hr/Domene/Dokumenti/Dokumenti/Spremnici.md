@@ -8,6 +8,7 @@
 Zaslon **Spremnici** definira glavna **spremišta dokumenata** koja se koriste u domeni **Dokumenti**.
 
 Spremnici služe za organizaciju učitanih vanjskih dokumenata, kao što su:
+
 - certifikati  
 - dozvole  
 - ugovori  
@@ -24,6 +25,7 @@ Za pristup ovom zaslonu otvorite **Dokumenti / Spremnici** u [navigaciji](../../
 Popis prikazuje sve definirane spremnike.
 
 Svaki redak prikazuje:
+
 - **Spremnik** – naziv spremnika
 - **Mape / Dokumenti** – broj mapa i dokumenata
 - **URL** – identifikator koji se koristi za pristup
@@ -32,6 +34,7 @@ Svaki redak prikazuje:
 Za pretraživanje spremnika koristite polje **Pretraživanje**.
 
 Svaki zapis ima indikator statusa lijevo od naziva:
+
 - **Plava** boja označava da je spremnik aktivan  
 - **Siva** boja označava da je spremnik neaktivan  
 
@@ -87,9 +90,9 @@ Dostupne su sljedeće akcije:
 
 1. Kliknite **Nova mapa**
 2. Unesite:
-   - **Naziv**
-   - **Nadređena mapa** (neobvezno)
-   - **Omogućeno**
+    - **Naziv**
+    - **Nadređena mapa** (neobvezno)
+    - **Omogućeno**
 3. Kliknite **Dodaj**
 
 ![Nova mapa](../Images/DocumentsContainersNewFolderHR.png "Nova mapa")
@@ -99,6 +102,7 @@ Dostupne su sljedeće akcije:
 Za učitavanje dokumenta najprije odaberite mapu u bočnoj traci, kliknite **Preuzmi dokument** i odaberite datoteku na svom uređaju. Datoteka se učitava u odabranu mapu i prikazuje na zaslonu.
 
 Učitani dokument dodaje se na popis. Za svaki dokument dostupne su sljedeće akcije:
+
 - **Odjavi** – zaključava dokument radi uređivanja. Drugi korisnici ne mogu mijenjati dokument dok ga ponovno ne prijavite (**Prijavi**).
 - **Kopiraj** – kopira URL dokumenta u međuspremnik.
 - **Preuzmi** – preuzima dokument na vaš uređaj.

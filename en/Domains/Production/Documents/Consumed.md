@@ -17,12 +17,12 @@ Open the **Consumed** screen from the main [**Execution**](Execution.md) page vi
 1. Open the **Consumed** page from the [**Execution action menu**](Execution.md#action-menu-and-activities).  
 2. Review the list of consumed materials (with stock info).  
 3. Select a material from the list, or search/scan by name, code, serial, EAN, or container number.  
-   - If a container number matches, the [**Container**](#consume-from-a-container) dialog opens.  
-   - If a material, serial or EAN matches only one item, that item opens.  
-   - If several items match, they are listed for you to choose from.  
+    - If a container number matches, the [**Container**](#consume-from-a-container) dialog opens.  
+    - If a material, serial or EAN matches only one item, that item opens.  
+    - If several items match, they are listed for you to choose from.  
 4. On the **Add consumption** screen, enter the quantity to consume. 
 
-   ![Execution Consumption Detail Screen](../Images/ExecutionConsumptionDetailScreen.png "Consumption Detail Screen")
+    ![Execution Consumption Detail Screen](../Images/ExecutionConsumptionDetailScreen.png "Consumption Detail Screen")
 
 5. Click **Add** to save the consumption.  
 6. Repeat for other materials as needed.
