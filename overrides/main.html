@@ -4,3 +4,17 @@
   {{ super() }}
   <script defer src="https://cloud.umami.is/script.js" data-website-id="bf86a7e2-63e6-4a9f-a947-56861b9004ff"></script>
 {% endblock %}
+
+{% block content %}
+  {{ super() }}
+  {% set form_url = 'https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=MtXyOXDOE0uAXYHCAI5sC7_sEkunj3VPjM9HUyZbR_5UNzdCN1AzVDg3RldZWVJKU040NDRTWFNDMS4u&r7201da7ea71f44698e18d14fa012ddcd=' ~ ((config.site_url ~ page.url) | urlencode) %}
+  {% set lang = page.file.src_path.replace('\\', '/').split('/')[0] %}
+  {% if lang == 'sl' %}
+    {% set ask, link = 'Nekaj ni prav?', 'Prijavite težavo' %}
+  {% elif lang == 'hr' %}
+    {% set ask, link = 'Nešto ne izgleda ispravno?', 'Prijavite problem' %}
+  {% else %}
+    {% set ask, link = "Something doesn't look right?", 'Report a problem' %}
+  {% endif %}
+  <p class="report-problem">{{ ask }} <a href="{{ form_url }}" target="_blank" rel="noopener">{{ link }}</a></p>
+{% endblock %}

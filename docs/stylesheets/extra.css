@@ -224,3 +224,25 @@ html.img-lightbox-open,
 html.img-lightbox-open body {
   overflow: hidden;
 }
+
+/* "Report a problem" link at the end of each page */
+/* Space between the end of the page and the last-update date */
+.md-source-file {
+    margin-top: 3em;
+    margin-bottom: 0.2em;
+    font-size: 0.8rem;
+}
+/* The question sits close under the date, at the same size */
+.report-problem {
+    margin-top: 0;
+    font-size: 0.8rem;
+    color: #757575;
+}
+.report-problem a {
+    color: #2196F3;
+    font-weight: 600;
+    text-decoration: none;
+}
+.report-problem a:hover {
+    text-decoration: underline;
+}
