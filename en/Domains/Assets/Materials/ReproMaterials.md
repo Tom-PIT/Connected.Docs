@@ -63,7 +63,7 @@ Available actions:
 <summary><strong>Packaging</strong></summary>
 
 A packaging definition describes the physical properties of a material and the alternative units used when handling it in the warehouse. This can also be set in [**Packaging**](Packaging.md).
-.
+
 | Field | Description |
 |-------|-------------|
 | **Material type** | Classification of the material (for example, product, semi-product) used for packaging context. |

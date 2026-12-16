@@ -13,7 +13,6 @@ Za odpiranje seznama pojdite v razdelek **Upravljanje / Države** v naslednjih d
 - **Logistika**
 - **Prodaja**
 - **Nabava**
-- 
 ## Upravljanje
 
 ### Seznam držav

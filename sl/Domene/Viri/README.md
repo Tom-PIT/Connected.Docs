@@ -103,6 +103,7 @@ Analitični zasloni so **samo za branje** in podpirajo načrtovanje, optimizacij
 ## Viri in druge domene
 
 Domena Viri je tesno povezana z drugimi operativnimi področji:
+
 | Domena | Integracija |
 |------|-------------|
 | [**Projekti**](../Projekti/README.md) | Opravila so dodeljena virom; napor in razpoložljivost se spremljata po projektih. |

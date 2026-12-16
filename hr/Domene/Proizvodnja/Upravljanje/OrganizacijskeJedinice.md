@@ -88,7 +88,7 @@ Organizacijskim jedinicama moguće je dodijeliti [kontrolne popise](../../Kvalit
 1. Odaberite organizacijsku jedinicu iz popisa.
 2. Po potrebi izmijenite podatke.
 
-![Uređivanje organizacijske jedinice](../Images/OrganizationUnitsEditHR.png)
+    ![Uređivanje organizacijske jedinice](../Images/OrganizationUnitsEditHR.png)
 
 3. Kliknite **Spremi**.
 

@@ -50,7 +50,7 @@ Klik na posamezno vrstico odpre predlogo za urejanje.
     - **Članek** (neobvezno)
     - **Oznake**
 
-![Nova predloga za operacijo](../Images/ProtocolOperationInstanceTemplateNewSL.png "Nova predloga za operacijo")
+    ![Nova predloga za operacijo](../Images/ProtocolOperationInstanceTemplateNewSL.png "Nova predloga za operacijo")
 
 3. Kliknite **Dodaj**, da shranite predlogo.
 

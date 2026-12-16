@@ -101,7 +101,7 @@ Kliknite **Shrani** za shranjevanje sprememb ali **Prekliči** za opustitev. Za 
 | **Vrstni red** | Celo število za določanje vrstnega reda v seznamih. |
 | **Oznake** | Neobvezne oznake za kategorizacijo (npr. Proizvodnja, Vzdrževanje). |
 | **Nadrejen** | Neobvezna nadrejena organizacijska enota (hierarhija). |
-| **Članek** | Neobvezna povezava do določenega članka z navodili iz [**Baze znanja**](../../Znanje/BazaZnanja/BazaZnanja.md. |
+| **Članek** | Neobvezna povezava do določenega članka z navodili iz [**Baze znanja**](../../Znanje/BazaZnanja/BazaZnanja.md) |
 | **Omogočeno** | Stikalo za vklop ali izklop organizacijske enote. Onemogočene enote se ne uporabljajo v novih potekih dela. |
 
 ## Izbrisati organizacijsko enoto

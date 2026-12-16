@@ -30,7 +30,7 @@ flowchart LR
   OF[Offer] --> SO[Sales order] --> DN["Delivery note<br>+ Issue"] --> II[Issued invoice] --> PA[Payments]
   LD["Supply order<br>Maintenance order<br>Production order"]
   SO -.- LD -.- DN
-  classDef current fill:#cfe6f2,stroke:#0b5a80,stroke-width:3px,color:#0b1a33
+  classDef current stroke:#0b5a80,stroke-width:3px
   class SO current
 ```
 
@@ -168,7 +168,7 @@ For details about document relationships, traceability, and creating related doc
 Available actions include:
 
 - [**+ Delivery note**](DeliveryNotes.md)
-- **+ Empty [delivery note](DeliveryNotes.md)****
+- **+ Empty [delivery note](DeliveryNotes.md)**
 - **Link existing [delivery note](DeliveryNotes.md)**
 - [**+ Production order**](../../Production/Documents/ProductionOrders.md)
 - **[Production order](../../Production/Documents/ProductionOrders.md)** – Link an existing production order producing a material of one of the sales order assets.
