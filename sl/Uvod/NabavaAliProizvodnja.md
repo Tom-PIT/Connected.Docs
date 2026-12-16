@@ -27,9 +27,9 @@ Ta vodič v preprostih korakih pojasnjuje, kaj storiti, ko prejmete naročilo st
 
 ### 1. Zaznajte primanjkljaj
 
-- Odprite objavljeno **Naročilo stranke** in preglejte naročene postavke, nato odprite **[Zalogo](../Domene/Logistika/Pregledi/Zaloga.md)** za preverjanje trenutnih stanj po skladiščih/lokacijah.
-- Pri ustvarjanju dokumenta **[Izdajnica](../Domene/Logistika/Dokumenti/Izdajnice.md)**, na primer preko **Povezani dokumenti → + Polna izdaja**, sistem ob nezadostni zalogi prikaže opozorilo in vam ne dovoli nadaljevanja ali objave, dokler količine niso na voljo.
-- V proizvodnji odprite **[Zahteve](../Domene/Proizvodnja/Dokumenti/Zahteve.md)**, kjer vidite, kateri materiali ali polizdelki manjkajo za planirane operacije.
+1. Odprite objavljeno **Naročilo stranke** in preglejte naročene postavke, nato odprite **[Zalogo](../Domene/Logistika/Pregledi/Zaloga.md)** za preverjanje trenutnih stanj po skladiščih/lokacijah.
+2. Pri ustvarjanju dokumenta **[Izdajnica](../Domene/Logistika/Dokumenti/Izdajnice.md)**, na primer preko **Povezani dokumenti → + Polna izdaja**, sistem ob nezadostni zalogi prikaže opozorilo in vam ne dovoli nadaljevanja ali objave, dokler količine niso na voljo.
+3. V proizvodnji odprite **[Zahteve](../Domene/Proizvodnja/Dokumenti/Zahteve.md)**, kjer vidite, kateri materiali ali polizdelki manjkajo za planirane operacije.
 
 ### 2. Odločitev: nabava ali proizvodnja
 
@@ -117,9 +117,10 @@ Uporabite modul **[Izvedba](../Domene/Proizvodnja/Dokumenti/Izvedba.md)** za spr
 
 ### 5. Nadaljujte prodajni proces
 
-- Vrnite se na **Naročilo stranke** in sledite vodičem za dobavo/obračun:
-    - **[Prodajni proces (s predplačilom)](ProdajniProcesSAvansnimRacunom.md)**
-    - **[Prodajni proces (brez predplačila)](ProdajniProcesBrezAvansnegaRacuna.md)**
+Vrnite se na **Naročilo stranke** in sledite vodičem za dobavo/obračun:
+
+- **[Prodajni proces (s predplačilom)](ProdajniProcesSAvansnimRacunom.md)**
+- **[Prodajni proces (brez predplačila)](ProdajniProcesBrezAvansnegaRacuna.md)**
 
 > [!TIP]
 > Po zaključku lahko vse podrobnosti pregledate v seznamu zaključenih **[Proizvodnih nalogov](../Domene/Proizvodnja/Dokumenti/ProizvodniNalogi.md)**.
