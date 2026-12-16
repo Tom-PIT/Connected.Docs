@@ -21,7 +21,7 @@ A typical flow:
 ```mermaid
 flowchart LR
   IN[Inquiry] --> SU[Supply order] --> RE[Receive]
-  classDef current fill:#cfe6f2,stroke:#0b5a80,stroke-width:3px,color:#0b1a33
+  classDef current stroke:#0b5a80,stroke-width:3px
   class IN current
 ```
 

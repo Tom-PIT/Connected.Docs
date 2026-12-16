@@ -18,6 +18,7 @@ Za dostop do tega zaslona pojdite na **Stranke / Upravljanje / Nastavitve obvest
 | **Področje** | Izbira področja, za katerega se nastavljajo obvestila. Vsako področje ima svoje nastavitve. |
 | **Frekvenca obveščanja** | Določa, kako pogosto uporabnik prejema obvestila o spremembah prijav. |
 | **Naroči se** | Določa, za katere prijave bo uporabnik prejemal obvestila. |
+
 ## Obnašanje glede na področje
 
 Nastavitve obvestil so **vezane na izbrano področje**:

@@ -80,7 +80,7 @@ Dokumenti u stanju **Nacrt** mogu se uređivati, dok su potvrđeni avansni raču
 | **[Uvjeti isporuke](../../../Zajednicko/Upravljanje/UvjetiIsporuke.md)** | Uvjeti isporuke dogovoreni s kupcem. |
 | **[Način transporta](../../../Zajednicko/Upravljanje/VrstaTransporta.md)** | Način transporta dogovoren s kupcem. |
 | [**Alternativna valuta**](../../../Zajednicko/Upravljanje/Valute.md) | Alternativna valuta koja se koristi na dokumentu. |
-| [**Tečaj](../Upravljanje/DevizniTecajevi.md)** | Tečaj alternativne valute u odnosu na zadanu valutu. |
+| [**Tečaj**](../Upravljanje/DevizniTecajevi.md) | Tečaj alternativne valute u odnosu na zadanu valutu. |
 | **Dostava** | Podaci o dostavnoj adresi i prijevozniku. |
 
 </details>

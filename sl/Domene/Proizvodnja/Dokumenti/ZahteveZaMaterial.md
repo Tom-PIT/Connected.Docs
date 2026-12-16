@@ -20,7 +20,7 @@ Za dostop do strani **Zahteve za material** pojdite na **Proizvodnja / Dokumenti
 ```mermaid
 flowchart LR
   PO[Proizvodni nalog] --> ZM[Zahtevek za material] --> MS["Med-skladiščni promet<br>dokumenti"] --> ST[Zaloga pri proizvodnji]
-  classDef current fill:#cfe6f2,stroke:#0b5a80,stroke-width:3px,color:#0b1a33
+  classDef current stroke:#0b5a80,stroke-width:3px
   class ZM current
 ```
 

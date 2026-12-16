@@ -25,6 +25,7 @@ Popis uvoza prikazuje sve učitane datoteke.
 | **Status** | Broj stavki u datoteci. Zelena kvačica znači da je uvoz završen. Crveni križ prikazuje broj stavki koje nisu uspjele. |
 | **File type** | Format učitane datoteke. Podržana je samo datoteka **xlsx**. |
 | **Applied changes** | Označeno kada su promjene upisane u Connected. Nije označeno za testni ili neuspjeli uvoz. |
+
 ## Tip datoteke
 
 Uvoz prihvaća samo format **xlsx**. Kliknite **Download** uz **Example of file for import** da preuzmete predložak. Predložak sadrži tražene listove i stupce u ispravnom redoslijedu.
