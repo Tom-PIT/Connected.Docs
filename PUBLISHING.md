@@ -25,6 +25,14 @@ After this setup, changes made in `en/`, `sl/` or `hr/` are immediately visible 
 >
 > Deleting a junction with `rmdir docs\en` is safe. A recursive delete that goes through it, such as `rm -r docs\en`, deletes the real files in `en\`. Do not use it.
 
+Install the Python packages the build needs, once per machine:
+
+```cmd
+python -m pip install mkdocs-material mkdocs-git-revision-date-localized-plugin
+```
+
+The build shows each page's "Last update" date from git, so it needs `git` on the PATH and a full clone (not a shallow one). Without the plugin, the build fails.
+
 ## Publishing workflow
 
 1. Update the documentation on the **`docs/drafts`** branch.

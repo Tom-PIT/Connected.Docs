@@ -41,6 +41,9 @@ copyright: Copyright &copy; 2026 Tom PIT d.o.o. All rights reserved.
 plugins:
   - search
   - callouts
+  - git-revision-date-localized:
+      enable_creation_date: false
+      type: date
 
 hooks:
   - hooks/lang_switch.py
