@@ -53,11 +53,11 @@ Za dodavanje nove stavke:
 2. Odaberite željenu stavku s popisa.
 3. Po potrebi prilagodite **količinu**, **cijenu**, **popust** ili **porezne podatke**, a zatim kliknite **Spremi**.
 
-![Uređivanje stavke izlaznog računa](../Images/IssuedInvoicesNewDetailsEditHR.png "Uređivanje stavke")
+    ![Uređivanje stavke izlaznog računa](../Images/IssuedInvoicesNewDetailsEditHR.png "Uređivanje stavke")
 
 4. Nastavite dodavati onoliko stavki koliko je potrebno. Nakon spremanja stavka se prikazuje na popisu:
 
-![Spremljena stavka izlaznog računa](../Images/IssuedInvoicesNewBottomHR.png "Spremljena stavka")
+    ![Spremljena stavka izlaznog računa](../Images/IssuedInvoicesNewBottomHR.png "Spremljena stavka")
 
 Za više informacija o radu sa stavkama pogledajte [**Stavke dokumenta**](../../../Zajednicko/Koncepti/Stavke.md).
 

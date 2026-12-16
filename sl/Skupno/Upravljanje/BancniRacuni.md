@@ -36,7 +36,7 @@ Za ustvarjanje novega bančnega računa:
 
 1. Kliknite [akcijski gumb](../UI/AkcijskiGumb.md) v spodnjem desnem kotu.
 2. Izpolnite vsa obvezna polja. Neobvezna polja izpolnite, če so relevantna.
-![Dodaj bančni račun](../Images/BankAccountsNewSL.png)
+    ![Dodaj bančni račun](../Images/BankAccountsNewSL.png)
 
 3. Kliknite **Dodaj**, da shranite nov račun.
 
