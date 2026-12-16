@@ -73,3 +73,13 @@ extra:
     en: "User documentation for the Tom PIT Connected business platform: production, supply, sales, logistics, accounting, maintenance, quality and more."
     sl: "Uporabniška dokumentacija za poslovno platformo Tom PIT Connected: proizvodnja, nabava, prodaja, logistika, računovodstvo, vzdrževanje, kakovost in drugo."
     hr: "Korisnička dokumentacija za poslovnu platformu Tom PIT Connected: proizvodnja, nabava, prodaja, logistika, računovodstvo, održavanje, kvaliteta i ostalo."
+  social:
+    - icon: fontawesome/solid/globe
+      link: https://tompit.com/
+      name: Tom PIT website
+    - icon: fontawesome/brands/linkedin
+      link: https://www.linkedin.com/company/tom-pit-d.o.o.
+      name: Tom PIT on LinkedIn
+    - icon: fontawesome/brands/youtube
+      link: https://www.youtube.com/@TomPIT1
+      name: Tom PIT on YouTube
