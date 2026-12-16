@@ -60,11 +60,11 @@ Filtri na lijevoj strani pomažu suziti rezultate prema:
 
 - **Datumi dokumenata**  
 - **Pogled**  
-  - Nacrti  
+    - Nacrti  
 - **Potvrđeno**  
-  - Dostupno  
-  - U tijeku je dovršavanje  
-  - Dovršen  
+    - Dostupno  
+    - U tijeku je dovršavanje  
+    - Dovršen  
 - **Dobavljač**  
 - traci za pretraživanje  
 
@@ -100,10 +100,10 @@ Ti filtri omogućuju brzo kretanje kroz upite dobavljačima u različitim status
     ![Novi upit](../Images/InquiriesNewHR.png "Novi upit")
 
 3. Dodajte stavke u odjeljak **Stavke**. U traku za stavke upišite ili skenirajte **serijski broj**, **EAN** ili **naziv materijala**.  
-   - Sustav prikazuje **sve odgovarajuće materijale i serijske brojeve**.  
-   - Prilagodite količinu prema potrebi.
+    - Sustav prikazuje **sve odgovarajuće materijale i serijske brojeve**.  
+    - Prilagodite količinu prema potrebi.
 
-   Više informacija o radu sa stavkama dokumenta potražite u odjeljku [**Stavke**](../../../Zajednicko/Koncepti/Stavke.md).
+    Više informacija o radu sa stavkama dokumenta potražite u odjeljku [**Stavke**](../../../Zajednicko/Koncepti/Stavke.md).
 
 4. Spremite dodane stavke.
 
@@ -114,6 +114,7 @@ Ti filtri omogućuju brzo kretanje kroz upite dobavljačima u različitim status
 Kliknite bilo koji upit na popisu kako biste ga otvorili. Upiti u nacrtu mogu se slobodno uređivati.
 
 Dokument sadrži nekoliko proširivih odjeljaka:  
+
 - Povezani dokumenti  
 - Prilozi  
 - Dokument  

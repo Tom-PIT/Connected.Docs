@@ -20,6 +20,7 @@ Seznam prikazuje vse definirane stroške skupaj z njihovo privzeto neto ceno art
 ![Seznam stroškov](../Images/ExpensesListV3SL.png "Seznam stroškov")
 
 Vsak zapis vključuje indikator stanja na levi strani naziva:
+
 - **Modra** – strošek je **omogočen**
 - **Siva** – strošek je **onemogočen**
 

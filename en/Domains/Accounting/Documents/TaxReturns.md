@@ -25,6 +25,7 @@ In practice, this screen is used at the end of a tax period (usually monthly) to
 - Export reports (PDF or XML) for submission to tax authorities
 
 The amounts shown here represent the **net VAT position** for the selected period:
+
 - VAT charged on sales  
 - minus VAT deductible on purchases
 
@@ -43,11 +44,13 @@ At the top of an open tax return document, quick-access report actions are avail
 ![Tax return reports](../Images/TaxReturnsReports.png)
 
 Available exports include:
+
 - **Issued invoices tax book**
 - **Received invoices tax book**
 - **Supply statement** (PDF / XML)
 
 These exports are typically used for:
+
 - Internal review
 - Archiving
 - Submission to tax authorities

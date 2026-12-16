@@ -24,6 +24,7 @@ Vsak zapis vključuje:
 - **Datum izdaje**  
 
 Barva vrstice označuje status fiskalizacije:
+
 - **Zelena** – račun je uspešno fiskaliziran
 - **Oranžna** – podatki še niso poslani davčnemu organu
 

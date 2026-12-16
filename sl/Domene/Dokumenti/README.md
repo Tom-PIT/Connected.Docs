@@ -8,6 +8,7 @@
 **Domena dokumentov** omogoča centraliziran repozitorij za upravljanje **zunanjih dokumentov**, ki jih sistem ne generira sam, vendar jih je treba shraniti, organizirati in imeti dostopne znotraj platforme.
 
 Tipični primeri vključujejo:
+
 - certifikate
 - dovoljenja
 - pogodbe

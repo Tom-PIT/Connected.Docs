@@ -20,6 +20,7 @@ Seznam prikazuje vse konfigurirane valute skupaj z njihovo šifro, simbolom in L
 ![Seznam valut](../Images/CurrenciesSL.png)
 
 Vsak zapis vključuje indikator stanja levo od imena:
+
 - **Modra** označuje, da je valuta aktivna
 - **Siva** označuje, da je valuta neaktivna
 

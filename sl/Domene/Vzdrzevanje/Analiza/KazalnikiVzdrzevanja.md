@@ -41,8 +41,8 @@ Na voljo so naslednji filtri:
 
 - **Datum zaključitve** – Časovno obdobje za izračun kazalnikov
 - **Tip naloga**
-  - **Preventiva**
-  - **Kurativa**
+    - **Preventiva**
+    - **Kurativa**
 - **Organizacijska enota**
 
 Vsaka sprememba filtra takoj ponovno izračuna kazalnike in posodobi seznam spodaj.

@@ -12,10 +12,10 @@ The **Quality** page allows you to link **[checklists](../../Quality/Management/
 To access this page, click the **Quality** button from:
 
 - A **Process version**  
-  ![Quality button on version](../Images/ProcessesVersionsQualityButton.png)
+    ![Quality button on version](../Images/ProcessesVersionsQualityButton.png)
 
 - An **Operation**  
-  ![Quality button on operation](../Images/OperationsQualityButton.png)
+    ![Quality button on operation](../Images/OperationsQualityButton.png)
 
 > [!WARNING]
 > Prepare the checklist first in the **[Checklists](../../Quality/Management/Checklists.md)** code list. Only defined checklists can be linked here.
@@ -45,17 +45,17 @@ You may reorder entries by adjusting their **Ordinal** value.
 
 1. Click the action button and choose **New**.
 
-   ![Quality New](../Images/QualityNew.png "New quality record")
+    ![Quality New](../Images/QualityNew.png "New quality record")
 
 2. Select **Checklist** and **Mode**:
-   - **Manual**: Operators open and complete the checklist manually from the Quality activity.
-   - **On complete**: The checklist must be completed before the operation can be finished.
-   - **On every N units**: The checklist is triggered periodically based on the number of produced units (requires defining **Period**).
-   - **On first produced unit**: The checklist is triggered when the first unit is produced.
-   - **On last produced unit**: The checklist is triggered when the last unit is produced.
-   - **On pause**: The checklist is triggered when the operation is paused.
-   - **On run**: The checklist is available while the operation is running.
-   - **On start**: The checklist is triggered when the operation starts.
+    - **Manual**: Operators open and complete the checklist manually from the Quality activity.
+    - **On complete**: The checklist must be completed before the operation can be finished.
+    - **On every N units**: The checklist is triggered periodically based on the number of produced units (requires defining **Period**).
+    - **On first produced unit**: The checklist is triggered when the first unit is produced.
+    - **On last produced unit**: The checklist is triggered when the last unit is produced.
+    - **On pause**: The checklist is triggered when the operation is paused.
+    - **On run**: The checklist is available while the operation is running.
+    - **On start**: The checklist is triggered when the operation starts.
 
     ![Quality New Modes](../Images/QualityNewModes.png "Checklist mode")
  

@@ -26,11 +26,14 @@ Do ove stranice dolazite tako da u [navigaciji](../../../Zajednicko/UI/Navigacij
 Resursi se prikazuju u **stablu**. Stavke mogu, ali ne moraju biti unutar mapa.
 
 Primjeri:
+
 - **Montažna mjesta** (mapa)
   • Montažno mjesto 1 (neljudski resurs)
   • Montažno mjesto 2 (neljudski resurs)
+
 - **Vozila** (mapa)
   • Osobno vozilo – Janez Novak (neljudski resurs)
+
 - **Janez Novak** (ljudski resurs)
 - **Peter Mlakar** (ljudski resurs)
 - **Kabina za farbanje + pištolji za farbanje** (neljudski resurs koji nije ni u jednoj mapi)
@@ -93,10 +96,10 @@ U tablici su navedena polja u odjeljku **Osnovni podaci** obrasca za uređivanje
 ## Stvaranje novog resursa
 
 1. Na alatnoj traci odaberite:
-   - **Dodaj mapu**
-   - **Dodaj ljudski resurs**
-   - **Dodaj fizički resurs**
-   - **Dodaj ekipu**
+    - **Dodaj mapu**
+    - **Dodaj ljudski resurs**
+    - **Dodaj fizički resurs**
+    - **Dodaj ekipu**
 2. Ispunite polja opisana u odgovarajućem odjeljku sheme.
 3. Kliknite **Dodaj** ili **Spremi** da potvrdite.
 

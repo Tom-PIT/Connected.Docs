@@ -28,8 +28,8 @@ V levi stranski vrstici so na voljo naslednji filtri in izbirniki:
 
 - **Datum** – izbira časovnega obdobja za prikaz (na primer celoten mesec),
 - **Zaposleni** – izbira zaposlenega, za katerega so prikazani časovni vnosi,  
-  - ta izbirnik je viden samo pooblaščenim uporabnikom,  
-  - zaposleni vidijo isti zaslon brez možnosti izbire zaposlenega.
+    - ta izbirnik je viden samo pooblaščenim uporabnikom,  
+    - zaposleni vidijo isti zaslon brez možnosti izbire zaposlenega.
 
 Sprememba kateregakoli od teh parametrov osveži prikazane časovne vnose in povzetke.
 

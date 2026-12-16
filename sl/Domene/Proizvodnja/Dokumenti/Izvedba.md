@@ -72,7 +72,7 @@ Kliknite **Začni**, da pričnete operacijo.
 - posodobi preostalo količino  
 - če je privzeta količina enaka planirani in je ne spremenite, sistem zabeleži **vse preostale kose kot proizvedene**
   
-  ![Proizvodnja zaključena](../Images/ExecutionProductionFinishedSL.png "Napredek proizvodnje")
+    ![Proizvodnja zaključena](../Images/ExecutionProductionFinishedSL.png "Napredek proizvodnje")
 
 ### Začasno ustaviti proizvodnjo
 

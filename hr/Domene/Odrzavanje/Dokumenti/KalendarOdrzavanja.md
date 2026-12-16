@@ -20,6 +20,7 @@ Naloge u statusu **U redu čekanja** možete uključiti filtrom **U redu čekanj
 Kalendar podržava različite vremenske razmjere za planiranje i pregled.
 
 Kad pokazivač miša zadržite iznad unosa u kalendaru, prikazuje se oblačić s dodatnim podacima, na primjer:
+
 - oprema koju treba održavati
 - šifra naloga za održavanje
 - planirano vrijeme

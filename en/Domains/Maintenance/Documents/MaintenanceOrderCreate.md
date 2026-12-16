@@ -44,11 +44,11 @@ Define how and when the maintenance order should be executed. Two scheduling mod
 
 - **Time** — Schedule maintenance for a specific date or recurring interval
 
-  ![Maintenance Orders Step 3 Time](../Images/MaintenanceOrdersNewStep3.png "Create maintenance order – time schedule")
+    ![Maintenance Orders Step 3 Time](../Images/MaintenanceOrdersNewStep3.png "Create maintenance order – time schedule")
 
 - **Count** — Schedule maintenance based on usage or counters
 
-  ![Maintenance Orders Step 3 Count](../Images/MaintenanceOrdersNewStep3Count.png "Create maintenance order – counter schedule")
+    ![Maintenance Orders Step 3 Count](../Images/MaintenanceOrdersNewStep3Count.png "Create maintenance order – counter schedule")
 
 > [!NOTE]
 > Usage-based schedules rely on resource and equipment counters (for example, pieces, meters, grams, hours). For configuring counters, see **[Resource work hours & counters](ResourceWorkHours&Counters.md)**.

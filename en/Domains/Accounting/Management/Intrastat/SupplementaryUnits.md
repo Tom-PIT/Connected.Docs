@@ -14,6 +14,7 @@ To access this screen, go to **Accounting / Management / Intrastat / Supplementa
 The list view displays all available supplementary units with their codes, names, and descriptions.
 
 You can:
+
 - Search for units using the search field
 - Sort the list by **Code**
 - Click a unit to open it in edit mode
@@ -35,6 +36,7 @@ Click the [action button](../../../../Common/UI/ActionButton.md) to create a new
 ![Add supplementary unit](../../Images/SupplementaryUnitsNew.png)
 
 Provide:
+
 - **Code**
 - **Name**
 - **Description**

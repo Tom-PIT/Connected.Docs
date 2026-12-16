@@ -19,6 +19,7 @@ Seznamski pogled prikazuje vse konfigurirane relacije.
 ![Seznam relacij](../Images/TravelDestinationsListSL.png "Seznam relacij")
 
 Vsaka vrstica prikazuje:
+
 - naziv relacije,
 - začetni in ciljni naslov,
 - izračunano razdaljo z enoto.

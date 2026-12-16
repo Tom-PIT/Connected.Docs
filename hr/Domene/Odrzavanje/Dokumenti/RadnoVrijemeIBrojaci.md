@@ -77,17 +77,17 @@ sustav uspoređuje **trenutnu vrijednost brojača** sa zadanim intervalom raspor
 Sljedeći primjer pokazuje kako se brojači koriste za pokretanje naloga za održavanje.
 
 1. Za opremu je definiran brojač:
-   - **Oprema**: Spray booth
-   - **Mjerna jedinica**: Piece
-   - **Vrijednost**: 643
+    - **Oprema**: Spray booth
+    - **Mjerna jedinica**: Piece
+    - **Vrijednost**: 643
 
 2. Nalog za održavanje stvara se s rasporedom temeljenim na brojaču:
-   - **Vrsta rasporeda**: Brojač
-   - **Svaki**: 200 komada
+    - **Vrsta rasporeda**: Brojač
+    - **Svaki**: 200 komada
 
 3. Sustav uspoređuje vrijednost brojača s rasporedom:
-   - pragovi održavanja nastupaju na: 200, 400, 600 i 800 komada
-   - trenutna vrijednost (643) veća je od 600, pa se sljedeće održavanje očekuje na 800 komada
+    - pragovi održavanja nastupaju na: 200, 400, 600 i 800 komada
+    - trenutna vrijednost (643) veća je od 600, pa se sljedeće održavanje očekuje na 800 komada
 
 4. Kad se vrijednost brojača ažurira na **800 ili više**, sustav automatski stvara novi nalog za održavanje.
 

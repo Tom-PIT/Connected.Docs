@@ -21,6 +21,7 @@ Seznam prikazuje vse evidentirane banke, vključno z njihovim **imenom**, **šif
 ![Seznam bank](../Images/BanksSL.png "Seznam bank")
 
 Vsak zapis vključuje indikator stanja levo od imena:
+
 - **Modra** označuje, da je banka aktivna
 - **Siva** označuje, da je banka neaktivna
 

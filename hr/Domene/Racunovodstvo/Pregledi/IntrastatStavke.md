@@ -35,8 +35,8 @@ Lijevi izbornik omogućuje filtriranje Intrastat stavki:
 
 - **Datum** – odabire razdoblje izvještavanja (od – do).
 - **Tijek robe** – odabire smjer kretanja robe:
-  - otpremljena roba – roba poslana u drugu državu članicu EU-a
-  - primljena roba – roba primljena iz druge države članice EU-a
+    - otpremljena roba – roba poslana u drugu državu članicu EU-a
+    - primljena roba – roba primljena iz druge države članice EU-a
 
 Filtri utječu i na popis i na zbrojene vrijednosti prikazane u pregledu.
 

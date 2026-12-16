@@ -130,7 +130,7 @@ An example of a list with **Completed** offers:
     ![New offer top](../Images/OfferNewTop.png)
 
 3. Add items into the details section. Type or scan a **serial number**, **EAN**, or **material name** into the Details bar.  
-   - The system displays **all matching materials and serial numbers**. If multiple matches exist, select the correct one from the list.
+    - The system displays **all matching materials and serial numbers**. If multiple matches exist, select the correct one from the list.
 
     ![New offer details](../Images/OfferNewDetails.png)
 
@@ -142,7 +142,7 @@ An example of a list with **Completed** offers:
 
 5. Select the [**Payment method**](../Management/PaymentMethods.md).
 
-   ![Offer bottom](../Images/OfferNewBottom.png)
+    ![Offer bottom](../Images/OfferNewBottom.png)
 
 6. When ready, click **Publish** located at the top of the page to finalize the offer. This moves the document to the **Available** state and enables additional document actions.
 

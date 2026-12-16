@@ -147,29 +147,29 @@ Maloprodajni računi za predujam mogu se kreirati samo ručno.
 
 1. Kliknite [akcijski gumb](../../../Zajednicko/UI/AkcijskiGumb.md) kako biste kreirali novi nacrt maloprodajnog računa za predujam.
 
-   ![Novi maloprodajni račun za predujam](../Images/RetailProformaInvoiceNewHR.png)
+    ![Novi maloprodajni račun za predujam](../Images/RetailProformaInvoiceNewHR.png)
 
 2. Odaberite **Kupca**. Dostupni su samo zapisi koji su u [**Poslovnom imeniku**](../../../Zajednicko/Upravljanje/PoslovniImenik.md) klasificirani kao **Kupac** i **Osoba**.
 
-   ![Klasifikacija kupca](../../../Zajednicko/Images/BusinessDirectoryCustomerPersonHR.png "Klasifikacija Kupac i Osoba")
+    ![Klasifikacija kupca](../../../Zajednicko/Images/BusinessDirectoryCustomerPersonHR.png "Klasifikacija Kupac i Osoba")
 
 3. Ispunite obavezna polja zaglavlja: **Datum dospijeća**, **Tip poziva na broj**, **Poziv na broj** i **[Bankovni račun organizacije](../Upravljanje/BankovniRacuniOrganizacije.md)**.
 
 4. Dodajte stavke u odjeljku **Stavke** unosom ili skeniranjem serijskog broja, EAN koda ili naziva artikla.
 
-   ![Stavke maloprodajnog računa za predujam](../Images/RetailProformaInvoiceNewDetailsEditHR.png)
+    ![Stavke maloprodajnog računa za predujam](../Images/RetailProformaInvoiceNewDetailsEditHR.png)
 
-   Za više informacija o radu sa stavkama dokumenta pogledajte [**Stavke dokumenta**](../../../Zajednicko/Koncepti/Stavke.md).
+    Za više informacija o radu sa stavkama dokumenta pogledajte [**Stavke dokumenta**](../../../Zajednicko/Koncepti/Stavke.md).
 
 5. Spremite stavke.
 
 6. Na dnu dokumenta odaberite **Način plaćanja**.
 
-   ![Dno novog maloprodajnog računa za predujam](../Images/RetailInvoiceNewBottomHR.png)
+    ![Dno novog maloprodajnog računa za predujam](../Images/RetailInvoiceNewBottomHR.png)
 
 7. Kada je dokument spreman, kliknite **Objavi**.
 
-   Dokument prelazi iz statusa **Nacrt** u **Neplaćeni računi**.
+    Dokument prelazi iz statusa **Nacrt** u **Neplaćeni računi**.
 
 #### Odjeljci Transport i Intrastat
 

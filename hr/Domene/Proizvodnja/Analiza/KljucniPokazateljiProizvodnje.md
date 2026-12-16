@@ -8,6 +8,7 @@
 Stranica **Ključni pokazatelji uspješnosti proizvodnje** pruža analitički uvid u učinkovitost proizvodnje i opreme.
 
 Ključni pokazatelji (KPI) pomažu pratiti:
+
 - kvalitetu proizvodnje
 - raspoloživost opreme
 - zastoje
@@ -29,13 +30,14 @@ Za pristup ovoj stranici otvorite **Proizvodnja / Analiza / Ključni pokazatelji
 ## Preduvjeti za opremu
 
 Za prikupljanje podataka o ključnim pokazateljima proizvodnje:
+
 - fizički resursi moraju imati oznaku ```equipment```
 
-  ![Oznaka equipment](../Images/ProductionKPIsEquipmentTagHR.png "Oznaka equipment")
+    ![Oznaka equipment](../Images/ProductionKPIsEquipmentTagHR.png "Oznaka equipment")
 
 - određeni stroj mora biti dodijeljen proizvodnim operacijama
 
-  ![Stroj na operaciji](../Images/ProductionKPIsOperationEquipmentHR.png "Stroj na operaciji")
+    ![Stroj na operaciji](../Images/ProductionKPIsOperationEquipmentHR.png "Stroj na operaciji")
 
 ## Filtri
 
@@ -63,6 +65,7 @@ Odaberite pokazatelj proizvodnje koji želite analizirati.
 ### Ključ entiteta
 
 Određuje za koju se vrstu resursa mjeri pokazatelj:
+
 - **Oprema**
 - **Organizacijska jedinica**
 
@@ -73,6 +76,7 @@ Odaberite određeni stroj ili organizacijsku jedinicu, ovisno o ključu entiteta
 ### Vremenski interval
 
 Određuje razinu detalja izvješća, na primjer:
+
 - **Četvrt sata**
 - **Sat**
 - **Dan**
@@ -100,6 +104,7 @@ Odaberite raspon datuma i vremena za koji se prikazuju podaci.
 ## Rezultati
 
 Rezultati se prikazuju na vrhu stranice i uključuju:
+
 - **Prosjek** – prosječnu vrijednost odabranog pokazatelja u odabranom razdoblju
 - **SUM** – ukupnu vrijednost odabranog pokazatelja u odabranom razdoblju
 - **stupčasti ili linijski grafikon** koji prikazuje kretanje pokazatelja u odabranom vremenskom intervalu
@@ -113,6 +118,7 @@ Rezultati se prikazuju na vrhu stranice i uključuju:
 > Vrijednost **SUM** zbroj je vrijednosti prikazanih na grafikonu za odabrani pokazatelj.
 
 Ovisno o odabranom pokazatelju, ispod grafikona mogu se prikazati dodatni detalji:
+
 - za **pokazatelje zastoja** – razlozi i trajanje zastoja
 - za **pokazatelje proizvodnje** – odgovarajuće i neodgovarajuće količine
 - za **pokazatelje opreme** – dnevni ili satni pokazatelji učinkovitosti

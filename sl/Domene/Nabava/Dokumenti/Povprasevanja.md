@@ -36,9 +36,9 @@ Dokumenti se v svojem življenjskem ciklu pomikajo skozi več stanj:
 
 - **Osnutki** – povpraševanje še ni objavljeno. Vsa polja je mogoče prosto urejati.
 - **Potrjeno** – povpraševanje je objavljeno in ga ni več mogoče izbrisati ali prosto spreminjati.
-  - **Na voljo** – povpraševanje je veljavno in pripravljeno za nadaljnjo obdelavo.
-  - **V zaključevanju** – povpraševanje je delno obdelano (npr. delno pretvorjeno ali uporabljeno).
-  - **Zaključen** – vsa dejanja, povezana s povpraševanjem, so bila v celoti izvedena.
+    - **Na voljo** – povpraševanje je veljavno in pripravljeno za nadaljnjo obdelavo.
+    - **V zaključevanju** – povpraševanje je delno obdelano (npr. delno pretvorjeno ali uporabljeno).
+    - **Zaključen** – vsa dejanja, povezana s povpraševanjem, so bila v celoti izvedena.
 
 ### Seznam dokumentov
 
@@ -59,11 +59,11 @@ Filtri na levi strani omogočajo zoženje rezultatov po:
 
 - **Datumih dokumentov**
 - **Pogledu**
-  - Osnutki
+    - Osnutki
 - **Objavljeno**
-  - Na voljo
-  - V zaključevanju
-  - Zaključen
+    - Na voljo
+    - V zaključevanju
+    - Zaključen
 - **Dobavitelju**
 - Iskalnem polju
 
@@ -103,13 +103,13 @@ Filtri omogočajo hitro navigacijo med povpraševanji različnih dobaviteljev, s
 
 2. Izpolnite polja **Dobavitelj**, **Datum dokumenta** in **Datum veljavnosti**.
 
-   ![Novo povpraševanje](../Images/InquiriesNewSL.png "Novo povpraševanje")
+    ![Novo povpraševanje](../Images/InquiriesNewSL.png "Novo povpraševanje")
 
 3. V razdelku **Postavke** vnesite ali skenirajte **serijsko številko**, **EAN** ali **ime materiala**.  
-   - Sistem prikaže **vsa ujemanja materialov in serijskih številk**.  
-   - Prilagodite količino glede na potrebe.
+    - Sistem prikaže **vsa ujemanja materialov in serijskih številk**.  
+    - Prilagodite količino glede na potrebe.
 
-   Za informacije o delu s postavkami dokumenta glejte [**Postavke dokumenta**](../../../Skupno/Koncepti/PostavkeDokumenta.md).
+    Za informacije o delu s postavkami dokumenta glejte [**Postavke dokumenta**](../../../Skupno/Koncepti/PostavkeDokumenta.md).
 
 4. Shranite dodane postavke.
 
@@ -120,6 +120,7 @@ Filtri omogočajo hitro navigacijo med povpraševanji različnih dobaviteljev, s
 Kliknite katerokoli povpraševanje v seznamu, da ga odprete. Povpraševanja v stanju **Osnutek** je mogoče prosto urejati.
 
 Dokument vsebuje več razširljivih razdelkov:
+
 - Povezani dokumenti  
 - Priponke  
 - Dokument  

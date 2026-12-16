@@ -45,6 +45,7 @@ Razdelek **Pogledi** vsebuje operativne zaslone, ki jih uporabljajo zaposleni, v
 Ti zasloni so namenjeni **izvajanju, preglednosti in vsakodnevnemu spremljanju**, ne konfiguraciji.
 
 Razpoložljivi pogledi vključujejo:
+
 - **[Stroški opravil](Pregledi/StroskiOpravil.md)** – Pregled stroškovnih podatkov, povezanih z opravili in dodeljenimi viri.
 
 - **[Opomniki](Pregledi/Opomniki.md)** – Osebni in operativni opomniki, povezani z nalogami, roki ali administrativnimi opravili.

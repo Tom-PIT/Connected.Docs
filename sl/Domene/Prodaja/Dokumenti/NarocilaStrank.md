@@ -17,11 +17,11 @@ Naročila strank so eden ključnih korakov v prodajni verigi:
 1. Ponudba se pripravi v dokumentu **[Ponudba](Ponudbe.md)**.  
 2. Ko stranka potrdi ponudbo, se iz nje ustvari **Naročilo stranke** (prek razdelka [**Povezani dokumenti**](Ponudbe.md#povezani-dokumenti)).  
 3. Naročilo stranke sproži nadaljnje operativne procese:
-   - [**Dobavnice**](Dobavnice.md)
-   - [**Proizvodni nalogi**](../../Proizvodnja/Dokumenti/ProizvodniNalogi.md)
-   - [**Vzdrževalni nalogi**](../../Vzdrzevanje/Dokumenti/VzdrzevalniNalogi.md)
-   - [**Nabavni nalogi**](../../Nabava/Dokumenti/NabavniNalogi.md)
-   - [**Izdani računi**](IzdaniRacuni.md)
+    - [**Dobavnice**](Dobavnice.md)
+    - [**Proizvodni nalogi**](../../Proizvodnja/Dokumenti/ProizvodniNalogi.md)
+    - [**Vzdrževalni nalogi**](../../Vzdrzevanje/Dokumenti/VzdrzevalniNalogi.md)
+    - [**Nabavni nalogi**](../../Nabava/Dokumenti/NabavniNalogi.md)
+    - [**Izdani računi**](IzdaniRacuni.md)
 
 ```mermaid
 flowchart LR
@@ -45,9 +45,9 @@ Dokumenti v svojem življenjskem ciklu prehajajo skozi naslednje statuse:
 
 - **Osnutki** – Dokument še ni objavljen; vsa polja so prosto uredljiva.
 - **Obdelan** – Dokument je objavljen; ni ga mogoče izbrisati ali prosto spreminjati.
-  - **Na voljo** – Dokument je veljaven in pripravljen za nadaljnjo obdelavo.
-  - **V zaključevanju** – Dokument je delno obdelan (npr. delno dobavljen).
-  - **Zaključen** – Vsa dejanja, povezana z dokumentom, so zaključena.
+    - **Na voljo** – Dokument je veljaven in pripravljen za nadaljnjo obdelavo.
+    - **V zaključevanju** – Dokument je delno obdelan (npr. delno dobavljen).
+    - **Zaključen** – Vsa dejanja, povezana z dokumentom, so zaključena.
 
 ### Seznam
 
@@ -67,6 +67,7 @@ Na vrhu seznama sistem prikazuje povzetne kazalnike glede na trenutno uporabljen
 ![Naročila strank – Na voljo](../Images/SalesOrdersListAvailableSL.png "Naročila strank – Na voljo")
 
 Filtri vključujejo:
+
 - **Datumi dokumentov**
 - **Osnutki**
 - **Obdelan:** Na voljo, V zaključevanju, Zaključen
@@ -182,19 +183,19 @@ Proizvodne naloge lahko razpišete za izdelke naročila stranke. Za vsak izdelek
 
 1. Odprite naročilo stranke in kliknite **+ Proizvodni nalog** v razdelku **Povezani dokumenti**. Prikaže se seznam izdelkov naročila s količinami.
 
-   ![Seznam izdelkov za proizvodne naloge](../Images/NarociloProizvodniNalogSeznam.png "Seznam izdelkov za proizvodne naloge")
+    ![Seznam izdelkov za proizvodne naloge](../Images/NarociloProizvodniNalogSeznam.png "Seznam izdelkov za proizvodne naloge")
 
 2. Označite izdelek ali kliknite njegov naziv. Odpre se korak 1, **Izberi proces**. Vsaka kartica prikazuje šifro in naziv procesa, različico ter datum ustvaritve. Izberite različico in kliknite **Naslednji**.
 
-   ![Izbira procesa](../Images/NarociloProizvodniNalogProces.png "Izbira procesa")
+    ![Izbira procesa](../Images/NarociloProizvodniNalogProces.png "Izbira procesa")
 
 3. Korak 2, **Podaj dodatne informacije**, nastavi **Način** (na primer **Standardni**), **Datum roka izdelave** in **Planiran datum začetka**. **Planiran konec** se izračuna iz teh datumov. Kliknite **Konec**.
 
-   ![Dodatne informacije](../Images/NarociloProizvodniNalogPodrobnosti.png "Dodatne informacije")
+    ![Dodatne informacije](../Images/NarociloProizvodniNalogPodrobnosti.png "Dodatne informacije")
 
 4. Seznam se znova odpre, izdelek pa je označen.
 
-   ![Označen izdelek](../Images/NarociloProizvodniNalogIzbrano.png "Označen izdelek")
+    ![Označen izdelek](../Images/NarociloProizvodniNalogIzbrano.png "Označen izdelek")
 
 5. Kliknite **Razpiši proizvodne naloge**. Proizvodne naloge lahko razpišete za vse izdelke ali samo za označene.
 

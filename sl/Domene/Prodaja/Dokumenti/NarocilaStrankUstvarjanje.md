@@ -43,7 +43,7 @@ Za dodajanje nove postavke:
 
 1. Vnesite ali skenirajte **serijsko številko**, **EAN** ali **naziv materiala** v vrstico Postavke. Sistem prikaže vse ujemajoče se artikle in serijske številke. Če obstaja več zadetkov, izberite pravilnega s seznama.
 
-   ![Naročilo stranke – dodaj postavko](../Images/SalesOrdersNewDetailsSL.png)
+    ![Naročilo stranke – dodaj postavko](../Images/SalesOrdersNewDetailsSL.png)
 
 2. Po potrebi prilagodite **Količino**, **Datum dobave** ali druga polja.
 3. Kliknite **Shrani**, da potrdite dodane postavke.

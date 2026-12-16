@@ -36,6 +36,7 @@ Skenirajte črtno šifro vsebnika ali vnesite **šifro vsebnika**. Uporabniški 
 ### Korak 2 — Izbira ciljne lokacije
 
 Izberite **ciljno lokacijo**. To lahko storite na dva načina:
+
 - skenirate oznako ciljne lokacije ali
 - ročno vnesete lokacijo.
 
@@ -52,6 +53,7 @@ Preglejte povzetek (vsebnik, izvorna in ciljna lokacija) in kliknite **Konec**. 
 ![Premik vsebnika – korak 3](../Images/MoveContainerStep3SL.png)
 
 Po potrditvi:
+
 - lokacija vsebnika se spremeni na ciljno,
 - vse postavke znotraj vsebnika so v pregledih zaloge prikazane na končni lokaciji,
 - vse podrobnosti premika si lahko ogledate na strani **[Med-skladiščni promet](MedSkladiscniPromet.md)**.

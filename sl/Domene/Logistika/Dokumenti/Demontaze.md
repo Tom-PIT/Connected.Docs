@@ -64,24 +64,24 @@ Demontažo ustvarite za razstavljanje garnitur na posamezne dele.
 1. Pojdite na **Logistika / Dokumenti / Demontaže**.
 2. Kliknite [akcijski gumb](../../../Skupno/UI/AkcijskiGumb.md), da ustvarite osnutek demontaže.
 
-   ![Nova demontaža](../Images/DisassembliesNewSL.png)
+    ![Nova demontaža](../Images/DisassembliesNewSL.png)
 
 3. Izpolnite razdelek **Dokument**.
 
 4. V razdelek **Postavke** vnesite ali skenirajte **serijsko številko**, **EAN** ali **ime materiala**.  
-   - Sistem prikaže **vse ujemajoče materiale in serijske številke**.  
-   - Če obstaja več ujemanj, izberite pravilno postavko s seznama.
+    - Sistem prikaže **vse ujemajoče materiale in serijske številke**.  
+    - Če obstaja več ujemanj, izberite pravilno postavko s seznama.
 
-   ![Več ujemanj](../Images/DisassembliesNewDetailsMultipleSL.png)
+    ![Več ujemanj](../Images/DisassembliesNewDetailsMultipleSL.png)
 
 5. Vnesite **Količino** garnitur za demontažo.
 
-   ![Urejanje postavke](../Images/DisassembliesNewDetailsEditSL.png)
+    ![Urejanje postavke](../Images/DisassembliesNewDetailsEditSL.png)
 
 6. Kliknite **Shrani**, da potrdite dodano postavko. Po potrebi ponovite postopek za dodatne garniture.  
-   - Po shranjevanju lahko razširite vrstico in si ogledate seznam komponent, ki bodo demontirane, skupaj z izračunanimi količinami.
+    - Po shranjevanju lahko razširite vrstico in si ogledate seznam komponent, ki bodo demontirane, skupaj z izračunanimi količinami.
 
-   ![Shranjene postavke](../Images/DisassembliesNewDetailsSavedSL.png)
+    ![Shranjene postavke](../Images/DisassembliesNewDetailsSavedSL.png)
 
 7. Kliknite **Objavi**, da zaključite demontažo. Dokument se prikaže med **Potrjeni**.
 
@@ -91,6 +91,7 @@ Demontažo ustvarite za razstavljanje garnitur na posamezne dele.
 ### Alternativna pot (iz prevzema)
 
 Če ste že objavili **[Prevzem](Prevzemi.md)**, lahko demontažo ustvarite neposredno iz njega:
+
 - odprite objavljen prevzem,
 - uporabite **Povezave dokumentov → + Demontiraj**.
 

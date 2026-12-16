@@ -35,16 +35,16 @@ Lijeva bočna traka prikazuje nadređene materijale grupirane prema [**Tipu mate
 ### Stvaranje seta
 
 1. Stvorite nadređeni materijal u njegovoj kategoriji:
-   - Idite na **Roba i Usluge / Materijali / Proizvodi** i dodajte novi proizvod (na primjer **Garnitura namještaja od borovine**).
+    - Idite na **Roba i Usluge / Materijali / Proizvodi** i dodajte novi proizvod (na primjer **Garnitura namještaja od borovine**).
 2. Otvorite **Roba i Usluge / Materijali / Setovi (garniture)** i na lijevoj bočnoj traci odaberite nadređeni materijal: **Proizvodi → Garnitura namještaja od borovine**.
 3. Kliknite [gumb radnji](../../../Zajednicko/UI/AkcijskiGumb.md) da biste dodali komponente u set (svaka komponenta već mora postojati):
-   - Primjeri komponenti: **Stol od borovine** (1), **Stolica od borovine** (4)
+    - Primjeri komponenti: **Stol od borovine** (1), **Stolica od borovine** (4)
 
-   ![Novi set](../Images/SetsNewHR.png "Novi set")
+    ![Novi set](../Images/SetsNewHR.png "Novi set")
 
 4. Spremite. Garnitura namještaja od borovine sada referencira sve komponente s njihovim količinama.
 
-   ![Popis setova](../Images/SetsListHR.png "Popis setova")
+    ![Popis setova](../Images/SetsListHR.png "Popis setova")
 
 ### Uređivanje seta
 

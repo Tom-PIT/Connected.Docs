@@ -49,7 +49,7 @@ This tutorial explains, in simple terms, what to do when you get a sales order a
 #### 3.2 Create a Supply Order
 - From the Inquiry (or directly), open **Linked Documents → [+ Supply Order](../Domains/Supply/Documents/SupplyOrdersCreate.md)**.
 
-   ![Inquiry Supply Order](Images/InquirySupplyOrder.png "Create a supply order from an inquiry")
+    ![Inquiry Supply Order](Images/InquirySupplyOrder.png "Create a supply order from an inquiry")
 
 - Confirm supplier, items, and delivery date; Click **Publish**.
 
@@ -91,7 +91,7 @@ This tutorial explains, in simple terms, what to do when you get a sales order a
 2. Use the filter **Show planned operations** to see missing materials/semi-products for the production order.
 3. For short inputs, use the **+** sign top create a new **[Supply order](../Domains/Supply/Documents/SupplyOrdersCreate.md)** and complete the [**Receive**](../Domains/Logistics/Documents/Receives.md) step (see [3.3](#33-receive-into-stock)).
 
-   ![Requirements Supply Order](Images/RequirementsSupplyOrder.png "Create a supply order from the Requirement page")
+    ![Requirements Supply Order](Images/RequirementsSupplyOrder.png "Create a supply order from the Requirement page")
 
 <!-- app_route: /production-orders/execution -->
 <!-- app_label: Execution -->
@@ -111,8 +111,8 @@ Use the **[Execution](../Domains/Production/Documents/Execution.md)** module to 
 ### 5. Continue the sales flow
 
 - Return to the **Sales Order** and follow the delivery/invoicing tutorials:
-  - **[Sales process (with prepayment)](SalesProcessWithPrepayment.md)**
-  - **[Sales process (without prepayment)](SalesProcessWithoutPrepayment.md)**
+    - **[Sales process (with prepayment)](SalesProcessWithPrepayment.md)**
+    - **[Sales process (without prepayment)](SalesProcessWithoutPrepayment.md)**
 
 > [!TIP]
 > After completion, you can review any details in the list of closed [**Production orders**](../Domains/Production/Documents/ProductionOrders.md).

@@ -34,11 +34,13 @@ Bremepisi imajo lahko status **Osnutek** ali **Potrjeno**.
 ### Seznam bremepisov
 
 Seznam bremepisov je mogoče filtrirati po:
+
 - **Datumih dokumentov**
 - **Pogledu** (Osnutki / Potrjeno)
 - **Stranki**
 
 Vsaka vrstica prikazuje:
+
 - Stranko  
 - Šifro dokumenta  
 - Datum dokumenta  
@@ -132,15 +134,15 @@ Po začetku novega bremepisa sledite korakom:
 
 1. Ustvarite nov osnutek bremepisa.
 
-   ![Nov bremepis](../Images/DebitNoteNewSL.png "Nov bremepis")
+    ![Nov bremepis](../Images/DebitNoteNewSL.png "Nov bremepis")
 
 2. Izpolnite zahtevana polja, kot so **Stranka**, **Datumi**, **Tip reference** in **Bančni račun organizacije**.
 
 3. V razdelku **Postavke** dodajte postavke z vnosom ali skeniranjem **naziva sredstva**, **EAN** ali **serijske številke**.
 
-   ![Postavke bremepisa](../Images/DebitNoteNewDetailsSL.png "Postavke bremepisa")
+    ![Postavke bremepisa](../Images/DebitNoteNewDetailsSL.png "Postavke bremepisa")
 
-   Za informacije o delu s postavkami dokumenta glejte [**Postavke dokumenta**](../../../Skupno/Koncepti/PostavkeDokumenta.md).
+    Za informacije o delu s postavkami dokumenta glejte [**Postavke dokumenta**](../../../Skupno/Koncepti/PostavkeDokumenta.md).
 
 4. Prilagodite količine in vrednosti ter kliknite **Shrani**.
 
@@ -179,6 +181,7 @@ Polja so obvezna pri čezmejnih EU transakcijah, kadar je organizacija zavezana 
 Urediti je mogoče samo bremepise v stanju **Osnutek**.
 
 Uredite lahko:
+
 - Glavna polja  
 - Alternativna valuta
 - Transport

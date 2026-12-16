@@ -36,11 +36,13 @@ Avansni računi imajo lahko status **Osnutek** ali **Potrjeno**.
 ![Seznam avansnih računov](../Images/PrepaymentsListSL.png "Seznam avansnih računov")
 
 Seznam avansnih računov je mogoče filtrirati po:
+
 - **Datumih dokumentov**
 - **Pogledu** (Osnutek / Potrjeno)
 - **Stranki**
 
 Vsaka vrstica prikazuje:
+
 - Stranko  
 - Šifro dokumenta  
 - Datum dokumenta  
@@ -126,19 +128,19 @@ Osnutke je mogoče urejati, potrjeni avansni računi pa so dokončni, razen če 
 
 1. Uporabite [akcijski gumb](../../../Skupno/UI/AkcijskiGumb.md) za ustvarjanje novega osnutka avansnega računa.
 
-   ![Novi avansni račun](../Images/PrepaymentsNewTopSL.png "Novi avansni račun")
+    ![Novi avansni račun](../Images/PrepaymentsNewTopSL.png "Novi avansni račun")
 
 2. Izpolnite obvezna polja: **Stranka**, **Datum zapadlosti**, **Tip reference**, **Sklic** in **Bančni račun organizacije**.
 
 3. V razdelku **Postavke** dodajte postavke z vnosom ali skeniranjem **serijske številke**, **EAN** ali **naziva sredstva/materiala**.
 
-   Za informacije o delu s postavkami dokumenta glejte [**Postavke dokumenta**](../../../Skupno/Koncepti/PostavkeDokumenta.md).
+    Za informacije o delu s postavkami dokumenta glejte [**Postavke dokumenta**](../../../Skupno/Koncepti/PostavkeDokumenta.md).
 
 4. Shranite dodane postavke.
 
 5. Izberite **Način plačila**.
 
-   ![Avansni račun – spodnji del](../Images/PrepaymentsNewBottomSL.png "Avansni račun – spodnji del")
+    ![Avansni račun – spodnji del](../Images/PrepaymentsNewBottomSL.png "Avansni račun – spodnji del")
 
 6. Ko je avansni račun pripravljen, kliknite **Objavi**.  
    Dokument preide v stanje **Potrjeno** in omogoči nadaljnja dejanja.
@@ -155,6 +157,7 @@ Osnutke je mogoče urejati, potrjeni avansni računi pa so dokončni, razen če 
 Osnutek avansnega računa je mogoče urejati do objave.
 
 Urejate lahko:
+
 - Glavna polja (stranka, datumi, sklici, bančni račun)
 - Alternativna valuta
 - Transport
@@ -183,6 +186,7 @@ Za podrobnosti o povezavah med dokumenti, sledljivosti in ustvarjanju povezanih 
 
 
 Razpoložljiva dejanja vključujejo:
+
 - **[+ Izdani račun](IzdaniRacuni.md)** – ustvari končni račun z upoštevanjem avansnega računa.  
 - **Avansni račun** – kopira vsebino v nov avansni račun.
 

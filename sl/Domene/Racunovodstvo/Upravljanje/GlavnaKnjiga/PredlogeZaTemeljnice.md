@@ -67,8 +67,8 @@ Za ustvarjanje nove predloge temeljnice:
 1. Kliknite [akcijski gumb](../../../../Skupno/UI/AkcijskiGumb.md) za dodajanje nove predloge
 2. Izberite **Tip dokumenta**
 3. Vnesite:
-   - **Šifra**
-   - **Ime**
+    - **Šifra**
+    - **Ime**
 4. Kliknite **Dodaj** za shranjevanje ali **Prekliči** za opustitev vnosa
 
 ![Nova predloga za temeljnico](../../Images/JournalEntryTemplatesNewSL.png "Nova predloga za temeljnico")
@@ -105,11 +105,11 @@ Za dodajanje nove postavke:
 
 1. Kliknite **Dodaj novo podrobnost za predlogo**
 2. Vnesite:
-   - **Šifra**
-   - **Konto**
-   - **Smer knjiženja**
-   - **Vrstni red**
-   - **Opis**
+    - **Šifra**
+    - **Konto**
+    - **Smer knjiženja**
+    - **Vrstni red**
+    - **Opis**
 3. Kliknite **Dodaj** za shranjevanje ali **Prekliči** za opustitev vnosa
 
 ![Nova postavka predloge](../../Images/JournalEntryTemplatesDetailsNewSL.png "Nova postavka predloge")

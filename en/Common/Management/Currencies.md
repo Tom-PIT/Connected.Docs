@@ -22,6 +22,7 @@ The list displays all configured currencies along with their code, symbol, LCID.
 ![Currencies list](../Images/Currencies.png)
 
 Each record includes a status indicator to the left of its name:
+
 - **Blue** indicates the currency is active
 - **Gray** indicates the currency is inactive
 

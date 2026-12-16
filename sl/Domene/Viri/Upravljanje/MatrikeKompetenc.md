@@ -48,7 +48,7 @@ Za ustvarjanje nove matrike kompetenc:
 3. Po potrebi vnesite **Opis**.
 4. (Neobvezno) Izberite **Nadrejeni** kompetenco, da jo umestite v hierarhijo.
 
-   ![Izbira nadrejene kompetence](../Images/CompetenceMatrixesNewParentSL.png)
+    ![Izbira nadrejene kompetence](../Images/CompetenceMatrixesNewParentSL.png)
 
 5. Omogočite **Stanje**, če naj bo kompetenca aktivna.
 6. Omogočite **Časovno veljavnost**, če kompetenca poteče po določenem datumu.
@@ -90,16 +90,17 @@ Dodeljeni uporabniki se štejejo kot usposobljeni za to področje, po potrebi tu
 Matrike kompetenc podpirajo **vgnezdene strukture**, ki omogočajo modeliranje realnih skupin znanj.
 
 Primeri:
+
 - *Varnost in zdravje pri delu*  
-  - Usposabljanje za varnost pri delu  
-  - Postopki v sili
+    - Usposabljanje za varnost pri delu  
+    - Postopki v sili
 - *Upravljanje strojev*  
-  - Upravljanje CNC strojev  
+    - Upravljanje CNC strojev  
     - Osnovno  
     - Samostojno  
     - Napredno
 - *Upravljanje viličarja*  
-  - Certificiran upravljavec
+    - Certificiran upravljavec
 
 Takšna struktura omogoča jasno organizacijo kompetenc in lažje upravljanje v večjem obsegu.
 

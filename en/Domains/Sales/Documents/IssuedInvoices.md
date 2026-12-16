@@ -65,12 +65,12 @@ These indicators update based on the filters on the left:
 - **Delivery date**
 - **Due date**
 - **View**  
-  - **Drafts**  
-  - **Committed**  
-  - **Unpaid invoices**  
-  - **Partially paid invoices**  
-  - **Fully paid invoices**  
-  - **All**
+    - **Drafts**  
+    - **Committed**  
+    - **Unpaid invoices**  
+    - **Partially paid invoices**  
+    - **Fully paid invoices**  
+    - **All**
 - **Reversal state** (for reversed invoices)  
 - **Customer**  
 - **Payment method**

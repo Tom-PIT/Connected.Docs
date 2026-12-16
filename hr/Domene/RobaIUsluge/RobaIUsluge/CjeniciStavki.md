@@ -16,11 +16,13 @@ Do ovog ekrana dolazite tako da u [navigaciji](../../../Zajednicko/UI/Navigacija
 Do popisa cjenika dolazite tako da u navigaciji odaberete **Roba i Usluge / Cjenici stavki**.
 
 Popis prikazuje:
+
 - Sve postojeće cjenike  
 - Njihova razdoblja valjanosti  
 - Gumb **Detalji** za otvaranje sadržaja cjenika  
 
 Popis možete filtrirati prema:
+
 - **Tip** (na primjer Tvrtka)
 - **Vrijednost**
 
@@ -46,10 +48,12 @@ Klikom na gumb **Detalji** otvara se stranica na kojoj se upravlja robom ili usl
 Ovisno o tome na kojoj ste stranici, [gumb radnji](../../../Zajednicko/UI/AkcijskiGumb.md) prikazuje različite radnje:
 
 Na stranici **Cjenici stavki**:
+
 - **Novo**
 - [**Kopiraj**](#kopiranje-cjenika)
 
 Na stranici **Detalji**:
+
 - [**Uvoz**](#uvoz-cjenika)
 - **Novo**
 
@@ -62,17 +66,17 @@ Slijedite ove korake za izradu funkcionalnog cjenika:
 3. Kliknite **Dodaj** da biste spremili zaglavlje cjenika.
 4. Kliknite gumb **Detalji** da biste otvorili stranicu s cijenama.
    
-   ![Gumb Detalji](../Images/AssetPriceListsDetailsButtonHR.png "Otvaranje detalja cjenika")
+    ![Gumb Detalji](../Images/AssetPriceListsDetailsButtonHR.png "Otvaranje detalja cjenika")
 
 5. Kliknite gumb radnji i odaberite **Novo** da biste dodali robu ili uslugu u cjenik.
   
-   ![Rasponi stavke](../Images/AssetPriceListsDetailsEditHR.png "Rasponi i pojedinosti stavke")
+    ![Rasponi stavke](../Images/AssetPriceListsDetailsEditHR.png "Rasponi i pojedinosti stavke")
 
 6. Odaberite robu ili uslugu. Polje **Neto cijena (jedinična) 100 %** popunit će se automatski.
 
 7. (Neobavezno) Dodajte **Rasponi** za definiranje popusta ovisnih o količini. U primjeru u nastavku, ako kupac kupi između 11 i 25 komada robe ili usluga, postotak cijene bit će 90% (popust od 10%).
 
-   ![Primjer raspona popusta](../Images/AssetPriceListsDetailsRangeHR.png "Primjer popusta po rasponu")
+    ![Primjer raspona popusta](../Images/AssetPriceListsDetailsRangeHR.png "Primjer popusta po rasponu")
 
 8. Spremite pojedinosti. Ponovite od koraka 5 da biste u cjenik dodali još robe ili usluga.
 

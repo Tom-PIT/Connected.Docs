@@ -28,7 +28,7 @@ Under **Suggested postings**, the system proposes postings based on the linked s
 
 4. Click **Create postings** to generate posting lines.
 
-   ![Received invoice – suggested postings](../Images/ReceivedInvoicesNewSuggestedPostingsV2.png "Suggested postings")
+    ![Received invoice – suggested postings](../Images/ReceivedInvoicesNewSuggestedPostingsV2.png "Suggested postings")
 
 ### Attachments
 

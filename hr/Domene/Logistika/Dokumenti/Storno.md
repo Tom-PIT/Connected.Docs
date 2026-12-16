@@ -76,16 +76,16 @@ Dokumente storna nije moguće kreirati ručno sa zaslona **Storno**.
 
 2. U **izborniku** odaberite **Kreiraj novi storno**.
 
-   ![Kreiranje storna](../Images/ReversalsDocumentTagHR.png)
+    ![Kreiranje storna](../Images/ReversalsDocumentTagHR.png)
 
 3. Sustav automatski kreira nacrt dokumenta storna.
 
-   ![Uređivanje storna](../Images/ReversalsEditHR.png)
+    ![Uređivanje storna](../Images/ReversalsEditHR.png)
 
 4. Za svaku stavku unesite količinu koju želite stornirati.
 
-   - Unesite izvornu količinu za **potpuni storno**.
-   - Unesite manju količinu za **djelomični storno**.
+    - Unesite izvornu količinu za **potpuni storno**.
+    - Unesite manju količinu za **djelomični storno**.
 
 5. Kliknite **Objavi**.
 

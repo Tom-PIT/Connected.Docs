@@ -24,6 +24,7 @@ Expand a resource to view its **cost history** and quick actions.
 ### Filters
 
 Use filters on the left to narrow down resources:
+
 - **Resource type** — Human resource / Non-human resource
 
 ## Fields

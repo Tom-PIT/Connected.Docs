@@ -31,11 +31,13 @@ Prepayments can have **Draft** and **Committed** states.
 ![Prepayments list](../Images/PrepaymentsList.png "Prepayments list")
 
 The prepayments list can be filtered by:
+
 - **Document dates**
 - **View** (Draft / Committed)
 - **Customer**
 
 Each row displays:
+
 - Customer name  
 - Document code  
 - Document date  
@@ -131,16 +133,16 @@ Drafts can be edited; committed prepayments are final unless reversed.
 
 1. Use the [action button](../../../Common/UI/ActionButton.md) to create a new draft prepayment.
 
-   ![New prepayment](../Images/PrepaymentsNewTop.png)
+    ![New prepayment](../Images/PrepaymentsNewTop.png)
 
 2. Fill in mandatory header fields: **Customer** (from the [**Business directory**](../../../Common/Management/BusinessDirectory.md)), **Due date**, **Reference type**, **Reference number**, and **[Organization bank account](../Management/OrganizationBankAccounts.md)**.
 
 3. Add items in the Details section. Type or scan a **serial number**, **EAN**, or **asset/material name** into the Details bar.
-   - The system displays matching assets and materials.
+    - The system displays matching assets and materials.
 
 4. Save the added details.
 
-   For information about working with document details, see [**Document details**](../../../Common/Concepts/DocumentDetails.md).
+    For information about working with document details, see [**Document details**](../../../Common/Concepts/DocumentDetails.md).
 
 5. Select the **[Payment method](../Management/PaymentMethods.md)**.
 
@@ -160,6 +162,7 @@ Drafts can be edited; committed prepayments are final unless reversed.
 A draft prepayment can be modified until it is published.
 
 Changes can be made to:
+
 - Header fields (customer, dates, reference numbers, bank account)
 - Alternative currency
 - Transport
@@ -188,6 +191,7 @@ The linked documents section enables the creation of operational or follow-up do
 
 
 Available actions may include:
+
 - **[+ Issued invoice](IssuedInvoices.md)** – Create a final invoice applying the prepayment.
 - **Prepayment** – Duplicate the details from the current prepayment to a new document.
 

@@ -14,6 +14,7 @@ Za dostop do tega zaslona pojdite na **Računovodstvo / Upravljanje / Intrastat 
 Seznam prikazuje vse razpoložljive Intrastat merske enote skupaj z njihovo **šifro**, **imenom** in **opisom**.
 
 Omogočeno je:
+
 - iskanje po seznamu,
 - razvrščanje po **šifri**,
 - odpiranje vnosa s klikom za urejanje.
@@ -35,6 +36,7 @@ Za dodajanje nove merske enote kliknite [akcijski gumb](../../../../Skupno/UI/Ak
 ![Dodaj mersko enoto](../../Images/SupplementaryUnitsNewSL.png)
 
 Vnesite:
+
 - **Šifra**
 - **Ime**
 - **Opis**

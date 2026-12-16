@@ -29,10 +29,10 @@ Seznam prikazuje vse oznake zastojev, definirane v sistemu.
 
 1. Kliknite akcijski gumb v spodnjem desnem kotu.
 2. Izpolnite polja:
-   - **Naziv** – razlog zastoja  
-   - **Planiran** – označite, če gre za planiran zastoj (npr. preventivno vzdrževanje)
+    - **Naziv** – razlog zastoja  
+    - **Planiran** – označite, če gre za planiran zastoj (npr. preventivno vzdrževanje)
 
-   ![Nova oznaka zastoja](../Images/DowntimeTagsNewSL.png "Nova oznaka zastoja")
+    ![Nova oznaka zastoja](../Images/DowntimeTagsNewSL.png "Nova oznaka zastoja")
 
 3. Kliknite **Dodaj**, da shranite oznako.
 

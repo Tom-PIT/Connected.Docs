@@ -21,6 +21,7 @@ Za dostop pojdite na **Znanje / Upravljanje / Oznake imenika** v [navigaciji](..
 Seznam prikazuje vse definirane oznake.
 
 Vsaka vrstica prikazuje:
+
 - **Oznaka** – ime oznake, uporabljene za razvrščanje [člankov](Clanki.md)
 
 Na voljo je **iskalno polje** za hitro filtriranje oznak po imenu.
@@ -54,6 +55,7 @@ Kliknite oznako v seznamu, da odprete zaslon za urejanje.
 ![Urejanje oznake imenika](../Images/DirectoryTagsEditSL.png)
 
 Na voljo je:
+
 - sprememba imena oznake
 - pregled člankov, ki uporabljajo to oznako (samo za branje)
 

@@ -24,6 +24,7 @@ Proširite resurs da biste vidjeli njegovu **povijest troškova** i brze radnje.
 ### Filteri
 
 Filterima s lijeve strane suzite popis resursa:
+
 - **Tip** – Ljudski resurs / Resurs koji nije ljudski
 
 ## Polja

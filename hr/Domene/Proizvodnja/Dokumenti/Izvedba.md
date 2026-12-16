@@ -72,7 +72,7 @@ Ako kliknete **Proizvedi**, sustav:
 - ažurira preostalu količinu
 - ako zadani broj odgovara planiranoj količini i ne promijenite ga, sustav evidentira **sve preostale komade kao proizvedene**.
   
-  ![Proizvedi](../Images/ExecutionProductionFinishedHR.png "Napredak izvođenja")
+    ![Proizvedi](../Images/ExecutionProductionFinishedHR.png "Napredak izvođenja")
 
 ### Pauziranje proizvodnje
 

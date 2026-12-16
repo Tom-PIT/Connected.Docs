@@ -135,16 +135,16 @@ Nakon što započnete novo odobrenje, slijedite ove korake:
 
 1. Stvorite novo odobrenje u statusu **Nacrt** koristeći jednu od navedenih metoda.
 
-   ![Novo odobrenje](../Images/CreditNoteNewHR.png)
+    ![Novo odobrenje](../Images/CreditNoteNewHR.png)
 
 2. Ispunite obavezna polja zaglavlja, kao što su **Kupac**, **Datumi**, **Tip poziva na broj** i **Bankovni račun**.
 
 3. Dodajte stavke u odjeljku **Stavke** unosom ili skeniranjem **naziva robe ili usluge**, **EAN-a** ili **serijskog broja**.
-   - Sustav prikazuje odgovarajuće rezultate za odabir.
+    - Sustav prikazuje odgovarajuće rezultate za odabir.
 
-   ![Stavke odobrenja](../Images/CreditNoteNewDetailsHR.png)
+    ![Stavke odobrenja](../Images/CreditNoteNewDetailsHR.png)
 
-   Za više informacija o radu sa stavkama dokumenata pogledajte [**Stavke dokumenta**](../../../Zajednicko/Koncepti/Stavke.md).
+    Za više informacija o radu sa stavkama dokumenata pogledajte [**Stavke dokumenta**](../../../Zajednicko/Koncepti/Stavke.md).
 
 4. Po potrebi uredite količine i vrijednosti te kliknite **Spremi** za potvrdu stavke.
 

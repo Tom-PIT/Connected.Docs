@@ -6,6 +6,7 @@
 # Cjenici materijala
 
 **Cjenici materijala** su središnji izvor istine za neto cijene [materijala](README.md) unutar određenog razdoblja valjanosti. Omogućuju:
+
 - Dosljedno određivanje cijena u svim procesima (nabava, proizvodnja i zalihe)
 - Promjene cijena ovisne o vremenu pomoću **Valjano od** / **Valjano do**
 - Neobavezne **raspone ovisne o količini** za primjenu postotnih prilagodbi osnovne cijene
@@ -23,11 +24,13 @@ Do popisa cjenika materijala dolazite na sljedeći način:
 **Roba i Usluge / Materijali / Cjenici materijala**
 
 Popis prikazuje:
+
 - Sve postojeće cjenike materijala
 - Njihova **razdoblja valjanosti**
 - Gumb **Pojedinosti** za upravljanje cijenama materijala
 
 Popis možete filtrirati prema:
+
 - **Vrsta**
 - **Vrijednost**
 
@@ -81,25 +84,25 @@ Ovisno o trenutnom ekranu, [gumb radnji](../../../Zajednicko/UI/AkcijskiGumb.md)
 
 1. Kliknite [gumb radnji](../../../Zajednicko/UI/AkcijskiGumb.md) i na ekranu **Cjenici materijala** odaberite **Novo**.
 2. Unesite:
-   - **Naziv**
-   - **Vrijedi od**
-   - **Vrijedi do**
+    - **Naziv**
+    - **Vrijedi od**
+    - **Vrijedi do**
 3. Kliknite **Dodaj** da biste spremili zaglavlje cjenika.
 
-   ![Novi cjenik materijala](../Images/MaterialsPriceListsNewHR.png)
+    ![Novi cjenik materijala](../Images/MaterialsPriceListsNewHR.png)
 
 4. Kliknite gumb **Pojedinosti** da biste upravljali cijenama materijala.
 
-   ![Gumb Pojedinosti](../Images/MaterialsPriceListsDetailsButtonHR.png)
+    ![Gumb Pojedinosti](../Images/MaterialsPriceListsDetailsButtonHR.png)
 
 5. Dodajte jedan ili više **materijala** pomoću gumba radnji.
 
-   ![Dodavanje pojedinosti cjenika materijala](../Images/MaterialsPriceListsDetailsNewHR.png)
+    ![Dodavanje pojedinosti cjenika materijala](../Images/MaterialsPriceListsDetailsNewHR.png)
 
 6. Unesite:
-   - **Vrsta**
-   - **Materijal**
-   - **Neto cijena stavke 100 %**
+    - **Vrsta**
+    - **Materijal**
+    - **Neto cijena stavke 100 %**
 
 7. (Neobavezno) Dodajte **Raspone** za definiranje pravila cijena ovisnih o količini.  
    Na primjer, pri naručivanju između *10 i 50 komada* cijena se može smanjiti na *90 %* osnovne cijene.

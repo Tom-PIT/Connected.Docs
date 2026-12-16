@@ -13,11 +13,11 @@ Za pristup ovoj stranici kliknite **Kvaliteta** na:
 
 - **Verziji procesa**
 
-  ![Gumb Kvaliteta na verziji](../Images/ProcessesVersionsQualityButtonHR.png)
+    ![Gumb Kvaliteta na verziji](../Images/ProcessesVersionsQualityButtonHR.png)
 
 - **Operaciji**
 
-  ![Gumb Kvaliteta na operaciji](../Images/OperationsQualityButtonHR.png)
+    ![Gumb Kvaliteta na operaciji](../Images/OperationsQualityButtonHR.png)
 
 > [!WARNING]
 > Najprije kreirajte kontrolni popis u šifrarniku **[Kontrolni popisi](../../Kvaliteta/Upravljanje/KontrolniPopisi.md)**. Ovdje se mogu povezati samo već definirani kontrolni popisi.
@@ -47,20 +47,20 @@ Redoslijed zapisa možete promijeniti izmjenom vrijednosti polja **Redoslijed**.
 
 1. Kliknite [akcijski gumb](../../../Zajednicko/UI/AkcijskiGumb.md) i odaberite **Novi**.
 
-   ![Novi kontrolni popis](../Images/QualityNewHR.png)
+    ![Novi kontrolni popis](../Images/QualityNewHR.png)
 
 2. Odaberite **Kontrolni popis** i **Način**:
 
-   - **Ručno** – operater ručno otvara i izvršava kontrolni popis tijekom izvođenja operacije.
-   - **Prije dovršetka** – kontrolni popis mora biti dovršen prije završetka operacije.
-   - **Svakih n jedinica** – kontrolni popis pokreće se periodično nakon određenog broja proizvedenih jedinica (potrebno je definirati **Period**).
-   - **Pri prvoj proizvodnji** – kontrolni popis pokreće se nakon proizvodnje prve jedinice.
-   - **Pri zadnjoj proizvodnji** – kontrolni popis pokreće se nakon proizvodnje posljednje jedinice.
-   - **Za pauzu** – kontrolni popis pokreće se kada se operacija pauzira.
-   - **Pri pokretanju** – kontrolni popis pokreće se prilikom pokretanja operacije.
-   - **Na početku** – kontrolni popis pokreće se na početku operacije.
+    - **Ručno** – operater ručno otvara i izvršava kontrolni popis tijekom izvođenja operacije.
+    - **Prije dovršetka** – kontrolni popis mora biti dovršen prije završetka operacije.
+    - **Svakih n jedinica** – kontrolni popis pokreće se periodično nakon određenog broja proizvedenih jedinica (potrebno je definirati **Period**).
+    - **Pri prvoj proizvodnji** – kontrolni popis pokreće se nakon proizvodnje prve jedinice.
+    - **Pri zadnjoj proizvodnji** – kontrolni popis pokreće se nakon proizvodnje posljednje jedinice.
+    - **Za pauzu** – kontrolni popis pokreće se kada se operacija pauzira.
+    - **Pri pokretanju** – kontrolni popis pokreće se prilikom pokretanja operacije.
+    - **Na početku** – kontrolni popis pokreće se na početku operacije.
 
-   ![Načini izvršavanja kontrolnog popisa](../Images/QualityNewModesHR.png)
+    ![Načini izvršavanja kontrolnog popisa](../Images/QualityNewModesHR.png)
 
 3. Kliknite **Dodaj**.
 

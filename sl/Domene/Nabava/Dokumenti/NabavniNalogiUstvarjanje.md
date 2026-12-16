@@ -39,12 +39,12 @@ Za dodajanje nove postavke:
 
 1. Vnesite ali skenirajte **serijsko številko**, **EAN** ali **ime materiala** v vrstico **Postavke**. Sistem prikaže vse ujemajoče se postavke.
 
-   ![Urejanje postavke](../Images/SupplyOrderNewDetailsEditSL.png "Urejanje postavke nabavnega naloga")
+    ![Urejanje postavke](../Images/SupplyOrderNewDetailsEditSL.png "Urejanje postavke nabavnega naloga")
 
 2. Izberite želeno postavko s seznama.
 3. Prilagodite **količino**, **ceno**, **popust** ali **davčne podatke**, nato kliknite **Shrani**.
 
-   ![Shranjena postavka](../Images/SupplyOrderNewDetailsSavedSL.png "Shranjena postavka")
+    ![Shranjena postavka](../Images/SupplyOrderNewDetailsSavedSL.png "Shranjena postavka")
 
 Za informacije o delu s postavkami dokumenta glejte [**Postavke dokumenta**](../../../Skupno/Koncepti/PostavkeDokumenta.md).
 

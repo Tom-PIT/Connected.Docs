@@ -20,8 +20,8 @@ Stranica **Otpisi** prikazuje sve dokumente otpisa. Pojedini dokument možete pr
 
 - **Datumi dokumenata**
 - **Pogled**
-  - *Nacrti* — dokumenti koji još nisu objavljeni
-  - *Obrađeni* — objavljeni dokumenti otpisa
+    - *Nacrti* — dokumenti koji još nisu objavljeni
+    - *Obrađeni* — objavljeni dokumenti otpisa
 - **Autor**
 - **Skladište**
 
@@ -67,13 +67,13 @@ Kliknite dokument kako biste otvorili njegove pojedinosti.
 
 1. Kliknite [akcijski gumb](../../../Zajednicko/UI/AkcijskiGumb.md) za izradu novog dokumenta otpisa.
 
-   ![Novi otpis](../Images/WriteoffsNewHR.png "Novi otpis")
+    ![Novi otpis](../Images/WriteoffsNewHR.png "Novi otpis")
 
 2. Odaberite **Skladište** i po potrebi unesite **Razlog**.
 
 3. U odjeljku **Stavke** skenirajte ili upišite **serijski broj**, **EAN** ili **naziv materijala**.
-   - Ako postoji samo jedno podudaranje, sustav automatski popunjava podatke.
-   - Ako postoji više podudaranja, prikazuje se popis za odabir.
+    - Ako postoji samo jedno podudaranje, sustav automatski popunjava podatke.
+    - Ako postoji više podudaranja, prikazuje se popis za odabir.
 
      ![Otpisi - pretraga stavki](../Images/WriteoffsDetailsSearchHR.png "Otpisi - pretraga stavki")
 
@@ -81,9 +81,9 @@ Kliknite dokument kako biste otvorili njegove pojedinosti.
 
 5. Prilagodite vrijednost **Količina (kom)** kako biste odredili broj oštećenih ili izgubljenih komada koji se otpisuju. Zadana vrijednost predstavlja ukupnu raspoloživu količinu.
 
-   ![Otpisi - detalji stavke](../Images/WriteoffsDetailsHR.png "Otpisi - detalji stavke")
+    ![Otpisi - detalji stavke](../Images/WriteoffsDetailsHR.png "Otpisi - detalji stavke")
 
-   Više informacija o radu sa stavkama dokumenta potražite u dokumentu [**Stavke dokumenta**](../../../Zajednicko/Koncepti/Stavke.md).
+    Više informacija o radu sa stavkama dokumenta potražite u dokumentu [**Stavke dokumenta**](../../../Zajednicko/Koncepti/Stavke.md).
 
 6. Kliknite **Spremi** za spremanje stavke. Po potrebi dodajte nove stavke ponavljanjem koraka 3.
 

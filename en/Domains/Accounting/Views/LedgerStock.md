@@ -43,10 +43,10 @@ The filters on the left side allow you to refine the view:
 
 - **Date selector (calendar)** – Sets the valuation date for stock amounts.
 - **View** – Filters by material category:
-  - Products
-  - Semi products
-  - Raw
-  - Repro
+    - Products
+    - Semi products
+    - Raw
+    - Repro
 - **Tag filter** – Filters materials by assigned tags.
 
 ## Summary cards

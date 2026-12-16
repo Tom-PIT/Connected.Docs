@@ -18,6 +18,7 @@ To access this page, go to **Assets / Materials / Alternative measure units**.
 Alternative measure units are defined **per material**.
 
 Use the left sidebar to select:
+
 - **Material type**
 - **Entity**
 
@@ -26,6 +27,7 @@ Only alternative measure units for the selected material are displayed.
 ### List view
 
 The list shows:
+
 - **Name** (alternative measure unit)
 - **Denominator**
 - **Numerator**
@@ -67,6 +69,7 @@ Numerator alternative units = Denominator base units
 We have a material with a base unit of **meter**, but it is stored and handled in pieces, where each piece is equal to 2 meters.
 
 If **1 piece = 2 meters**, enter:
+
 - **Denominator**: `2`
 - **Numerator**: `1`
 

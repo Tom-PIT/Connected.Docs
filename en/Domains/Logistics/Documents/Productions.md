@@ -17,8 +17,8 @@ The **Productions** page displays all production documents created through execu
 
 - **Document dates**
 - **View**
-  - *Draft* — production in progress (still being recorded in execution)
-  - *Committed* — finalized production document
+    - *Draft* — production in progress (still being recorded in execution)
+    - *Committed* — finalized production document
 - **Warehouse**
 
 ![Productions list](../Images/ProductionsList.png "Productions list")
@@ -51,6 +51,7 @@ The **Productions** page displays all production documents created through execu
 Production documents are **not** created manually from this page (there is no [action button](../../../Common/UI/ActionButton.md)). They are created from the [**Execution**](../../Production/Documents/Execution.md) module while recording outputs for a production order.
 
 Workflow notes:
+
 - When a production worker starts recording outputs, a **Draft** production document is created automatically.
 - When the [**Execution**](../../Production/Documents/Execution.md) process is completed, the document moves to **Committed** and can be reviewed in the committed list.
 

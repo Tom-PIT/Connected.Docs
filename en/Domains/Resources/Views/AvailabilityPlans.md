@@ -53,14 +53,17 @@ Click a calendar entry to open the edit form. Adjust **Date**, **time range**, *
 Availability plans can be deleted from the **edit dialog**.
 
 To delete a plan:
+
 1. Double-click the plan event in the calendar to open the edit screen.
 2. Click **Delete**.
 3. Confirm the deletion.
 
 If the plan uses a **Multiple** execution pattern, an additional confirmation is shown:
+
 - **“Do you wish to remove all future entries as well?”**
 
 After this step, a final confirmation dialog is displayed:
+
 - **“Are you sure you want to delete availability plan detail?”**
 
 Once confirmed, the plan is permanently removed.

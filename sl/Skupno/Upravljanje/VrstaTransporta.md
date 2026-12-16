@@ -19,6 +19,7 @@ Za dostop do seznama pojdite v razdelek **Upravljanje / Vrsta transporta** v nas
 Zaslon prikazuje seznam vseh definiranih vrst transporta.
 
 Vsaka vrstica vsebuje:
+
 - **Šifro**
 - **Opis**
 

@@ -156,29 +156,29 @@ Maloprodajni računi mogu se kreirati samo ručno.
 
 1. Kliknite [akcijski gumb](../../../Zajednicko/UI/AkcijskiGumb.md) kako biste kreirali novi nacrt maloprodajnog računa.
 
-   ![Novi maloprodajni račun](../Images/RetailIssuedInvoiceNewHR.png)
+    ![Novi maloprodajni račun](../Images/RetailIssuedInvoiceNewHR.png)
 
 2. Odaberite **Kupca**. Dostupni su samo zapisi koji su u [**Poslovnom imeniku**](../../../Zajednicko/Upravljanje/PoslovniImenik.md) klasificirani kao **Kupac** i **Osoba**.
 
-   ![Klasifikacija kupca](../../../Zajednicko/Images/BusinessDirectoryCustomerPersonHR.png)
+    ![Klasifikacija kupca](../../../Zajednicko/Images/BusinessDirectoryCustomerPersonHR.png)
 
 3. Ispunite obavezna zaglavlja dokumenta, kao što su **Datum dospijeća**, **Tip poziva na broj** i **Bankovni račun organizacije**.
 
 4. Dodajte stavke u odjeljku **Stavke** unosom ili skeniranjem naziva ili oznake artikla.
 
-   ![Uređivanje stavke maloprodajnog računa](../Images/RetailIssuedInvoiceNewDetailsEditHR.png)
+    ![Uređivanje stavke maloprodajnog računa](../Images/RetailIssuedInvoiceNewDetailsEditHR.png)
 
 5. Spremite stavke i provjerite ukupne iznose.
 
-   Za više informacija o radu sa stavkama dokumenta pogledajte [**Stavke dokumenta**](../../../Zajednicko/Koncepti/Stavke.md).
+    Za više informacija o radu sa stavkama dokumenta pogledajte [**Stavke dokumenta**](../../../Zajednicko/Koncepti/Stavke.md).
 
 6. Dodajte **Načine plaćanja** na dnu dokumenta.
 
-   ![Načini plaćanja maloprodajnog računa](../Images/RetailInvoiceNewBottomHR.png)
+    ![Načini plaćanja maloprodajnog računa](../Images/RetailInvoiceNewBottomHR.png)
 
 7. Kliknite **Objavi** kako biste potvrdili račun.
 
-   Dokument prelazi u status **Neplaćeni računi**.
+    Dokument prelazi u status **Neplaćeni računi**.
 
 #### Odjeljci Transport i Intrastat
 

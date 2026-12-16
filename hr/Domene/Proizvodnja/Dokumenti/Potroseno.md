@@ -16,12 +16,12 @@ Zaslon **Potrošeno** otvorite s glavne stranice [**Izvedba**](Izvedba.md) putem
 1. Otvorite stranicu **Potrošeno** iz [**izbornika aktivnosti**](Izvedba.md#izbornik-aktivnosti).  
 2. Pregledajte popis utrošenih materijala (s podacima o zalihi).  
 3. Odaberite materijal s popisa ili ga pretražite ili skenirajte prema nazivu, šifri, serijskom broju, EAN-u ili broju spremnika.  
-   - Ako se broj spremnika podudara, otvara se prozor [**Vsebnik**](#potrosnja-iz-spremnika).  
-   - Ako materijal, serijski broj ili EAN odgovara samo jednoj stavci, ona se otvara.  
-   - Ako odgovara više stavki, prikazuju se za odabir.  
+    - Ako se broj spremnika podudara, otvara se prozor [**Vsebnik**](#potrosnja-iz-spremnika).  
+    - Ako materijal, serijski broj ili EAN odgovara samo jednoj stavci, ona se otvara.  
+    - Ako odgovara više stavki, prikazuju se za odabir.  
 4. Na zaslonu **Dodaj potrošnju** unesite količinu koja se troši. 
 
-   ![Detalji potrošnje](../Images/ExecutionConsumptionDetailScreenHR.png "Detalji potrošnje")
+    ![Detalji potrošnje](../Images/ExecutionConsumptionDetailScreenHR.png "Detalji potrošnje")
 
 5. Kliknite **Dodaj** za spremanje potrošnje.  
 6. Po potrebi ponovite za druge materijale.

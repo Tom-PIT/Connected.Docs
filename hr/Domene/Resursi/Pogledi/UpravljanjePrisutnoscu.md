@@ -64,11 +64,11 @@ Odabir radnje odmah mijenja status zaposlenika i evidentira odgovarajući unos v
 - Pritiskom na **Prijava** počinje evidentiranje **radnog vremena**
 - Dodatne radnje (**Ručak**, **Službeni put**, **Privatni**) postaju dostupne
 - Odabirom jedne od tih radnji:
-  - **zaustavlja se trenutačno radno vrijeme**
-  - počinje evidentiranje odabrane aktivnosti (na primjer **Ručak**)
+    - **zaustavlja se trenutačno radno vrijeme**
+    - počinje evidentiranje odabrane aktivnosti (na primjer **Ručak**)
 - Ponovnim pritiskom na **Prijava**:
-  - završava se trenutačna aktivnost (na primjer ručak)
-  - nastavlja se evidentiranje **radnog vremena**
+    - završava se trenutačna aktivnost (na primjer ručak)
+    - nastavlja se evidentiranje **radnog vremena**
 
 > [!NOTE]
 > Radnje koje su dostupne mogu se razlikovati ovisno o konfiguraciji i pravilima organizacije.
@@ -87,6 +87,7 @@ Iz ovog pogleda korisnici mogu otvoriti radnje vezane uz odsutnosti i putovanja.
 ![Radnje za odsutnosti i putovanja](../Images/TimeLogsManageLeaveTravelHR.png "Radnje za odsutnosti i putovanja")
 
 Dostupne su sljedeće radnje:
+
 - **Pregled**
 - **Plaćeni dopust**
 - **Bolovanje**
@@ -110,6 +111,7 @@ Za slanje zahtjeva za plaćeni dopust:
 2. u dijalogu:
 	- odaberite datume **od** i **do**
 	- po želji dodajte **komentar**
+
 3. kliknite **Dodaj** da biste poslali zahtjev
 
 Zahtjev se zatim obrađuje prema radnom tijeku upravljanja dopustima u organizaciji (na primjer može zahtijevati odobrenje nadređenog).
@@ -164,8 +166,8 @@ U tom slučaju:
 
 - zaposlenik otvara **Dnevnik prisutnosti – Upravljanje**
 - koristi dostupne gumbe za:
-  - početak rada
-  - evidentiranje ručka ili privatnog vremena
-  - završetak radnog dana
+    - početak rada
+    - evidentiranje ručka ili privatnog vremena
+    - završetak radnog dana
 
 Tako se ista logika evidentiranja prisutnosti primjenjuje dosljedno, bez obzira na to radi li zaposlenik na lokaciji ili daljinski.

@@ -8,6 +8,7 @@
 The **Quality** domain provides a focused workspace to visualize and manage operational **checklists** used across production and maintenance. It centralizes how checklists are defined (via templates), executed by operators, and reviewed for compliance and traceability.
 
 Use this domain to:
+
 - Monitor active checklist executions on the shop floor or in maintenance
 - Review and analyze completed checklists for compliance and continuous improvement
 - Access and maintain the checklist definitions used in day-to-day operations
@@ -24,6 +25,7 @@ To access the Quality domain, navigate to **Quality** in the [navigation](../../
 ![Quality Domain Overview](Images/QualityDomainOverview.png "Quality Domain overview")
 
 The domain is structured into two functional areas:
+
 - **Views** – Operate and analyze real-time and historical checklist executions.
 - **Management** – Configure and maintain checklist definitions used by production and maintenance.
 

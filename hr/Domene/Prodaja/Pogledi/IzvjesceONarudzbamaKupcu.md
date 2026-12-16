@@ -51,9 +51,9 @@ Filtri se mogu kombinirati za precizniji prikaz podataka.
 - **Količina** predstavlja ukupnu naručenu količinu za odabranu robu ili uslugu.
 - **Prosječna cijena** izračunava se na temelju iste robe ili usluge prodane kupcu.
 - **Ukupna vrijednost** prikazuje:
-  - Cijenu bez PDV-a
-  - Iznos PDV-a
-  - Ukupan iznos
+    - Cijenu bez PDV-a
+    - Iznos PDV-a
+    - Ukupan iznos
 
 Svi iznosi izračunavaju se na temelju [**Narudžbi kupca**](../Dokumenti/NarudzbeKupca.md) koje odgovaraju odabranim filtrima.
 

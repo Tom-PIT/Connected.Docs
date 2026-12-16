@@ -34,12 +34,12 @@ Uvoz sprejema samo format **xlsx**. Kliknite **Prenos** ob **Primer datoteke za 
 1. Izpolnite liste predloge (glejte [Predloga listov](#predloga-listov)).
 2. Datoteko povlecite v območje za nalaganje ali kliknite območje in izberite datoteko. Odpre se **Predogled podatkov** z zavihkom za vsak list. Vsak zavihek prikazuje število vrstic, dejanje za vsako vrstico (na primer **Brez sprememb**) in morebitne napake.
 
-   ![Predogled podatkov](../Images/ProcessImportPreviewSL.png "Predogled podatkov")
+    ![Predogled podatkov](../Images/ProcessImportPreviewSL.png "Predogled podatkov")
 
 3. Kliknite **Testni uvoz**, da preverite datoteko, ne da bi spremenili podatke.
 4. Če preverjanje ne pokaže napak, kliknite **Uvoz**. V pogovornem oknu potrdite z **Da**.
 
-   ![Potrditev uvoza](../Images/ProcessImportConfirmSL.png "Potrditev uvoza")
+    ![Potrditev uvoza](../Images/ProcessImportConfirmSL.png "Potrditev uvoza")
 
 ## Rezultati uvoza
 
@@ -76,8 +76,8 @@ Listi so povezani s šiframi: proces, različica, operacija, nato viri, vhodi, i
 ![List 8_Checklists v Excelu](../Images/ProcessImportExcel.png "List 8_Checklists v Excelu")
 
 - **Calculation** ima dve možnosti:
-  - **Dynamic** (privzeto): čas se spreminja glede na količino naročila.
-  - **Static**: čas je fiksen za naročilo, na primer za pripravo stroja.
+    - **Dynamic** (privzeto): čas se spreminja glede na količino naročila.
+    - **Static**: čas je fiksen za naročilo, na primer za pripravo stroja.
 - Primer: 0,24 minute z **Dynamic** pri naročilu 1000 kosov je 240 minut.
 
 ## Kako poteka uvoz

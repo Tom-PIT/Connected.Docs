@@ -23,8 +23,8 @@ Prikaz popisa prikazuje sve bankovne izvode.
 Dostupni filtri:
 
 * **Pogled**
-  * Nacrt
-  * Potvrđeno
+    * Nacrt
+    * Potvrđeno
 
 Potvrđeni bankovni izvodi vizualno su označeni kako bi se vidjelo da su proknjiženi u glavnu knjigu.
 
@@ -74,7 +74,7 @@ Kliknite [gumb radnji](../../../Zajednicko/UI/AkcijskiGumb.md) za pristup dostup
 2. Odaberite [**Bankovni račun organizacije**](../../Prodaja/Upravljanje/BankovniRacuniOrganizacije.md).
 3. Postavite **Datum dokumenta**.
 
-   ![Bankovni izvod – uređivanje](../Images/BankovniIzvodiUredivanjeHR.png "Bankovni izvod – uređivanje")
+    ![Bankovni izvod – uređivanje](../Images/BankovniIzvodiUredivanjeHR.png "Bankovni izvod – uređivanje")
 
 ### Dodavanje bankovnog kretanja
 

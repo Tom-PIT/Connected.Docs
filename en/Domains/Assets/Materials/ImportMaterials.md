@@ -98,9 +98,9 @@ You can prepare or modify the spreadsheet in a spreadsheet editor:
 
     ![Import materials — data preview](../Images/ImportMaterialsPreview.png "Import materials — data preview")
    
-   It is recommended to perform a **Test import** first to ensure that the data structure is correct and to prevent issues before applying the import. Below the upload area, you can see the list with all previously uploaded files. Rows containing errors are marked in **red**, while valid rows are marked in **green** in the **Status** column.
+    It is recommended to perform a **Test import** first to ensure that the data structure is correct and to prevent issues before applying the import. Below the upload area, you can see the list with all previously uploaded files. Rows containing errors are marked in **red**, while valid rows are marked in **green** in the **Status** column.
 
-   ![Import materials — error preview](../Images/ImportMaterialsError.png "Import materials — error preview")
+    ![Import materials — error preview](../Images/ImportMaterialsError.png "Import materials — error preview")
 
 3. To complete the full import after valitating the data with a **Test import**, load the spreadsheet file again, and select the **Import** option.
 

@@ -29,6 +29,7 @@ Poročilo je hierarhično organizirano:
 - Vsaka vrstica sredstva združuje podatke iz vseh ustreznih [**Dobavnic**](../Dokumenti/Dobavnice.md)
 
 Za vsako sredstvo so prikazani:
+
 - Dobavljena **količina**  
 - **Povprečna cena**  
 - **Skupni strošek**, vključno z neto vrednostjo in davkom  
@@ -50,9 +51,9 @@ Filtre je mogoče kombinirati za natančno analizo določenih dobavnih scenarije
 - **Količina** predstavlja skupno dobavljeno količino sredstva  
 - **Povprečna cena** je izračunana na podlagi vseh dobav istega sredstva za stranko  
 - **Skupni strošek** vključuje:
-  - Neto vrednost  
-  - Znesek davka  
-  - Končno skupno vrednost  
+    - Neto vrednost  
+    - Znesek davka  
+    - Končno skupno vrednost  
 
 Vsi zneski temeljijo na podatkih iz [**Dobavnic**](../Dokumenti/Dobavnice.md), vključenih glede na izbrane filtre.
 

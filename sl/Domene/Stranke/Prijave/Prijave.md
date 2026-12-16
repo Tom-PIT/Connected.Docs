@@ -38,10 +38,10 @@ Prijave je mogoče filtrirati z uporabo levega panela:
 
 - **Področje**
 - **Pogled**
-  - Novo
-  - Aktivno
+    - Novo
+    - Aktivno
 - **Oznake**
-  - Brez oznake
+    - Brez oznake
 - **Zadnja aktivnost**
 - **Pred dnevi**
 

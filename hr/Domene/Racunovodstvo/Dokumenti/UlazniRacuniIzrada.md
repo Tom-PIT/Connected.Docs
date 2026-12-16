@@ -24,11 +24,11 @@ U odjeljku **Predložena knjiženja** sustav predlaže knjiženja na temelju pov
 2. Odaberite relevantne stavke.
 3. Po potrebi uredite polja **Trošak** i **Količina** u popisu.
 
-   ![Ulazni račun – trošak u pojedinostima](../Images/ReceivedInvoicesDetailsExpenseV2.png)
+    ![Ulazni račun – trošak u pojedinostima](../Images/ReceivedInvoicesDetailsExpenseV2.png)
 
 4. Kliknite **Kreiraj knjženje** za stvaranje redaka knjiženja.
 
-   ![Ulazni račun – predložena knjiženja](../Images/ReceivedInvoicesNewSuggestedPostingsV2.png "Predložena knjiženja")
+    ![Ulazni račun – predložena knjiženja](../Images/ReceivedInvoicesNewSuggestedPostingsV2.png "Predložena knjiženja")
 
 ### Prilozi
 

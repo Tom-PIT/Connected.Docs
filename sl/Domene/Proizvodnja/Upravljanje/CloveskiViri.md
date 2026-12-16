@@ -44,14 +44,14 @@ Za filtriranje po imenu vira uporabite polje **Iskanje**.
 1. Kliknite [akcijski gumb](../../../Skupno/UI/AkcijskiGumb.md) v spodnjem desnem kotu in izberite **Nov** (ali možnost kopiranja, če je na voljo).
 2. Izpolnite polja:
 
-   - **Tip** – Kompetenca, Delovno mesto ali Vir  
-   - **Vir** – konkreten element glede na izbrani tip  
-   - **Tip kalkulacije** – način izračuna časa (npr. Dinamično)  
-   - **Količina** – planirano trajanje (d / h / min / s / ms)  
-   - **Oznake** – (neobvezno) klasifikacijske oznake  
-   - **Neobvezno** – omogočite, če vir ni obvezen
+    - **Tip** – Kompetenca, Delovno mesto ali Vir  
+    - **Vir** – konkreten element glede na izbrani tip  
+    - **Tip kalkulacije** – način izračuna časa (npr. Dinamično)  
+    - **Količina** – planirano trajanje (d / h / min / s / ms)  
+    - **Oznake** – (neobvezno) klasifikacijske oznake  
+    - **Neobvezno** – omogočite, če vir ni obvezen
 
-   ![Dodaj človeški vir](../Images/HumanResourcesNewSL.png "Dodaj človeški vir")
+    ![Dodaj človeški vir](../Images/HumanResourcesNewSL.png "Dodaj človeški vir")
 
 3. Kliknite **Dodaj**, da shranite vnos.
 

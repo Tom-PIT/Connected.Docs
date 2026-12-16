@@ -62,6 +62,7 @@ Pogled imenika vključuje:
 - **priljubljene teme** – hiter dostop do člankov, združenih po oznakah
 
 V pogledu imenika meni omogoča:
+
 - urejanje oznak in
 - urejanje imenika.
 

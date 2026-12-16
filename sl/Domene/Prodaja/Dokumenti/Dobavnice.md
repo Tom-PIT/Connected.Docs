@@ -114,7 +114,7 @@ Dobavnice je mogoče ustvariti na dva načina:
 - Iz seznama **Dobavnice** s klikom na [akcijski gumb](../../../Skupno/UI/AkcijskiGumb.md).
 - Iz **Naročila stranke** prek *Povezani dokumenti → + Dobavnica*.
 
-  ![Naročilo stranke → Dobavnica](../Images/DeliveryNoteLinkSalesOrderSL.png "Naročilo stranke → Dobavnica")
+    ![Naročilo stranke → Dobavnica](../Images/DeliveryNoteLinkSalesOrderSL.png "Naročilo stranke → Dobavnica")
 
 Primer praznega osnutka dobavnice:
 

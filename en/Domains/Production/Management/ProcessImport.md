@@ -35,12 +35,12 @@ The import list shows every import you have uploaded.
 1. Fill in the sheets of the template (see [Template sheets](#template-sheets)).
 2. Drop the file on the upload area, or click the area to choose it. The data preview opens, with one tab per sheet. Each tab shows the number of rows, the action for each row (for example **New**), and any errors.
 
-   ![Data preview](../Images/ProcessesImportPreview.png "Data preview")
+    ![Data preview](../Images/ProcessesImportPreview.png "Data preview")
 
 3. Click **Test import** to check the file without changing any data.
 4. If the check shows no errors, click **Import**. Confirm in the dialog by clicking **Yes**.
 
-   ![Import confirmation](../Images/ProcessesImportConfirm.png "Import confirmation")
+    ![Import confirmation](../Images/ProcessesImportConfirm.png "Import confirmation")
 
 ## Results list
 
@@ -76,8 +76,8 @@ The sheets are linked by their codes: process, then version, then operation, the
 > - Sheets without data are ignored. To import only checklists, fill in **8_Checklists** and **9_CheckPoints** and leave the other sheets empty.
 
 - **Calculation** has two options:
-  - **Dynamic** (the default): the time scales with the order quantity.
-  - **Static**: the time is fixed per order, for example for machine setup.
+    - **Dynamic** (the default): the time scales with the order quantity.
+    - **Static**: the time is fixed per order, for example for machine setup.
 - Example: 0.24 minutes with **Dynamic** on an order of 1000 pieces is 240 minutes.
 
 ## During import

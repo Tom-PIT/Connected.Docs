@@ -20,8 +20,9 @@ Vrstico postavke lahko razširite in si ogledate **posamezne dokumente izdaj**, 
 ### Hierarhija
 
 Seznam je strukturiran na naslednji način:
+
 - **Postavka** – material ali končni izdelek in skupna izdana količina  
-  - **Dokument izdaje** – posamezen zapis izdaje  
+    - **Dokument izdaje** – posamezen zapis izdaje  
     - **Izvor** – skladišče in lokacija, iz katere je bila postavka izdana  
     - **Količina** – količina, izdana v tem dokumentu  
 

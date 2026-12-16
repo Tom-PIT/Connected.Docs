@@ -72,7 +72,7 @@ If you press **Produce**, the system:
 - Updates the remaining quantity
 - If the default number equals the planned quantity and you do not change it, the system records **all remaining pieces as produced**.
   
-  ![Produce](../Images/ExecutionProductionFinished.png "Execution progress")
+    ![Produce](../Images/ExecutionProductionFinished.png "Execution progress")
 
 ### Pause production
 

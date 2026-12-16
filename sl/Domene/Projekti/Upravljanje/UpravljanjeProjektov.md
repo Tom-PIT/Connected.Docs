@@ -14,6 +14,7 @@ Za dostop do upravljanja projektov pojdite na **Projekti / Upravljanje / Upravlj
 ![Pregled upravljanja projektov](../Images/ProjectsManagementListSL.png "Pregled upravljanja projektov")
 
 Seznam projektov prikazuje vse projekte, ustvarjene v sistemu. Vsaka vrstica prikazuje:
+
 - **Ime projekta**
 - **Načrtovano časovno obdobje**
 - Dodeljene **oznake**
@@ -25,6 +26,7 @@ Seznam projektov prikazuje vse projekte, ustvarjene v sistemu. Vsaka vrstica pri
 ### Filtri
 
 Na levi strani seznama lahko projekte filtrirate po:
+
 - **Stranka**
 - **Vodja projekta**
 
@@ -66,12 +68,14 @@ Ko končate z urejanjem, kliknite **Shrani**, da uveljavite spremembe.
 Vsak projekt lahko definira lastne **kanban stolpce**, ki se uporabljajo za vizualno spremljanje napredka opravil. Kanban stolpci so **specifični za posamezen projekt**.
 
 Za upravljanje kanban stolpcev:
+
 1. Odprite seznam projektov.
 2. Pri izbranem projektu kliknite **Kanban stolpci**.
 
 ![Kanban stolpci](../Images/ProjectsManagementKanbanColumnsSL.png "Kanban stolpci")
 
 Na zaslonu za kanban stolpce lahko:
+
 - dodajate nove stolpce,
 - urejate obstoječe nazive,
 - določate vrstni red stolpcev z vrednostjo **Vrstni red**.
@@ -79,6 +83,7 @@ Na zaslonu za kanban stolpce lahko:
 ![Dodaj kanban stolpec](../Images/ProjectsManagementKanbanColumnsNewSL.png "Dodaj kanban stolpec")
 
 Kanban stolpci se uporabljajo pri delu z opravili projekta:
+
 - določajo faze poteka dela,
 - vplivajo na vrednosti v spustnem seznamu **Status** pri opravilih.
 
@@ -89,6 +94,7 @@ Klik na gumb **Upravljanje** odpre zaslon za upravljanje projekta.
 ![Zaslon upravljanja projektov](../Images/ProjectsManagementManagementSL.png "Zaslon upravljanja projektov")
 
 Na tem zaslonu lahko:
+
 - urejate podatke projekta,
 - omogočite ali onemogočite projekt,
 - upravljate privzete oznake,

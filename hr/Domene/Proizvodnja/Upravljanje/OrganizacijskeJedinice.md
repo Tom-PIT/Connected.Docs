@@ -76,9 +76,9 @@ Organizacijskim jedinicama moguće je dodijeliti [kontrolne popise](../../Kvalit
 1. Na kartici organizacijske jedinice kliknite **Kvaliteta**.
 2. Kliknite [akcijski gumb](../../../Zajednicko/UI/AkcijskiGumb.md).
 3. Odaberite:
-   - **Kontrolni popis**
-   - **Način**
-   - **Redoslijed**
+    - **Kontrolni popis**
+    - **Način**
+    - **Redoslijed**
 4. Kliknite **Dodaj**.
 
 ![Dodavanje kontrolnog popisa](../Images/OrganizationUnitsQualityNewHR.png)

@@ -20,8 +20,8 @@ Stran **Med-skladiščni promet** prikazuje vse dokumente prenosa. Dokument lahk
 
 - **Datumi dokumentov**
 - **Pogled**  
-  - *Osnutki* — dokumenti, ki še niso objavljeni  
-  - *Potrjeni* — potrjeni in zaključeni prenosi
+    - *Osnutki* — dokumenti, ki še niso objavljeni  
+    - *Potrjeni* — potrjeni in zaključeni prenosi
 - **Avtor**
 - **Izvorno skladišče**
 - **Končno skladišče**
@@ -72,18 +72,18 @@ Kliknite [akcijski gumb](../../../Skupno/UI/AkcijskiGumb.md), da ustvarite nov d
 
 1. Kliknite **Novo**, nato izberite **Izvorno skladišče** in **Ciljno skladišče**.
 
-   ![Nov med-skladiščni promet](../Images/InterWarehouseNewSL.png)
+    ![Nov med-skladiščni promet](../Images/InterWarehouseNewSL.png)
 
 2. V razdelku **Postavke** skenirajte ali vnesite **serijsko številko**, **EAN** ali **ime materiala**.  
-   - Če obstaja samo eno ujemanje → podatki se samodejno izpolnijo.  
-   - Če obstaja več ujemanj → prikaže se seznam za izbiro:
+    - Če obstaja samo eno ujemanje → podatki se samodejno izpolnijo.  
+    - Če obstaja več ujemanj → prikaže se seznam za izbiro:
 
-   ![Rezultati iskanja](../Images/InterWarehouseSearchResultsSL.png)
+    ![Rezultati iskanja](../Images/InterWarehouseSearchResultsSL.png)
 
 3. Izberite pravilno postavko, sistem pa samodejno izpolni vsa polja.
 4. Po potrebi prilagodite **Končno lokacijo** ali **Količino**.
 
-   ![Podrobnosti prenosa](../Images/InterWarehouseDetailsSL.png)
+    ![Podrobnosti prenosa](../Images/InterWarehouseDetailsSL.png)
 
 5. Kliknite **Shrani**, da shranite postavko. Po potrebi dodajte nove postavke (ponovite korak 2).
 6. Kliknite **Shrani** v zgornjem levem kotu, da shranite dokument.

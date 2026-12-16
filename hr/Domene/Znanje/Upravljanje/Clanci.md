@@ -20,6 +20,7 @@ Za upravljanje člancima idite na **Znanje / Upravljanje / Imenici** u [navigaci
 Popis prikazuje sve članke koji pripadaju odabranom imeniku.
 
 Svaki redak prikazuje:
+
 - **naslov članka**
 - **datum zadnje izmjene**
 

@@ -39,10 +39,10 @@ Izdani računi uporabljajo plačilno osnovane statuse:
 
 - **Obdelan** – Račun je objavljen in postane uradni finančni dokument. Po potrditvi je mogoče spreminjati le omejena polja, dokumenta pa ni mogoče izbrisati.
 
-  - **Neplačani** – Račun je izdan, vendar plačila še niso evidentirana.  
-  - **Delno plačani** – Evidentirano je eno ali več plačil, vendar ostaja odprt znesek.  
-  - **Plačani** – Račun je v celoti poravnan.  
-  - **Stornirano** – Ustvarjen je bil storno dokument za popravek ali preklic računa.
+    - **Neplačani** – Račun je izdan, vendar plačila še niso evidentirana.  
+    - **Delno plačani** – Evidentirano je eno ali več plačil, vendar ostaja odprt znesek.  
+    - **Plačani** – Račun je v celoti poravnan.  
+    - **Stornirano** – Ustvarjen je bil storno dokument za popravek ali preklic računa.
 
 Ti statusi določajo razpoložljiva dejanja (evidentiranje plačil, storniranje, izvoz ipd.) in način prikaza v seznamih.
 
@@ -60,16 +60,17 @@ Na vrhu seznama so prikazani ključni kazalniki:
 - **Skupni znesek** – Skupni bruto znesek računov v trenutnem pogledu.
 
 Kazalniki se posodabljajo glede na izbrane filtre:
+
 - **Datumi dokumentov**
 - **Datum opravljene storitve**
 - **Datum zapadlosti**
 - **Pogled**  
-  - **Osnutki**  
-  - **Obdelan**  
-  - **Neplačani**  
-  - **Delno plačani**  
-  - **Plačani**  
-  - **Vsi**
+    - **Osnutki**  
+    - **Obdelan**  
+    - **Neplačani**  
+    - **Delno plačani**  
+    - **Plačani**  
+    - **Vsi**
 - **Stanje storniranja**
 - **Stranka**
 - **Način plačila**

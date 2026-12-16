@@ -54,7 +54,7 @@ Za dodavanje novog početnog stanja zaliha:
 1. Kliknite [gumb radnji](../../../../Zajednicko/UI/AkcijskiGumb.md).
 2. Odaberite **Skladište**.
 
-   ![Stvaranje početnog stanja zaliha](../../Images/PocetnaStanjaZaliheNovoHR.png "Stvaranje početnog stanja zaliha")
+    ![Stvaranje početnog stanja zaliha](../../Images/PocetnaStanjaZaliheNovoHR.png "Stvaranje početnog stanja zaliha")
 
 3. Kliknite **Kreiraj**.
 

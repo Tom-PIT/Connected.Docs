@@ -36,9 +36,9 @@ Dokumenti v svojem življenjskem ciklu prehajajo med naslednjimi statusi:
 
 - **Osnutki** – Dokument še ni objavljen; vsa polja so prosto uredljiva.
 - **Obdelan** – Dokument je objavljen; ni ga mogoče izbrisati ali prosto spreminjati.
-  - **Na voljo** – Dokument je veljaven in pripravljen za nadaljnjo obdelavo.
-  - **V zaključevanju** – Dokument je delno obdelan (npr. delno dobavljen).
-  - **Zaključen** – Vsa dejanja, povezana z dokumentom, so izvedena.
+    - **Na voljo** – Dokument je veljaven in pripravljen za nadaljnjo obdelavo.
+    - **V zaključevanju** – Dokument je delno obdelan (npr. delno dobavljen).
+    - **Zaključen** – Vsa dejanja, povezana z dokumentom, so izvedena.
 
 ### Seznam
 
@@ -127,24 +127,24 @@ Primer seznama **Zaključenih** ponudb:
 
 2. Izpolnite polja **Stranka**, **Datum veljavnosti** in po potrebi **Rabat**.
 
-   ![Nova ponudba – zgoraj](../Images/OfferNewTopSL.png "Nova ponudba – zgornji del")
+    ![Nova ponudba – zgoraj](../Images/OfferNewTopSL.png "Nova ponudba – zgornji del")
 
 3. Dodajte postavke v razdelek Postavke. Vnesite ali skenirajte **serijsko številko**, **EAN** ali **naziv materiala**.
-   - Sistem prikaže **vsa ujemajoča se sredstva in serijske številke**; ob več ujemanjih izberite pravilno.
+    - Sistem prikaže **vsa ujemajoča se sredstva in serijske številke**; ob več ujemanjih izberite pravilno.
 
-   ![Nova ponudba – postavke](../Images/OfferNewDetailsSL.png "Nova ponudba – postavke")
+    ![Nova ponudba – postavke](../Images/OfferNewDetailsSL.png "Nova ponudba – postavke")
 
 4. Kliknite **Shrani**, da potrdite dodane postavke. Korak 3 ponovite za dodajanje dodatnih postavk.
 
-   ![Shranjena postavka](../Images/OfferNewDetailsSavedSL.png "Shranjena postavka")
+    ![Shranjena postavka](../Images/OfferNewDetailsSavedSL.png "Shranjena postavka")
 
 5. Izberite **Način plačila**.
 
-   ![Nova ponudba – spodaj](../Images/OfferNewBottomSL.png "Nova ponudba – spodnji del")
+    ![Nova ponudba – spodaj](../Images/OfferNewBottomSL.png "Nova ponudba – spodnji del")
 
 6. Ko je ponudba pripravljena, kliknite **Objavi** na vrhu strani. Dokument preide v status **Na voljo** in omogoči dodatna dejanja.
 
-   ![Ponudbe na voljo](../Images/OfferListAvailableSL.png "Ponudbe na voljo")
+    ![Ponudbe na voljo](../Images/OfferListAvailableSL.png "Ponudbe na voljo")
 
 > [!NOTE]
 > S klikom na **Objavi** se dokument potrdi in preide iz statusa **Osnutek** v skupino statusov **Obdelan**.

@@ -47,10 +47,10 @@ Creating documents from this view works **exactly the same way** as in **Supply 
 
 2. Click the action button and choose:
 
-   * **Create new [supply order](SupplyOrders.md)**, or
-   * **[Inquiry](Inquiries.md)**
+    * **Create new [supply order](SupplyOrders.md)**, or
+    * **[Inquiry](Inquiries.md)**
 
-   ![Action button](../Images/SupplyStockBoundariesPlanningActionButton.png)
+    ![Action button](../Images/SupplyStockBoundariesPlanningActionButton.png)
 
 3. Choose the **vendor** and **supply date** in the dialog.
 

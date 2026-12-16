@@ -57,7 +57,7 @@ Add items in the **Details** section. Details define the ordered items and their
 
 4. Continue adding as many detail lines as needed. After saving, the detail appears in the list:
 
-   ![Invoice detail saved](../Images/IssuedInvoicesNewBottom.png "Saved invoice detail")
+    ![Invoice detail saved](../Images/IssuedInvoicesNewBottom.png "Saved invoice detail")
 
 For information about working with document details, see [**Document details**](../../../Common/Concepts/DocumentDetails.md).
 

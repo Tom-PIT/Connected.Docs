@@ -24,8 +24,8 @@ Available filters:
 
 * **View**
 
-  * Draft
-  * Committed
+    * Draft
+    * Committed
 
 Committed bank statements are visually marked to indicate that they have been posted to the ledger.
 
@@ -65,6 +65,7 @@ Bank statements can be in one of the following states:
 ## Actions
 
 Click the [action button](../../../Common/UI/ActionButton.md) to access available actions:
+
 * **New** – Create a new bank statement.
 * **Import** – Import bank statements from external files in XML format.
 
@@ -74,7 +75,7 @@ Click the [action button](../../../Common/UI/ActionButton.md) to access availabl
 2. Select the [**Organization bank account**](../../Sales/Management/OrganizationBankAccounts.md).
 3. Set the **Document date**.
 
-   ![Bank Statements New](../Images/BankStatementsNew.png "Bank Statements New")
+    ![Bank Statements New](../Images/BankStatementsNew.png "Bank Statements New")
 
 ### Add a bank movement
 

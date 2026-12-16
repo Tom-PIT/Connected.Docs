@@ -31,6 +31,7 @@ Te se vrijednosti automatski ažuriraju prema aktivnim filterima.
 Ispod sažetih pokazatelja prikazuje se popis radnih zadataka s ukupnim evidentiranim trajanjem.
 
 Svaki unos prikazuje:
+
 - **Vrstu radnog zadatka** (Projekt, Proizvodni nalog, Nalog za održavanje i sl.)
 - **Oznaku radnog zadatka** (šifru ili naziv)
 - **Ukupno trajanje** evidentirano u odabranom razdoblju
@@ -51,10 +52,10 @@ Panel s lijeve strane omogućuje suženje analize pomoću sljedećih filtera:
 
 - **Tip radnog zadataka**
   Filtrirajte prema:
-  - Nalog za održavanje
-  - Područje
-  - Proizvodni nalog
-  - Projekt
+    - Nalog za održavanje
+    - Područje
+    - Proizvodni nalog
+    - Projekt
 
 - **Aktivnost**
   Ograničite analizu na određeni radni zadatak.

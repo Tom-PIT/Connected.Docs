@@ -25,18 +25,18 @@ Seznam prikazuje vse dokumente **Analize materialov**, ustvarjene ob prevzemu ma
 
 1. Kliknite dokument v pogledu **Osnutki**, da ga odprete.
    
-   ![Urejanje analize materialov](../Images/MaterialAnalysisEditSL.png)
+    ![Urejanje analize materialov](../Images/MaterialAnalysisEditSL.png)
 
 2. Kliknite polje **Material**, da izberete material za testiranje (če je navedenih več materialov).
    
-   ![Izbira materiala](../Images/MaterialAnalysisEditMaterialSL.png)
+    ![Izbira materiala](../Images/MaterialAnalysisEditMaterialSL.png)
 
 3. Označite potrditveno polje **Potrdi**, da označite uspešno opravljen test za izbrani material, nato kliknite **Shrani**.  
    Stanje **Status** se spremeni v **Uspešno**, material pa je v seznamu označen z zeleno barvo.
    
-   ![Uspešna analiza](../Images/MaterialAnalysisEditMaterialCheckSL.png)
+    ![Uspešna analiza](../Images/MaterialAnalysisEditMaterialCheckSL.png)
 
-   - Če test **ni uspešen**, pustite preverjanje neoznačeno in kliknite **Shrani**. Stanje se spremeni v **Neuspešno**, material pa je v seznamu označen z rdečo barvo. Če je dokument objavljen, bo na seznamu potrjenih prikazan kot neuspešen.
+    - Če test **ni uspešen**, pustite preverjanje neoznačeno in kliknite **Shrani**. Stanje se spremeni v **Neuspešno**, material pa je v seznamu označen z rdečo barvo. Če je dokument objavljen, bo na seznamu potrjenih prikazan kot neuspešen.
 
      ![Neuspešna analiza](../Images/MaterialAnalysisEditFailedSL.png "Neuspešna analiza materiala")
 

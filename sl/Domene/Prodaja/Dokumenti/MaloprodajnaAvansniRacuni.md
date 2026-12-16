@@ -18,8 +18,8 @@ Maloprodajni avansni računi se uporabljajo pri neposredni prodaji končnim kupc
 2. Uporabnik ročno ustvari **Maloprodajni avansni račun** z uporabo [akcijskega gumba](../../../Skupno/UI/AkcijskiGumb.md).  
 3. Dokument se objavi in preide v stanje **Neplačani**.  
 4. Plačila se evidentirajo z gumbom **Plačilo**:
-   - Delna plačila premaknejo dokument v stanje **Delno plačani**.
-   - Celotno plačilo premakne dokument v stanje **V celoti plačani**.
+    - Delna plačila premaknejo dokument v stanje **Delno plačani**.
+    - Celotno plačilo premakne dokument v stanje **V celoti plačani**.
 5. Dokument je mogoče natisniti ali poslati stranki.  
 6. Zaloga se prilagodi **ločeno** z dokumentom [**Izdaja**](../../Logistika/Dokumenti/Izdajnice.md)  
    (ali z uporabo [**Dobavnice**](Dobavnice.md) in nato **Izdaje**).
@@ -32,6 +32,7 @@ Maloprodajni avansni računi se uporabljajo pri neposredni prodaji končnim kupc
 Maloprodajni avansni računi **ne zmanjšujejo zaloge**, ne glede na stanje plačila.
 
 Za prilagoditev zaloge:
+
 - ustvarite dokument [**Izdaja**](../../Logistika/Dokumenti/Izdajnice.md), ali  
 - ustvarite [**Dobavnico**](Dobavnice.md) in nato [**Izdajo**](../../Logistika/Dokumenti/Izdajnice.md).
 
@@ -51,11 +52,13 @@ Po objavi dokumenta postane na voljo gumb **Plačilo**.
 ![Seznam maloprodajnih avansnih računov](../Images/RetailProformaInvoicesListSL.png "Seznam maloprodajnih avansnih računov")
 
 Seznam je mogoče filtrirati po:
+
 - **Datumih dokumentov**
 - **Pogledu** (Osnutki, Neplačani, Delno plačani, Plačani)
 - **Stranki**
 
 Vsaka vrstica prikazuje:
+
 - Stranko  
 - Kodo dokumenta  
 - Datum dokumenta  
@@ -140,25 +143,25 @@ Maloprodajni avansni računi je mogoče ustvariti **samo ročno**.
 
 1. Kliknite [akcijski gumb](../../../Skupno/UI/AkcijskiGumb.md) za ustvarjanje novega osnutka.
 
-   ![Novo maloprodajno avansni račun](../Images/RetailProformaInvoiceNewSL.png "Novo maloprodajno avansni račun")
+    ![Novo maloprodajno avansni račun](../Images/RetailProformaInvoiceNewSL.png "Novo maloprodajno avansni račun")
 
 2. Izberite **Stranko**. Na voljo so le zapisi z oznakama **Stranka** in **Fisična oseba**. Glejte [**Poslovni imenik**](../../../Skupno/Upravljanje/PoslovniImenik.md).
 
-   ![Klasifikacija stranke](../../../Skupno/Images/BusinessDirectoryCustomerPersonSL.png "Klasifikacija stranke")
+    ![Klasifikacija stranke](../../../Skupno/Images/BusinessDirectoryCustomerPersonSL.png "Klasifikacija stranke")
 
 3. Izpolnite obvezna polja: **Datum zapadlosti**, **Tip reference**, **Sklic** in **Bančni račun organizacije**.
 
 4. V razdelku **Postavke** dodajte postavke z vnosom ali skeniranjem **serijske številke**, **EAN** ali **naziva sredstva**.
 
-   ![Postavke maloprodajnega predplačila](../Images/RetailProformaInvoiceNewDetailsEditSL.png "Postavke maloprodajnega predplačila")
+    ![Postavke maloprodajnega predplačila](../Images/RetailProformaInvoiceNewDetailsEditSL.png "Postavke maloprodajnega predplačila")
 
-   Za informacije o delu s postavkami dokumenta glejte [**Postavke dokumenta**](../../../Skupno/Koncepti/PostavkeDokumenta.md).
+    Za informacije o delu s postavkami dokumenta glejte [**Postavke dokumenta**](../../../Skupno/Koncepti/PostavkeDokumenta.md).
 
 5. Shranite postavke.
 
 6. Izberite **Način plačila** na dnu dokumenta.
 
-   ![Spodnji del dokumenta](../Images/RetailInvoiceNewBottomSL.png "Način plačila")
+    ![Spodnji del dokumenta](../Images/RetailInvoiceNewBottomSL.png "Način plačila")
 
 7. Kliknite **Objavi**.  
    Dokument preide iz **Osnutka** v **Neplačani**.
@@ -216,11 +219,13 @@ Plačila se evidentirajo z gumbom **Plačilo** na vrhu dokumenta.
 ![Plačilo maloprodajnega avansnega računa](../Images/RetailProformaInvoicePaymentScreenSL.png "Plačilo")
 
 V pogovornem oknu so prikazani:
+
 - **Skupni znesek**  
 - **Plačilo** – znesek in datum plačila  
 - **Preostali znesek**
 
 Evidentirati je mogoče več plačil. Sistem samodejno posodobi stanje dokumenta:
+
 - **Neplačani**
 - **Delno plačani**
 - **V celoti plačani**
@@ -230,6 +235,7 @@ Evidentirati je mogoče več plačil. Sistem samodejno posodobi stanje dokumenta
 Dokument je mogoče urejati **le v stanju Osnutek**.
 
 Urejate lahko:
+
 - Glavo dokumenta  
 - Postavke  
 - Dobavne podatke  

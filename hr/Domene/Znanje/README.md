@@ -58,6 +58,7 @@ Odjeljak **Upravljanje** služi za konfiguraciju i održavanje strukture domene 
 ![Upravljanje u domeni Znanje](Images/KnowledgeDomainManagementHR.png "Upravljanje u domeni Znanje")
 
 Upravljanje obuhvaća sljedeća područja konfiguracije:
+
 - [**Imenici**](Upravljanje/Imenici.md)
 - [**Oznake imenika**](Upravljanje/OznakeImenika.md)
 

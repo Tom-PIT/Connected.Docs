@@ -18,6 +18,7 @@ This view provides a real-time list of all checklists that are currently active 
 ![Active Checklists List](../Images/ActiveChecklistsList.png "Active Checklists List")
 
 At the top of the page, two indicators summarize the current state:
+
 - **Active checklists** — total number of active checklist executions.
 - **My checklists** — number of active checklist executions assigned to the currently logged-in user.
 
@@ -25,19 +26,20 @@ At the top of the page, two indicators summarize the current state:
 ## Filters
 
 Use filters to narrow down the list:
+
 - **Checklist dates** — filter by start date, due date, or activity date range.
 - **Document type** — limit results to a specific source document:
-  - [Maintenance order](../../Maintenance/Documents/MaintenanceOrders.md)
-  - [Production order](../../Production/Documents/ProductionOrders.md)
-  - [Material analysis](../../Logistics/Documents/MaterialAnalysis.md)
-  - [**Organization unit**](../../Production/Management/OrganizationUnits.md) — show only checklists assigned to a specific organization unit. For example, checklists that start when a worker from that unit logs in at a station.
+    - [Maintenance order](../../Maintenance/Documents/MaintenanceOrders.md)
+    - [Production order](../../Production/Documents/ProductionOrders.md)
+    - [Material analysis](../../Logistics/Documents/MaterialAnalysis.md)
+    - [**Organization unit**](../../Production/Management/OrganizationUnits.md) — show only checklists assigned to a specific organization unit. For example, checklists that start when a worker from that unit logs in at a station.
 
 ## Row interactions
 
 - Click the **Checklist code** to review the checklist execution in the [checklist review](#review-a-checklist) page.
 - Click the **Document code** to open the related document:
-  - [Production order](../../Production/Documents/ProductionOrders.md) when the document type is Production order
-  - [Maintenance order](../../Maintenance/Documents/MaintenanceOrders.md) when the document type is Maintenance order
+    - [Production order](../../Production/Documents/ProductionOrders.md) when the document type is Production order
+    - [Maintenance order](../../Maintenance/Documents/MaintenanceOrders.md) when the document type is Maintenance order
 - Click the **Operation code** to open the [Production Execution](../../Production/Documents/Execution.md) page focused on the current execution.
 
 ## Fields

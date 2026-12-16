@@ -16,6 +16,7 @@ Seznam prikazuje vse prijave s stanjem **Rešeno**.
 ![Seznam rešenih prijav](../Images/ResolvedTicketsListSL.png)
 
 Vsaka vrstica prikazuje:
+
 - številko in zadevo prijave,
 - datum rešitve,
 - področje, kateremu prijava pripada.
@@ -41,6 +42,7 @@ Ob odprtju rešene prijave se prikaže enak podrobni pogled kot pri aktivnih pri
 - revizijsko sledjo.
 
 Večina polj je **samo za branje**, vendar je še vedno mogoče:
+
 - posodobiti izbrana polja (na primer **Zadeva**, **Opis**, **Prioriteta**),
 - dodajati komentarje,
 - uporabljati dejanja prek [akcijskega gumba](../../../Skupno/UI/AkcijskiGumb.md).
@@ -50,6 +52,7 @@ Večina polj je **samo za branje**, vendar je še vedno mogoče:
 Iz pogleda rešene prijave omogoča [akcijski gumb](../../../Skupno/UI/AkcijskiGumb.md) ponovno odpiranje prijave.
 
 Na voljo sta naslednji možnosti:
+
 - **Shrani kot novo**
 - **Shrani kot aktivno**
 

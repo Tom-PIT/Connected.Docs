@@ -47,8 +47,8 @@ Tipični primjeri uključuju:
 1. Kliknite [gumb radnji](../../../../Zajednicko/UI/AkcijskiGumb.md) za stvaranje novog unosa.
 2. Unesite:
 
-   * **Oznaku**
-   * **Opis**
+    * **Oznaku**
+    * **Opis**
 
 3. Kliknite **Dodaj** za spremanje unosa.
 

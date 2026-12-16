@@ -19,6 +19,7 @@ Popis prikazuje zadatke svih projekata koji odgovaraju odabranim filtrima.
 ![Popis zadataka](../Images/TasksListHR.png "Popis zadataka")
 
 Svaka kartica zadatka prikazuje:
+
 - **naziv zadatka**
 - **kupca**
 - **projekt**
@@ -31,12 +32,12 @@ Kliknite zadatak da otvorite njegov **prikaz pojedinosti zadatka**.
 Lijevi panel omogućuje filtriranje zadataka po:
 
 - **Status**
-  - Čeka na obradu
-  - Aktivno
-  - Zatvoreno
+    - Čeka na obradu
+    - Aktivno
+    - Zatvoreno
 - **Odgovornost**
-  - Zaduženi
-  - Otvoreni
+    - Zaduženi
+    - Otvoreni
 - **Odgovorni**
 - **Projekt**
 - **Datumi**
@@ -74,6 +75,7 @@ Kliknite zadatak da otvorite **zaslon s pojedinostima zadatka**, na kojem korisn
 Zadaci se izrađuju **iz projekta**, a ne s popisa zadataka.
 
 Za izradu zadatka:
+
 1. Otvorite projekt na zaslonu [**Projekti**](Projekti.md)
 2. Kliknite [akcijski gumb](../../../Zajednicko/UI/AkcijskiGumb.md)
 3. Ispunite pojedinosti zadatka i kreirajte zadatak
@@ -101,6 +103,7 @@ Svaki zadatak ima polje **Status**.
 Dostupne vrijednosti statusa dolaze iz **Kanban stupaca definiranih za projekt**.
 
 Tipični primjeri:
+
 - Review requirements
 - Design & preparation
 - Materials ready
@@ -109,6 +112,7 @@ Tipični primjeri:
 - Delivery
 
 Kako rad napreduje, radnik ažurira zadatak tako da:
+
 1. odabere novi **Status** iz padajućeg izbornika
 2. spremi zadatak
 
@@ -122,9 +126,10 @@ Dok radi na zadatku, korisnik može evidentirati vrijeme provedeno na njemu.
 Evidentiranje rada je **neobavezno** i ovisi o pravilima specifičnima za tvrtku.
 
 Za evidentiranje rada:
+
 1. u prikazu pojedinosti zadatka otvorite odjeljak **Rad** pomoću izbornika radnji
 
-   ![Gumb Rad](../Images/TasksEffortButtonHR.png "Otvaranje odjeljka Rad")
+    ![Gumb Rad](../Images/TasksEffortButtonHR.png "Otvaranje odjeljka Rad")
 
 2. odaberite način evidentiranja
 3. spremite unos rada
@@ -142,6 +147,7 @@ Vremenski interval evidentira se kad kliknete **Zaustavi**.
 #### Ručni unos
 
 Korisnici mogu i ručno unijeti rad navođenjem:
+
 - datuma
 - početnog i završnog vremena *ili* ukupnog trajanja
 - oznaka (neobavezno)
@@ -154,6 +160,7 @@ Na isti zadatak može se dodati više zapisa o radu.
 ### 4. Suradnja tijekom izvođenja
 
 Tijekom izvođenja zadatka korisnici mogu:
+
 - dodavati komentare radi dijeljenja napretka ili bilješki
 - prilagati dokumente, slike ili datoteke
 - označiti komentare kao privatne ili visokog prioriteta
@@ -163,10 +170,12 @@ Tako je sva komunikacija vezana uz zadatak na jednom mjestu.
 ### 5. Dovršavanje zadatka
 
 Kad je posao završen:
+
 1. radnik ažurira **Status** na posljednji Kanban stupac (npr. *Delivery*)
 2. radnik ili voditelj (ovisno o politici tvrtke) označava zadatak kao **Zatvoren**
 
 Zatvoreni zadaci:
+
 - ostaju vidljivi kad je uključen filtar **Zatvoren**
 - čuvaju potpunu povijest komentara, privitaka i evidentiranog rada
 

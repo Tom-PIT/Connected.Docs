@@ -18,11 +18,11 @@ Narudžbe kupca predstavljaju jedan od glavnih koraka prodajnog procesa:
 1. Izradi se **[Ponuda](Ponude.md)**.
 2. Nakon što kupac potvrdi ponudu, iz nje se putem **[Povezanih dokumenata](Ponude.md#povezani-dokumenti)** kreira **Narudžba kupca**.
 3. Narudžba kupca pokreće daljnje poslovne procese:
-   - [**Otpremnice**](Otpremnice.md)
-   - [**Proizvodni nalozi**](../../Proizvodnja/Dokumenti/ProizvodniNalozi.md)
-   - [**Nalozi za održavanje**](../../Odrzavanje/Dokumenti/NaloziZaOdrzavanje.md)
-   - [**Narudžbenice**](../../Nabava/Dokumenti/Narudzbenice.md)
-   - [**Izlazni računi**](IzlazniRacuni.md)
+    - [**Otpremnice**](Otpremnice.md)
+    - [**Proizvodni nalozi**](../../Proizvodnja/Dokumenti/ProizvodniNalozi.md)
+    - [**Nalozi za održavanje**](../../Odrzavanje/Dokumenti/NaloziZaOdrzavanje.md)
+    - [**Narudžbenice**](../../Nabava/Dokumenti/Narudzbenice.md)
+    - [**Izlazni računi**](IzlazniRacuni.md)
 
 Nakon što je narudžba u potpunosti izvršena i fakturirana, prelazi u završno stanje.
 
@@ -188,19 +188,19 @@ Proizvodne naloge možete izraditi za artikle narudžbe kupca. Za svaki artikl n
 
 1. Otvorite narudžbu kupca i kliknite **+ Proizvodni nalog** u odjeljku **Povezani dokumenti**. Prikazuje se popis artikala narudžbe s količinama.
 
-   ![Popis artikala za proizvodne naloge](../Images/NarudzbaProizvodniNalogSeznam.png "Popis artikala za proizvodne naloge")
+    ![Popis artikala za proizvodne naloge](../Images/NarudzbaProizvodniNalogSeznam.png "Popis artikala za proizvodne naloge")
 
 2. Označite artikl ili kliknite njegov naziv. Otvara se korak 1, **Odaberi proces**. Svaka kartica prikazuje šifru i naziv procesa, verziju te datum izrade. Odaberite verziju i kliknite **Sljedeći**.
 
-   ![Odabir procesa](../Images/NarudzbaProizvodniNalogProces.png "Odabir procesa")
+    ![Odabir procesa](../Images/NarudzbaProizvodniNalogProces.png "Odabir procesa")
 
 3. Korak 2, **Pruži dodatne informacije**, postavlja **Način izvršenja proizvodnog naloga** (na primjer **Standardni**), **Datum roka izrade** i **Planirani datum početka**. **Planirani kraj** izračunava se iz tih datuma. Kliknite **Kraj**.
 
-   ![Dodatne informacije](../Images/NarudzbaProizvodniNalogPodrobnosti.png "Dodatne informacije")
+    ![Dodatne informacije](../Images/NarudzbaProizvodniNalogPodrobnosti.png "Dodatne informacije")
 
 4. Popis se ponovno otvara, a artikl je označen.
 
-   ![Označeni artikl](../Images/NarudzbaProizvodniNalogIzabrano.png "Označeni artikl")
+    ![Označeni artikl](../Images/NarudzbaProizvodniNalogIzabrano.png "Označeni artikl")
 
 5. Kliknite **Kreiraj proizvodne naloge**. Proizvodne naloge možete izraditi za sve artikle ili samo za označene.
 

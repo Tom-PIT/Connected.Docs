@@ -41,10 +41,10 @@ Stran Proizvodni nalogi prikazuje vse naloge, razvrščene po statusu. Za natan�
 
 - **Datumi proizvodnih nalogov** – Filtriranje nalogov po časovnem obdobju.  
 - **Pogled** – Prikaz nalogov glede na fazo življenjskega cikla:  
-  - **Osnutek** — Urejevalni nalog, ustvarjen preko čarovnika
-  - **V obdelavi** — Zaključen nalog, pripravljen za aktivacijo
-  - **Aktiven** — V izvajanju; viden v **[Izvedbi](Izvedba.md)**
-  - **Zaključen** — Zaključen; rezultati so zabeleženi
+    - **Osnutek** — Urejevalni nalog, ustvarjen preko čarovnika
+    - **V obdelavi** — Zaključen nalog, pripravljen za aktivacijo
+    - **Aktiven** — V izvajanju; viden v **[Izvedbi](Izvedba.md)**
+    - **Zaključen** — Zaključen; rezultati so zabeleženi
 - **Organizacijska enota** – Filtriranje nalogov po organizacijski enoti.
 - **Projekt** – Filtriranje proizvodnih nalogov, povezanih z določenim projektom
 

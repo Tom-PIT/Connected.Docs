@@ -46,8 +46,8 @@ Stran **Storno** prikazuje vse dokumente storna. Seznam lahko filtrirate z:
 * **Datumi dokumentov**
 * **Pogled**
 
-  * *Osnutki* — dokumenti storna, ustvarjeni, vendar še ne objavljeni
-  * *Potrjeni* — potrjeni dokumenti storna
+    * *Osnutki* — dokumenti storna, ustvarjeni, vendar še ne objavljeni
+    * *Potrjeni* — potrjeni dokumenti storna
 * **Avtor**
 * **Skladišče**
 

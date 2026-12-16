@@ -99,10 +99,10 @@ Primjeri:
 2. Odaberite **Članci** u željenom imeniku.
 3. Kliknite [**gumb radnji**](../Zajednicko/UI/AkcijskiGumb.md) da biste stvorili novi članak.
 4. Unesite:
-   * naslov
-   * ključ
-   * sadržaj
-   * po želji:
+    * naslov
+    * ključ
+    * sadržaj
+    * po želji:
         * dodajte priloge
         * omogućite komentare
         * zakažite datume objave ili isteka
@@ -184,25 +184,25 @@ Proizvodna tvrtka želi centralizirati dokumentaciju s proizvodnog poda.
 
 1. Stvorite oznake:
 
-   * Montaža
-   * Pakiranje
-   * Održavanje
+    * Montaža
+    * Pakiranje
+    * Održavanje
 
 2. Stvorite imenik:
 
-   * Radne upute
+    * Radne upute
 
 3. Stvorite članke:
 
-   * Sastavljanje okvira stola
-   * Postupak pakiranja
-   * Dnevni pregled opreme
+    * Sastavljanje okvira stola
+    * Postupak pakiranja
+    * Dnevni pregled opreme
 
 4. Izradite kazalo:
 
-   * Montaža
-   * Pakiranje
-   * Održavanje
+    * Montaža
+    * Pakiranje
+    * Održavanje
 
 5. Pregledajte imenik u bazi znanja.
 

@@ -56,9 +56,9 @@ Use the filters in the left sidebar to narrow down the list:
 
 - **Checklist dates** — filter by checklist completion date range
 - **Document type** — limit results to:
-  - [Production order](../../Production/Documents/ProductionOrders.md)
-  - [Maintenance order](../../Maintenance/Documents/MaintenanceOrders.md)
-  - [Material analysis](../../Logistics/Documents/MaterialAnalysis.md)
+    - [Production order](../../Production/Documents/ProductionOrders.md)
+    - [Maintenance order](../../Maintenance/Documents/MaintenanceOrders.md)
+    - [Material analysis](../../Logistics/Documents/MaterialAnalysis.md)
 - [**Organization unit**](../../Production/Management/OrganizationUnits.md) — show only checklists assigned to a specific organization unit. For example, checklists that start when a worker from that unit logs in at a station.
 - **Document** — filter by a specific document
 - **Human resources** — filter by the user who completed the checklist
@@ -75,14 +75,14 @@ Clicking a checklist code opens the **Checklist report** screen, which shows the
 The report includes:
 
 - **Checklist information**
-  - Code and name
-  - Completion date and time
-  - Checked by (user who completed the checklist)
+    - Code and name
+    - Completion date and time
+    - Checked by (user who completed the checklist)
 
 - **Checklist overview**
-  - List of checkpoints
-  - Final state of each checkpoint (confirmed / not confirmed)
-  - Any recorded **comments**, **measurements**, or **attachments**, if they were part of the checklist definition
+    - List of checkpoints
+    - Final state of each checkpoint (confirmed / not confirmed)
+    - Any recorded **comments**, **measurements**, or **attachments**, if they were part of the checklist definition
 
 The checklist report is **read-only** and cannot be edited after completion.
 

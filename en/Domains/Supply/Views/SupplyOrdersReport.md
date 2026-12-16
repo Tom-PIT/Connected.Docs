@@ -29,6 +29,7 @@ The report is organized hierarchically:
 - Each material row aggregates data from all relevant [**Supply orders**](../Documents/SupplyOrders.md)
 
 For each material, the report shows:
+
 - Ordered **quantity**
 - **Average price**
 - **Total cost**, including net value and tax
@@ -50,9 +51,9 @@ Filters can be combined to focus on very specific procurement scenarios.
 - **Quantity** represents the total ordered quantity for the material
 - **Average price** is calculated across all matching [**Supply orders**](../Documents/SupplyOrders.md)
 - **Total cost** shows:
-  - Net price
-  - Tax amount
-  - Final total value
+    - Net price
+    - Tax amount
+    - Final total value
 
 All amounts are calculated based on the [**Supply orders**](../Documents/SupplyOrders.md) included by the selected filters.
 

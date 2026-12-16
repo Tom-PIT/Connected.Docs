@@ -26,6 +26,7 @@ Seznam prikazuje vse definirane povezave med sredstvi in konti.
 ![Seznam povezav sredstev in kontov](../../Images/AssetAccountConnectionsListSL.png "Seznam povezav sredstev in kontov")
 
 Vsaka vrstica prikazuje:
+
 * **Sredstvo**
 * **Tip knjiženja**
 * **Konto**

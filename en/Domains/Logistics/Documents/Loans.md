@@ -19,12 +19,13 @@ The Loans page displays all loan documents. You can search for a specific docume
 
 - **Document dates**
 - **View:**  
-  - *Drafts* — documents not yet published  
-  - *Committed* — published and finalized documents  
+    - *Drafts* — documents not yet published  
+    - *Committed* — published and finalized documents  
 - **Author**
 - **Warehouse**
 
 A color indicator shows status:  
+
 - **Green** — committed  
 - **Gray** — draft
 
@@ -66,16 +67,16 @@ Click any loan to open and review its details.
 
 1. Click the [action button](../../../Common/UI/ActionButton.md) and start a new loan draft. Select the **Warehouse** and **Contact**.
 
-   ![New loan](../Images/LoansNew.png "Add new loan")
+    ![New loan](../Images/LoansNew.png "Add new loan")
 
 2. In the **Details** section, type or scan a **serial number**, **EAN**, or **material name**.
 
-   The system displays:
-   - **Exact matches**
-   - **All items matching your input**
-   - If multiple matches exist, a **selection list** appears:
+    The system displays:
+    - **Exact matches**
+    - **All items matching your input**
+    - If multiple matches exist, a **selection list** appears:
 
-   ![Multiple matches](../Images/LoansNewDetailsSearch.png "Multiple matches")
+    ![Multiple matches](../Images/LoansNewDetailsSearch.png "Multiple matches")
 
 3. Choose the correct item.  
    The system fills in known information (material, serial number, location).
@@ -83,9 +84,9 @@ Click any loan to open and review its details.
 4. Enter the **quantity** you want to loan.  
    Quantity must be edited in the detail form:
 
-   ![Loan detail](../Images/LoansNewDetails.png "Loan detail")
+    ![Loan detail](../Images/LoansNewDetails.png "Loan detail")
 
-   For information about working with document details, see [**Document details**](../../../Common/Concepts/DocumentDetails.md).
+    For information about working with document details, see [**Document details**](../../../Common/Concepts/DocumentDetails.md).
 
 5. Click **Save** to add the detail.  
    Repeat the process to add additional loaned items.

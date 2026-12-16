@@ -20,6 +20,7 @@ Področja so dostopna v razdelku **Upravljanje** sistema. Vsa področja se uprav
 Uporabniški vmesnik prikazuje seznam vseh definiranih področij.
 
 Vsako področje vključuje:
+
 - barvni indikator stanja (omogočeno / onemogočeno),
 - naziv področja,
 - kratek opis (če je podan).

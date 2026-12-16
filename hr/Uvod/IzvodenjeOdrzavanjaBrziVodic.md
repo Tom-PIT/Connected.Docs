@@ -14,6 +14,7 @@ Ovaj vodič sažeto opisuje **osnovne korake** za izvođenje održavanja pomoću
 ## 1. Odaberite nalog za održavanje
 
 Kad otvorite **Izvođenje održavanja**:
+
 - provjerite je li na vrhu zaslona odabrana ispravna organizacijska jedinica
 - provjerite jesu li prikazani nalog za održavanje i operacija s kojima ćete raditi
 
@@ -78,6 +79,7 @@ Pritisnite **Pokreni**, izvedite posao, zatim pritisnite **Zaustavi**.
 ### Ručno:
 
 Otvorite **Rad**, zatim unesite:
+
 - datum
 - vrijeme početka i završetka ili trajanje
 - napomene (neobavezno)

@@ -51,8 +51,8 @@ Kliknite lokaciju na popisu da je otvorite u načinu uređivanja.
 1. Kliknite [gumb radnji](../../../../Zajednicko/UI/AkcijskiGumb.md) za stvaranje novog unosa.
 2. Unesite:
 
-   * **Oznaku**
-   * **Ime**
+    * **Oznaku**
+    * **Ime**
 
 3. Kliknite **Dodaj** za spremanje lokacije ili **Poništi** za odbacivanje unosa.
 

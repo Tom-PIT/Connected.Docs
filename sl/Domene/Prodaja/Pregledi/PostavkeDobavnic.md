@@ -28,14 +28,14 @@ Leva stranska vrstica vsebuje naslednje filtre:
 
 - **Rok dobave** – Izbira časovnega obdobja dobave.  
 - **Stanje postavke** – Filtrira postavke glede na napredek pošiljanja.  
-  - *Vsi*  
-  - *Na voljo* – Nobena postavka ni bila poslana.  
-  - *V zaključevanju* – Nekatere postavke so bile poslane, ne vse. Npr. 1 od 4 postavk.  
-  - *Zaključen* – Vse postavke so bile poslane.  
+    - *Vsi*  
+    - *Na voljo* – Nobena postavka ni bila poslana.  
+    - *V zaključevanju* – Nekatere postavke so bile poslane, ne vse. Npr. 1 od 4 postavk.  
+    - *Zaključen* – Vse postavke so bile poslane.  
 - **Stanje dokumenta** – Prikazuje stanje zaključenosti dobavnice.  
-  - *Vsi*  
-  - *Na voljo* – Dobavnica ni zaključena.  
-  - *Zaključen* – Dobavnica je zaključena in shranjena.  
+    - *Vsi*  
+    - *Na voljo* – Dobavnica ni zaključena.  
+    - *Zaključen* – Dobavnica je zaključena in shranjena.  
 - **Stranka** – Filtriranje po stranki.
 
 ## Zamudne dobavnice

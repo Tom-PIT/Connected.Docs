@@ -33,6 +33,7 @@ Domena je organizirana u nekoliko funkcionalnih područja:
 Zaslon [**Projekti**](Dokumenti/Projekti.md) središnje je mjesto na kojem se projekti pregledavaju i upravljaju.
 
 Svaki projekt obično predstavlja **inicijativu usmjerenu na cilj** s:
+
 - definiranim opsegom
 - vremenskim okvirom
 - dodijeljenim sudionicima
@@ -47,6 +48,7 @@ Projekti djeluju kao organizacijski sloj koji grupira zadatke, korisnike i rokov
 Zaslon [**Zadaci**](Dokumenti/Zadaci.md) usredotočen je na **sloj izvođenja** projektnog rada.
 
 Zadaci predstavljaju pojedinačne jedinice rada koje:
+
 - su dodijeljene korisnicima ili ekipama
 - imaju statuse i prioritete
 - mogu se pratiti kroz vrijeme
@@ -67,6 +69,7 @@ Dostupni pregledi uključuju:
 - [**Moj kalendar**](Pregledi/MojKalendar.md) – kalendarski prikaz zadataka i rokova
 
 Ti su pregledi namijenjeni tome da korisnicima pomognu:
+
 - odrediti prioritete rada
 - razumjeti rokove
 - učinkovito upravljati opterećenjem
@@ -80,6 +83,7 @@ Odjeljak [**Upravljanje projektima**](Upravljanje/UpravljanjeProjektima.md) sadr
 ![Upravljanje domenom Projekti](Images/ProjectsDomainManagementHR.png "Upravljanje domenom Projekti")
 
 Ovo područje obično koriste administratori ili napredni korisnici za:
+
 - definiranje postavki vezanih uz projekte
 - konfiguriranje ponašanja zadataka
 - upravljanje pomoćnim podacima koji se koriste u svim projektima

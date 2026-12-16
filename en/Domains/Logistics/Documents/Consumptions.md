@@ -17,8 +17,8 @@ The **Consumptions** page displays all consumption documents created through pro
 
 - **Document dates**
 - **View**
-  - *Draft* — consumption in progress (still being recorded in execution)
-  - *Committed* — finalized consumption document
+    - *Draft* — consumption in progress (still being recorded in execution)
+    - *Committed* — finalized consumption document
 - **Author**
 - **Warehouse**
 
@@ -53,6 +53,7 @@ The **Consumptions** page displays all consumption documents created through pro
 Consumption documents are **not** created manually from this page (there is no [action button](../../../Common/UI/ActionButton.md)). They are created from the [**Execution**](../../Production/Documents/Execution.md) module while recording consumption for a production order. See **[Consumed](../../Production/Documents/Consumed.md)** for the production entry that triggers these documents.
 
 Workflow notes:
+
 - When a production worker starts recording consumption, a **Draft** consumption document is created automatically.
 - When the [**Execution**](../../Production/Documents/Execution.md) process is completed, the document moves to **Committed** and can be reviewed in the committed list.
 

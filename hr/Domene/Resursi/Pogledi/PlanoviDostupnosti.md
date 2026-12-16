@@ -53,14 +53,17 @@ Kliknite unos u kalendaru da biste otvorili obrazac za uređivanje. Prilagodite 
 Planove dostupnosti možete obrisati iz **dijaloga za uređivanje**.
 
 Za brisanje plana:
+
 1. Dvaput kliknite unos plana u kalendaru da biste otvorili ekran za uređivanje.
 2. Kliknite **Izbriši**.
 3. Potvrdite brisanje.
 
 Ako plan koristi uzorak izvršenja **Više puta**, prikazuje se dodatna potvrda:
+
 - **„Želite li ukloniti i sve buduće unose?"**
 
 Nakon toga prikazuje se završni dijalog za potvrdu:
+
 - **„Jeste li sigurni da želite izbrisati pojedinost plana dostupnosti?"**
 
 Nakon potvrde plan se trajno uklanja.

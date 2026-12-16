@@ -25,6 +25,7 @@ Retail issued invoices are designed for walk-in or over-the-counter sales:
 Retail proforma invoices **do not decrease stock**, regardless of payment status.
 
 To adjust inventory:
+
 - Create an [issue](../../Logistics/Documents/Issues.md) document, or  
 - Create a [delivery note](DeliveryNotes.md) followed by an [issue](../../Logistics/Documents/Issues.md).
 
@@ -55,12 +56,14 @@ Retail issued invoices move through the following states:
 ![Retail Issued Invoice List](../Images/RetailIssuedInvoiceList.png)
 
 The list can be filtered by:
+
 - **Document dates**
 - **View** (Drafts, Committed, Unpaid, Partially paid, Fully paid)
 - **Customer**
 - **Payment method**
 
 Each row displays:
+
 - Customer name  
 - Document code  
 - Document date  
@@ -152,25 +155,25 @@ Retail issued invoices can only be created manually.
 
 1. Click the [action button](../../../Common/UI/ActionButton.md) to create a new draft retail issued invoice.
 
-   ![New retail issued invoice](../Images/RetailIssuedInvoiceNew.png "New retail issued invoice")
+    ![New retail issued invoice](../Images/RetailIssuedInvoiceNew.png "New retail issued invoice")
 
 2. Select a **Customer**. Only records classified as both **Customer** and **Person** in the [**Business directory**](../../../Common/Management/BusinessDirectory.md) are available.
    
-   ![Customer classification](../../../Common/Images/BusinessDirectoryCustomerPerson.png "Customer and Person classification")
+    ![Customer classification](../../../Common/Images/BusinessDirectoryCustomerPerson.png "Customer and Person classification")
 
 3. Fill in required header fields such as **Due date**, **Reference type**, and **Organization bank account**.
 
 4. Add items in the **Details** section by typing or scanning an asset name or code.  
 
-   ![Edit retail invoice detail](../Images/RetailIssuedInvoiceNewDetailsEdit.png "Edit retail invoice detail")
+    ![Edit retail invoice detail](../Images/RetailIssuedInvoiceNewDetailsEdit.png "Edit retail invoice detail")
 
 5. Save the detail lines and review totals.
 
-   For information about working with document details, see [**Document details**](../../../Common/Concepts/DocumentDetails.md).
+    For information about working with document details, see [**Document details**](../../../Common/Concepts/DocumentDetails.md).
 
 6. Add **Payment methods** at the bottom of the document.
 
-   ![Retail invoice payment methods](../Images/RetailInvoiceNewBottom.png "Retail invoice payment methods")
+    ![Retail invoice payment methods](../Images/RetailInvoiceNewBottom.png "Retail invoice payment methods")
 
 7. Click **Publish** to confirm the invoice.  
    The document moves to **Unpaid invoices**.

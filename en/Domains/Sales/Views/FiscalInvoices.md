@@ -24,6 +24,7 @@ Each entry includes:
 - **Issue date**  
 
 The color on the left side of each entry indicates the invoice status:
+
 - **Green** — Successfully fiscalized and reported to the tax authority
 - **Orange** — Data not yet sent to the tax authority
 

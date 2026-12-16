@@ -18,6 +18,7 @@ Za upravljanje člankov pojdite na **Znanje / Upravljanje / Imeniki** v [navigac
 Seznamski pogled prikazuje vse članke, ki pripadajo izbranemu imeniku.
 
 Vsaka vrstica prikazuje:
+
 - **Naslov članka**
 - **Datum zadnje spremembe**
 

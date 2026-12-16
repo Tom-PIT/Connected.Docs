@@ -8,6 +8,7 @@
 The **Supply stock boundaries planning** view helps you proactively plan purchases by identifying materials that have fallen below their defined minimum stock levels. From this screen, you can directly create [**Supply orders**](../../Supply/Documents/SupplyOrders.md) or [**Inquiries**](../../Supply/Documents/Inquiries.md) for the affected materials, with most details pre-filled.
 
 This page works closely with:
+
 - **[Stock boundaries](../../Logistics/Management/StockBoundaries.md)** – where minimum and maximum quantities are defined
 - **[Supplier materials](../../Supply/Management/SupplierMaterials.md)** – where materials are assigned to vendors
 
@@ -37,6 +38,7 @@ The main list displays materials that require attention, with the following colu
 ### Filters
 
 The left sidebar allows you to narrow down the results using:
+
 - **Supplier**
 - **Material**
 
@@ -45,6 +47,7 @@ Only materials matching the selected filters and planning conditions are shown.
 ### Row details
 
 Each row can be expanded to show additional planning information, such as:
+
 - **Ordered / Planned** quantities
 - Existing **Supply orders** or **Inquiries**
 - **Supplier**
@@ -61,19 +64,19 @@ Supply orders and inquiries are created directly from this screen.
 
 1. Select one or more materials using the checkbox and optionally adjust the **Order quantity** directly on the list.
 
-   ![Select material](../Images/SupplyStockBoundariesPlanningSelect.png)
+    ![Select material](../Images/SupplyStockBoundariesPlanningSelect.png)
 
 2. Click the [action button](../../../Common/UI/ActionButton.md) and choose:
-   - **Create new [supply order](SupplyOrders.md)**, or
-   - **[Inquiry](Inquiries.md)**
+    - **Create new [supply order](SupplyOrders.md)**, or
+    - **[Inquiry](Inquiries.md)**
 
-   ![Action button](../Images/SupplyStockBoundariesPlanningActionButton.png)
+    ![Action button](../Images/SupplyStockBoundariesPlanningActionButton.png)
 
 3. A dialog opens where you confirm:
-   - **Vendor**
-   - **Supply date**
+    - **Vendor**
+    - **Supply date**
 
-   ![Choose vendor and supply date](../Images/SupplyStockBoundariesPlanningDialog.png)
+    ![Choose vendor and supply date](../Images/SupplyStockBoundariesPlanningDialog.png)
 
 4. Click **Create** to proceed.
 

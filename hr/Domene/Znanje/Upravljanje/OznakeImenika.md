@@ -20,6 +20,7 @@ Do ovog ekrana dolazite tako da u [navigaciji](../../../Zajednicko/UI/Navigacija
 Popis prikazuje sve konfigurirane oznake imenika.
 
 Svaki redak prikazuje:
+
 - **Oznake** – naziv oznake kojom se klasificiraju [članci](Clanci.md) domene Znanje
 
 Oznake možete brzo filtrirati po nazivu pomoću polja **Pretraživanje**.

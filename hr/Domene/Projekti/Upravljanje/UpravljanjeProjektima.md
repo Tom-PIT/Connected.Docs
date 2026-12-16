@@ -14,6 +14,7 @@ Upravljanju projektima pristupate u [navigaciji](../../../Zajednicko/UI/Navigaci
 ![Pregled upravljanja projektima](../Images/ProjectsManagementListHR.png "Pregled upravljanja projektima")
 
 Popis projekata prikazuje sve projekte izrađene u sustavu. Svaki redak prikazuje:
+
 - **šifru i naziv projekta**
 - **planirani raspon datuma**
 - dodijeljene **oznake**
@@ -25,6 +26,7 @@ Popis projekata prikazuje sve projekte izrađene u sustavu. Svaki redak prikazuj
 ### Filtri
 
 S lijeve strane popisa projekte možete filtrirati po:
+
 - **Kupac** (padajući izbornik)
 - **Voditelj projekta** (padajući izbornik)
 
@@ -68,12 +70,14 @@ Kad završite s uređivanjem, kliknite **Spremi** da primijenite promjene.
 Svaki projekt može definirati vlastite **stupce Kanban ploče**, koji se koriste za vizualno praćenje napretka zadataka. Kanban stupci vezani su **uz pojedini projekt**.
 
 Za upravljanje Kanban stupcima:
+
 1. otvorite popis **Projekti**
 2. kliknite **Stupci Kanban ploče** na željenom projektu
 
 ![Stupci Kanban ploče](../Images/ProjectsManagementKanbanColumnsHR.png "Stupci Kanban ploče")
 
 Na zaslonu stupaca Kanban ploče možete:
+
 - dodavati nove stupce
 - uređivati nazive postojećih stupaca
 - definirati redoslijed stupaca pomoću vrijednosti **Redni broj**
@@ -81,6 +85,7 @@ Na zaslonu stupaca Kanban ploče možete:
 ![Dodaj Kanban stupac](../Images/ProjectsManagementKanbanColumnsNewHR.png "Dodaj Kanban stupac")
 
 Kanban stupci primjenjuju se samo na odabrani projekt i koriste se pri radu sa zadacima projekta:
+
 - Kanban stupci definiraju faze tijeka rada za zadatke
 - određuju koje su vrijednosti dostupne u padajućem izborniku **Status** zadatka
 
@@ -91,6 +96,7 @@ Kliknite gumb **Upravljanje** da otvorite zaslon upravljanja.
 ![Upravljanje projektima, zaslon upravljanja](../Images/ProjectsManagementManagementHR.png "Zaslon upravljanja projektima")
 
 S ovog zaslona možete:
+
 - uređivati pojedinosti projekta
 - omogućiti ili onemogućiti projekt
 - upravljati zadanim oznakama

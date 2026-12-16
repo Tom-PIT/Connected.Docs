@@ -24,6 +24,7 @@ U praksi se ovaj ekran koristi na kraju poreznog razdoblja (obično mjesečno) k
 - izvezla izvješća (PDF ili XML) za podnošenje poreznim tijelima
 
 Iznosi prikazani ovdje predstavljaju **neto poziciju PDV-a** za odabrano razdoblje:
+
 - PDV obračunat na prodaju
 - umanjen za odbitni PDV na nabave
 
@@ -42,11 +43,13 @@ Na vrhu otvorenog obračuna PDV-a nalaze se brze radnje za izvješća.
 ![Izvješća obračuna PDV-a](../Images/ObracunPdvIzvjescaHR.png "Izvješća obračuna PDV-a")
 
 Dostupni izvozi uključuju:
+
 - **Knjiga izdanih računa**
 - **Knjiga ulaznih računa**
 - **Izvješće o isporukama** (XML ili PDF)
 
 Ovi izvozi obično se koriste za:
+
 - internu provjeru
 - arhiviranje
 - podnošenje poreznim tijelima

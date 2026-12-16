@@ -28,11 +28,11 @@ Razpoložljivi filtri:
 
 - **Čas obiska**  
 - **Status obiska**
-  - Vsi
-  - Najavljen
-  - Na lokaciji
-  - Zaključen
-  - Odpovedan
+    - Vsi
+    - Najavljen
+    - Na lokaciji
+    - Zaključen
+    - Odpovedan
 - **Oddelek**
 
 Vsaka vrstica prikazuje obiskovalca, podjetje, obiskane lokacije ter datum/čas obiska.
@@ -137,6 +137,7 @@ Obisk se prikaže v stanju **Odpovedan** in je ustrezno označen v seznamu.
 Obiske je mogoče izbrisati, če so bili ustvarjeni pomotoma ali niso več potrebni.
 
 Postopek:
+
 1. Odprite zapis obiska.
 2. Kliknite **Izbriši** in potrdite dejanje.
 

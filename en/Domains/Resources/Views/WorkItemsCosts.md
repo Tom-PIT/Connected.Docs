@@ -120,9 +120,9 @@ Any additional [expenses](../../Supply/Management/Expenses.md) linked to the wor
 
 - Work item costs are **read-only** and fully calculated by the system.
 - Accuracy depends on properly configured:
-  - Resource costs
-  - Material prices
-  - Effort tracking
+    - Resource costs
+    - Material prices
+    - Effort tracking
 - This view is typically used by production managers and analysts.
 
 ## Menu

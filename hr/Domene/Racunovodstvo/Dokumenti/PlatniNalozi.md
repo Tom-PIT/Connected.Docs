@@ -25,9 +25,9 @@ Dostupni filtri:
 
 * **Kreiran** (datum dokumenta)
 * **Pogled**
-  * Nacrt
-  * Neplaćen
-  * Plaćen
+    * Nacrt
+    * Neplaćen
+    * Plaćen
 * **Bankovni račun organizacije**
 
 Svaki redak prikazuje oznaku dokumenta, primatelja, datum i iznos.
@@ -38,17 +38,17 @@ Platni nalozi prolaze jednostavan životni ciklus:
 
 1. **Nacrt**
 
-   * Platni nalog se priprema
-   * Polja se mogu uređivati
+    * Platni nalog se priprema
+    * Polja se mogu uređivati
 
 2. **Neplaćen**
 
-   * Platni nalog je objavljen
-   * Plaćanje je na čekanju
+    * Platni nalog je objavljen
+    * Plaćanje je na čekanju
 
 3. **Plaćen**
 
-   * Plaćanje je izvršeno
+    * Plaćanje je izvršeno
 
 ## Polja
 

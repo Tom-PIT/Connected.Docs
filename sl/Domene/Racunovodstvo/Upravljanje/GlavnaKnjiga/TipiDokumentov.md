@@ -16,6 +16,7 @@ Za dostop do tega zaslona pojdite na **Računovodstvo / Glavna knjiga / Upravlja
 Seznamski pogled prikazuje vse definirane tipe dokumentov.
 
 Vsaka vrstica vsebuje:
+
 - **Šifra**
 - **Ime**
 
@@ -38,9 +39,9 @@ Za dodajanje novega tipa dokumenta:
 
 1. Kliknite [akcijski gumb](../../../../Skupno/UI/AkcijskiGumb.md) za ustvarjanje novega vnosa.
 2. Vnesite:
-   - **Å ifra**
-   - **Ime**
-   - **Aktiven** (privzeto omogočeno)
+    - **Å ifra**
+    - **Ime**
+    - **Aktiven** (privzeto omogočeno)
 3. Kliknite **Dodaj** za shranjevanje ali **Prekliči** za zavrnitev vnosa.
 
 ![Tipi dokumentov – nov](../../Images/DocumentTypesNewSL.png "Tipi dokumentov – nov")

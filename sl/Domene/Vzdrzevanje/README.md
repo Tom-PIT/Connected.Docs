@@ -11,6 +11,7 @@ vzdrževalnih procesov, ustvarjanje in izvajanje nalogov ter merjenje
 uspešnosti za stalno izboljševanje.
 
 To domeno uporabljate za:
+
 - planiranje preventivnega vzdrževanja in urnikov ponavljajočih se del
 - izvajanje kurativnega vzdrževanja na podlagi prijavljenih napak
 - spremljanje operacij, virov, vhodov in kontrolnih seznamov med vzdrževanjem

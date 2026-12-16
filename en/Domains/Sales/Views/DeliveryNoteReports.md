@@ -29,6 +29,7 @@ The report is organized hierarchically:
 - Each asset row aggregates data from all relevant [**Delivery notes**](../Documents/DeliveryNotes.md)
 
 For each asset, the report shows:
+
 - Delivered **quantity**
 - **Average price**
 - **Total cost**, including net value and tax
@@ -50,9 +51,9 @@ Filters can be combined to focus on very specific delivery scenarios.
 - **Quantity** represents the total delivered quantity for the asset
 - **Average price** is calculated across all identical assets delivered to the customer 
 - **Total cost** shows:
-  - Net price
-  - Tax amount
-  - Final total value
+    - Net price
+    - Tax amount
+    - Final total value
 
 All amounts are calculated based on the [**Delivery notes**](../Documents/DeliveryNotes.md) included by the selected filters.
 

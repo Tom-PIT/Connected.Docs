@@ -31,11 +31,13 @@ Proforma invoices can have **Draft** and **Committed** states.
 ### List view
 
 The list can be filtered by:
+
 - **Document dates**
 - **View** (Draft / Committed)
 - **Customer**
 
 Each row shows:
+
 - Customer name  
 - Document code  
 - Document date  
@@ -141,24 +143,24 @@ Once you start a new Proforma invoice, follow these steps:
 1. Use the [action button](../../../Common/UI/ActionButton.md) or the offer’s **Linked documents** panel to create a new draft proforma invoice.
 
 2. Fill in (or edit) the required header fields:  
-   - [**Customer**](../../../Common/Management/BusinessDirectory.md)  
-   - **Document date**  
-   - **Validity date**  
-   - **Rebate** (optional)  
-   - **Reference type** / **Reference number**  
-   - [**Organization bank account**](../Management/OrganizationBankAccounts.md)
+    - [**Customer**](../../../Common/Management/BusinessDirectory.md)  
+    - **Document date**  
+    - **Validity date**  
+    - **Rebate** (optional)  
+    - **Reference type** / **Reference number**  
+    - [**Organization bank account**](../Management/OrganizationBankAccounts.md)
 
-   ![Proforma invoice top](../Images/ProformaInvoiceNewTop.png)
+    ![Proforma invoice top](../Images/ProformaInvoiceNewTop.png)
 
 3. Add items in the **Details** section by typing or scanning a **serial number**, **EAN**, or **asset name**. The system displays all matching results.
 
-   ![Proforma invoice details edit](../Images/ProformaInvoiceNewDetailsEdit.png)
+    ![Proforma invoice details edit](../Images/ProformaInvoiceNewDetailsEdit.png)
 
 4. Save the added detail line.
 
-   ![Proforma invoice detail saved](../Images/ProformaInvoiceNewDetailsSaved.png)
+    ![Proforma invoice detail saved](../Images/ProformaInvoiceNewDetailsSaved.png)
 
-   For information about working with document details, see [**Document details**](../../../Common/Concepts/DocumentDetails.md).
+    For information about working with document details, see [**Document details**](../../../Common/Concepts/DocumentDetails.md).
 
 5. When the document is ready, click **Publish** to finalize it.  
    
@@ -194,8 +196,10 @@ The linked documents section enables the creation of operational or follow-up do
 For details about document relationships, traceability, and creating related documents, see [**Linked documents**](../../../Common/Concepts/LinkedDocuments.md).
 
 Typical actions and pre-fills:
+
 - **[+ Prepayment](Prepayments.md)** – Creates a prepayment from the committed proforma; pre-fills customer, amounts, and references.  
   Inventory impact: none. Financial impact: record advance payment.
+
 - **Proforma invoice** – Duplicate the details from the current proforma invoice to a new document
 - **[Offer](Offers.md)** – Shows originating offer (if any); provides traceability from offer → proforma.
 

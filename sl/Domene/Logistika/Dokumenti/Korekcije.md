@@ -8,6 +8,7 @@
 **Korekcije** so logistični dokumenti, namenjeni prilagoditvi zaloge, kadar se fizično stanje ne ujema s stanjem v sistemu (npr. razlike pri štetju, napačen material ali napake pri označevanju). Z objavo korekcije se zalogovna stanja v skladišču posodobijo tako, da odražajo dejanske količine in lastnosti materialov.
 
 Korekcije uporabite za:
+
 - povečanje ali zmanjšanje razpoložljive količine za posamezne serije ali artikle,
 - posodobitev atributov, kot je rok uporabe, kadar je bil napačno označen,
 - odpravo neskladij lokacije po fizičnem štetju.
@@ -59,14 +60,14 @@ Korekcijo ustvarite, kadar prešteto stanje odstopa od sistemskega.
 1. Pojdite na **Logistika / Dokumenti / Korekcije**.
 2. Kliknite [akcijski gumb](../../../Skupno/UI/AkcijskiGumb.md), da ustvarite osnutek korekcije.
 
-   ![Nova korekcija](../Images/CorrectionsNewSL.png)
+    ![Nova korekcija](../Images/CorrectionsNewSL.png)
 
 3. Izpolnite razdelek **Dokument**.
 4. V razdelku **Podrobnosti** vnesite ali skenirajte **serijsko številko**, **EAN** ali **ime materiala**.  
-   - Sistem prikaže **vsa ujemanja materialov in serijskih številk**. Če obstaja več ujemanj, izberite pravilno postavko s seznama.
-   - Po potrebi uredite **Material**, **Serijsko številko** ali **Količino**.
+    - Sistem prikaže **vsa ujemanja materialov in serijskih številk**. Če obstaja več ujemanj, izberite pravilno postavko s seznama.
+    - Po potrebi uredite **Material**, **Serijsko številko** ali **Količino**.
 
-   ![Urejanje podrobnosti korekcije](../Images/CorrectionsNewDetailsEditSL.png)
+    ![Urejanje podrobnosti korekcije](../Images/CorrectionsNewDetailsEditSL.png)
 
 5. Kliknite **Shrani**, da potrdite dodano postavko. Po potrebi ponovite korak 4.
 6. Kliknite **Objavi**, da uveljavite korekcije.

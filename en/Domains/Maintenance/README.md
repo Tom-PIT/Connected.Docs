@@ -8,6 +8,7 @@
 The **Maintenance** domain provides a dedicated workspace to plan, execute, and analyze equipment maintenance. It centralizes how maintenance processes are defined, how orders are created and carried out, and how performance is measured for continuous improvement.
 
 Use this domain to:
+
 - Plan preventive maintenance and schedule recurring work
 - Execute curative maintenance for reported malfunctions
 - Track operations, resources, inputs, and checklists during maintenance

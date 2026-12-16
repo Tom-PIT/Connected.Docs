@@ -43,10 +43,10 @@ Filtri na levi strani omogočajo natančnejši prikaz podatkov:
 
 - **Izbira datuma (koledar)** – določa datum vrednotenja zaloge.
 - **Pogled** – filtriranje po tipu materiala:
-  - Izdelki
-  - Polizdelki
-  - Surovine
-  - Repro materiali
+    - Izdelki
+    - Polizdelki
+    - Surovine
+    - Repro materiali
 - **Oznake** – filtriranje materialov glede na dodeljene oznake.
 
 ## Povzetki

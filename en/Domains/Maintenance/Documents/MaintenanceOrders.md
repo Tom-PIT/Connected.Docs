@@ -62,9 +62,9 @@ Maintenance orders may display visual indicators to provide quick status informa
 - **Red dot** – Curative maintenance order
 - **Late indicator** – Indicates that the maintenance order is overdue
 - **Priority arrows**
-  - **Red arrow** pointing up – High priority
-  - **No arrow** – Normal priority
-  - **Blue arrow** pointing down – Low priority
+    - **Red arrow** pointing up – High priority
+    - **No arrow** – Normal priority
+    - **Blue arrow** pointing down – Low priority
 
 ![Maintenance Orders List Item](../Images/MaintenanceOrdersListItem.png "Maintenance order list indicators")
 
@@ -72,12 +72,12 @@ Maintenance orders may display visual indicators to provide quick status informa
 
 - **Planned start** – Filter orders by planned start date range
 - **View** – Filter by life cycle status:
-  - **Pending** — Created and ready to activate
-  - **Active** — Currently being executed
-  - **Closed** — Completed maintenance orders
+    - **Pending** — Created and ready to activate
+    - **Active** — Currently being executed
+    - **Closed** — Completed maintenance orders
 - **Order type**
-  - **Planned** — Scheduled preventive maintenance
-  - **Curative** — Corrective maintenance
+    - **Planned** — Scheduled preventive maintenance
+    - **Curative** — Corrective maintenance
 - **Priority**
 - **Organization unit**
 - **Resource categories**

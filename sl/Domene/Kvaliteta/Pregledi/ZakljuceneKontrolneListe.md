@@ -53,9 +53,9 @@ Uporabite filtre v levi stranski vrstici za zoženje seznama:
 
 - **Datumi kontrolnih list** — filtriranje po časovnem obdobju zaključka kontrolne liste
 - **Tip dokumenta** — omejitev rezultatov na:
-  - [Proizvodni nalog](../../Proizvodnja/Dokumenti/ProizvodniNalogi.md)
-  - [Vzdrževalni nalog](../../Vzdrzevanje/Dokumenti/VzdrzevalniNalogi.md)
-  - [Analiza materialov](../../Logistika/Dokumenti/AnalizaMaterialov.md)
+    - [Proizvodni nalog](../../Proizvodnja/Dokumenti/ProizvodniNalogi.md)
+    - [Vzdrževalni nalog](../../Vzdrzevanje/Dokumenti/VzdrzevalniNalogi.md)
+    - [Analiza materialov](../../Logistika/Dokumenti/AnalizaMaterialov.md)
 <!-- TODO: confirm the Slovenian label of the Organization unit filter with a capture -->
 - [**Organizacijska enota**](../../Proizvodnja/Upravljanje/OrganizacijskeEnote.md) — omejitev na kontrolne liste, dodeljene določeni organizacijski enoti. Na primer kontrolne liste, ki se začnejo, ko se delavec iz te enote prijavi na postajo.
 - **Dokument** — filtriranje po določenem dokumentu
@@ -73,14 +73,14 @@ Klik na šifro kontrolne liste odpre zaslon **Poročilo kontrolne liste**, ki pr
 Poročilo vključuje:
 
 - **Informacije o kontrolni listi**
-  - šifra in ime
-  - Datum in čas zaključka
-  - Preveril (uporabnik, ki je zaključil kontrolno listo)
+    - šifra in ime
+    - Datum in čas zaključka
+    - Preveril (uporabnik, ki je zaključil kontrolno listo)
 
 - **Pregled kontrolne liste**
-  - Seznam kontrolnih točk
-  - Končno stanje vsake kontrolne točke (potrjeno / nepotrjeno)
-  - Vse zabeležene **komentarje**, **meritve** ali **priloge**, če so bile del definicije kontrolne liste
+    - Seznam kontrolnih točk
+    - Končno stanje vsake kontrolne točke (potrjeno / nepotrjeno)
+    - Vse zabeležene **komentarje**, **meritve** ali **priloge**, če so bile del definicije kontrolne liste
 
 Poročilo kontrolne liste je **samo za branje** in ga po zaključku ni mogoče urejati.
 

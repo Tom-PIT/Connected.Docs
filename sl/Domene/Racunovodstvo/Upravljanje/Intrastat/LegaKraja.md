@@ -14,12 +14,14 @@ Do tega zaslona dostopate prek **Računovodstvo / Upravljanje / Intrastat / Lega
 Seznam prikazuje vse definirane šifre lege kraja.
 
 Vsaka vrstica vsebuje:
+
 - **Šifro**
 - **Opis**
 
 Seznam je mogoče filtrirati z iskalnim poljem v zgornjem desnem kotu.
 
 Tipični primeri vrednosti:
+
 - Kraj, ki se nahaja v vaši državi
 - Kraj, ki se nahaja v drugi državi članici
 - Kraj izven Evropske unije
@@ -38,10 +40,11 @@ Tipični primeri vrednosti:
 ### Ustvariti lego kraja
 
 Za dodajanje nove lege kraja:
+
 1. Kliknite [akcijski gumb](../../../../Skupno/UI/AkcijskiGumb.md)
 2. Vnesite:
-   - **Šifra**
-   - **Opis**
+    - **Šifra**
+    - **Opis**
 3. Kliknite **Dodaj** za shranjevanje vnosa
 
 ![Dodaj lego kraja](../../Images/PlaceOfDeliveryNewSL.png)

@@ -8,6 +8,7 @@
 Domena **Održavanje** pruža zasebni radni prostor za planiranje, izvršavanje i analizu održavanja opreme. Objedinjuje način na koji se definiraju procesi održavanja, kako se izrađuju i izvršavaju nalozi te kako se mjeri učinkovitost radi kontinuiranog poboljšanja.
 
 Ovu domenu koristite za:
+
 - planiranje preventivnog održavanja i zakazivanje ponavljajućih radova
 - izvršavanje kurativnog održavanja za prijavljene kvarove
 - praćenje operacija, resursa, ulaza i kontrolnih popisa tijekom održavanja

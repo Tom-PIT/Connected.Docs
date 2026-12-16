@@ -17,8 +17,8 @@ Stran **Proizvodnje** prikazuje vse dokumente proizvodnje, ustvarjene prek izvaj
 
 - **Datumi dokumentov**
 - **Pogled**
-  - *Osnutki* — proizvodnja v teku (še se beleži v izvajanju)
-  - *Potrjeni* — zaključen dokument proizvodnje
+    - *Osnutki* — proizvodnja v teku (še se beleži v izvajanju)
+    - *Potrjeni* — zaključen dokument proizvodnje
 - **Skladišče**
 
 ![Seznam proizvodnje](../Images/ProductionsListSL.png "Seznam proizvodnje")
@@ -51,6 +51,7 @@ Stran **Proizvodnje** prikazuje vse dokumente proizvodnje, ustvarjene prek izvaj
 Dokumentov proizvodnje **ni mogoče ustvariti ročno** na tej strani (ni [akcijskega gumba](../../../Skupno/UI/AkcijskiGumb.md)). Ustvarijo se v modulu [**Izvajanje**](../../Proizvodnja/Dokumenti/Izvedba.md) med beleženjem izhodov za proizvodni nalog.
 
 Delovni tok:
+
 - Ko proizvodni delavec začne beležiti izhode, se samodejno ustvari **osnutek** dokumenta proizvodnje.
 - Ko je postopek **Izvajanja** zaključen, se dokument premakne v stanje **Objavljeno** in je na voljo za pregled.
 

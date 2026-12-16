@@ -20,8 +20,8 @@ The Issues page displays all issue documents. You can search for a specific docu
 
 - **Document dates**
 - **View:**  
-  - *Drafts* — documents not yet published  
-  - *Committed* — published and finalized documents
+    - *Drafts* — documents not yet published  
+    - *Committed* — published and finalized documents
 - **Author**
 - **Warehouse**
 
@@ -71,7 +71,7 @@ You can click any document to open and review its details.
 	![Issue Document](../Images/IssueNew.png "Add new issue")
 
 2. Type or scan a **serial number**, **EAN**, or **material name** into the Details bar.  
-   - The system displays **all matching materials and serial numbers**.  
+    - The system displays **all matching materials and serial numbers**.  
 3. Select the correct material from the results list.  
 4. The system automatically fills in all known details (material, serial number, location, best before).  
 

@@ -6,6 +6,7 @@
 # Procesi
 
 Procesi določajo strukturirane korake, ki se uporabljajo v **Proizvodnji** in **Vzdrževanju** za pretvorbo vhodov v izhode (končne izdelke, polizdelke ali servisirana stanja opreme). Predstavljajo temelj operativnih potekov dela in se uporabljajo v **dokumentih** za izračun materialov, virov, obremenitev in korakov izvedbe:
+
 - **[Proizvodni nalogi](../Dokumenti/ProizvodniNalogi.md)** za proizvodne poteke dela
 - **[Vzdrževalni nalogi](../../Vzdrzevanje/Dokumenti/VzdrzevalniNalogi.md)** za vzdrževalne poteke dela
 
@@ -73,9 +74,9 @@ Korak za korakom navodila za ustvarjanje procesa najdete v vodiču [**Kako ustva
 
 1. Kliknite [akcijski gumb](../../../Skupno/UI/AkcijskiGumb.md) in izberite **Nov** ali **Kopiraj obstoječega**.
 2. Izpolnite naslednja polja:
-   - **Naziv** – obvezno
-   - **Opis** – neobvezno
-   - **Oznake** – neobvezno, vendar **obvezne** za povezavo procesa z določenim področjem. Dodajte oznako **Proizvodnja**, da bo proces na voljo pri ustvarjanju novega [**proizvodnega naloga**](../Dokumenti/ProizvodniNalogi.md), ali oznako **Vzdrževanje**, da bo na voljo pri ustvarjanju novega [**vzdrževalnega naloga**](../../Vzdrzevanje/Dokumenti/VzdrzevalniNalogi.md).
+    - **Naziv** – obvezno
+    - **Opis** – neobvezno
+    - **Oznake** – neobvezno, vendar **obvezne** za povezavo procesa z določenim področjem. Dodajte oznako **Proizvodnja**, da bo proces na voljo pri ustvarjanju novega [**proizvodnega naloga**](../Dokumenti/ProizvodniNalogi.md), ali oznako **Vzdrževanje**, da bo na voljo pri ustvarjanju novega [**vzdrževalnega naloga**](../../Vzdrzevanje/Dokumenti/VzdrzevalniNalogi.md).
 3. Kliknite **Dodaj**, da ustvarite nov proces.
 
 > [!WARNING]
@@ -88,6 +89,7 @@ Procese lahko dodate tudi naenkrat iz datoteke Excel, skupaj z različicami, ope
 ## Urediti proces
 
 Za urejanje obstoječega procesa:
+
 1. Izberite proces s seznama.
 2. Po potrebi posodobite **Naziv**, **Opis** ali **Oznake**.
 3. Kliknite **Shrani**, da uveljavite spremembe.

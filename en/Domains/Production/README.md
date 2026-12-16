@@ -80,14 +80,14 @@ Available configuration and code lists include:
 - **[Measure units](../../Common/Management/MeasureUnits.md)** – Unified measurement units across production.
 - **[Organization units](Management/OrganizationUnits.md)** – Hierarchical production units used for planning and analytics.
 - **[Processes](Management/Processes.md)** – Definitions of production processes and versions.
-  - **[Operations](Management/Operations.md)** – Definitions of the operations within a process.
+    - **[Operations](Management/Operations.md)** – Definitions of the operations within a process.
     - **[Inputs](Management/Inputs.md)** – Material inputs and consumption definitions for operations.
     - **[Outputs](Management/Outputs.md)** – Produced items and by-products configured per operation.
     - **[Operation expenses](Management/OperationExpenses.md)** – Costing and expense categories for operations.
     - **[Quality checklists](Management/QualityChecklists.md)** – Production-specific checklists and quality controls.
     - **[Human resources](Management/HumanResources.md)** – People and roles assigned to the operation.
     - **[Non-human resources](Management/NonHumanResources.md)** – Machines, tools and equipment assigned to the operation.
-  - **[Protocol operation instance templates](Management/ProtocolOperationsInstanceTemplates.md)** – Templates for step-by-step operation protocols.
+    - **[Protocol operation instance templates](Management/ProtocolOperationsInstanceTemplates.md)** – Templates for step-by-step operation protocols.
 - **[Resources](../Resources/Management/Resources.md)** – Human and non-human resources used in production.
 - **[Warehouse locations](Management/WarehouseLocations.md)** – Logistics-backed staging and storage locations for production.
 

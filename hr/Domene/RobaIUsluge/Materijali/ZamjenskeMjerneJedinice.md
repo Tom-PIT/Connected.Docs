@@ -18,6 +18,7 @@ Do ove stranice dolazite tako da u navigaciji odaberete **Roba i Usluge / Materi
 Zamjenske mjerne jedinice definiraju se **po materijalu**.
 
 Lijevom bočnom trakom odaberite:
+
 - **Tip materijala**
 - **Entitet**
 
@@ -26,6 +27,7 @@ Prikazuju se samo zamjenske mjerne jedinice za odabrani materijal.
 ### Pregled popisa
 
 Popis prikazuje:
+
 - **Naziv** (zamjenska mjerna jedinica)
 - **Djelitelj**
 - **Množitelj**
@@ -67,6 +69,7 @@ Množitelj zamjenskih jedinica = Djelitelj osnovnih jedinica
 Imamo materijal s osnovnom jedinicom **metar**, ali se on skladišti i njime se rukuje u komadima, pri čemu je svaki komad jednak 2 metra.
 
 Ako je **1 komad = 2 metra**, unesite:
+
 - **Djelitelj**: `2`
 - **Množitelj**: `1`
 

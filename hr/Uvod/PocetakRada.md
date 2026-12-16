@@ -15,9 +15,9 @@ Ova dokumentacija organizirana je prema domenama platforme (svaka sa svojim doku
 Platforma slijedi dosljednu strukturu:
 
 - **Domena** — poslovna područja (npr. [**Proizvodnja**](../Domene/Proizvodnja/README.md), [**Logistika**](../Domene/Logistika/README.md), [**Prodaja**](../Domene/Prodaja/README.md), [**Nabava**](../Domene/Nabava/README.md), [**Roba i usluge**](../Domene/RobaIUsluge/README.md), [**Projekti**](../Domene/Projekti/README.md)). Svaka je domena podijeljena na odjeljke:
-   - **Dokumenti** — operativni dokumenti i tijekovi rada (npr. [**Izdatnice**](../Domene/Logistika/Dokumenti/Izdatnica.md), [**Primke**](../Domene/Logistika/Dokumenti/Primke.md), [**Narudžbe kupaca**](../Domene/Prodaja/Dokumenti/NarudzbeKupca.md))
-   - **Pogledi** i **Analiza** — pregledi performansi, pokazatelji i izvješća
-   - **Upravljanje** — šifrarnici i glavni podaci (npr. [**Poslovni imenik**](../Zajednicko/Upravljanje/PoslovniImenik.md), [**Mjerne jedinice**](../Zajednicko/Upravljanje/MjerneJedinice.md), [**Porezne stope**](../Zajednicko/Upravljanje/PorezneStope.md), [**Načini plaćanja**](../Domene/Prodaja/Upravljanje/NaciniPlacanja.md), [**Bankovni računi organizacije**](../Domene/Prodaja/Upravljanje/BankovniRacuniOrganizacije.md))
+    - **Dokumenti** — operativni dokumenti i tijekovi rada (npr. [**Izdatnice**](../Domene/Logistika/Dokumenti/Izdatnica.md), [**Primke**](../Domene/Logistika/Dokumenti/Primke.md), [**Narudžbe kupaca**](../Domene/Prodaja/Dokumenti/NarudzbeKupca.md))
+    - **Pogledi** i **Analiza** — pregledi performansi, pokazatelji i izvješća
+    - **Upravljanje** — šifrarnici i glavni podaci (npr. [**Poslovni imenik**](../Zajednicko/Upravljanje/PoslovniImenik.md), [**Mjerne jedinice**](../Zajednicko/Upravljanje/MjerneJedinice.md), [**Porezne stope**](../Zajednicko/Upravljanje/PorezneStope.md), [**Načini plaćanja**](../Domene/Prodaja/Upravljanje/NaciniPlacanja.md), [**Bankovni računi organizacije**](../Domene/Prodaja/Upravljanje/BankovniRacuniOrganizacije.md))
 - **Zajedničko** — zajednički pojmovi i elementi sučelja
 
 Više o strukturi i kretanju kroz platformu potražite u vodiču [navigacija](../Zajednicko/UI/Navigacija.md).

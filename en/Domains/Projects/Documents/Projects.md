@@ -15,6 +15,7 @@ To access projects, go to **Projects / Projects** in the [navigation](../../../C
 ## Project lifecycle
 
 Projects can be in one of the following states:
+
 - **Pending** — Planned but not yet started
 - **Active** — Currently in execution
 - **Closed** — Completed projects
@@ -28,6 +29,7 @@ The Projects page displays all available projects as cards.
 ![Projects List](../Images/ProjectsList.png "Projects list")
 
 Each project card shows:
+
 - **Project name**
 - **Short description**
 - **Planned date range**
@@ -41,9 +43,9 @@ Click on a project card to open the **project view**.
 Use the filters on the left to narrow down the list:
 
 - **Status**
-  - Pending
-  - Active
-  - Closed
+    - Pending
+    - Active
+    - Closed
 - **Dates**
 - **Project manager**
 - **Tag**
@@ -59,6 +61,7 @@ Click a project to open the **project view**, which provides a complete overview
 ![Project View](../Images/ProjectsProjectView.png "Project view")
 
 The project view is divided into three main areas:
+
 - Project overview and indicators
 - Tasks (backlog and finished)
 - Notes and attachments
@@ -68,6 +71,7 @@ The project view is divided into three main areas:
 At the top of the project view, key indicators provide a quick summary of project execution.
 
 All indicators are **clickable** and open additional views or details:
+
 - **Cumulative flow diagram** opens a visual representation of task flow over time
 - **Work completed** shows progress based on finished tasks
 - **Delayed tasks** highlights tasks that are overdue
@@ -84,6 +88,7 @@ Tasks are always created **inside a project** and represent the actual work requ
 ![Project Tasks](../Images/ProjectsProjectView.png "Project tasks overview")
 
 From this view, users can:
+
 - See all tasks belonging to the project
 - Check task status and priority
 - Open individual tasks
@@ -101,6 +106,7 @@ Click the [action button](../../../Common/UI/ActionButton.md) in the project vie
 ![Add Project Task](../Images/ProjectsNewTask.png "Add project task")
 
 The task creation form includes:
+
 - **Name**
 - **Description**
 - **Status**
@@ -128,6 +134,7 @@ Each project includes a **Notes** section used for communication and documentati
 ![Project Notes](../Images/ProjectsNotes.png "Project notes")
 
 From this section, users can:
+
 - Add notes related to the project
 - Mark notes as high priority
 - Attach files and documents

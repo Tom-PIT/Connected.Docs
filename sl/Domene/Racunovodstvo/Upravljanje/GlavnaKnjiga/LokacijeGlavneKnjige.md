@@ -52,8 +52,8 @@ Za ustvarjanje nove lokacije glavne knjige:
 
 1. Kliknite [akcijski gumb](../../../../Skupno/UI/AkcijskiGumb.md) za dodajanje novega vnosa.
 2. Vnesite:
-   - **Šifro**
-   - **Ime**
+    - **Šifro**
+    - **Ime**
 3. Kliknite **Dodaj** za shranjevanje ali **Prekliči** za opustitev vnosa.
 
 ![Nova lokacija glavne knjige](../../Images/LedgerLocationsNewSL.png "Nova lokacija glavne knjige")

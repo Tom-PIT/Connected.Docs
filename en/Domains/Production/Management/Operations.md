@@ -9,6 +9,7 @@
 Operations represent the **individual steps inside a process version**. Each process version contains one or more operations, executed in sequence or according to defined conditions. Operations define **what resources are used**, **what inputs and outputs are handled**, **how long the step takes**, and **which organizational units or expenses apply**.
 
 To access operations: 
+
 1. Go to **Production / Management / Processes** and select a [**Process**](Processes.md)
 2. select a **Version**
 3. Click **Operations**.
@@ -21,6 +22,7 @@ To access operations:
 ## List view
 
 The list displays all operations defined inside the selected process version. Each row includes:
+
 - Operation code and name  
 - Start condition  
 - Ordinal  
@@ -68,22 +70,23 @@ The menu in the top-right corner of the list provides actions for all operations
 For a step-by-step example that creates a complete process, including its operations, see [How to create a process](ProcessCreate.md).
 
 1. Click the [action button](../../../Common/UI/ActionButton.md) and choose:  
-   - **New**  
-   - **By template** - if templates are available in [**Protocol operations instance templates**](ProtocolOperationsInstanceTemplates.md#using-templates-when-creating-operations).
-   - **Copy existing**  
+    - **New**  
+    - **By template** - if templates are available in [**Protocol operations instance templates**](ProtocolOperationsInstanceTemplates.md#using-templates-when-creating-operations).
+    - **Copy existing**  
 
-   ![Operation action button](../Images/OperationsActionButton.png)
+    ![Operation action button](../Images/OperationsActionButton.png)
 
 2. Fill in the fields:
 
-   ![Operation – new (top)](../Images/OperationsNewTop.png "Operation – new (top)")  
-   ![Operation – new (bottom)](../Images/OperationsNewBottom.png "Operation – new (bottom)")
+    ![Operation – new (top)](../Images/OperationsNewTop.png "Operation – new (top)")  
+    ![Operation – new (bottom)](../Images/OperationsNewBottom.png "Operation – new (bottom)")
 
 3. Click **Add** to create the operation.
 
 ## Edit an operation
 
 To edit an operation:
+
 1. Click an operation in the list.  
 2. Modify any of the fields as needed.  
 3. Click **Save** to apply changes.
@@ -93,6 +96,7 @@ Operations can be **enabled or disabled**, affecting whether they appear in prod
 ## Completion conditions and sequence
 
 Operations run in the order defined by **Ordinal** unless overridden by the **Start condition**. For example:
+
 - **Predecessor completed** → waits for the previous step to finish  
 - **Anytime** → can run independently  
 - **Predecessor activated** → starts when the previous step begins  
@@ -102,6 +106,7 @@ These rules define how the process behaves in production.
 ## Related operation sections
 
 Each operation contains several sub-pages, each with its own list and screens. These are documented separately:
+
 - **[Inputs](Inputs.md)**
 - **[Human resources](HumanResources.md)** 
 - **[Non-human resources](NonHumanResources.md)**
@@ -116,6 +121,7 @@ You can access these from the operation entry:
 ## Delete an operation
 
 Operations **can be deleted** on the Edit page, but only if they are:
+
 - Not referenced by other operations (for example, as a parent)  
 - Not used in active production orders  
 

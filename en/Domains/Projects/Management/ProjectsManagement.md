@@ -14,6 +14,7 @@ To access project management, go to **Projects / Management / Projects** in the 
 ![Projects Management Overview](../Images/ProjectsManagementList.png "Projects management overview")
 
 The Projects list displays all projects created in the system. Each row shows:
+
 - **Project code and name**
 - **Planned date range**
 - Assigned **tags**
@@ -25,6 +26,7 @@ The Projects list displays all projects created in the system. Each row shows:
 ### Filters
 
 On the left side of the list, you can filter projects by:
+
 - **Customer** (dropdown)
 - **Project manager** (dropdown)
 
@@ -68,12 +70,14 @@ When you are done editing, click **Save** to apply the changes.
 Each project can define its own **Kanban board columns**, used to track task progress visually. Kanban columns are **project-specific**.
 
 To manage Kanban columns:
+
 1. Open the **Projects** list
 2. Click **Kanban board columns** on the desired project
 
 ![Kanban Board Columns](../Images/ProjectsManagementKanbanColumns.png "Kanban board columns")
 
 From the Kanban board columns screen you can:
+
 - Add new columns
 - Edit existing column names
 - Define the column order using the **Ordinal** value
@@ -81,6 +85,7 @@ From the Kanban board columns screen you can:
 ![Add Kanban Column](../Images/ProjectsManagementKanbanColumnsNew.png "Add Kanban column")
 
 Kanban columns are applied only to the selected project and are used when working with project tasks:
+
 - Kanban columns define the workflow stages for tasks
 - They control which values are available in the task **Status** dropdown menu
 
@@ -91,6 +96,7 @@ Click on the **Management** button to open the Management screen.
 ![Projects Management Management](../Images/ProjectsManagementManagement.png "Projects management screen")
 
 From this screen you can:
+
 - Edit project details
 - Enable or disable the project
 - Manage default tags

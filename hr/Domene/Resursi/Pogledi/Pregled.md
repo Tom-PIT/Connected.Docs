@@ -28,8 +28,8 @@ S lijeve strane nalaze se sljedeći filtri i izbornici:
 
 - **Datum** – odabir razdoblja za prikaz (na primjer cijeli mjesec)
 - **Zaposlenik** – odabir zaposlenika čija se evidencija prikazuje
-  - ovaj izbornik vide samo odobreni korisnici
-  - zaposlenici vide isti ekran bez izbornika za zaposlenika
+    - ovaj izbornik vide samo odobreni korisnici
+    - zaposlenici vide isti ekran bez izbornika za zaposlenika
 
 Promjena bilo koje od ovih vrijednosti osvježava prikazane unose vremena i sažete pokazatelje.
 

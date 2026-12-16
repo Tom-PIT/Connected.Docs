@@ -6,6 +6,7 @@
 # Material price lists
 
 **Material price lists** are the central source of truth for net prices of [materials](../README.md) within a defined validity period. They enable:
+
 - Consistent pricing across processes (procurement, production, and inventory)
 - Time-based price changes using **Valid from** / **Valid to**
 - Optional **quantity-based ranges** to apply percentage adjustments to the base price
@@ -23,11 +24,13 @@ To access the list of material price lists, go to:
 **Assets / Materials / Material price lists**
 
 The list displays:
+
 - All existing material price lists
 - Their **valid periods**
 - A **Details** button to manage material prices
 
 The list can be filtered by:
+
 - **Type**
 - **Value**
 
@@ -81,25 +84,25 @@ Depending on the current screen, the [action button](../../../Common/UI/ActionBu
 
 1. Click the [action button](../../../Common/UI/ActionButton.md) and select **New** on the **Material price lists** screen.
 2. Enter:
-   - **Name**
-   - **Valid from**
-   - **Valid to**
+    - **Name**
+    - **Valid from**
+    - **Valid to**
 3. Click **Add** to save the price list header.
 
-   ![New material price list](../Images/MaterialsPriceListsNew.png)
+    ![New material price list](../Images/MaterialsPriceListsNew.png)
 
 4. Click the **Details** button to manage material prices.
 
-   ![Details button](../Images/MaterialsPriceListsDetailsButton.png)
+    ![Details button](../Images/MaterialsPriceListsDetailsButton.png)
 
 5. Add one or more **materials** using the action button.
 
-   ![Add material price detail](../Images/MaterialsPriceListsDetailsNew.png)
+    ![Add material price detail](../Images/MaterialsPriceListsDetailsNew.png)
 
 6. Enter:
-   - **Type**
-   - **Material**
-   - **Item price net 100 %**
+    - **Type**
+    - **Material**
+    - **Item price net 100 %**
 
 7. (Optional) Add **Ranges** to define quantity-based pricing rules.  
    For example, when ordering between *10 and 50 units*, the price can be reduced to *95 %* of the base price.
