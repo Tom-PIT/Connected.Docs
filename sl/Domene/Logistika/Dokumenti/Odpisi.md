@@ -24,12 +24,13 @@ Posamezen dokument lahko poiščete z iskalnikom ali uporabite filtre v levem st
 
 - **Datumi dokumentov**
 - **Pogled**
-  - *Osnutki* — ustvarjeni, a še ne objavljeni dokumenti  
-  - *Potrjeni* — zaključeni odpisi
+    - *Osnutki* — ustvarjeni, a še ne objavljeni dokumenti  
+    - *Potrjeni* — zaključeni odpisi
 - **Avtor**
 - **Skladišče**
 
 Barvni indikator prikazuje stanje dokumenta:
+
 - **Zelena** — objavljeno  
 - **Siva** — osnutek
 
@@ -68,13 +69,13 @@ S klikom na dokument odprete njegov podroben pregled.
 
 1. Kliknite [akcijski gumb](../../../Skupno/UI/AkcijskiGumb.md) za ustvarjanje novega dokumenta odpisa.
 
-   ![Nov odpis](../Images/WriteoffsNewSL.png)
+    ![Nov odpis](../Images/WriteoffsNewSL.png)
 
 2. Izberite **Skladišče** in po potrebi vnesite **Razlog**.
 
 3. V razdelku **Postavke** skenirajte ali vnesite **serijsko številko**, **EAN** ali **ime materiala**.
-   - Če obstaja samo eno ujemanje → sistem samodejno izpolni podatke.
-   - Če obstaja več ujemanj → prikaže se izbirni seznam:
+    - Če obstaja samo eno ujemanje → sistem samodejno izpolni podatke.
+    - Če obstaja več ujemanj → prikaže se izbirni seznam:
 
      ![Iskanje postavk odpisa](../Images/WriteoffsDetailsSearchSL.png)
 
@@ -82,7 +83,7 @@ S klikom na dokument odprete njegov podroben pregled.
 
 5. Prilagodite **Količino** glede na dejansko število poškodovanih ali manjkajočih kosov.
 
-   ![Podrobnosti odpisa](../Images/WriteoffsDetailsSL.png)
+    ![Podrobnosti odpisa](../Images/WriteoffsDetailsSL.png)
 
 6. Kliknite **Shrani**, da shranite postavko. Po potrebi dodajte dodatne postavke.
 

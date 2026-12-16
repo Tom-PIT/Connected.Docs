@@ -99,10 +99,10 @@ Examples:
 2. Select **Articles** from the desired directory.
 3. Click the [action button](../Common/UI/ActionButton.md) to create a new article.
 4. Enter:
-   * Title
-   * Key
-   * Content
-   * Optionally:
+    * Title
+    * Key
+    * Content
+    * Optionally:
         * Add attachments.
         * Enable comments.
         * Schedule publication or expiration dates.
@@ -185,25 +185,25 @@ A manufacturing company wants to centralize shop-floor documentation.
 
 1. Create tags:
 
-   * Assembly
-   * Packaging
-   * Maintenance
+    * Assembly
+    * Packaging
+    * Maintenance
 
 2. Create a directory:
 
-   * Work Instructions
+    * Work Instructions
 
 3. Create articles:
 
-   * Assemble table frame
-   * Packaging procedure
-   * Daily equipment inspection
+    * Assemble table frame
+    * Packaging procedure
+    * Daily equipment inspection
 
 4. Build the table of contents:
 
-   * Assembly
-   * Packaging
-   * Maintenance
+    * Assembly
+    * Packaging
+    * Maintenance
 
 5. Review the directory in the Knowledge base.
 

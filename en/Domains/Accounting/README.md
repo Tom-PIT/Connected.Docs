@@ -163,13 +163,13 @@ Available configuration includes:
 - [**Tax rates**](../../Common/Management/TaxRates.md)
 - [**Exchange rates**](../Sales/Management/ExchangeRates.md)
 - **Intrastat** – related code lists for EU trade reporting:
-  - [**Overview**](Management/Intrastat/Index.md)
-  - [**Nature of transactions**](Management/Intrastat/NatureOfTransactions.md)
-  - [**Delivery terms**](../../Common/Management/DeliveryTerms.md)
-  - [**Mode of transport**](../../Common/Management/ModeOfTransport.md)
-  - [**Place of delivery**](Management/Intrastat/PlaceOfDelivery.md)
-  - [**Supplementary units**](Management/Intrastat/SupplementaryUnits.md)
-  - [**Tariffs**](Management/Intrastat/Tariffs.md)
+    - [**Overview**](Management/Intrastat/Index.md)
+    - [**Nature of transactions**](Management/Intrastat/NatureOfTransactions.md)
+    - [**Delivery terms**](../../Common/Management/DeliveryTerms.md)
+    - [**Mode of transport**](../../Common/Management/ModeOfTransport.md)
+    - [**Place of delivery**](Management/Intrastat/PlaceOfDelivery.md)
+    - [**Supplementary units**](Management/Intrastat/SupplementaryUnits.md)
+    - [**Tariffs**](Management/Intrastat/Tariffs.md)
 
 These code lists ensure **consistent financial classification and reporting**.
 

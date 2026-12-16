@@ -65,11 +65,11 @@ Izbira akcije takoj posodobi status uporabnika in zabeleži ustrezen časovni vn
 - S klikom na **Prijava** se začne beleženje **delovnega časa**
 - Na voljo postanejo dodatni gumbi (npr. **Malica**, **Službena pot**, **Privat**)
 - Izbira ene izmed teh akcij:
-  - **Ustavi trenutno beleženje delovnega časa**
-  - Začne beleženje izbrane aktivnosti (npr. **Malica**)
+    - **Ustavi trenutno beleženje delovnega časa**
+    - Začne beleženje izbrane aktivnosti (npr. **Malica**)
 - Ponovni klik na **Prijava**:
-  - Zaključi trenutno aktivnost (npr. malico)
-  - Nadaljuje beleženje **delovnega časa**
+    - Zaključi trenutno aktivnost (npr. malico)
+    - Nadaljuje beleženje **delovnega časa**
 
 > [!NOTE]
 > Razpoložljive akcije se lahko razlikujejo glede na nastavitve in pravila organizacije.
@@ -88,6 +88,7 @@ Iz tega pogleda imajo uporabniki dostop do dejanj, povezanih z odsotnostmi in po
 ![Time Logs Manage Leave Travel Actions](../Images/TimeLogsManageLeaveTravelActionsSL.png "Dejanja za dopust in potovanja")
 
 Na voljo so naslednja dejanja:
+
 - **Pregled**
 - **Dopust**
 - **Bolniška odsotnost**
@@ -111,6 +112,7 @@ Za oddajo zahtevka za dopust:
 2. V dialogu:
 	- izberite datuma **Od** in **Do**  
 	- dodajte neobvezen **Komentar**  
+
 3. Kliknite **Dodaj**, da oddate zahtevek
 
 Zahtevek se nato obdela v skladu s postopkom odobritve v organizaciji (na primer zahteva odobritev nadrejenega).
@@ -165,8 +167,8 @@ V tem primeru zaposleni:
 
 - odpre pogled **Dnevnik prisotnosti – Upravljaj**
 - uporabi razpoložljive gumbe za:
-  - začetek dela
-  - beleženje malice ali zasebnega časa
-  - zaključek delovnega dne
+    - začetek dela
+    - beleženje malice ali zasebnega časa
+    - zaključek delovnega dne
 
 S tem je zagotovljena enaka logika beleženja prisotnosti ne glede na lokacijo dela.

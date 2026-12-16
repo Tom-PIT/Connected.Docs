@@ -20,8 +20,8 @@ Retail proforma invoices are used for over-the-counter or direct retail sales:
 2. A **Retail proforma invoice** is created manually using the [action button](../../../Common/UI/ActionButton.md).  
 3. The document is published and moves to the **Unpaid invoices** state.  
 4. Payments are recorded using the **Payment** button:
-   - Partial payments move the document to **Partially paid invoices**.
-   - Full payment moves the document to **Fully paid invoices**.
+    - Partial payments move the document to **Partially paid invoices**.
+    - Full payment moves the document to **Fully paid invoices**.
 5. The proforma invoice can be printed or sent to the customer.
 6. Stock is adjusted separately using an [**Issue**](../../Logistics/Documents/Issues.md) document (or a [**Delivery note**](DeliveryNotes.md) followed by an Issue).
 
@@ -32,6 +32,7 @@ Retail proforma invoices **do not affect inventory**.
 Retail proforma invoices **do not decrease stock**, regardless of payment status.
 
 To adjust inventory:
+
 - Create an [issue](../../Logistics/Documents/Issues.md) document, or  
 - Create a [delivery note](DeliveryNotes.md) followed by an [issue](../../Logistics/Documents/Issues.md).
 
@@ -52,13 +53,14 @@ The list view can be filtered by:
 
 - **Document dates**
 - **View**
-  - Drafts
-  - Unpaid invoices
-  - Partially paid invoices
-  - Fully paid invoices
+    - Drafts
+    - Unpaid invoices
+    - Partially paid invoices
+    - Fully paid invoices
 - **Customer**
 
 Each row displays:
+
 - Customer
 - Document code
 - Document date
@@ -143,25 +145,25 @@ Retail proforma invoices can only be created manually.
 
 1. Click the [action button](../../../Common/UI/ActionButton.md) to create a new draft retail proforma invoice.
 
-   ![New retail proforma invoice](../Images/RetailProformaInvoiceNew.png)
+    ![New retail proforma invoice](../Images/RetailProformaInvoiceNew.png)
 
 2. Select a **Customer**. Only records classified as both **Customer** and **Person** in the [**Business directory**](../../../Common/Management/BusinessDirectory.md) are available.
 
-   ![Customer classification](../../../Common/Images/BusinessDirectoryCustomerPerson.png "Customer and Person classification")
+    ![Customer classification](../../../Common/Images/BusinessDirectoryCustomerPerson.png "Customer and Person classification")
 
 3. Fill in mandatory header fields: **Due date**, **Reference type**, **Reference number**, and **[Organization bank account](../Management/OrganizationBankAccounts.md)**.
 
 4. Add items in the **Details** section by typing or scanning a serial number, EAN, or asset name.
 
-   ![Retail proforma details](../Images/RetailProformaInvoiceNewDetailsEdit.png)
+    ![Retail proforma details](../Images/RetailProformaInvoiceNewDetailsEdit.png)
 
-   For information about working with document details, see [**Document details**](../../../Common/Concepts/DocumentDetails.md).
+    For information about working with document details, see [**Document details**](../../../Common/Concepts/DocumentDetails.md).
 
 5. Save the details.
 
 6. Select a **Payment method** at the bottom of the document.
    
-   ![Retail proforma new bottom](../Images/RetailInvoiceNewBottom.png)
+    ![Retail proforma new bottom](../Images/RetailInvoiceNewBottom.png)
 
 7. When ready, click **Publish** to confirm the document.  
    The document moves from **Draft** to **Unpaid invoices**.
@@ -236,6 +238,7 @@ You can register multiple payments over time. The system automatically updates t
 A retail proforma invoice can be edited while it is in **Draft** state.
 
 Editable sections include:
+
 - Document header
 - Detail lines
 - Delivery information

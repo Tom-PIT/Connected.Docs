@@ -124,6 +124,7 @@ Na voljo so dodatni zložljivi razdelki:
 Ta razdelek omogoča pregled ali dodajanje enega ali več zapisov [pakiranja](Pakiranje.md), specifičnih za material. Vsak zapis predstavlja eno pakirno enoto z lastno količino in identifikacijo.
 
 Zapisi pakiranja se kasneje uporabljajo v skladiščnih procesih, kot so:
+
 - [**Prevzemi**](../../Logistika/Dokumenti/Prevzemi.md)
 - [**Izdajnice**](../../Logistika/Dokumenti/Izdajnice.md)
 - [**Medskladiščni promet**](../../Logistika/Dokumenti/MedSkladiscniPromet.md)

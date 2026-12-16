@@ -42,11 +42,11 @@ flowchart LR
 
 ### 3. Zabilježite izvođenje
 - Koristite **[Izvedbu](../Domene/Proizvodnja/Dokumenti/Izvedba.md)** za evidentiranje:
-  - utrošenih materijala
-  - proizvedenih izlaza
-  - gubitka (otpad/dorada) s razlozima
-  - zastoja s razlozima
-  - rada (radno vrijeme)
+    - utrošenih materijala
+    - proizvedenih izlaza
+    - gubitka (otpad/dorada) s razlozima
+    - zastoja s razlozima
+    - rada (radno vrijeme)
 
 ![Evidentiranje događaja izvođenja](../Domene/Proizvodnja/Images/ExecutionProductionScreenHR.png "Evidentiranje događaja izvođenja")
 
@@ -55,12 +55,12 @@ flowchart LR
 
 ### 4. Pregledajte pokazatelje i sažetke
 - Otvorite analitiku za procjenu učinkovitosti:
-  - **[Pokazatelji proizvodnje](../Domene/Proizvodnja/Analiza/KljucniPokazateljiProizvodnje.md)** — pregled propusnosti, učinkovitosti i kvalitete
-  - **[Sažetak gubitaka](../Domene/Proizvodnja/Analiza/SazetakGubitka.md)** — otpad i dorada po razlogu i razdoblju
-  - **[Sažetak zastoja](../Domene/Proizvodnja/Analiza/SazetakZastoja.md)** — zaustavljanja opreme po razlogu i trajanju
-  - **[Sažetak opreme](../Domene/Proizvodnja/Analiza/SazetakStroja.md)** — učinkovitost po stroju ili liniji
-  - **[Gubitak organizacijske jedinice](../Domene/Proizvodnja/Analiza/OrganizationUnitLoss.md)** — gubitak po organizacijskoj jedinici
-  - **[Zastoj organizacijske jedinice](../Domene/Proizvodnja/Analiza/OrganizationUnitDowntime.md)** — zastoj po organizacijskoj jedinici
+    - **[Pokazatelji proizvodnje](../Domene/Proizvodnja/Analiza/KljucniPokazateljiProizvodnje.md)** — pregled propusnosti, učinkovitosti i kvalitete
+    - **[Sažetak gubitaka](../Domene/Proizvodnja/Analiza/SazetakGubitka.md)** — otpad i dorada po razlogu i razdoblju
+    - **[Sažetak zastoja](../Domene/Proizvodnja/Analiza/SazetakZastoja.md)** — zaustavljanja opreme po razlogu i trajanju
+    - **[Sažetak opreme](../Domene/Proizvodnja/Analiza/SazetakStroja.md)** — učinkovitost po stroju ili liniji
+    - **[Gubitak organizacijske jedinice](../Domene/Proizvodnja/Analiza/OrganizationUnitLoss.md)** — gubitak po organizacijskoj jedinici
+    - **[Zastoj organizacijske jedinice](../Domene/Proizvodnja/Analiza/OrganizationUnitDowntime.md)** — zastoj po organizacijskoj jedinici
 
 ![Sažetak gubitaka](../Domene/Proizvodnja/Images/LossSummaryViewHR.png "Sažetak gubitaka")
 
@@ -86,16 +86,16 @@ flowchart LR
 Srednje velika podružnica za pakiranje primijetila je veliki otpad i česta kratka zaustavljanja.
 
 1. Definiranje procesa i oznaka
-   - Očekivano vrijeme po komadu ili seriji postavljeno je u operacijama, definiranim na **[Ljudskim resursima](../Domene/Proizvodnja/Upravljanje/LjudskiResursi.md)** i **[Fizičkim resursima](../Domene/Proizvodnja/Upravljanje/FizickiResursi.md)**; osigurano je da su svi **[Ulazi](../Domene/Proizvodnja/Upravljanje/Unosi.md)** i **[Izlazi](../Domene/Proizvodnja/Upravljanje/Izlazi.md)** postavljeni.
-   - Izrađene su kratke oznake: gubitak = „Pogrešan tisak etikete”, „Neispravan zavar”; zastoj = „Zaglavljen pisač”, „Zamjena folije”.
+    - Očekivano vrijeme po komadu ili seriji postavljeno je u operacijama, definiranim na **[Ljudskim resursima](../Domene/Proizvodnja/Upravljanje/LjudskiResursi.md)** i **[Fizičkim resursima](../Domene/Proizvodnja/Upravljanje/FizickiResursi.md)**; osigurano je da su svi **[Ulazi](../Domene/Proizvodnja/Upravljanje/Unosi.md)** i **[Izlazi](../Domene/Proizvodnja/Upravljanje/Izlazi.md)** postavljeni.
+    - Izrađene su kratke oznake: gubitak = „Pogrešan tisak etikete”, „Neispravan zavar”; zastoj = „Zaglavljen pisač”, „Zamjena folije”.
 2. Zabilježeno izvođenje za jedan tjedan
-   - Operateri su u **[Izvedbi](../Domene/Proizvodnja/Dokumenti/Izvedba.md)** bilježili utrošenu foliju i etikete, izlaze te odabrane razloge gubitka i zastoja po seriji.
+    - Operateri su u **[Izvedbi](../Domene/Proizvodnja/Dokumenti/Izvedba.md)** bilježili utrošenu foliju i etikete, izlaze te odabrane razloge gubitka i zastoja po seriji.
 3. Pregled pokazatelja i sažetaka
-   - **[Sažetak gubitaka](../Domene/Proizvodnja/Analiza/SazetakGubitka.md)** pokazao je 3,2 % otpada, uzrokovanog razlogom „Pogrešan tisak etikete” u popodnevnoj smjeni.
-   - **[Sažetak zastoja](../Domene/Proizvodnja/Analiza/SazetakZastoja.md)** istaknuo je česta zaglavljenja pisača, ukupno 2,4 sata tjedno.
-   - Provjereni su trendovi jedinične cijene u **[Troškovima stavki rada](../Domene/Resursi/Pogledi/TroskoviZadataka.md)** i zatvorenom popisu **[Proizvodnih naloga](../Domene/Proizvodnja/Dokumenti/ProizvodniNalozi.md)** kako bi se potvrdio utjecaj troška materijala.
+    - **[Sažetak gubitaka](../Domene/Proizvodnja/Analiza/SazetakGubitka.md)** pokazao je 3,2 % otpada, uzrokovanog razlogom „Pogrešan tisak etikete” u popodnevnoj smjeni.
+    - **[Sažetak zastoja](../Domene/Proizvodnja/Analiza/SazetakZastoja.md)** istaknuo je česta zaglavljenja pisača, ukupno 2,4 sata tjedno.
+    - Provjereni su trendovi jedinične cijene u **[Troškovima stavki rada](../Domene/Resursi/Pogledi/TroskoviZadataka.md)** i zatvorenom popisu **[Proizvodnih naloga](../Domene/Proizvodnja/Dokumenti/ProizvodniNalozi.md)** kako bi se potvrdio utjecaj troška materijala.
 4. Djelovanje prema nalazima
-   - Operateri su obučeni za poravnanje etiketa; zamijenjeni su istrošeni valjci pisača.
-   - Prilagođena je opskrba kako bi se role folije pripremile unaprijed i skratilo vrijeme prebacivanja.
+    - Operateri su obučeni za poravnanje etiketa; zamijenjeni su istrošeni valjci pisača.
+    - Prilagođena je opskrba kako bi se role folije pripremile unaprijed i skratilo vrijeme prebacivanja.
 5. Provjera rezultata
-   - Sljedećeg mjeseca otpad je pao na 1,1 %, a zastoji zbog zaglavljenja smanjili su se za 60 %. Propusnost je porasla za 8 %.
+    - Sljedećeg mjeseca otpad je pao na 1,1 %, a zastoji zbog zaglavljenja smanjili su se za 60 %. Propusnost je porasla za 8 %.

@@ -33,6 +33,7 @@ The domain is organized into several functional areas:
 The [**Projects**](Documents/Projects.md) screen is the central place where projects are reviewed and managed.
 
 Each project typically represents a **goal-oriented initiative** with:
+
 - a defined scope
 - a timeline
 - assigned participants
@@ -47,6 +48,7 @@ Projects act as an organizational layer that groups tasks, users, and deadlines 
 The [**Tasks**](Documents/Tasks.md) screen focuses on the **execution layer** of project work.
 
 Tasks represent individual units of work that:
+
 - are assigned to users or teams
 - have statuses and priorities
 - can be tracked over time
@@ -67,6 +69,7 @@ Available views include:
 - [**My calendar**](Views/MyCalendar.md) – A calendar-based view of tasks and deadlines
 
 These views are designed to help users:
+
 - prioritize work
 - understand deadlines
 - manage workload efficiently
@@ -80,6 +83,7 @@ The [**Project management**](Management/ProjectsManagement.md) section contains 
 ![Projects Management](Images/ProjectsDomainManagement.png "Projects Management")
 
 This area is typically used by administrators or power users to:
+
 - define project-related settings
 - configure task behavior
 - manage supporting data used across projects

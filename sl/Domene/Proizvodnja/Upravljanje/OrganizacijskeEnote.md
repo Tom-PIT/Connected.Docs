@@ -26,6 +26,7 @@ Seznam prikazuje **šifro** in **naziv** organizacijske enote ter njene oznake i
 ![Seznam organizacijskih enot](../Images/OrganizationUnitsListSL.png)
 
 Vsak zapis ima levo od naziva prikazan indikator stanja:
+
 - **Modra** barva pomeni, da je organizacijska enota aktivna
 - **Siva** barva pomeni, da je organizacijska enota neaktivna
 
@@ -68,9 +69,9 @@ Organizacijskim enotam je mogoče dodeliti [**kontrolne liste kakovosti**](../..
 1. Na seznamu organizacijskih enot pri želeni organizacijski enoti kliknite **Kvaliteta**.
 2. Kliknite akcijski gumb za dodajanje nove kontrolne liste.
 3. Izberite:
-   - **Kontrolna lista**
-   - **Način** (trenutno **Ob prvi prijavi**)
-   - **Vrstni red** (zaporedje prikaza kontrolnih list)
+    - **Kontrolna lista**
+    - **Način** (trenutno **Ob prvi prijavi**)
+    - **Vrstni red** (zaporedje prikaza kontrolnih list)
 4. Kliknite **Dodaj** za shranjevanje ali **Prekliči** za opustitev.
 
 ![Dodaj kontrolno listo kakovosti](../Images/OrganizationUnitsQualityNewSL.png)

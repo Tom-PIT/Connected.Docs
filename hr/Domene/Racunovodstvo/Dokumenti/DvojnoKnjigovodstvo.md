@@ -28,8 +28,8 @@ Dostupni filtri:
 
 * **Datum temeljnice**
 * **Pogled**
-  * Nacrt
-  * Potvrđeno
+    * Nacrt
+    * Potvrđeno
 * **Tip dokumenta**
 
 Sažetak na vrhu popisa prikazuje:

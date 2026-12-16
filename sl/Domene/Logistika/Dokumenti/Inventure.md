@@ -24,8 +24,8 @@ Seznam lahko filtrirate z levim stranskim menijem, ki vključuje:
 
 - **Datume dokumentov**
 - **Pogled**
-  - *Osnutki* — dokumenti, ki še niso objavljeni  
-  - *Potrjeni* — potrjene inventurne prilagoditve
+    - *Osnutki* — dokumenti, ki še niso objavljeni  
+    - *Potrjeni* — potrjene inventurne prilagoditve
 - **Avtor**
 - **Skladišče**
 
@@ -74,19 +74,19 @@ Kliknite [akcijski gumb](../../../Skupno/UI/AkcijskiGumb.md) za ustvarjanje nove
 
 2. Izberite skladišče in lokacijo. Sistem samodejno naloži vse materiale, ki so trenutno evidentirani na izbrani lokaciji.
 
-   ![Nova inventura](../Images/InventoryNewSL.png "Nova inventura")
+    ![Nova inventura](../Images/InventoryNewSL.png "Nova inventura")
 
 3. V razdelku **Povzetek** so prikazani:
-   - **Nerazporejena** — število materialov, ki še niso preverjeni  
-   - **Manjka** — število materialov, pri katerih je dejanska količina manjša od teoretične  
-   - **Presežek** — število materialov, pri katerih je dejanska količina večja od teoretične  
+    - **Nerazporejena** — število materialov, ki še niso preverjeni  
+    - **Manjka** — število materialov, pri katerih je dejanska količina manjša od teoretične  
+    - **Presežek** — število materialov, pri katerih je dejanska količina večja od teoretične  
 
 4. V razdelku **Postavke** ima stolpec **Dejanski** privzeto vrednost **0**.  
    Vnesite dejanske fizične količine. Ko je vrednost drugačna od teoretične, se to samodejno odrazi v razdelkih **Manjka** in **Presežek** v **Povzetku**.
 
-   ![Urejanje inventure](../Images/InventoryEditsSL.png "Urejanje inventure")
+    ![Urejanje inventure](../Images/InventoryEditsSL.png "Urejanje inventure")
 
-   **Teoretična** količina je samo za branje. Urejati je mogoče samo **Dejansko** količino.
+    **Teoretična** količina je samo za branje. Urejati je mogoče samo **Dejansko** količino.
 
 5. Ko so vsi materiali preverjeni in so vnesene dejanske vrednosti, razdelek **Nerazporejena** postane zelen in prikaže **0**.
 

@@ -64,19 +64,19 @@ Nabavne dokumente ustvarite neposredno iz tega pogleda.
 
 1. Izberite enega ali več materialov s potrditvenim poljem in po želji prilagodite **Naročeno količino** neposredno na seznamu.
    
-   ![Izbira materiala](../Images/SupplyStockBoundariesPlanningSelect.png)
+    ![Izbira materiala](../Images/SupplyStockBoundariesPlanningSelect.png)
 
 2. Kliknite [akcijski gumb](../../../Skupno/UI/AkcijskiGumb.md) in izberite:
-   - **Ustvari nov [nabavni nalog](NabavniNalogi.md)**, ali
-   - **[Povpraševanje](Povprasevanja.md)**
+    - **Ustvari nov [nabavni nalog](NabavniNalogi.md)**, ali
+    - **[Povpraševanje](Povprasevanja.md)**
 
-   ![Akcijski gumb](../Images/SupplyStockBoundariesPlanningActionButtonSL.png)
+    ![Akcijski gumb](../Images/SupplyStockBoundariesPlanningActionButtonSL.png)
 
 3. Odpre se pogovorno okno, kjer potrdite:
-   - **Dobavitelja**
-   - **Datum opravljene storitve**
+    - **Dobavitelja**
+    - **Datum opravljene storitve**
 
-   ![Izbira dobavitelja in datuma dobave](../Images/SupplyStockBoundariesPlanningDialogSL.png)
+    ![Izbira dobavitelja in datuma dobave](../Images/SupplyStockBoundariesPlanningDialogSL.png)
 
 4. Kliknite **Ustvari** za nadaljevanje.
 

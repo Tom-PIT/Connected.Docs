@@ -18,6 +18,7 @@ Do ovog pogleda dolazite tako da u [navigaciji](../../../Zajednicko/UI/Navigacij
 Popis prikazuje sve konfigurirane tipove planova dostupnosti.
 
 Za svaku stavku vidljivi su:
+
 - **Naziv**
 - **Tip**
 - **oznaka statusa**

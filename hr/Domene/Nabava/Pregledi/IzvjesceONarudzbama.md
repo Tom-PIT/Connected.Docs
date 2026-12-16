@@ -29,6 +29,7 @@ Izvješće je organizirano hijerarhijski:
 - Svaki redak materijala objedinjuje podatke iz svih odgovarajućih [**narudžbenica**](../Dokumenti/Narudzbenice.md)
 
 Za svaki materijal izvješće prikazuje:
+
 - naručenu **Količinu**
 - **Prosječnu cijenu** i **Prosječnu cijenu s troškovima**
 - **Ukupni trošak**, uključujući neto vrijednost i porez
@@ -51,9 +52,9 @@ Filtri se mogu kombinirati kako bi se usredotočili na vrlo specifične scenarij
 - **Prosječna cijena** izračunava se iz svih odgovarajućih [**narudžbenica**](../Dokumenti/Narudzbenice.md)
 - **Prosječna cijena s troškovima** uključuje i dodatne troškove nabave
 - **Ukupni trošak** prikazuje:
-  - **Neto cijenu**
-  - iznos **Poreza**
-  - konačnu ukupnu vrijednost
+    - **Neto cijenu**
+    - iznos **Poreza**
+    - konačnu ukupnu vrijednost
 
 Svi se iznosi izračunavaju na temelju [**narudžbenica**](../Dokumenti/Narudzbenice.md) obuhvaćenih odabranim filtrima.
 

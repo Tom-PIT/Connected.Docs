@@ -34,11 +34,13 @@ Credit notes can have **Draft** and **Committed** states.
 ### List view
 
 The credit notes list can be filtered by:
+
 - **Document dates**
 - **View** (Draft / Committed)
 - **Customer**
 
 Each row displays:
+
 - Customer
 - Document code
 - Document date
@@ -143,16 +145,16 @@ Once you start a new credit note, follow these steps:
 
 1. Create a new draft credit note using one of the methods above.
 
-   ![New credit note](../Images/CreditNoteNew.png)
+    ![New credit note](../Images/CreditNoteNew.png)
 
 2. Fill in the required header fields such as **Customer**, **Dates**, **Reference type**, and **Organization bank account**.
 
 3. Add items in the **Details** section by typing or scanning an **asset name**, **EAN**, or **serial number**.
-   - Matching items are displayed for selection.
+    - Matching items are displayed for selection.
 
-   ![Credit note details](../Images/CreditNoteNewDetails.png)
+    ![Credit note details](../Images/CreditNoteNewDetails.png)
 
-   For information about working with document details, see [**Document details**](../../../Common/Concepts/DocumentDetails.md).
+    For information about working with document details, see [**Document details**](../../../Common/Concepts/DocumentDetails.md).
 
 4. Edit quantities and values as needed, then click **Save** to confirm the detail.
 
@@ -196,6 +198,7 @@ These fields are mandatory for cross-border EU transactions when the organizatio
 Only **Draft** credit notes can be edited.
 
 You can modify:
+
 - Header fields
 - Alternative currency
 - Transport

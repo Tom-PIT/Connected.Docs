@@ -55,10 +55,10 @@ To add a new account default:
 1. Click the [action button](../../../../Common/UI/ActionButton.md) to create a new entry
 2. Enter:
 
-   * **Code**
-   * **Name**
-   * **Posting direction**
-   * **Account**
+    * **Code**
+    * **Name**
+    * **Posting direction**
+    * **Account**
 3. Click **Add** to save the default or **Cancel** to discard the entry
 
 ![Account defaults – new](../../Images/AccountDefaultsNew.png "Account defaults – new")

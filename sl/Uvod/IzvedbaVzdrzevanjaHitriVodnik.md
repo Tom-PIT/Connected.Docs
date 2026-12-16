@@ -14,6 +14,7 @@ Ta vodnik prikazuje **osnovne korake** za izvajanje vzdrževalnih del na zaslonu
 ## 1. Izberite vzdrževalni nalog
 
 Ko odprete **Izvedba vzdrževanja**:
+
 - preverite, ali je na vrhu zaslona izbrana pravilna organizacijska enota
 - preverite, ali sta prikazana vzdrževalni nalog in operacija, s katerima boste delali
 
@@ -78,6 +79,7 @@ Pritisnite **Začni**, opravite delo, nato pritisnite **Ustavi**.
 ### Ročno:
 
 Odprite **Delo** in vnesite:
+
 - datum
 - čas začetka in konca ali trajanje
 - opombe (neobvezno)

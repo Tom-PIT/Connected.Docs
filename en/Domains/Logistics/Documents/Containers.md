@@ -17,6 +17,7 @@ To access this page, go to **Logistics / Documents / Containers** in the [naviga
 ![Containers list](../Images/ContainersList.png "Containers list")
 
 The Containers page shows all container documents. Use filters such as:
+
 - **Document dates**
 - **View** (Open, Packaged)
 - **Warehouse**

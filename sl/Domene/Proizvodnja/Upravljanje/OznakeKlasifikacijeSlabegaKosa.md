@@ -29,7 +29,7 @@ Seznam prikazuje vse oznake klasifikacije slabega kosa, definirane v sistemu. Za
 1. Kliknite akcijski gumb v spodnjem desnem kotu.
 2. Vnesite **Naziv** kategorije slabega kosa.
 
-   ![Dodajanje oznake klasifikacije slabega kosa](../Images/LossClassificationTagsNewSL.png "Dodajanje oznake klasifikacije slabega kosa")
+    ![Dodajanje oznake klasifikacije slabega kosa](../Images/LossClassificationTagsNewSL.png "Dodajanje oznake klasifikacije slabega kosa")
 
 3. Kliknite **Dodaj**, da shranite novo oznako.
 

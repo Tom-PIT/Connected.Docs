@@ -55,5 +55,6 @@ The **My calendar** view is commonly used to:
 It complements the **My tasks** list by providing a time-oriented perspective on assigned work.
 
 For detailed information about task structure, lifecycle, and effort recording, see:
+
 - **[Tasks](../Documents/Tasks.md)** — Detailed task execution and tracking
 - **[Project management](../Management/ProjectsManagement.md)** — Project setup and configuration

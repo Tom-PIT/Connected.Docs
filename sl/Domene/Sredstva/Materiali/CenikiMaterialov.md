@@ -6,6 +6,7 @@
 # Ceniki materialov
 
 **Ceniki materialov** so osrednji vir resnice za **neto cene materialov** v določenem obdobju veljavnosti. Omogočajo:
+
 - dosledno cenitev v procesih **nabave, proizvodnje in upravljanja zalog**
 - časovno odvisne spremembe cen z uporabo **Velja od** / **Velja do**
 - neobvezne **količinske razpone**, ki na osnovno ceno uporabijo odstotkovne prilagoditve
@@ -24,11 +25,13 @@ Za dostop do seznama cenikov materialov pojdite na:
 **Sredstva / Materiali / Ceniki materialov**
 
 Seznam prikazuje:
+
 - vse obstoječe cenike materialov
 - njihova **obdobja veljavnosti**
 - gumb **Podrobnosti** za upravljanje cen materialov
 
 Seznam je mogoče filtrirati po:
+
 - **Tipu**
 - **Vrednosti**
 
@@ -78,25 +81,25 @@ Glede na trenutni zaslon [akcijski gumb](../../../Skupno/UI/AkcijskiGumb.md) pon
 
 1. Kliknite **Nov** na zaslonu *Ceniki materialov*.
 2. Vnesite:
-   - **Ime**
-   - **Veljavno od**
-   - **Veljavno do**
+    - **Ime**
+    - **Veljavno od**
+    - **Veljavno do**
 3. Kliknite **Dodaj**, da shranite glavo cenika.
 
-   ![Nov cenik materialov](../Images/MaterialsPriceListsNewSL.png "Nov cenik materialov")
+    ![Nov cenik materialov](../Images/MaterialsPriceListsNewSL.png "Nov cenik materialov")
 
 4. Kliknite gumb **Postavke**, da upravljate cene materialov.
 
-   ![Gumb Postavke](../Images/MaterialsPriceListsDetailsButtonSL.png "Gumb Postavke")
+    ![Gumb Postavke](../Images/MaterialsPriceListsDetailsButtonSL.png "Gumb Postavke")
 
 5. Z uporabo akcijskega gumba dodajte enega ali več **materialov**.
 
-   ![Dodajanje podrobnosti cenika materialov](../Images/MaterialsPriceListsDetailsNewSL.png)
+    ![Dodajanje podrobnosti cenika materialov](../Images/MaterialsPriceListsDetailsNewSL.png)
 
 6. Vnesite:
-   - **Tip**
-   - **Material**
-   - **Neto cena postavke 100 %**
+    - **Tip**
+    - **Material**
+    - **Neto cena postavke 100 %**
 
 7. (Neobvezno) Dodajte **Razpone**, da določite količinske popuste.  
    Na primer: pri naročilu med *10 in 50 enotami* se cena zmanjša na *95 %* osnovne cene.

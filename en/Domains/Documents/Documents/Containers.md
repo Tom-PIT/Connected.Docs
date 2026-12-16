@@ -8,6 +8,7 @@
 The **Containers** screen defines the main **document repositories** used in the **Documents** domain.
 
 Containers are used to organize externally uploaded documents such as:
+
 - certifications  
 - permits  
 - contracts  
@@ -24,6 +25,7 @@ To access this screen, navigate to **Documents / Containers** in the [navigation
 The list view displays all configured containers.
 
 Each row shows:
+
 - **Container name**
 - **Number of folders and documents**
 - **URL** – identifier used for access
@@ -32,6 +34,7 @@ Each row shows:
 Containers can be searched using the **Search** field.
 
 Each record includes a status indicator to the left of its name:
+
 - **Blue** indicates the container is active  
 - **Gray** indicates the container is inactive  
 
@@ -87,9 +90,9 @@ The following actions are available:
 
 1. Click **New folder**
 2. Enter:
-   - **Name**
-   - **Parent folder** (optional)
-   - **Enabled**
+    - **Name**
+    - **Parent folder** (optional)
+    - **Enabled**
 3. Click **Add**
 
 ![New folder](../Images/DocumentsContainersNewFolder.png "New folder")
@@ -99,6 +102,7 @@ The following actions are available:
 To upload a document, first select a folder in the sidebar, click **Upload document** and select the file from your device. The file will be uploaded to the selected folder and will be visible on the screen.
 
 The uploaded document will be added to the list. The following actions are available for each document:
+
 - **Check out** – locks the document for editing. Other users cannot modify the document until it is checked in again.
 - **Copy** – copies the document’s URL to the clipboard.
 - **Download** – downloads the document to your device.

@@ -8,6 +8,7 @@
 The **Exchange rates** code list defines currency conversion rates used across the system when working with documents in different currencies. These rates are primarily used in the **Sales** domain to convert amounts between a **base currency** and a **target currency** on a given date.
 
 Exchange rates allow the system to:
+
 - Convert monetary values between currencies
 - Ensure consistent financial calculations across sales documents
 - Apply date-specific conversion rates for accurate reporting and invoicing
@@ -30,11 +31,13 @@ The list displays all defined exchange rates for the selected filters.
 ![Exchange rates list](../Images/ExchangeRatesList.png "Exchange rates list")
 
 Available filters on the left:
+
 - **Date** — Filter exchange rates by a specific date  
 - **From currency** — Filter by base currency  
 - **To currency** — Filter by target currency  
 
 Each row shows:
+
 - Currency pair (From → To)
 - Exchange rate value
 
@@ -53,7 +56,7 @@ Each row shows:
 
 1. Click the [action button](../../../Common/UI/ActionButton.md) button in the bottom-right corner of the screen to create a new record.
 
-   ![New exchange rate](../Images/ExchangeRatesNew.png "Create a new exchange rate")
+    ![New exchange rate](../Images/ExchangeRatesNew.png "Create a new exchange rate")
  
 2. Select the **From currency** (base currency).
 3. Select the **To currency** (target currency).

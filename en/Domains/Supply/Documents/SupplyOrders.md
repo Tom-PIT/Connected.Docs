@@ -15,12 +15,12 @@ Supply orders represent the formal confirmation stage in the purchasing process.
 
 1. A request is usually initiated using an [**Inquiry**](Inquiries.md).  
 2. When accepted, a **Supply order** is created from the inquiry using the *Linked documents* section.  
-   - Supply orders can also be created directly without an inquiry and later linked to one if needed.  
+    - Supply orders can also be created directly without an inquiry and later linked to one if needed.  
 3. From a Supply order, you can create one or multiple [**Receive**](../../Logistics/Documents/Receives.md) documents:  
-   - Several **partial** receives  
-   - Or a single **full** receive  
+    - Several **partial** receives  
+    - Or a single **full** receive  
 4. Once all materials are received, the Supply order automatically moves to the **Completed** status.  
-   - If only partially received, it remains **Available** until completed.
+    - If only partially received, it remains **Available** until completed.
 
 ```mermaid
 flowchart LR
@@ -59,11 +59,11 @@ At the top of the Supply orders list, the system displays two key indicators sum
 - **Document dates**  
 - **Supply dates**  
 - **View**  
-  - Drafts  
+    - Drafts  
 - **Committed**  
-  - Available  
-  - In completion  
-  - Completed  
+    - Available  
+    - In completion  
+    - Completed  
 - **Reversal state: Reversed**  
 - **Vendor**  
 - Search bar  

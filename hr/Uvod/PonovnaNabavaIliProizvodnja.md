@@ -42,7 +42,7 @@ Ovaj vodič jednostavnim riječima objašnjava što učiniti kad dobijete narud�
 
 - Iz upita (ili izravno) otvorite **Povezani dokumenti → [+ Narudžbenica](../Domene/Nabava/Dokumenti/NarudzbeniceIzrada.md)**.
 
-   ![Narudžbenica iz upita](Images/InquirySupplyOrderHR.png "Izrada narudžbenice iz upita")
+    ![Narudžbenica iz upita](Images/InquirySupplyOrderHR.png "Izrada narudžbenice iz upita")
 
 - Potvrdite dobavljača, artikle i datum isporuke; kliknite **Objavi**.
 
@@ -76,7 +76,7 @@ Ovaj vodič jednostavnim riječima objašnjava što učiniti kad dobijete narud�
 2. Upotrijebite filtar **Prikaži planirane operacije** kako biste vidjeli materijale ili poluproizvode koji nedostaju za proizvodni nalog.
 3. Za nedostajuće ulaze upotrijebite znak **+** kako biste izradili novu **[narudžbenicu](../Domene/Nabava/Dokumenti/NarudzbeniceIzrada.md)** i dovršili korak **[Primka](../Domene/Logistika/Dokumenti/Primke.md)** (vidi [3.3](#33-primite-na-zalihu)).
 
-   ![Narudžbenica iz zahtjeva](Images/RequirementsSupplyOrderHR.png "Izrada narudžbenice sa stranice Potrebe")
+    ![Narudžbenica iz zahtjeva](Images/RequirementsSupplyOrderHR.png "Izrada narudžbenice sa stranice Potrebe")
 
 #### 4.3 Evidentirajte izvođenje
 
@@ -93,8 +93,8 @@ Koristite modul **[Izvedba](../Domene/Proizvodnja/Dokumenti/Izvedba.md)** za pra
 ### 5. Nastavak prodajnog tijeka
 
 - Vratite se na **Narudžbu kupca** i slijedite vodiče za isporuku i fakturiranje:
-  - **[Proces prodaje (s predujmom)](ProdajniProcesSPredujmom.md)**
-  - **[Proces prodaje (bez predujma)](ProdajniProcesBezPredujma.md)**
+    - **[Proces prodaje (s predujmom)](ProdajniProcesSPredujmom.md)**
+    - **[Proces prodaje (bez predujma)](ProdajniProcesBezPredujma.md)**
 
 > [!TIP]
 > Nakon dovršetka pojedinosti možete pregledati na popisu zatvorenih **[Proizvodnih naloga](../Domene/Proizvodnja/Dokumenti/ProizvodniNalozi.md)**.

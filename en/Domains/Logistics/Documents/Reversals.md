@@ -8,6 +8,7 @@
 A **Reversal** document is used to undo the effect of another committed document. It allows you to correct mistakes or adjust stock levels when a previously committed movement needs to be reversed. You can reverse only committed documents, and only through their **Menu → Create a new reversal** option. Reversals cannot be created directly from the Reversals list.
 
 Reversals adjust stock depending on the type of document being reversed:
+
 - Reversing a **[Writeoff](Writeoffs.md)** returns items to stock.
 - Reversing a **[Receive](Receives.md)** removes items again (as if they were returned to the vendor).
 - Reversing an **[Issue](Issues.md)** restores goods that were previously delivered to a customer.
@@ -46,8 +47,8 @@ The **Reversals** page displays all reversal documents. You can filter the list 
 
 - **Document dates**
 - **View**  
-  - *Drafts* — reversal documents created but not yet published  
-  - *Committed* — confirmed reversal documents  
+    - *Drafts* — reversal documents created but not yet published  
+    - *Committed* — confirmed reversal documents  
 - **Author**
 - **Warehouse**
 

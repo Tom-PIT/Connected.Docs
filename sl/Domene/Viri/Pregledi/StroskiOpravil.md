@@ -120,9 +120,9 @@ V tem razdelku so prikazani vsi dodatni [stroški](../../Nabava/Upravljanje/Stro
 
 - Stroški opravil so **samo za branje** in jih sistem v celoti izračuna.
 - Natančnost podatkov je odvisna od pravilne konfiguracije:
-  - postavk virov,
-  - cen materialov,
-  - beleženja dela.
+    - postavk virov,
+    - cen materialov,
+    - beleženja dela.
 - Ta pogled najpogosteje uporabljajo vodje proizvodnje in analitiki.
 
 ## Meni

@@ -46,12 +46,13 @@ Določa obnašanje proizvodnega naloga:
 
 - **Krovni z delnimi izdelavami** — Ustvari nadrejeni nalog in samodejno generira več podrejenih proizvodnih nalogov, kjer vsak izdela del celotne količine.  
   Prikažeta se dve polji:
-  - **Število delnih proizvodnj** — koliko podrejenih nalogov se ustvari  
-  - **Količina delne proizvodnje** — samodejno izračunana glede na skupno količino
+    - **Število delnih proizvodnj** — koliko podrejenih nalogov se ustvari  
+    - **Količina delne proizvodnje** — samodejno izračunana glede na skupno količino
 - **Delne izdelave** — Samodejno ustvari več proizvodnih nalogov, od katerih vsako proizvede del skupne količine, ne da bi ustvarilo nadrejeno naročilo. Prikažeta se isti polji kot v prejšnjem načinu.
 
 **Primer:**  
 Če je skupna količina = **6 kosi**
+
 - 3 delne proizvodnje → vsaka = **2 kosi**
 - 2 delni proizvodnji → vsaka = **3 kosi**
 

@@ -43,15 +43,15 @@ Use the search bar to filter check points by name or code.
 
 1. Click on the [action button](../../../Common/UI/ActionButton.md) in the bottom-right corner.  
 2. Fill in the following fields:  
-   - **Name** (mandatory)  
-   - **Description** (optional)  
-   - **Ordinal** – Determines position in the checklist  
-   - **Category** – Select a category if applicable  
-   - **Optional** – Mark if the check point is not required  
-   - **Type** – Select the input type required from the operator  
-   - **Instructions** – Provide process guidelines
+    - **Name** (mandatory)  
+    - **Description** (optional)  
+    - **Ordinal** – Determines position in the checklist  
+    - **Category** – Select a category if applicable  
+    - **Optional** – Mark if the check point is not required  
+    - **Type** – Select the input type required from the operator  
+    - **Instructions** – Provide process guidelines
 
-   ![Add check point](../Images/CheckpointNew.png)
+    ![Add check point](../Images/CheckpointNew.png)
 
 3. Click **Add** to save the check point.
 
@@ -95,12 +95,13 @@ When selecting the **List** type, additional settings appear:
 The user can add list values:
 
 - Clicking **Add new value** opens input fields:
-  - **Text** - The text displayed next to the checkbox for this value
-  - **Valid** (checkbox) - Indicates whether this value is valid or not. This is useful for quality checks where certain conditions may be marked as invalid, for **single** types, only one value can be valid.
+    - **Text** - The text displayed next to the checkbox for this value
+    - **Valid** (checkbox) - Indicates whether this value is valid or not. This is useful for quality checks where certain conditions may be marked as invalid, for **single** types, only one value can be valid.
 
 - Clicking **Add** saves the value to the list
 
 Added values are displayed in a table:
+
 - **Text**
 - **Valid**
 

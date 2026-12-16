@@ -32,8 +32,8 @@ Klik na kartico ustrezno filtrira seznam.
 ### Razpoložljivi filtri
 
 - **Pogled**
-  - **Nov** — Na novo prijavljene napake
-  - **V obdelavi** — Napake v obravnavi
+    - **Nov** — Na novo prijavljene napake
+    - **V obdelavi** — Napake v obravnavi
 - **Prioriteta** — Filtriranje napak glede na prioriteto
 
 Iskalno polje omogoča filtriranje po kodi napake ali nazivu opreme.

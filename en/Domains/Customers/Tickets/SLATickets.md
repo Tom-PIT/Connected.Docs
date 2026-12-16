@@ -52,8 +52,8 @@ The left sidebar provides filters to refine the list:
 
 - **Desk** – limit results to a specific desk
 - **View**
-  - Activation
-  - Resolution
+    - Activation
+    - Resolution
 - **Search** – search by ticket number or subject
 
 ## Ticket access

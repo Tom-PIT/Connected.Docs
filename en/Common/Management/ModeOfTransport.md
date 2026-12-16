@@ -19,6 +19,7 @@ To open the list, go to **Management / Mode of transport** in one of the followi
 The screen displays a list of all defined transport modes.
 
 Each row shows:
+
 - **Code**
 - **Description**
 

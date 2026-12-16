@@ -15,6 +15,7 @@ Za pristup projektima u [navigaciji](../../../Zajednicko/UI/Navigacija.md) idite
 ## Životni ciklus projekta
 
 Projekt može biti u jednom od sljedećih stanja:
+
 - **Na čekanju** — isplanirano, ali još nije započeto
 - **Aktivan** — trenutno se izvodi
 - **Zatvoren** — dovršeni projekti
@@ -28,6 +29,7 @@ Stranica Projekti prikazuje sve dostupne projekte kao kartice.
 ![Popis projekata](../Images/ProjectsListHR.png "Popis projekata")
 
 Svaka kartica projekta prikazuje:
+
 - **naziv projekta**
 - **kratki opis**
 - **planirani raspon datuma**
@@ -41,9 +43,9 @@ Kliknite karticu projekta da otvorite **prikaz projekta**.
 Filtrima s lijeve strane sužavate popis:
 
 - **Status**
-  - Čeka na obradu
-  - Aktivan
-  - Zatvoren
+    - Čeka na obradu
+    - Aktivan
+    - Zatvoren
 - **Datumi**
 - **Voditelj projekta**
 - **Oznake**
@@ -59,6 +61,7 @@ Kliknite projekt da otvorite **prikaz projekta**, koji pruža potpun pregled pro
 ![Prikaz projekta](../Images/ProjectsProjectViewHR.png "Prikaz projekta")
 
 Prikaz projekta podijeljen je na tri glavna područja:
+
 - pregled projekta i pokazatelji
 - zadaci (popis zadataka i završene aktivnosti)
 - bilješke i privici
@@ -68,6 +71,7 @@ Prikaz projekta podijeljen je na tri glavna područja:
 Pri vrhu prikaza projekta ključni pokazatelji daju brz sažetak izvođenja projekta.
 
 Svi pokazatelji su **klikabilni** i otvaraju dodatne prikaze ili pojedinosti:
+
 - **Kumulativni dijagram tijeka** otvara vizualni prikaz tijeka zadataka kroz vrijeme
 - **Rad je završen** prikazuje napredak na temelju završenih zadataka
 - **Zakašnjeli zadaci** ističe zadatke kojima je istekao rok
@@ -84,6 +88,7 @@ Zadaci se uvijek izrađuju **unutar projekta** i predstavljaju stvarni posao pot
 ![Zadaci projekta](../Images/ProjectsProjectTasksHR.png "Zadaci projekta")
 
 Iz ovog prikaza korisnici mogu:
+
 - vidjeti sve zadatke koji pripadaju projektu
 - provjeriti status i prioritet zadatka
 - otvoriti pojedinačne zadatke
@@ -101,6 +106,7 @@ Kliknite [akcijski gumb](../../../Zajednicko/UI/AkcijskiGumb.md) u prikazu proje
 ![Dodaj zadatak projekta](../Images/ProjectsNewTaskHR.png "Dodaj zadatak projekta")
 
 Obrazac za izradu zadatka sadrži:
+
 - **Ime**
 - **Opis**
 - **Status**
@@ -128,6 +134,7 @@ Svaki projekt ima odjeljak **Napomene** koji služi za komunikaciju i dokumentir
 ![Napomene projekta](../Images/ProjectsNotesHR.png "Napomene projekta")
 
 Iz ovog odjeljka korisnici mogu:
+
 - dodavati bilješke povezane s projektom
 - označiti napomene kao visokog prioriteta
 - priložiti datoteke (kartica **Datoteke**)

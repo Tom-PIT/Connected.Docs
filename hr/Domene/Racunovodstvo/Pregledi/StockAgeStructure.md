@@ -36,10 +36,10 @@ The filters on the left side allow you to narrow down the results:
 
 - **Date** – Defines the time range used to calculate the aging structure.
 - **View** – Filters by material category:
-  - Products
-  - Semi products
-  - Raw
-  - Repro
+    - Products
+    - Semi products
+    - Raw
+    - Repro
 
 ## Menu
 

@@ -16,11 +16,13 @@ To access this screen, go to **Assets / Asset price lists** in the [navigation](
 To access the list of price lists, navigate to **Assets / Asset price lists**.
 
 The list displays:
+
 - All existing price lists  
 - Their valid periods  
 - A **Details** button to open price list contents  
 
 The list can be filtered by:
+
 - **Type** (for example, Company)
 - **Entity** (for example, Customer)
 
@@ -48,10 +50,12 @@ Clicking the **Details** button opens the page where assets and discount ranges 
 Depending on which page you are, the [action button](../../../Common/UI/ActionButton.md) displays different actions:
 
 On the **Asset price lists** page:
+
 - **New**
 - [**Copy**](#copy-a-price-list)
 
 On the **Details** page:
+
 - [**Import**](#import-a-price-list)
 - **New**
 
@@ -64,17 +68,17 @@ Follow these steps to create a functional price list:
 3. Click **Add** to save the price list header.
 4. Click the **Details** button to open the pricing page.
    
-   ![Details button](../Images/AssetPriceListsDetailsButtonV2.png "Open price list details")
+    ![Details button](../Images/AssetPriceListsDetailsButtonV2.png "Open price list details")
 
 5. Click the action button and select **New** to add an asset to the price list. 
   
-   ![Detail ranges](../Images/AssetPriceListsDetailsEditV2.png "Ranges and asset details")
+    ![Detail ranges](../Images/AssetPriceListsDetailsEditV2.png "Ranges and asset details")
 
 6. Select the asset, the field **Item price net 100%** is automatically filled.
 
 7. (Optional) Add **Ranges** to define quantity-based discounts. In the example below, if the customer buys between 5 and 100 assets, the percentage of the price will be 90% (10% discount).
 
-   ![Add range example](../Images/AssetPriceListsDetailsRange.png "Example of range discount")
+    ![Add range example](../Images/AssetPriceListsDetailsRange.png "Example of range discount")
 
 8. Save the details. Repeat from step 5 to add more assets to the price list.
  

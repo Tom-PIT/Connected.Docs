@@ -134,16 +134,16 @@ Dokumenti u stanju **Nacrt** mogu se uređivati, dok su **Potvrđeni** predujmov
 
 1. Kliknite [akcijski gumb](../../../Zajednicko/UI/AkcijskiGumb.md) za kreiranje novog predujma.
 
-   ![Novi predujam](../Images/PrepaymentsNewTopHR.png)
+    ![Novi predujam](../Images/PrepaymentsNewTopHR.png)
    
 2. Ispunite obavezna polja zaglavlja: **Kupac** (iz [**Poslovnog imenika**](../../../Zajednicko/Upravljanje/PoslovniImenik.md)), **Datum dospijeća**, **Tip poziva na broj**, **Poziv na broj** i **[Bankovni račun](../Upravljanje/BankovniRacuniOrganizacije.md)**.
 
 3. Dodajte stavke u odjeljku **Stavke**. Upišite ili skenirajte **serijski broj**, **EAN** ili **naziv robe/materijala** u traku za unos stavki.
-   - Sustav prikazuje odgovarajuću robu i materijale.
+    - Sustav prikazuje odgovarajuću robu i materijale.
 
 4. Spremite dodane stavke.
 
-   Za više informacija o radu sa stavkama dokumenta pogledajte [**Stavke dokumenta**](../../../Zajednicko/Koncepti/Stavke.md).
+    Za više informacija o radu sa stavkama dokumenta pogledajte [**Stavke dokumenta**](../../../Zajednicko/Koncepti/Stavke.md).
 
 5. Odaberite **[Način plaćanja](../Upravljanje/NaciniPlacanja.md)**.
 

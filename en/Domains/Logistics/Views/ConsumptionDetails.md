@@ -22,7 +22,7 @@ You can expand a material row to view the **individual consumption documents** t
 The list is structured as follows:
 
 - **Material** – consumed material and total quantity consumed  
-  - **Consumption document** – individual consumption entry used in production  
+    - **Consumption document** – individual consumption entry used in production  
     - **Source** – warehouse and location where the material was sourced  
     - **Quantity** – quantity consumed in that document  
 

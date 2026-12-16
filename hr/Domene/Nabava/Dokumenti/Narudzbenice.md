@@ -15,12 +15,12 @@ Narudžbenice predstavljaju fazu službene potvrde u procesu nabave.
 
 1. Zahtjev se obično pokreće [**Upitom**](Upiti.md).  
 2. Nakon prihvaćanja iz upita se izrađuje **Narudžbenica** u odjeljku *Povezani dokumenti*.  
-   - Narudžbenice se mogu izraditi i izravno, bez upita, te se po potrebi naknadno povezati s njim.  
+    - Narudžbenice se mogu izraditi i izravno, bez upita, te se po potrebi naknadno povezati s njim.  
 3. Iz narudžbenice možete izraditi jedan ili više dokumenata [**Primka**](../../Logistika/Dokumenti/Primke.md):  
-   - nekoliko **djelomičnih** primki  
-   - ili jednu **potpunu** primku  
+    - nekoliko **djelomičnih** primki  
+    - ili jednu **potpunu** primku  
 4. Kada je sav materijal zaprimljen, narudžbenica automatski prelazi u status **Dovršen**.  
-   - Ako je zaprimljen samo djelomično, ostaje u statusu **Dostupno** do dovršetka.
+    - Ako je zaprimljen samo djelomično, ostaje u statusu **Dostupno** do dovršetka.
 
 ```mermaid
 flowchart LR
@@ -59,11 +59,11 @@ Na vrhu popisa narudžbenica sustav prikazuje dva ključna pokazatelja koji saž
 - **Datumi dokumenata**  
 - **Datumi dobave**  
 - **Pogled**  
-  - Nacrti  
+    - Nacrti  
 - **Potvrđeno**  
-  - Dostupno  
-  - U tijeku je dovršavanje  
-  - Dovršen  
+    - Dostupno  
+    - U tijeku je dovršavanje  
+    - Dovršen  
 - **Status storna: Storniran**  
 - **Dobavljač**  
 - traka za pretraživanje  

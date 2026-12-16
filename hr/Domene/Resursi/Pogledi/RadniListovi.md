@@ -66,14 +66,17 @@ Za uređivanje radnog lista **dvaput kliknite na događaj u kalendaru**. Otvara 
 Radni listovi mogu se obrisati iz **dijaloga za uređivanje**.
 
 Za brisanje radnog lista:
+
 1. Dvaput kliknite na događaj radnog lista u kalendaru da biste otvorili ekran za uređivanje.
 2. Kliknite **Izbriši**.
 3. Potvrdite brisanje.
 
 Ako radni list koristi uzorak izvršenja **Više puta**, prikazuje se dodatna potvrda:
+
 - **„Želite li ukloniti i sve buduće unose?"**
 
 Nakon toga prikazuje se završni dijalog za potvrdu:
+
 - **„Jeste li sigurni da želite izbrisati pojedinost radnog lista?"**
 
 Nakon potvrde radni list se trajno uklanja.

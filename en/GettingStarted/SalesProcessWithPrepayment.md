@@ -31,7 +31,7 @@ Create a commercial offer to confirm prices, quantities, and validity with the c
 4. Fill any optional fields as needed.
 5. Click **Publish** to confirm the document.
 
-   ![Publish offer](Images/OfferDraft.png "Publish offer")
+    ![Publish offer](Images/OfferDraft.png "Publish offer")
 
 <!-- app_route: /sales/documents/proforma-invoices -->
 <!-- app_label: Proforma invoices -->
@@ -42,12 +42,12 @@ Turn the agreed offer into a proforma to request an advance and share payment de
 
 1. From the committed offer, use **Linked documents → [**+ Proforma invoice**](../Domains/Sales/Documents/ProformaInvoices.md)**.
 
-   ![Proforma invoice](Images/OfferPrepayment.png "Create proforma invoice from offer")
+    ![Proforma invoice](Images/OfferPrepayment.png "Create proforma invoice from offer")
 
 2. Adjust **Reference type**, **Organization bank account**, **Validity date**, and any other optional fields as needed.
 3. Adjust product quantities according to how much the customer has agreed to pay in advance. Click a product line to open its edit section and set the quantity that will be prepaid; totals update accordingly.
 
-   ![Proforma Open Details](Images/ProformaOpenDetails.png "Open the details to adjust quantities if needed")
+    ![Proforma Open Details](Images/ProformaOpenDetails.png "Open the details to adjust quantities if needed")
 
 4. Click **Publish**.
 
@@ -60,7 +60,7 @@ Record the customer’s advance so the order is financially covered before deliv
 
 1. From the committed proforma invoice, use **Linked documents → [+ Prepayment](../Domains/Sales/Documents/Prepayments.md)**.
 
-   ![Proforma Link Prepayment](Images/ProformaLinkPrepayment.png)
+    ![Proforma Link Prepayment](Images/ProformaLinkPrepayment.png)
 
 2. Fill: 
     1. **Due date**
@@ -79,7 +79,7 @@ Create a sales order to reserve stock and plan fulfillment.
 
 1. Go back to the previously committed offer, and use **Linked documents → [+ Sales order](../Domains/Sales/Documents/SalesOrdersCreate.md)**.
 
-   ![Offer Link Sales Order](Images/OfferSalesOrder.png "Create sales order from offer")
+    ![Offer Link Sales Order](Images/OfferSalesOrder.png "Create sales order from offer")
 
 2. Confirm quantities and delivery details and click **Publish**.
 
@@ -91,6 +91,7 @@ Create a sales order to reserve stock and plan fulfillment.
 If items are unavailable, see **[Restock or produce](RestockOrProduce.md)** for options to procure or manufacture before delivery.
 
 For production companies, a quick way to create a production order is from the published sales order: 
+
 - **Linked documents → [**+ Production order**](../Domains/Production/Documents/ProductionOrderCreate.md)**
 
 This creates a Production order draft that can be committed later in the **[Production domain](../Domains/Production/README.md)**.
@@ -106,13 +107,16 @@ Follow these operational steps to move stock out of the warehouse:
 
 1. From the sales order, open **Linked documents → [+ Delivery note](../Domains/Sales/Documents/DeliveryNotes.md)**.  
    Verify customer, delivery address, and add the items to be shipped. You can adjust quantities if only part of the order is being delivered.
+
 2. In the delivery note, open **Linked documents → [+ Full issue](../Domains/Logistics/Documents/Issues.md)**.
 
-   ![Delivery Note Full Issue](Images/DeliveryNoteFullIssue.png "Create full issue from delivery note")
+    ![Delivery Note Full Issue](Images/DeliveryNoteFullIssue.png "Create full issue from delivery note")
 
-   Select the warehouse and location(s), confirm quantities to pick.
+    Select the warehouse and location(s), confirm quantities to pick.
+
 3. Click **Publish** to commit the issue.  
    This moves stock out of our warehouse and updates inventory balances.
+
 4. (Optional) Verify the change in **[Stock view by location](../Domains/Logistics/Views/StockViewByLocation.md)**.
 
 <!-- app_route: /sales/documents/issued-invoices -->
@@ -125,12 +129,12 @@ Issue the final invoice for delivered goods, apply the prepayment, and collect a
 1. From the delivery note or the sales order, open **Linked documents → [+ Issued invoice](../Domains/Sales/Documents/IssuedInvoicesCreate.md)**.
 2. Link the previously recorded prepayment via **Linked documents → [Prepayment](../Domains/Sales/Documents/Prepayments.md)** to reduce the due amount.
 
-   ![Issued Invoice Link Prepayment](Images/IssuedInvoiceLinkPrepayment.png "Link the invoice to the recorded prepayment")
+    ![Issued Invoice Link Prepayment](Images/IssuedInvoiceLinkPrepayment.png "Link the invoice to the recorded prepayment")
 
 3. Review the final totals and add **Payment methods** if needed.
 4. Click **Publish** and record remaining payments via the **Payment** button to complete the transaction.
 
-   ![Issued Invoices Payment Button](Images/IssuedInvoicesPaymentButton.png)
+    ![Issued Invoices Payment Button](Images/IssuedInvoicesPaymentButton.png)
 
 > [!TIP]
 > - Use **Linked documents** to step through each stage and confirm auto-filled data (customer, items).

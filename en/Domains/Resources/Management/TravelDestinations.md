@@ -19,6 +19,7 @@ The list view displays all configured travel destinations.
 ![Travel destinations list](../Images/TravelDestinationsList.png "Travel destinations list")
 
 Each line shows:
+
 - Destination name
 - Start and destination addresses
 - Calculated distance with unit

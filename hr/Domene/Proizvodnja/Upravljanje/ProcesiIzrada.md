@@ -27,9 +27,9 @@ Otvorite **Proizvodnja / Upravljanje / Procesi**.
 1. Kliknite [akcijski gumb](../../../Zajednicko/UI/AkcijskiGumb.md).
 2. Odaberite **Novi**.
 3. Unesite:
-   * **Naziv**
-   * **Opis**
-   * **Oznake**
+    * **Naziv**
+    * **Opis**
+    * **Oznake**
 4. Kliknite **Dodaj**.
 
 Proces je sada kreiran.
@@ -56,15 +56,15 @@ U ovom primjeru kreirat ćemo verziju **Standard version**.
 1. Na popisu procesa pronađite novokreirani proces.
 2. Kliknite **Verzije** ispod naziva procesa.
 
-   ![Gumb Verzije](../Images/ProcessExampleVersionsButtonHR.png "Gumb Verzije")
+    ![Gumb Verzije](../Images/ProcessExampleVersionsButtonHR.png "Gumb Verzije")
 
-   Prikazuje se popis svih verzija procesa. Budući da je riječ o novom procesu, popis je u početku prazan.
+    Prikazuje se popis svih verzija procesa. Budući da je riječ o novom procesu, popis je u početku prazan.
 
 3. Kliknite [akcijski gumb](../../../Zajednicko/UI/AkcijskiGumb.md).
 4. Unesite:
-   * **Naziv**
-   * **Opis**
-   * **Članak** (nije obavezno) – koristite ovo polje za povezivanje procesa s odgovarajućim člankom iz [**Baze znanja**](../../Znanje/BazaZnanja/BazaZnanja.md), primjerice s uputama za montažu.
+    * **Naziv**
+    * **Opis**
+    * **Članak** (nije obavezno) – koristite ovo polje za povezivanje procesa s odgovarajućim člankom iz [**Baze znanja**](../../Znanje/BazaZnanja/BazaZnanja.md), primjerice s uputama za montažu.
 5. Kliknite **Dodaj**.
 
 Verzija je sada spremna za konfiguraciju.
@@ -85,9 +85,9 @@ Za dodavanje operacija:
 1. Vratite se na popis verzija procesa.
 2. Kliknite **Operacije** ispod novokreirane verzije.
 
-   ![Gumb Operacije](../Images/ProcessExampleOperationsButtonHR.png "Gumb Operacije")
+    ![Gumb Operacije](../Images/ProcessExampleOperationsButtonHR.png "Gumb Operacije")
 
-   Prikazuje se popis operacija. Budući da je riječ o novoj verziji, popis je u početku prazan.
+    Prikazuje se popis operacija. Budući da je riječ o novoj verziji, popis je u početku prazan.
 
 3. Kliknite [akcijski gumb](../../../Zajednicko/UI/AkcijskiGumb.md) i odaberite **Novi**.
 4. Unesite podatke operacije, počevši od **Naziva**. Za opis svih polja pogledajte [Operacije](Operacije.md).

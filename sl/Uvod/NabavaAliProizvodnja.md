@@ -7,6 +7,7 @@ Ta vodič v preprostih korakih pojasnjuje, kaj storiti, ko prejmete naročilo st
 
 - **Lahko dokupite (nabava)** — naročite manjkajoče blago pri dobavitelju.  
   Primer: prodajate borove mize in imate na zalogi 2 kosa, potrebujete pa jih 10. Ustvarite **nabavni nalog** za 8 končnih miz (ali za les, noge, vijake, če jih sestavljate interno).
+
 - **Ali proizvedete (izdelava)** — manjkajoče izdelke izdelate z lastnim procesom.  
   Primer: izdelujete borove mize iz lesa in okovja. Ustvarite **proizvodni nalog** za 8 miz in porabite potrebne materiale.
 
@@ -53,7 +54,7 @@ Ta vodič v preprostih korakih pojasnjuje, kaj storiti, ko prejmete naročilo st
 
 - Iz povpraševanja (ali neposredno) izberite **Povezani dokumenti → [+ Nabavni nalog](../Domene/Nabava/Dokumenti/NabavniNalogiUstvarjanje.md)**
 
-  ![Povpraševanje - Nabavni nalog](Images/InquirySupplyOrderSL.png "Ustvari nabavni nalog iz povpraševanja")
+    ![Povpraševanje - Nabavni nalog](Images/InquirySupplyOrderSL.png "Ustvari nabavni nalog iz povpraševanja")
 
 - Potrdite dobavitelja, postavke in datum dobave; kliknite **Objavi**
 
@@ -108,17 +109,17 @@ Uporabite modul **[Izvedba](../Domene/Proizvodnja/Dokumenti/Izvedba.md)** za spr
 
 1. Vnesite proizvedene količine z gumbom **Proizvedi**.
 2. Preko menija za izbiro aktivnosti z uporabo **[akcijskega gumba](../Skupno/UI/AkcijskiGumb.md)** beležite:
-   - **[Porabo](../Domene/Proizvodnja/Dokumenti/Poraba.md)** — porabljene materiale
-   - **[Delo](../Domene/Proizvodnja/Dokumenti/Delo.md)** — porabljen delovni čas
-   - **[Slabe kose](../Domene/Proizvodnja/Dokumenti/SlabiKosi.md)** — izmet in razlog (če obstaja)
-   - **[Zastoj](../Domene/Proizvodnja/Dokumenti/Zastoj.md)** — zastoje opreme in trajanje (če obstaja)
+    - **[Porabo](../Domene/Proizvodnja/Dokumenti/Poraba.md)** — porabljene materiale
+    - **[Delo](../Domene/Proizvodnja/Dokumenti/Delo.md)** — porabljen delovni čas
+    - **[Slabe kose](../Domene/Proizvodnja/Dokumenti/SlabiKosi.md)** — izmet in razlog (če obstaja)
+    - **[Zastoj](../Domene/Proizvodnja/Dokumenti/Zastoj.md)** — zastoje opreme in trajanje (če obstaja)
 3. Ko je nalog zaključen, kliknite gumb **Ustavi** za dokončanje.
 
 ### 5. Nadaljujte prodajni proces
 
 - Vrnite se na **Naročilo stranke** in sledite vodičem za dobavo/obračun:
-  - **[Prodajni proces (s predplačilom)](ProdajniProcesSAvansnimRacunom.md)**
-  - **[Prodajni proces (brez predplačila)](ProdajniProcesBrezAvansnegaRacuna.md)**
+    - **[Prodajni proces (s predplačilom)](ProdajniProcesSAvansnimRacunom.md)**
+    - **[Prodajni proces (brez predplačila)](ProdajniProcesBrezAvansnegaRacuna.md)**
 
 > [!TIP]
 > Po zaključku lahko vse podrobnosti pregledate v seznamu zaključenih **[Proizvodnih nalogov](../Domene/Proizvodnja/Dokumenti/ProizvodniNalogi.md)**.

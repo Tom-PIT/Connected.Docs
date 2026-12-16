@@ -18,6 +18,7 @@ Do ovog popisa dolazite tako da u [navigaciji](../../../Zajednicko/UI/Navigacija
 Popis prikazuje sve konfigurirane odredište putovanja.
 
 Svaki redak prikazuje:
+
 - naziv odredišta
 - adrese polaska i odredišta
 - izračunatu udaljenost s jedinicom

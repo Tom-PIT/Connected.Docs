@@ -57,8 +57,8 @@ Levi stranski meni omogoča filtriranje seznama:
 
 - **Področje** – omejitev na izbrano področje
 - **Pogled**
-  - **Aktiviranje**
-  - **Resolucija**
+    - **Aktiviranje**
+    - **Resolucija**
 - **Iskanje** – iskanje po številki ali naslovu prijave
 
 ## Dostop do prijave

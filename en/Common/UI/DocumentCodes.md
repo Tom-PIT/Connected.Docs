@@ -52,6 +52,7 @@ Example:
 
 ### Financial / Stock documents  
 (If applicable)
+
 - `PAY` – Payments  
 - `STK` – Stock movements  
 - `CMP` – Completed production / assembly batches  

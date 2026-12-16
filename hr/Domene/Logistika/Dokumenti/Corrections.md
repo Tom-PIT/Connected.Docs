@@ -67,10 +67,10 @@ Stvorite dokument **Corrections** kada se stvarno stanje zaliha razlikuje od sta
 3. Ispunite odjeljak **Dokument**.
 
 4. Dodajte stavke u odjeljak **Stavke**. U polje za unos upišite ili skenirajte **serijski broj**, **EAN** ili **naziv materijala**.
-   - Sustav prikazuje **sve odgovarajuće materijale i serijske brojeve**. Ako postoji više rezultata, odaberite odgovarajući s popisa.
-   - Uredite podatke o stavci te prema potrebi promijenite **Materijal**, **Serijski broj** ili **Količinu**.
+    - Sustav prikazuje **sve odgovarajuće materijale i serijske brojeve**. Ako postoji više rezultata, odaberite odgovarajući s popisa.
+    - Uredite podatke o stavci te prema potrebi promijenite **Materijal**, **Serijski broj** ili **Količinu**.
 
-   ![Corrections New Details Edit](../Images/CorrectionsNewDetailsEditHR.png)
+    ![Corrections New Details Edit](../Images/CorrectionsNewDetailsEditHR.png)
 
 5. Kliknite **Spremi** kako biste spremili stavku. Ponovite korak 4 za dodavanje dodatnih stavki.
 

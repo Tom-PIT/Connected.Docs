@@ -54,13 +54,13 @@ Za dodajanje kontrolne točke:
 1. Kliknite [akcijski gumb](../../../Skupno/UI/AkcijskiGumb.md).
 2. Izpolnite osnovne podatke:
 
-   * **Naziv**
-   * **Opis** (neobvezno)
-   * **Vrstni red**
-   * **Kategorija** (neobvezno)
-   * **Neobvezno**
-   * **Tip**
-   * **Navodila** (neobvezno)
+    * **Naziv**
+    * **Opis** (neobvezno)
+    * **Vrstni red**
+    * **Kategorija** (neobvezno)
+    * **Neobvezno**
+    * **Tip**
+    * **Navodila** (neobvezno)
 3. Kliknite **Dodaj**.
 
 > [!NOTE]
@@ -139,9 +139,9 @@ Primer:
 * **Število veljavnih vrednosti**: *Ena*
 * **Vrednosti**:
 
-  * *Sprejmi* – Veljavno
-  * *Popravilo* – Neveljavno
-  * *Zavrni* – Neveljavno
+    * *Sprejmi* – Veljavno
+    * *Popravilo* – Neveljavno
+    * *Zavrni* – Neveljavno
 
 Tako bo kontrolna točka potrjena samo ob izbiri veljavne vrednosti.
 

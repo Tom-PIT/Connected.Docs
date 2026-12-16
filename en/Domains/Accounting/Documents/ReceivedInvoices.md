@@ -40,9 +40,9 @@ Available filters:
 * **Issue date**
 * **Delivery date**
 * **View**
-  * Draft
-  * Available
-  * Completed
+    * Draft
+    * Available
+    * Completed
 * **Company**
 * **Payment type**
 
@@ -63,6 +63,7 @@ The document state determines available actions and follow-up documents.
 Mismatches typically mean the header amount does not equal the sum of detail lines (net and/or tax). This can happen when tax was intended to be included but isn’t (or vice versa), or header/lines were entered too high/low.
   
 To resolve: 
+
 - Use the menu to **Revert** the document to Draft and adjust the header amount or detail lines accordingly (preferred). 
 - In an Available document, only the **Details** section can be edited to fix the mismatch.
 

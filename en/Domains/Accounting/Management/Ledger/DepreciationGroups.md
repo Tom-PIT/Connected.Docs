@@ -61,15 +61,15 @@ To add a new depreciation group:
 
 2. Enter:
 
-   * **Code**
-   * **Name**
-   * **Depreciation rate (%)**
+    * **Code**
+    * **Name**
+    * **Depreciation rate (%)**
 
 3. Select the required accounts:
 
-   * **Purchase value account**
-   * **Value correction account**
-   * **Depreciation cost account**
+    * **Purchase value account**
+    * **Value correction account**
+    * **Depreciation cost account**
 
 4. Click **Add** to save the depreciation group or **Cancel** to discard the entry
 

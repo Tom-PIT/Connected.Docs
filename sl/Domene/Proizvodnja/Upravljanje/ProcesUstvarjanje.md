@@ -32,9 +32,9 @@ Odprite **Proizvodnja / Upravljanje / Procesi**.
 
 3. Vnesite naslednje podatke:
 
-   * **Naziv**
-   * **Opis**
-   * **Oznake**
+    * **Naziv**
+    * **Opis**
+    * **Oznake**
 
 4. Kliknite **Dodaj**.
 
@@ -63,17 +63,17 @@ Za ta primer ustvarite verzijo z nazivom **Standardna verzija**.
 
 2. Kliknite **Verzije** pod nazivom procesa.
 
-   ![Gumb Verzije](../Images/ProcessExampleVersionsButtonSL.png "Gumb Verzije")
+    ![Gumb Verzije](../Images/ProcessExampleVersionsButtonSL.png "Gumb Verzije")
 
-   Prikaže se zaslon z vsemi verzijami procesa. Ker gre za nov proces, je seznam na začetku prazen.
+    Prikaže se zaslon z vsemi verzijami procesa. Ker gre za nov proces, je seznam na začetku prazen.
 
 3. Kliknite [akcijski gumb](../../../Skupno/UI/AkcijskiGumb.md).
 
 4. Vnesite:
 
-   * **Naziv**
-   * **Opis**
-   * **Članek (neobvezno)**: Uporabite to polje za povezavo procesa z določenim člankom iz [baze znanja](../../Znanje/BazaZnanja/BazaZnanja.md), na primer z navodili za sestavljanje.
+    * **Naziv**
+    * **Opis**
+    * **Članek (neobvezno)**: Uporabite to polje za povezavo procesa z določenim člankom iz [baze znanja](../../Znanje/BazaZnanja/BazaZnanja.md), na primer z navodili za sestavljanje.
 
 5. Kliknite **Dodaj**.
 
@@ -96,9 +96,9 @@ Za dodajanje operacij:
 
 2. Kliknite **Operacije** pod novo ustvarjeno verzijo.
 
-   ![Gumb Operacije](../Images/ProcessExampleOperationsButtonSL.png "Gumb Operacije")
+    ![Gumb Operacije](../Images/ProcessExampleOperationsButtonSL.png "Gumb Operacije")
 
-   Prikaže se seznam operacij. Ker gre za novo verzijo, je seznam na začetku prazen.
+    Prikaže se seznam operacij. Ker gre za novo verzijo, je seznam na začetku prazen.
 
 3. Kliknite [akcijski gumb](../../../Skupno/UI/AkcijskiGumb.md) in izberite **Novo**.
 

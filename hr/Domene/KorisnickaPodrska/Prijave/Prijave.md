@@ -14,6 +14,7 @@ Do ovog ekrana dolazite tako da u [navigaciji](../../../Zajednicko/UI/Navigacija
 ## Popis prijava
 
 Popis prikazuje prijave sa statusom **Novo** i **Aktivno**. Na vrhu popisa nalaze se sažete kartice:
+
 - **Moje**
 - **Nedodijeljen**
 - **Visok prioritet**
@@ -36,8 +37,8 @@ Prijave se mogu filtrirati pomoću lijevog panela:
 
 - **Područje**
 - **Pogled**
-  - Novo
-  - Aktivno
+    - Novo
+    - Aktivno
 - **Oznake**
 - **Zadnja aktivnost**
 - **Dana prije**
@@ -85,6 +86,7 @@ U drugom koraku unose se ili uređuju podaci o prijavi.
 ![Stvaranje prijave – podaci](../Images/TicketsNewStep2HR.png "Stvaranje prijave – podaci")
 
 Kliknite gumb radnji da biste:
+
 - objavili prijavu kao **Novo**
 - objavili prijavu kao **Aktivno**
 - objavili prijavu kao **Novo** ili **Aktivno** i odmah stvorili novu prijavu
@@ -100,6 +102,7 @@ Kliknite naslov prijave da biste otvorili cijeli prikaz prijave.
 ![Prikaz prijave](../Images/TicketActiveViewHR.png "Prikaz prijave")
 
 Prikaz prijave sadrži:
+
 - podatke o prijavi
 - vremenske oznake statusa
 - priloge
@@ -112,11 +115,13 @@ Prijave podržavaju stalnu komunikaciju putem komentara.
 ![Odjeljak komentara](../Images/TicketCommentSectionHR.png "Odjeljak komentara")
 
 Pri dodavanju komentara:
+
 - može se uputiti određenom korisniku
 - može se označiti kao **privatni**
 - mogu se priložiti datoteke
 
 Da biste spremili komentar, prijava se mora ažurirati:
+
 - spremanjem kao **Novo** ili **Aktivno**
 - ili promjenom statusa (na primjer rješavanjem)
 
@@ -149,6 +154,7 @@ Kliknite [gumb radnji](../../../Zajednicko/UI/AkcijskiGumb.md) da biste otvorili
 ![Premještanje prijave i statusi](../Images/TicketsMoveTicketsButtonHR.png "Premještanje prijave i statusi")
 
 Kada se prijava riješi:
+
 - njezin se status postavlja na **Riješeno**
 - uklanja se s popisa aktivnih prijava
 - prikazuje se na ekranu [**Riješene prijave**](RijesenePrijave.md)

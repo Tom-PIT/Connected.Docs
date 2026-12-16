@@ -17,6 +17,7 @@ Za dostop do tega zaslona pojdite na **Sredstva / Ceniki sredstev** v [navigacij
 Za dostop do seznama cenikov pojdite na **Sredstva / Ceniki sredstev**.
 
 Seznam prikazuje:
+
 - vse obstoječe cenike  
 - njihova obdobja veljavnosti  
 - gumb **Podrobnosti** za ogled vsebine cenika  
@@ -24,6 +25,7 @@ Seznam prikazuje:
 ![Ceniki sredstev](../Images/AssetPriceListsSL.png "Seznam cenikov sredstev")
 
 Seznam je mogoče filtrirati po:
+
 - **Tipu** (npr. Podjetje)
 - **Entiteti** (npr. Kupec)
 
@@ -49,10 +51,12 @@ Klik na gumb **Postavke** odpre stran, kjer se upravljajo sredstva in količinsk
 Glede na to, na katerem zaslonu se nahajate, [akcijski gumb](../../../Skupno/UI/AkcijskiGumb.md) ponuja različna dejanja:
 
 Na strani **Ceniki sredstev**:
+
 - **Nov**
 - [**Kopiraj**](#kopirati-cenik-sredstev)
 
 Na strani **Podrobnosti**:
+
 - [**Uvoz**](#uvoziti-cenik-sredstev)
 - **Nov**
 
@@ -65,17 +69,17 @@ Za ustvarjanje delujočega cenika sledite tem korakom:
 3. Kliknite **Dodaj**, da shranite glavo cenika.
 4. Kliknite gumb **Postavke**, da odprete stran s cenami.
    
-   ![Gumb Podrobnosti](../Images/AssetPriceListsDetailsButtonSL.png "Odpri podrobnosti cenika")
+    ![Gumb Podrobnosti](../Images/AssetPriceListsDetailsButtonSL.png "Odpri podrobnosti cenika")
 
 5. Kliknite akcijski gumb in izberite **Novo**.
 
-   ![Podrobnosti in razponi](../Images/AssetPriceListsDetailsEditSL.png "Razponi in podrobnosti sredstev")
+    ![Podrobnosti in razponi](../Images/AssetPriceListsDetailsEditSL.png "Razponi in podrobnosti sredstev")
 
 6. Izberite sredstvo, polje **Neto ceno (na enoto) 100 %** se samodejno izpolni.
 
 7. (Neobvezno) Dodajte **Razpone**, da določite količinske popuste. V spodnjem primeru velja, da se pri nakupu med 5 in 100 sredstvi uporabi 90 % cene (10 % popust).
 
-   ![Primer razpona](../Images/AssetPriceListsDetailsRangeSL.png "Primer količinskega popusta")
+    ![Primer razpona](../Images/AssetPriceListsDetailsRangeSL.png "Primer količinskega popusta")
 
 8. Shranite podrobnosti. Ponovite od koraka 5, da dodate več sredstev v cenik. 
  

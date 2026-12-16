@@ -34,11 +34,13 @@ Dobropisi imajo lahko status **Osnutek** ali **Potrjeno**.
 ### Seznam
 
 Seznam dobropisov je mogoče filtrirati po:
+
 - **Datumih dokumentov**
 - **Pogledu** (Osnutki / Potrjeno)
 - **Stranki**
 
 Vsaka vrstica prikazuje:
+
 - Stranko  
 - Kodo dokumenta  
 - Datum dokumenta  
@@ -132,15 +134,15 @@ Po začetku novega dobropisa sledite korakom:
 
 1. Ustvarite nov osnutek dobropisa.
 
-   ![Nov dobropis](../Images/CreditNoteNewSL.png "Nov dobropis")
+    ![Nov dobropis](../Images/CreditNoteNewSL.png "Nov dobropis")
 
 2. Izpolnite zahtevana polja, kot so **Stranka**, **Datumi**, **Tip reference** in **Bančni račun organizacije**.
 
 3. V razdelku **Postavke** dodajte postavke z vnosom ali skeniranjem **naziva sredstva**, **EAN** ali **serijske številke**.
 
-   ![Postavke dobropisa](../Images/CreditNoteNewDetailsSL.png "Postavke dobropisa")
+    ![Postavke dobropisa](../Images/CreditNoteNewDetailsSL.png "Postavke dobropisa")
 
-   Za informacije o delu s postavkami dokumenta glejte [**Postavke dokumenta**](../../../Skupno/Koncepti/PostavkeDokumenta.md).
+    Za informacije o delu s postavkami dokumenta glejte [**Postavke dokumenta**](../../../Skupno/Koncepti/PostavkeDokumenta.md).
 
 4. Prilagodite količine in vrednosti ter kliknite **Shrani**.
 
@@ -184,6 +186,7 @@ Polja so obvezna pri čezmejnih EU transakcijah, kadar je organizacija zavezana 
 Urediti je mogoče samo dobropise v stanju **Osnutek**.
 
 Uredite lahko:
+
 - Dokument
 - Alternativna valuta
 - Transport

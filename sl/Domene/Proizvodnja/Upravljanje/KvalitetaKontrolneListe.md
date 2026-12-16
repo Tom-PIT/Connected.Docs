@@ -12,10 +12,10 @@ Stran **Kakovost** omogoča povezovanje **[kontrolnih list](../../Kvaliteta/Upra
 Do te strani dostopate s klikom na gumb **Kakovost** iz:
 
 - **Različice procesa**  
-  ![Gumb Kakovost na različici](../Images/ProcessesVersionsQualityButtonSL.png)
+    ![Gumb Kakovost na različici](../Images/ProcessesVersionsQualityButtonSL.png)
 
 - **Operacije**  
-  ![Gumb Kakovost na operaciji](../Images/OperationsQualityButtonSL.png)
+    ![Gumb Kakovost na operaciji](../Images/OperationsQualityButtonSL.png)
 
 > [!WARNING]
 > Kontrolno listo je treba najprej pripraviti v šifrantu **[Kontrolne liste](../../Kvaliteta/Upravljanje/KontrolneListe.md)**. Tukaj je mogoče povezati samo že definirane kontrolne liste.
@@ -43,19 +43,19 @@ Zaporedje lahko spreminjate z urejanjem vrednosti **Vrstni red**.
 
 1. Kliknite akcijski gumb da se odpre obrazec za dodajanje nove kvalitete.
 
-   ![Nova kakovost](../Images/QualityNewSL.png "Nov zapis kakovosti")
+    ![Nova kakovost](../Images/QualityNewSL.png "Nov zapis kakovosti")
 
 2. Izberite **Kontrolno listo** in **Način**:
-   - **Na začetku**: Kontrolna lista se prikaže ob začetku operacije.
-   - **Ob pavzi**: Kontrolna lista se prikaže, ko je operacija začasno zaustavljena.
-   - **Ob prvi proizvodnji**: Kontrolna lista se prikaže ob prvi proizvedeni enoti v operaciji.
-   - **Ob zadnji proizvodnji**: Kontrolna lista se prikaže ob zadnji proizvedeni enoti.
-   - **Ob zagonu**: Kontrolna lista se prikaže ob zagonu operacije.
-   - **Pred zaključkom**: Kontrolna lista mora biti izpolnjena pred zaključkom operacije.
-   - **Ročno**: Kontrolna lista se odpre in izpolni ročno iz aktivnosti **Kakovost**.
-   - **Vsake n enot**: Kontrolna lista se prikaže periodično glede na število proizvedenih enot (zahteva nastavitev **Periode**).
+    - **Na začetku**: Kontrolna lista se prikaže ob začetku operacije.
+    - **Ob pavzi**: Kontrolna lista se prikaže, ko je operacija začasno zaustavljena.
+    - **Ob prvi proizvodnji**: Kontrolna lista se prikaže ob prvi proizvedeni enoti v operaciji.
+    - **Ob zadnji proizvodnji**: Kontrolna lista se prikaže ob zadnji proizvedeni enoti.
+    - **Ob zagonu**: Kontrolna lista se prikaže ob zagonu operacije.
+    - **Pred zaključkom**: Kontrolna lista mora biti izpolnjena pred zaključkom operacije.
+    - **Ročno**: Kontrolna lista se odpre in izpolni ročno iz aktivnosti **Kakovost**.
+    - **Vsake n enot**: Kontrolna lista se prikaže periodično glede na število proizvedenih enot (zahteva nastavitev **Periode**).
 
-   ![Načini kakovosti](../Images/QualityNewModesSL.png "Način kontrolne liste")
+    ![Načini kakovosti](../Images/QualityNewModesSL.png "Način kontrolne liste")
 
 3. Kliknite **Dodaj**.
 

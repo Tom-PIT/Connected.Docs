@@ -42,10 +42,10 @@ Stranica Proizvodni nalozi prikazuje sve naloge grupirane po statusu. Za sužava
 
 - **Datumi naloga za proizvodnju** – filtriranje naloga prema razdoblju.  
 - **Pogled** – prikazuje naloge prema fazi životnog ciklusa:  
-  -  **Nacrt** — nalog izrađen pomoću čarobnjaka koji se još može uređivati
-  -  **U pripremi** — dovršen nalog spreman za aktivaciju
-  -  **Aktivan** — nalog u izvođenju; vidljiv u modulu **[Izvedba](Izvedba.md)**
-  -  **Zatvoren** — dovršen nalog; rezultati su evidentirani 
+    -  **Nacrt** — nalog izrađen pomoću čarobnjaka koji se još može uređivati
+    -  **U pripremi** — dovršen nalog spreman za aktivaciju
+    -  **Aktivan** — nalog u izvođenju; vidljiv u modulu **[Izvedba](Izvedba.md)**
+    -  **Zatvoren** — dovršen nalog; rezultati su evidentirani 
 - **Organizacijska jedinica** – filtriranje naloga prema organizacijskoj jedinici.
 - **Projekt** – filtriranje proizvodnih naloga povezanih s određenim projektom.
 

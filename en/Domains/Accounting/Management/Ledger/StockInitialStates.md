@@ -18,6 +18,7 @@ The list view displays one draft or committed initial state per warehouse. The l
 ![Stock Initial States List](../../Images/StockInitialStatesList.png "Stock Initial States List")
 
 Each row shows:
+
 - **Code**
 - **Warehouse**
 - **Created**
@@ -50,10 +51,11 @@ The list can be filtered by document status (**Draft** or **Committed**)
 ### Add an initial stock state
 
 To add a new stock initial state:
+
 1. Click the [action button](../../../../Common/UI/ActionButton.md).
 2. Select a **Warehouse**.
 
-   ![Create stock initial state](../../Images/StockInitialStatesWarehouse.png "Create stock initial state")
+    ![Create stock initial state](../../Images/StockInitialStatesWarehouse.png "Create stock initial state")
 
 3. Click **Create**.
 

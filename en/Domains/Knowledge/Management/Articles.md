@@ -18,6 +18,7 @@ To manage articles, go to **Knowledge / Management / Directories** in the [navig
 The list view displays all articles belonging to the selected directory.
 
 Each row shows:
+
 - **Article title**
 - **Last modified date**
 

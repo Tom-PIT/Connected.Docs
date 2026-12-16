@@ -30,6 +30,7 @@ Vrednosti se samodejno posodabljajo glede na izbrane filtre.
 Pod povzetnimi kazalniki je prikazan seznam opravil z njihovim **skupnim zabeleženim trajanjem**.
 
 Vsak vnos prikazuje:
+
 - **tip opravila** (Projekt, Proizvodni nalog, Vzdrževalni nalog, Področje),
 - **referenco opravila** (koda ali naziv),
 - **skupno trajanje** za izbrano obdobje.
@@ -50,15 +51,15 @@ Leva stranska plošča omogoča natančno prilagajanje analize s pomočjo nasled
 
 - **Tip datuma**  
   Vnaprej določeni obsegi:
-  - **Trenutni mesec**
-  - **Trenutni dan**
+    - **Trenutni mesec**
+    - **Trenutni dan**
 
 - **Tip opravila**  
   Filtriranje po:
-  - **Področje**
-  - **Vzdrževalni nalog**
-  - **Proizvodni nalog**
-  - **Projekt**
+    - **Področje**
+    - **Vzdrževalni nalog**
+    - **Proizvodni nalog**
+    - **Projekt**
 
 - **Opravilo**  
   Omejitev analize na posamezno opravilo.

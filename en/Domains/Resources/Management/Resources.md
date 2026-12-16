@@ -26,11 +26,14 @@ To access this page, navigate to the **Production**, **Resources**, or **Mainten
 Resources are displayed in a **tree view**. Items may or may not be inside folders:
 
 Examples:
+
 - **Assembly stations** (folder)  
   • Assembly station 1 (non-human)  
   • Assembly station 2 (non-human)
+
 - **Vehicles** (folder)  
   • Personal vehicle - Janez Novak (non-human)  
+
 - **Janez Novak** (human resource)
 - **Peter Mlakar** (human resource)
 - **Spray booth + spray guns** (non-human resource not in any folder)
@@ -91,10 +94,10 @@ This table lists the fields used in the **Basic details** section of the resourc
 ## Create a new resource
 
 1. Choose from the toolbar:
-   - **Add folder**
-   - **Add human resource**
-   - **Add non-human resource**
-   - **Add team**
+    - **Add folder**
+    - **Add human resource**
+    - **Add non-human resource**
+    - **Add team**
 2. Complete the fields for the appropriate resource type.
 3. Click **Add** or **Save** to confirm.
 

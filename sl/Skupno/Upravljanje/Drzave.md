@@ -20,6 +20,7 @@ Za odpiranje seznama pojdite v razdelek **Upravljanje / Države** v naslednjih d
 Uporabniški vmesnik vsebuje seznam držav. Če zapisi še ne obstajajo, je seznam prazen.
 
 Vsak zapis vključuje indikator stanja levo od imena:
+
 - **Modra** označuje, da je država aktivna
 - **Siva** označuje, da je država neaktivna
 

@@ -25,9 +25,9 @@ Na voljo so naslednji filtri:
 
 - **Datum dokumenta**
 - **Pogled**
-  - Osnutek
-  - Neplačani
-  - Plačani
+    - Osnutek
+    - Neplačani
+    - Plačani
 - **Bančni račun organizacije**
 
 Vsaka vrstica prikazuje dokument, prejemnika, datum in znesek.
@@ -37,15 +37,15 @@ Vsaka vrstica prikazuje dokument, prejemnika, datum in znesek.
 Plačilni nalogi sledijo enostavnemu življenjskemu ciklu:
 
 1. **Osnutek**
-   - Plačilni nalog je v pripravi
-   - Polja je mogoče urejati
+    - Plačilni nalog je v pripravi
+    - Polja je mogoče urejati
 
 2. **Neplačani**
-   - Plačilni nalog je objavljen
-   - Plačilo še ni izvedeno
+    - Plačilni nalog je objavljen
+    - Plačilo še ni izvedeno
 
 3. **Plačani**
-   - Plačilo je bilo zaključeno
+    - Plačilo je bilo zaključeno
 
 ## Polja
 
@@ -97,7 +97,7 @@ Plačilni nalogi sledijo enostavnemu življenjskemu ciklu:
 2. Vnesite zahtevane podatke dokumenta, plačnika in prejemnika.
 3. Kliknite **Objavi**, da se plačilni nalog premakne iz *Osnutka* v *Neplačani*.
 
-   ![Plačilni nalog – osnutek](../Images/PaymentOrderNewSL.png "Plačilni nalog – osnutek")
+    ![Plačilni nalog – osnutek](../Images/PaymentOrderNewSL.png "Plačilni nalog – osnutek")
 
 ### Urediti plačilnega naloga
 
@@ -117,7 +117,7 @@ Ko je plačilni nalog v stanju **Neplačani**, ga lahko označite kot plačanega
 2. Kliknite **Označi kot plačano**
 3. Stanje plačilnega naloga se spremeni v **Plačani**
 
-   ![Plačilni nalog – neplačani](../Images/PaymentOrderUnpaidSL.png "Plačilni nalog – neplačani")
+    ![Plačilni nalog – neplačani](../Images/PaymentOrderUnpaidSL.png "Plačilni nalog – neplačani")
 
 ## Izbrisati plačilne naloge
 

@@ -42,9 +42,9 @@ Neaktivni tipovi dokumenata čuvaju se radi dosljednosti povijesnih podataka, al
 1. Kliknite [gumb radnji](../../../../Zajednicko/UI/AkcijskiGumb.md) za stvaranje novog unosa.
 2. Unesite:
 
-   * **Oznaku**
-   * **Ime**
-   * **Aktivan** (uključeno prema zadanim postavkama)
+    * **Oznaku**
+    * **Ime**
+    * **Aktivan** (uključeno prema zadanim postavkama)
 
 3. Kliknite **Dodaj** za spremanje tipa dokumenta ili **Poništi** za odbacivanje unosa.
 

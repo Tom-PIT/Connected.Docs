@@ -39,6 +39,7 @@ Each domain contains the tools relevant to a specific business area. Examples in
 >Available domains depend on each company’s configuration and business model. For example, a company that only sells finished goods may not have the **Production** domain.
 
 Inside the domains are different types of sections depending on the field of the domain, the main types are:
+
 - Documents
 - Views
 - Management

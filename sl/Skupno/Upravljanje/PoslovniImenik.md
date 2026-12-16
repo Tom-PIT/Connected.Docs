@@ -25,6 +25,7 @@ Uporabniški vmesnik vsebuje seznam vnosov v Poslovnem imeniku. Vsak vnos prikaz
 Kartica prikazuje skupno število vnosov v poslovnem imeniku.
 
 Vsak zapis prikazuje več oznak, ki predstavljajo **povezane podatke**. Na teh straneh lahko dodajate povezane podatke za vsakega poslovnega partnerja:
+
 - [**Kontakti**](Kontakti.md)
 - [**Bančni računi**](BancniRacuni.md)
 - [**Poslovne enote**](PoslovneEnote.md)
@@ -33,6 +34,7 @@ Vsak zapis prikazuje več oznak, ki predstavljajo **povezane podatke**. Na teh s
 Filtri na levi strani omogočajo zoženje rezultatov po **pogledu**, **razmerju**, **tipu** in **državi**.
 
 Polje **Vrsta** določa davčni status entitete. Razpoložljive vrednosti so:
+
 - **Zavezanec za DDV**
 - **Ni zevezanec za DDV**
 - **Končni potrošnik**
@@ -95,10 +97,10 @@ Za ustvarjanje novega zapisa:
 
 1. Kliknite na [akcijski gumb](../UI/AkcijskiGumb.md) in izberite **Nov** odpre vnosni obrazec za ustvarjanje novega zapisa.
 2. Izpolnite vsa obvezna polja.
-   - Označite **Stranka**, če želite ustvariti stranko.
-   - Označite **Dobavitelj**, če želite ustvariti dobavitelja.
-   - Označite **Kooperant**, če želite ustvariti kooperanta.
-   - Označite **Oseba**, če gre za fizično osebo.
+    - Označite **Stranka**, če želite ustvariti stranko.
+    - Označite **Dobavitelj**, če želite ustvariti dobavitelja.
+    - Označite **Kooperant**, če želite ustvariti kooperanta.
+    - Označite **Oseba**, če gre za fizično osebo.
 3. Kliknite **Dodaj** za shranjevanje novega zapisa ali **Prekliči** za vrnitev na seznam brez shranjevanja.
 
 > [!NOTE]

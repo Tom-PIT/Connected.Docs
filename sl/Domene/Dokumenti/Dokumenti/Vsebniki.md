@@ -8,6 +8,7 @@
 Zaslon **Vsebniki** določa glavne **repozitorije dokumentov** v domeni **Dokumenti**.
 
 Vsebniki se uporabljajo za organizacijo zunanjih naloženih dokumentov, kot so:
+
 - certifikati  
 - dovoljenja  
 - pogodbe  
@@ -24,6 +25,7 @@ Za dostop do tega zaslona pojdite na **Dokumenti / Vsebniki** v [navigaciji](../
 Pogled seznama prikazuje vse konfigurirane vsebnike.
 
 Vsaka vrstica prikazuje:
+
 - **Naziv vsebnika**
 - **Število map in dokumentov**
 - **URL** – identifikator za dostop
@@ -32,6 +34,7 @@ Vsaka vrstica prikazuje:
 Vsebnike lahko iščete s poljem **Iskanje**.
 
 Vsak zapis vključuje indikator stanja levo od naziva:
+
 - **Modra** pomeni, da je vsebnik aktiven  
 - **Siva** pomeni, da je vsebnik neaktiven  
 
@@ -87,9 +90,9 @@ Na voljo so naslednja dejanja:
 
 1. Kliknite **Nova mapa**
 2. Vnesite:
-   - **Naziv**
-   - **Nadrejena mapa** (neobvezno)
-   - **Omogočeno**
+    - **Naziv**
+    - **Nadrejena mapa** (neobvezno)
+    - **Omogočeno**
 3. Kliknite **Dodaj**
 
 ![Nova mapa](../Images/DocumentsContainersNewFolderSL.png "Nova mapa")
@@ -99,6 +102,7 @@ Na voljo so naslednja dejanja:
 Za nalaganje dokumenta najprej izberite mapo v stranski vrstici, kliknite **Naloži dokument** in izberite datoteko iz vaše naprave. Datoteka bo naložena v izbrano mapo in prikazana na zaslonu.
 
 Naloženi dokument bo dodan na seznam. Za vsak dokument so na voljo naslednja dejanja:
+
 - **Odjavi** – zaklene dokument za urejanje. Drugi uporabniki ga ne morejo spreminjati, dokler ni ponovno sproščen.
 - **Kopiraj** – kopira URL dokumenta v odložišče.
 - **Prenesi** – prenese dokument na vašo napravo.

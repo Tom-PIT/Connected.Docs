@@ -53,6 +53,7 @@ Uporabnik mora sedaj **skenirati ali ročno vnesti šifro pakiranja**
 - Če skenirana koda ustreza **več postavkam dobavnega naloga**
   (npr. isti material v različnih serijah ali naročilih),
   sistem prikaže **vse ustrezne postavke**.
+
 - Uporabnik mora **izbrati pravilno postavko**, ki ustreza prejetemu pakiranju.
 
 Ko je izbrana pravilna postavka, se postopek samodejno nadaljuje v  

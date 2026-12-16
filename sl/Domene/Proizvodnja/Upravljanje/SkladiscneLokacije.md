@@ -36,6 +36,7 @@ Kliknite ime **Organizacijske enote**, da odprete obrazec za urejanje zapisa.
 ## Dejanja
 
 Kliknite [akcijski gumb](../../../Skupno/UI/AkcijskiGumb.md), da prikažete naslednja dejanja:
+
 - **Uvoz**
 - **Novo**
 

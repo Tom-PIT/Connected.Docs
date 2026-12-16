@@ -54,8 +54,8 @@ To add a new ledger location:
 
 2. Enter:
 
-   * **Code**
-   * **Name**
+    * **Code**
+    * **Name**
 
 3. Click **Add** to save the location or **Cancel** to discard the entry
 

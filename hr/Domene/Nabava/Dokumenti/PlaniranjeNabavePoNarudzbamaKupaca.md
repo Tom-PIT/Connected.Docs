@@ -48,10 +48,10 @@ Izrada dokumenata iz ovog prikaza funkcionira **potpuno jednako** kao u prikazu 
 
 2. Kliknite akcijski gumb i odaberite:
 
-   * **Kreiraj novu narudžbenicu** ([narudžbenica](Narudzbenice.md)) ili
-   * **[Upit](Upiti.md)**
+    * **Kreiraj novu narudžbenicu** ([narudžbenica](Narudzbenice.md)) ili
+    * **[Upit](Upiti.md)**
 
-   ![Akcijski gumb](../Images/SupplyStockBoundariesPlanningActionButtonHR.png "Akcijski gumb")
+    ![Akcijski gumb](../Images/SupplyStockBoundariesPlanningActionButtonHR.png "Akcijski gumb")
 
 3. U dijaloškom okviru odaberite **dobavljača** i **datum nabave**.
 

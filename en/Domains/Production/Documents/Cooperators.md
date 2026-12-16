@@ -39,6 +39,7 @@ The Cooperators screen is divided into two main indicators at the top:
 - **For receive** – operations waiting to be received back from a cooperator
 
 Each indicator can be clicked to display the corresponding list. Use the left sidebar filters to narrow the list by:
+
 - Date range
 - Operation
 - Cooperator (external company)
@@ -66,8 +67,8 @@ Typical workflow:
 2. Select a **Cooperator** in the left sidebar (taken from the [**Business directory**](../../../Common/Management/BusinessDirectory.md)).
 3. Click the [action button](../../../Common/UI/ActionButton.md).
 4. Choose one of the available actions:
-   - **Create [Delivery note](../../Sales/Documents/DeliveryNotes.md)**
-   - **Add to existing [Delivery note](../../Sales/Documents/DeliveryNotes.md)**
+    - **Create [Delivery note](../../Sales/Documents/DeliveryNotes.md)**
+    - **Add to existing [Delivery note](../../Sales/Documents/DeliveryNotes.md)**
 
 After selecting an option, the standard flow continues through:
 
@@ -104,11 +105,13 @@ After the material is received, the operation is no longer pending.
 ## Complete the operation
 
 Once the returned material is available:
+
 - The operator can open the operation in **[Execution](Execution.md)** and proceed as usual (produce, record losses/downtime, confirm checklists).
 - When finished, he can stop and complete the operation.
 
 
 After completion:
+
 - The operation is no longer visible in the **Cooperators** screen.
 - The cooperator workflow for that operation is finished.
 

@@ -64,6 +64,7 @@ After adding the template, you must click **Clauses** to open the clause editor.
 #### Add clauses to a delivery note template
 
 Inside the clause editor, use the action button to add clauses. Select: 
+
 - **Location** - The place in the delivery note where the clause should appear
 - **Ordinal** - The numeric order in which the clause will appear
 - ***Clause** - Predefined text to use

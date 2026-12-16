@@ -76,9 +76,9 @@ Ovaj prikaz uključuje:
 - **Dostupnu zalihu**
 - **Grafički prikaz** koji prikazuje stanje zalihe u odnosu na minimalne i maksimalne granice
 - **Pregled po lokacijama skladištenja**, uključujući:
-  - skladište i lokaciju
-  - serijske brojeve (ako postoje)
-  - količine
+    - skladište i lokaciju
+    - serijske brojeve (ako postoje)
+    - količine
 - **Histogram**, koji prikazuje promjene količine zalihe tijekom odabranog razdoblja
 
 Na vrhu pregleda nalazi se polje za pretraživanje za filtriranje lokacija unutar odabranog materijala.

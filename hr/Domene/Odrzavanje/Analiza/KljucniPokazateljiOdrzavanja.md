@@ -38,8 +38,8 @@ Dostupni filtri uključuju:
 
 - **Datumi dovršetka** – vremenski raspon za izračun pokazatelja
 - **Vrsta**
-  - **Zakazano**
-  - **Kurativa**
+    - **Zakazano**
+    - **Kurativa**
 - **Organizacijska jedinica**
 - **Održavatelj**
 - **Oprema**

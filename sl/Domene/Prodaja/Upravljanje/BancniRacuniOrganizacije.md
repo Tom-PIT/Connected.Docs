@@ -19,6 +19,7 @@ Za dostop do tega zaslona pojdite na **Prodaja / Šifranti / Bančni računi org
 ### Seznam bančnih računov
 
 Zaslon prikazuje seznam bančnih računov. Na levi strani lahko račune filtrirate glede na stanje:
+
 - **Omogočeno**
 - **Onemogočeno**
 
@@ -42,6 +43,7 @@ S klikom na IBAN številko odprete urejanje izbranega bančnega računa.
 Za dodajanje novega bančnega računa kliknite [Akcijski gumb](../../../Skupno/UI/AkcijskiGumb.md).
 
 Vnesite zahtevane podatke:
+
 - **Banka**
 - **IBAN**
 - **Aktiven**

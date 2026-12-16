@@ -62,6 +62,7 @@ Po dodajanju predloge morate klikniti **Klavzule**, da odprete urejevalnik klavz
 ### Dodati klavzul v predlogo
 
 V urejevalniku klavzul z akcijskim gumbom dodajte novo klavzulo. Izberite:
+
 - **Lokacija** – mesto izpisa klavzule na izdanem računu  
 - **Zaporedna številka** – vrstni red prikaza  
 - **Klavzula** – vnaprej določeno besedilo  

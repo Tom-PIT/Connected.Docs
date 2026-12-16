@@ -22,7 +22,7 @@ Vrstico materiala lahko razširite in si ogledate **posamezne dokumente porabe**
 Seznam je strukturiran na naslednji način:
 
 - **Material** – porabljen material in skupna porabljena količina  
-  - **Dokument porabe** – posamezen zapis porabe, uporabljen v proizvodnji  
+    - **Dokument porabe** – posamezen zapis porabe, uporabljen v proizvodnji  
     - **Vir** – skladišče in lokacija, iz katere je bil material črpan  
     - **Količina** – količina, porabljena v tem dokumentu  
 

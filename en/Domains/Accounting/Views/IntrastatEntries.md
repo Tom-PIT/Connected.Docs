@@ -36,8 +36,8 @@ The left sidebar allows filtering of Intrastat entries:
   Select the reporting period (from–to).
 
 - **Flow of goods**  
-  - **Dispatched** – goods sent to another EU Member State  
-  - **Arrived** – goods received from another EU Member State
+    - **Dispatched** – goods sent to another EU Member State  
+    - **Arrived** – goods received from another EU Member State
 
 These filters affect both the list and the aggregated totals shown in the view.
 

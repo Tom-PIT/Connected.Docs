@@ -14,6 +14,7 @@ Kliknite [akcijski gumb](../../../Skupno/UI/AkcijskiGumb.md), da ustvarite nov v
 ### Korak 1 — Izberi tip naloga in entiteto
 
 Izberite:
+
 - **Tip naloga**
 - **Entiteta** – Oprema, ki bo vzdrževana
 
@@ -45,11 +46,11 @@ Določite, kako in kdaj se bo vzdrževalni nalog izvajal. Na voljo sta dva nači
 
 - **Čas** — Razporeditev vzdrževanja za določen datum ali ponavljajoči interval
 
-  ![Maintenance Orders Step 3 Time](../Images/MaintenanceOrdersNewStep3SL.png "Ustvari vzdrževalni nalog – časovni urnik")
+    ![Maintenance Orders Step 3 Time](../Images/MaintenanceOrdersNewStep3SL.png "Ustvari vzdrževalni nalog – časovni urnik")
 
 - **Števec** — Razporeditev vzdrževanja glede na uporabo ali števce
 
-  ![Maintenance Orders Step 3 Count](../Images/MaintenanceOrdersNewStep3CountSL.png "Ustvari vzdrževalni nalog – urnik po števcu")
+    ![Maintenance Orders Step 3 Count](../Images/MaintenanceOrdersNewStep3CountSL.png "Ustvari vzdrževalni nalog – urnik po števcu")
 
 > [!NOTE]
 > Urniki na podlagi uporabe temeljijo na števcih virov in opreme

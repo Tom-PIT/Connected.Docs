@@ -55,5 +55,6 @@ Pogled **Moj koledar** se najpogosteje uporablja za:
 Dopolnjuje pogled **Moja opravila**, saj ponuja časovno usmerjeno perspektivo dodeljenega dela.
 
 Za podrobnejše informacije o strukturi opravil, njihovem življenjskem ciklu in beleženju dela glejte:
+
 - **[Opravila](../Dokumenti/Opravila.md)** — podrobno izvajanje in spremljanje opravil
 - **[Upravljanje projektov](../Upravljanje/UpravljanjeProjektov.md)** — nastavitev in konfiguracija projektov

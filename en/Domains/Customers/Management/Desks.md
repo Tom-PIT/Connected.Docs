@@ -20,6 +20,7 @@ You can access the **Desks** code list from the **Management** section of the sy
 The user interface displays a list of all desks defined in the system. 
 
 Each desk includes:
+
 - A status color indicator showing whether it is enabled
 - The desk name
 - A short description (optional)

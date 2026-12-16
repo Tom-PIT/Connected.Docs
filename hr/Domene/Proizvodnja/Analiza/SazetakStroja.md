@@ -54,12 +54,14 @@ To uključuje:
 ### Neusklađen
 
 Prikazuje neispravne komade u odnosu na ukupno proizvedene:
+
 - **Broj** – neispravni / proizvedeni
 - **Postotak** – udio neispravnih komada
 
 ### Proizvodnja
 
 Prikazuje napredak proizvodnje za trenutačnu operaciju:
+
 - **Proizvedeno / planirano**
 - **Postotak dovršenosti**
 

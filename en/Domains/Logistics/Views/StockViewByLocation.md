@@ -21,9 +21,9 @@ Stock view by location consists of:
 - **Warehouse selector**  
 - **Location selector**  
 - **Three indicators:**  
-  - **Total** — all pieces stored in the location  
-  - **Reserved** — pieces allocated to open documents  
-  - **Available** — pieces that can be issued or moved  
+    - **Total** — all pieces stored in the location  
+    - **Reserved** — pieces allocated to open documents  
+    - **Available** — pieces that can be issued or moved  
 - **A list of materials** stored in the selected location
 
 ## Selecting a warehouse and location
@@ -40,6 +40,7 @@ Once a location is selected, the system loads the corresponding stock:
 ## Indicators
 
 The top section displays three key indicators:
+
 - Total
 - Reserve
 - Available

@@ -18,6 +18,7 @@ Za dostop do tega zaslona pojdite na **Sredstva / Materiali / Alternativne mersk
 Alternativne merske enote se definirajo **na nivoju posameznega materiala**.
 
 V levi stranski vrstici izberite:
+
 - **Tip materiala**
 - **Entiteto**
 
@@ -26,6 +27,7 @@ Prikazane so samo alternativne merske enote za izbrani material.
 ### Seznamski pogled
 
 Seznam prikazuje:
+
 - **Ime** (alternativna merska enota)
 - **Delilnik**
 - **Množilnik**
@@ -67,6 +69,7 @@ Pretvorba je definirana z dvema obveznima vrednostma:
 Imamo material, ki se v zalogi vodi v metrih, vendar se skladišči in pakira v kosih.
 
 Če velja **1 kos = 2 metra**, vnesite:
+
 - **Imenovalec**: `2`
 - **Števec**: `1`
 

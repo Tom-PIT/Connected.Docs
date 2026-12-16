@@ -26,6 +26,7 @@ The list view displays all defined asset account connections.
 ![Asset Account Connections List](../../Images/AssetAccountConnectionsList.png "Asset Account Connections List")
 
 Each row shows:
+
 * **Asset**
 * **Asset posting type**
 * **Account**

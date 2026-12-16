@@ -41,7 +41,7 @@ Ustvarite naročilo stranke za rezervacijo zaloge in planiranje izvedbe.
 
 1. Iz potrjene ponudbe izberite **Povezani dokumenti → [+ Naročilo stranke](../Domene/Prodaja/Dokumenti/NarocilaStrankUstvarjanje.md)**.
 
-   ![Ustvarjanje naročila stranke iz ponudbe](Images/OfferSalesOrder2SL.png "Ustvarjanje naročila stranke iz ponudbe")
+    ![Ustvarjanje naročila stranke iz ponudbe](Images/OfferSalesOrder2SL.png "Ustvarjanje naročila stranke iz ponudbe")
 
 2. Potrdite količine in podrobnosti dobave ter kliknite **Objavi**.
 
@@ -53,6 +53,7 @@ Ustvarite naročilo stranke za rezervacijo zaloge in planiranje izvedbe.
 Če izdelki niso na voljo, glejte **[Obnova zaloge ali proizvodnja](NabavaAliProizvodnja.md)** za možnosti nabave ali proizvodnje pred dobavo.
 
 Za proizvodna podjetja je hiter način ustvarjanja proizvodnega naloga neposredno iz objavljenega naročila stranke:
+
 - **Povezani dokumenti → [**+ Proizvodni nalog**](../Domene/Proizvodnja/Dokumenti/ProizvodniNalogiUstvarjanje.md)**
 
 S tem se ustvari osnutek proizvodnega naloga, ki ga lahko kasneje potrdite v **[domeni Proizvodnja](../Domene/Proizvodnja/README.md)**.
@@ -66,13 +67,16 @@ Naročilo stranke je pripravljeno; pripravite pošiljko in izvedite izhod zaloge
 
 1. Iz naročila stranke odprite **Povezani dokumenti → [+ Dobavnica](../Domene/Prodaja/Dokumenti/Dobavnice.md)**.  
    Preverite **Stranka**, **Naslov dobave** in dodajte postavke za odpremo. Količine lahko prilagodite, če se dostavlja le del naročila.
+
 2. V dobavnici odprite **Povezani dokumenti → [+ Polna izdaja](../Domene/Logistika/Dokumenti/Izdajnice.md)**.
 
-   ![Dobavnica Polna Izdajnica](Images/DeliveryNoteFullIssueSL.png "Ustvarjanje polne izdajnice iz dobavnice")
+    ![Dobavnica Polna Izdajnica](Images/DeliveryNoteFullIssueSL.png "Ustvarjanje polne izdajnice iz dobavnice")
 
-   Izberite **Skladišče** in **Lokacije** ter potrdite količine za komisioniranje.
+    Izberite **Skladišče** in **Lokacije** ter potrdite količine za komisioniranje.
+
 3. Kliknite **Objavi** za potrditev izdaje.  
    S tem se zaloga izpiše iz skladišča in stanje zaloge se posodobi.
+
 4. (Neobvezno) Preverite spremembo v **[Pogledu zaloge po lokacijah](../Domene/Logistika/Pregledi/PogledZalogePoLokacijah.md)**.
 
 <!-- app_route: /sales/documents/issued-invoices -->
@@ -87,7 +91,7 @@ Izdajte račun za dobavljeno blago in zabeležite prejeta plačila.
 3. Kliknite **Objavi**.
 4. Prejeta plačila (delna ali v celoti) zabeležite z gumbom **Plačilo**.
 
-   ![Izdani račun Gumb Plačilo](Images/IssuedInvoicesPaymentButtonSL.png "Gumb Plačilo na izdanem računu")
+    ![Izdani račun Gumb Plačilo](Images/IssuedInvoicesPaymentButtonSL.png "Gumb Plačilo na izdanem računu")
 
 > [!TIP]
 > - Uporabite **Povezane dokumente** za prehod med posameznimi fazami in preverjanje samodejno izpolnjenih podatkov (stranka, postavke).

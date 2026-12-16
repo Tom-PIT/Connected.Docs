@@ -20,6 +20,7 @@ Za odpiranje seznama pojdite v razdelek **Upravljanje / Davčne stopnje** v nasl
 Uporabniški vmesnik vsebuje seznam davčnih stopenj. Če zapisi še ne obstajajo, je seznam prazen.
 
 Vsak zapis vključuje indikator stanja levo od imena:
+
 - **Modra** označuje, da je davčna stopnja aktivna
 - **Siva** označuje, da je davčna stopnja neaktivna
 

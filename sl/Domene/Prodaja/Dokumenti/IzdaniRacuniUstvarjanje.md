@@ -53,11 +53,11 @@ Za dodajanje nove postavke:
 2. Izberite želeno postavko s seznama.
 3. Prilagodite **količino**, **ceno**, **popust** ali **davčne podatke**, nato kliknite **Shrani**.
 
-   ![Urejanje postavke računa](../Images/IssuedInvoicesNewDetailsEditSL.png)
+    ![Urejanje postavke računa](../Images/IssuedInvoicesNewDetailsEditSL.png)
 
 4. Nadaljujte z dodajanjem poljubnega števila postavk. Po shranjevanju se postavka prikaže na seznamu:
 
-   ![Shranjena postavka računa](../Images/IssuedInvoicesNewBottomSL.png "Shranjena postavka računa")
+    ![Shranjena postavka računa](../Images/IssuedInvoicesNewBottomSL.png "Shranjena postavka računa")
 
 Za informacije o delu s postavkami dokumenta glejte [**Postavke dokumenta**](../../../Skupno/Koncepti/PostavkeDokumenta.md).
 

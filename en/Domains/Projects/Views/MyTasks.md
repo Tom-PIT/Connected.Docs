@@ -18,6 +18,7 @@ The list displays tasks that are assigned to you and match the selected filters.
 ![My tasks list](../Images/MyTasksList.png "My tasks list")
 
 Each task card displays:
+
 - **Task name**
 - **Customer**
 - **Project**
@@ -30,9 +31,9 @@ Click a task to open its **task detail view**, where you can review details, add
 The left panel allows you to filter your tasks by:
 
 - **Status**
-  - Pending
-  - Active
-  - Closed
+    - Pending
+    - Active
+    - Closed
 - **Project**
 - **Dates**
 - **Tag**
@@ -56,5 +57,6 @@ From the **My Tasks** screen, you can:
 Task execution and detailed task handling behave exactly the same as in the general **Tasks** view.
 
 For detailed information about task structure, lifecycle, and effort recording, see:
+
 - **[Tasks](../Documents/Tasks.md)** — Detailed task execution and tracking
 - **[Project management](../Management/ProjectsManagement.md)** — Project setup and configuration

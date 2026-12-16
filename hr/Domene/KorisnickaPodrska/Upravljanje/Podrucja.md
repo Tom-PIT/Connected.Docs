@@ -20,6 +20,7 @@ Do ovog ekrana dolazite tako da u [navigaciji](../../../Zajednicko/UI/Navigacija
 Sustav prikazuje popis svih područja definiranih u sustavu.
 
 Svako područje prikazuje:
+
 - indikator statusa u boji koji pokazuje je li područje omogućeno
 - naziv područja
 - kratki opis (neobavezno)

@@ -23,6 +23,7 @@ To open the list, go to the **Management** section of the following domains:
 The user interface contains a list of tax rates. If no record exists yet, the list is empty.
 
 Each record includes a status indicator to the left of its name:
+
 - **Blue** indicates the tax rate is active
 - **Gray** indicates the tax rate is inactive
 

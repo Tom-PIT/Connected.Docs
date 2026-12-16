@@ -8,6 +8,7 @@
 Stran **Kazalniki proizvodnje** omogoča analitičen vpogled v uspešnost proizvodnje in učinkovitost opreme.
 
 Kazalniki omogočajo spremljanje:
+
 - kakovosti proizvodnje,
 - razpoložljivosti opreme,
 - zastojev,
@@ -29,13 +30,14 @@ Do strani dostopate preko **Proizvodnja / Analiza / Kazalniki proizvodnje** v [n
 ## Zahteve za opremo
 
 Za zajem podatkov za proizvodne KPI-je:
+
 - morajo biti nečloveški viri označeni z oznako ```equipment```
 
-  ![Oznaka opreme](../Images/ProductionKPIsEquipmentTagSL.png)
+    ![Oznaka opreme](../Images/ProductionKPIsEquipmentTagSL.png)
 
 - mora biti oprema dodeljena proizvodnim operacijam
 
-  ![Oprema operacije](../Images/ProductionKPIsOperationEquipmentSL.png)
+    ![Oprema operacije](../Images/ProductionKPIsOperationEquipmentSL.png)
 
 ## Filtri
 
@@ -61,6 +63,7 @@ Izberite proizvodni kazalnik, ki ga želite analizirati.
 
 ### Ključ entitete
 Določa vrsto entitete, za katero se KPI izračunava:
+
 - **Oprema**
 - **Organizacijska enota**
 
@@ -69,6 +72,7 @@ Izberite konkretno opremo ali organizacijsko enoto glede na izbran ključ entite
 
 ### Časovno obdobje
 Določa granularnost prikaza podatkov, na primer:
+
 - **Četrt ure**
 - **Ura**
 - **Dan**
@@ -94,6 +98,7 @@ Izberite začetni in končni datum ter čas obdobja, za katerega želite prikaz 
 ## Rezultati KPI
 
 Rezultati KPI so prikazani na vrhu strani in vključujejo:
+
 - **AVG** – povprečno vrednost izbranega KPI-ja za izbrano obdobje
 - **SKUPAJ** – skupno vrednost izbranega KPI-ja za izbrano obdobje
 - **Stolpčni ali linijski graf** trenda KPI skozi izbrano časovno obdobje
@@ -107,6 +112,7 @@ Rezultati KPI so prikazani na vrhu strani in vključujejo:
 > Vrednost **SKUPAJ** je seštevek vrednosti, prikazanih na grafu za izbrani KPI.
 
 Glede na izbran KPI se lahko pod grafom prikažejo tudi dodatni podatki:
+
 - za **KPI zastojev**: razlogi in trajanja zastojev,
 - za **proizvodne KPI-je**: količine ustrezne in neustrezne proizvodnje,
 - za **KPI opreme**: dnevni ali urni kazalniki uspešnosti.

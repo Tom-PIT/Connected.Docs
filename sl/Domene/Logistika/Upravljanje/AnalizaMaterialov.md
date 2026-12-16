@@ -24,6 +24,7 @@ Za filtriranje po tipu ali materialu uporabite iskalno polje.
 ![Seznam analiz materialov](../Images/MaterialAnalysisManagementListSL.png "Seznam analiz materialov")
 
 Vsak zapis vsebuje indikator stanja na levi strani imena:
+
 - **Modra** barva označuje, da je analiza aktivna
 - **Siva** barva označuje, da je analiza neaktivna
 
@@ -42,15 +43,15 @@ Vsak zapis vsebuje indikator stanja na levi strani imena:
 
 1. Kliknite [akcijski gumb](../../../Skupno/UI/AkcijskiGumb.md) za dodajanje nove analize.
 
-   ![Nova analiza materiala](../Images/MaterialAnalysisManagementNewSL.png "Nova analiza materiala")
+    ![Nova analiza materiala](../Images/MaterialAnalysisManagementNewSL.png "Nova analiza materiala")
 
 2. Izpolnite obrazec:
-   - **Tip** – izberite kategorijo analize.
-   - **Material** – izberite ciljni material.
-   - **Tip preverjanja** – izberite **Privzeto preverjanje** ali **Kontrolna lista**.
-   - **Navodila** – za **Privzeto preverjanje** opišite, kako se analiza izvede in ovrednoti.
-   - **Kontrolna lista** – za **Kontrolna lista** izberite kontrolno listo. Polje zamenja **Navodila**.
-   - **Omogočeno** – pustite označeno, da bo analiza takoj na voljo.
+    - **Tip** – izberite kategorijo analize.
+    - **Material** – izberite ciljni material.
+    - **Tip preverjanja** – izberite **Privzeto preverjanje** ali **Kontrolna lista**.
+    - **Navodila** – za **Privzeto preverjanje** opišite, kako se analiza izvede in ovrednoti.
+    - **Kontrolna lista** – za **Kontrolna lista** izberite kontrolno listo. Polje zamenja **Navodila**.
+    - **Omogočeno** – pustite označeno, da bo analiza takoj na voljo.
 
 3. Kliknite **Dodaj** za shranjevanje ali **Prekliči** za vrnitev na seznam.
 

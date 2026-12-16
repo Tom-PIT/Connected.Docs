@@ -97,17 +97,17 @@ Preglednico lahko pripravite ali uredite v pregledničnem urejevalniku:
 
 2. Ko je datoteka naložena, se prikaže **Predogled podatkov**, ki prikazuje vse razčlenjene zapise. Na voljo so naslednja dejanja:
 
-   - **Testni uvoz** — izvede preverjanje brez shranjevanja podatkov  
-   - **Uvoz** — uvozi in shrani podatke ter uveljavi vse veljavne spremembe  
+    - **Testni uvoz** — izvede preverjanje brez shranjevanja podatkov  
+    - **Uvoz** — uvozi in shrani podatke ter uveljavi vse veljavne spremembe  
 
-   ![Uvoz materialov — predogled podatkov](../Images/ImportMaterialsPreviewSL.png "Uvoz materialov — predogled podatkov")
+    ![Uvoz materialov — predogled podatkov](../Images/ImportMaterialsPreviewSL.png "Uvoz materialov — predogled podatkov")
 
-   Priporočljivo je, da najprej izvedete **Testni uvoz**, da preverite strukturo podatkov in preprečite napake.  
+    Priporočljivo je, da najprej izvedete **Testni uvoz**, da preverite strukturo podatkov in preprečite napake.  
    Pod območjem za nalaganje je prikazan seznam vseh predhodno naloženih datotek.
 
-   Vrstice z napakami so v stolpcu **Status** označene **rdeče**, veljavne vrstice pa **zeleno**.
+    Vrstice z napakami so v stolpcu **Status** označene **rdeče**, veljavne vrstice pa **zeleno**.
 
-   ![Uvoz materialov — pregled napak](../Images/ImportMaterialsErrorSL.png "Uvoz materialov — pregled napak")
+    ![Uvoz materialov — pregled napak](../Images/ImportMaterialsErrorSL.png "Uvoz materialov — pregled napak")
 
 3. Za dokončanje dejanskega uvoza po uspešnem **Testnem uvozu** ponovno naložite preglednico in izberite možnost **Uvoz**.
 

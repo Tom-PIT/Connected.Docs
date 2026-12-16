@@ -60,15 +60,15 @@ Za dodavanje nove grupe amortizacije:
 1. Kliknite [gumb radnji](../../../../Zajednicko/UI/AkcijskiGumb.md) za stvaranje novog unosa.
 2. Unesite:
 
-   * **Oznaku**
-   * **Ime**
-   * **Stopa amortizacije (%)**
+    * **Oznaku**
+    * **Ime**
+    * **Stopa amortizacije (%)**
 
 3. Odaberite potrebne konte:
 
-   * **Konto nabavne vrijednosti**
-   * **Konto ispravka vrijednosti**
-   * **Konto troška amortizacije**
+    * **Konto nabavne vrijednosti**
+    * **Konto ispravka vrijednosti**
+    * **Konto troška amortizacije**
 
 4. Kliknite **Dodaj** za spremanje grupe amortizacije ili **Poništi** za odbacivanje unosa.
 

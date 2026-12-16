@@ -6,6 +6,7 @@
 # Processes
 
 Processes define the structured steps used across **Production** and **Maintenance** to transform inputs into outputs (finished, intermediate, or serviced equipment states). They form the backbone of operational workflows and are used in **documents** to calculate materials, resources, workloads, and execution steps:
+
 - **[Production orders](../Documents/ProductionOrders.md)** for production workflows
 - **[Maintenance orders](../../Maintenance/Documents/MaintenanceOrders.md)** for maintenance workflows
 
@@ -74,9 +75,9 @@ For a step-by-step guide, see [How to create a process](ProcessCreate.md).
 
 1. Click the [action button](../../../Common/UI/ActionButton.md) and select **New** or **Copy existing**.
 2. Fill in the following fields:
-   - **Name** – Required
-   - **Description** – Optional
-   - **Tags** – Optional, but **required** to link the process to specific areas. Add the **Production** tag to make the process available when creating a new [**Production order**](../Documents/ProductionOrders.md), or the **Maintenance** tag to make it available when creating a new [**Maintenance order**](../../Maintenance/Documents/MaintenanceOrders.md).
+    - **Name** – Required
+    - **Description** – Optional
+    - **Tags** – Optional, but **required** to link the process to specific areas. Add the **Production** tag to make the process available when creating a new [**Production order**](../Documents/ProductionOrders.md), or the **Maintenance** tag to make it available when creating a new [**Maintenance order**](../../Maintenance/Documents/MaintenanceOrders.md).
 3. Click **Add** to create the new process.
 
 > [!WARNING]

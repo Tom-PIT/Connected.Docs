@@ -62,6 +62,7 @@ Prikaz imenika sadrži:
 - **Omiljene teme** – brzi pristup člancima grupiranima po oznakama
 
 U prikazu imenika izbornik nudi sljedeće mogućnosti:
+
 - uređivanje oznaka (**Oznake**)
 - uređivanje imenika (**Uredi imenik**)
 

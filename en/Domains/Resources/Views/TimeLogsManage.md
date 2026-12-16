@@ -64,11 +64,11 @@ Selecting an action immediately updates the worker’s status and records the co
 - Pressing **Login** starts recording **working time**
 - Additional action buttons (such as **Lunch**, **Business trip**, **Private**) become available
 - Selecting one of these actions:
-  - **Stops the current working time**
-  - Starts recording the selected activity (for example **Lunch**)
+    - **Stops the current working time**
+    - Starts recording the selected activity (for example **Lunch**)
 - Pressing **Login** again:
-  - Ends the current activity (for example lunch)
-  - Resumes recording **working time**
+    - Ends the current activity (for example lunch)
+    - Resumes recording **working time**
 
 > [!NOTE]
 > The exact actions available may vary based on the organization’s configuration and policies.
@@ -87,6 +87,7 @@ From this view, users can also access actions related to absences and travel. Th
 ![Time Logs Manage Leave Travel Actions](../Images/TimeLogsManageLeaveTravelActions.png "Time Logs Manage Leave Travel Actions")
 
 The following actions are available:
+
 - **View**
 - **Paid leave**
 - **Sick leave**
@@ -110,6 +111,7 @@ To send a paid leave request:
 2. In the dialog:
 	- Select the **from** and **to** dates  
 	- Add an optional **comment**  
+
 3. Click **Add** to submit the request
 
 The request is then processed according to the organization’s leave management workflow (for example it may require approval from a manager).
@@ -163,9 +165,9 @@ In this case:
 
 - The worker opens **Time logs – Manage**
 - Uses the available buttons to:
-  - Start work
-  - Record lunch or private time
-  - End the working day
+    - Start work
+    - Record lunch or private time
+    - End the working day
 
 This allows the same attendance logic to be used consistently, regardless of whether the worker is on-site or remote.
 

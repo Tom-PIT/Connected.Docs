@@ -39,7 +39,7 @@ Za dodavanje novog bankovnog računa:
 
 1. Kliknite [akcijski gumb](../UI/AkcijskiGumb.md) kako biste otvorili obrazac za unos novog bankovnog računa.
 
-   ![Dodavanje bankovnog računa](../Images/BankAccountsNewHR.png)
+    ![Dodavanje bankovnog računa](../Images/BankAccountsNewHR.png)
 
 2. Ispunite sva obavezna polja. Neobavezna polja ispunite prema potrebi.
 

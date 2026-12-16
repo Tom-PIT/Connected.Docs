@@ -18,6 +18,7 @@ Seznam prikazuje vse razpoložljive pogoje dobave z njihovimi šiframi in opisi.
 ![Seznam pogojev dobave](../Images/DeliveryTermsListSL.png "Seznam pogojev dobave")
 
 Pogoji dobave so **deljeni med domenami** in se lahko uporabljajo v dokumentih, kot so:
+
 - [Prodajni nalogi](../../Domene/Prodaja/Dokumenti/NarocilaStrank.md)
 - [Dobavnice](../../Domene/Prodaja/Dokumenti/Dobavnice.md)
 

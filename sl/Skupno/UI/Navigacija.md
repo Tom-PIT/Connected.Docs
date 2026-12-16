@@ -39,6 +39,7 @@ Vsaka domena vsebuje orodja, povezana z določenim poslovnim področjem. Primeri
 > Razpoložljive domene so odvisne od konfiguracije in poslovnega modela podjetja. Podjetje, ki na primer prodaja samo končne izdelke, morda ne bo imelo domene **Proizvodnja**.
 
 Znotraj domen so različni razdelki glede na funkcionalno področje:
+
 - Dokumenti
 - Pogledi
 - Upravljanje

@@ -17,6 +17,7 @@ The list displays all tickets with status **Resolved**.
 ![Resolved tickets list](../Images/ResolvedTicketsList.png)
 
 Each ticket row shows:
+
 - Ticket number and subject
 - Resolution date
 - Desk the ticket belongs to
@@ -51,6 +52,7 @@ Resolved tickets can be filtered using the left panel:
 ## Review a resolved ticket
 
 Opening a resolved ticket displays the same detailed view as active tickets, including:
+
 - Ticket metadata
 - Description and attachments
 - Full comment history
@@ -63,12 +65,14 @@ Most fields are read-only; you can still update selected options (such as **Subj
 From the ticket detail view, reopen a resolved ticket via the [action button](../../../Common/UI/ActionButton.md).
 
 Available options include:
+
 - **Save as New**
 - **Save as Active**
 
 ![Reopen ticket options](../Images/TicketsMoveTicketsButton.png)
 
 When reopened:
+
 - The ticket is removed from the **Resolved tickets** list
 - It reappears in the **[Tickets](Tickets.md)** screen
 - Its status is updated accordingly

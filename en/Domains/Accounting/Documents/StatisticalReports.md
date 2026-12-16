@@ -21,6 +21,7 @@ The list displays all generated statistical reports.
 ![Statistical reports list](../Images/StatisticalReportsList.png)
 
 Each entry shows:
+
 - **Report type** (**Balance sheet** or **Income statement**)
 - **Document code**
 - **Report date**
@@ -41,6 +42,7 @@ To generate a new statistical report, click **Add statistical report**.
 ![Add statistical report](../Images/StatisticalReportsNew.png)
 
 Select the type of report to generate (for example, **Balance sheet**) and define the comparison periods:
+
 - **Current year date from / to** – the primary reporting period
 - **Last year date from / to** – the comparison period
 
@@ -54,6 +56,7 @@ Click **Add** to generate the report or **Cancel** to discard changes.
 Opening a statistical report shows a detailed breakdown by **AOP**.
 
 For each AOP position, the report displays:
+
 - **AOP code**
 - **AOP name**
 - **Current amount** – calculated from the selected current period

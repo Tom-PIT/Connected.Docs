@@ -36,10 +36,10 @@ Filtri na levi strani omogočajo omejevanje prikazanih podatkov:
 
 - **Datum** - Določa časovno obdobje, uporabljeno za izračun starostne strukture.
 - **Pogled** - filtriranje po tipu materiala:
-  - Izdelki
-  - Polizdelki
-  - Surovine
-  - Repro materiali
+    - Izdelki
+    - Polizdelki
+    - Surovine
+    - Repro materiali
 
 ## Meni
 

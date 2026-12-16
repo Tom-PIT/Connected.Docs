@@ -27,6 +27,7 @@ Koledar podpira različne časovne poglede za lažje planiranje in pregled.
 
 Ob premiku miške nad posamezen vnos v koledarju se prikaže namig z dodatnimi
 informacijami, kot so:
+
 - oprema, ki se vzdržuje
 - šifra vzdrževalnega naloga
 - planirani čas izvedbe
@@ -37,6 +38,7 @@ informacijami, kot so:
 
 - Klik na [**vzdrževalni nalog**](VzdrzevalniNalogi.md) v koledarju odpre
   ustrezen **dokument vzdrževalnega naloga**.
+
 - Klik na [akcijski gumb](../../../Skupno/UI/AkcijskiGumb.md) ustvari
   nov vzdrževalni nalog.
 

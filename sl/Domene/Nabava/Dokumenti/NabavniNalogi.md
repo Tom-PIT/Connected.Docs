@@ -15,12 +15,12 @@ Nabavni nalogi predstavljajo formalno potrditveno fazo v procesu nabave.
 
 1. Zahteva se običajno začne s **[Povpraševanjem](Povprasevanja.md)**.  
 2. Po potrditvi se iz povpraševanja ustvari **Nabavni nalog** prek razdelka **Povezani dokumenti**.  
-   - Nabavni nalogi se lahko ustvarijo tudi neposredno, brez predhodnega povpraševanja, ter se po potrebi naknadno povežejo.  
+    - Nabavni nalogi se lahko ustvarijo tudi neposredno, brez predhodnega povpraševanja, ter se po potrebi naknadno povežejo.  
 3. Iz nabavnega naloga lahko ustvarite enega ali več **[Prevzemov](../../Logistika/Dokumenti/Prevzemi.md)**:  
-   - več **delnih prevzemov**, ali  
-   - en **celoten prevzem**.  
+    - več **delnih prevzemov**, ali  
+    - en **celoten prevzem**.  
 4. Ko so vsi materiali prevzeti, se nabavni nalog samodejno premakne v stanje **Zaključeno**.  
-   - Če je prevzem le delni, dokument ostane v stanju **Na voljo**, dokler ni v celoti zaključen.
+    - Če je prevzem le delni, dokument ostane v stanju **Na voljo**, dokler ni v celoti zaključen.
 
 ```mermaid
 flowchart LR
@@ -37,9 +37,9 @@ Nabavni nalogi se v svojem življenjskem ciklu pomikajo skozi naslednja stanja:
 
 - **Osnutki** – dokument še ni objavljen; vsa polja je mogoče prosto urejati.  
 - **Potrjeno** – dokument je objavljen in ga ni več mogoče izbrisati ali prosto spreminjati.
-  - **Na voljo** – nalog je veljaven in pripravljen za prevzeme.
-  - **V zaključevanju** – del materialov je že bil prevzet (delni prevzemi).
-  - **Zaključen** – vsi materiali so prevzeti in dokument je v celoti obdelan.
+    - **Na voljo** – nalog je veljaven in pripravljen za prevzeme.
+    - **V zaključevanju** – del materialov je že bil prevzet (delni prevzemi).
+    - **Zaključen** – vsi materiali so prevzeti in dokument je v celoti obdelan.
 
 ### Seznam dokumentov
 
@@ -65,11 +65,11 @@ Razpoložljivi filtri vključujejo:
 - **Datumi dokumentov**  
 - **Datumi dobave**  
 - **Pogled**
-  - Osnutki  
+    - Osnutki  
 - **Potrjeno**
-  - Na voljo  
-  - V obdelavi  
-  - Zaključeno  
+    - Na voljo  
+    - V obdelavi  
+    - Zaključeno  
 - **Stanje storna: Stornirano**  
 - **Dobavitelj**  
 - Iskalno polje  

@@ -23,12 +23,12 @@ V razdelku **Predlagane knjižbe** sistem predlaga knjižbe na podlagi povezanih
 1. Preglejte predlagane postavke.
 2. Uredite polja **Strošek** in **Količina** na seznamu po potrebi.
 
-   ![Received Invoices Details Expense](../Images/ReceivedInvoicesDetailsExpenseSL.png "Uredi postavke")
+    ![Received Invoices Details Expense](../Images/ReceivedInvoicesDetailsExpenseSL.png "Uredi postavke")
 
 3. Izberite ustrezne vrstice.
 4. Kliknite **Ustvari knjižbe** za ustvarjanje postavk.
 
-   ![Predlagane knjižbe](../Images/ReceivedInvoicesNewSuggestedPostingsSL.png "Predlagane knjižbe")
+    ![Predlagane knjižbe](../Images/ReceivedInvoicesNewSuggestedPostingsSL.png "Predlagane knjižbe")
 
 #### Priponke
 

@@ -51,11 +51,11 @@ flowchart LR
 
 ### 3. Beleženje izvedbe
 - Uporabite **[Izvedbo](../Domene/Proizvodnja/Dokumenti/Izvedba.md)** za beleženje:
-  - porabljenih materialov
-  - proizvedenih izhodov
-  - izmeta (slabih kosov/popravkov) z razlogi
-  - zastojev z razlogi
-  - vloženega truda (delovni čas)
+    - porabljenih materialov
+    - proizvedenih izhodov
+    - izmeta (slabih kosov/popravkov) z razlogi
+    - zastojev z razlogi
+    - vloženega truda (delovni čas)
 
 ![Beleženje izvedbe](../Domene/Proizvodnja/Images/ExecutionProductionScreenSL.png "Beleženje izvedbe")
 
@@ -67,12 +67,12 @@ flowchart LR
 
 ### 4. Pregled kazalnikov KPI in povzetkov
 - Odprite analize za oceno učinkovitosti:
-  - **[Kazalniki proizvodnje](../Domene/Proizvodnja/Analiza/KazalnikiProizvodnje.md)** — pregled pretoka, učinkovitosti in kakovosti
-  - **[Povzetek slabih kosov](../Domene/Proizvodnja/Analiza/PovzetekSlabihKosov.md)** — izmet in popravki po razlogih in obdobjih
-  - **[Povzetek zastojev](../Domene/Proizvodnja/Analiza/PovzetekZastojev.md)** — zastoji opreme po razlogih in trajanju
-  - **[Povzetek stroja](../Domene/Proizvodnja/Analiza/PovzetekStroja.md)** — učinkovitost po stroju/liniji
-  - **[Slabi kosi organizacijskih enot](../Domene/Proizvodnja/Analiza/SlabiKosiOrganizacijskihEnot.md)** — izmet po organizacijskih enotah
-  - **[Zastoji organizacijskih enot](../Domene/Proizvodnja/Analiza/ZastojiOrganizacijskihEnot.md)** — zastoji po organizacijskih enotah
+    - **[Kazalniki proizvodnje](../Domene/Proizvodnja/Analiza/KazalnikiProizvodnje.md)** — pregled pretoka, učinkovitosti in kakovosti
+    - **[Povzetek slabih kosov](../Domene/Proizvodnja/Analiza/PovzetekSlabihKosov.md)** — izmet in popravki po razlogih in obdobjih
+    - **[Povzetek zastojev](../Domene/Proizvodnja/Analiza/PovzetekZastojev.md)** — zastoji opreme po razlogih in trajanju
+    - **[Povzetek stroja](../Domene/Proizvodnja/Analiza/PovzetekStroja.md)** — učinkovitost po stroju/liniji
+    - **[Slabi kosi organizacijskih enot](../Domene/Proizvodnja/Analiza/SlabiKosiOrganizacijskihEnot.md)** — izmet po organizacijskih enotah
+    - **[Zastoji organizacijskih enot](../Domene/Proizvodnja/Analiza/ZastojiOrganizacijskihEnot.md)** — zastoji po organizacijskih enotah
 
 ![Povzetek slabih kosov](../Domene/Proizvodnja/Images/LossSummaryViewSL.png "Povzetek slabih kosov")
 
@@ -99,18 +99,18 @@ flowchart LR
 Srednje velika pakirna enota je zaznala visok izmet in pogoste kratke zastoje.
 
 1. Določitev procesov in oznak
-   - Nastavili so pričakovani čas na enoto/serijo v operacijah, definiranih na **[Človeških virih](../Domene/Proizvodnja/Upravljanje/CloveskiViri.md)** in **[Stvarnih virih](../Domene/Proizvodnja/Upravljanje/StvarniViri.md)**; zagotovili so, da so vsi **[Vhodi](../Domene/Proizvodnja/Upravljanje/Vhodi.md)**/**[Izhodi](../Domene/Proizvodnja/Upravljanje/Izhodi.md)** nastavljeni.
-   - Ustvarili so jedrnate oznake: Izmet = »Napačen tisk etikete«, »Napaka tesnjenja«; Zastoji = »Zagozditev tiskalnika«, »Menjava folije«.
+    - Nastavili so pričakovani čas na enoto/serijo v operacijah, definiranih na **[Človeških virih](../Domene/Proizvodnja/Upravljanje/CloveskiViri.md)** in **[Stvarnih virih](../Domene/Proizvodnja/Upravljanje/StvarniViri.md)**; zagotovili so, da so vsi **[Vhodi](../Domene/Proizvodnja/Upravljanje/Vhodi.md)**/**[Izhodi](../Domene/Proizvodnja/Upravljanje/Izhodi.md)** nastavljeni.
+    - Ustvarili so jedrnate oznake: Izmet = »Napačen tisk etikete«, »Napaka tesnjenja«; Zastoji = »Zagozditev tiskalnika«, »Menjava folije«.
 2. Beleženje izvedbe en teden
-   - Operaterji so v **[Izvedbi](../Domene/Proizvodnja/Dokumenti/Izvedba.md)** beležili porabljeno folijo in etikete, izhode ter razloge za izmet/zastoje po serijah.
+    - Operaterji so v **[Izvedbi](../Domene/Proizvodnja/Dokumenti/Izvedba.md)** beležili porabljeno folijo in etikete, izhode ter razloge za izmet/zastoje po serijah.
 3. Pregled kazalnikov KPI in povzetkov
-   - **[Povzetek slabih kosov](../Domene/Proizvodnja/Analiza/PovzetekSlabihKosov.md)** je pokazal 3,2 % izmeta zaradi »Napačnega tiska etikete« v popoldanski izmeni.
-   - **[Povzetek zastojev](../Domene/Proizvodnja/Analiza/PovzetekZastojev.md)** je izpostavil pogoste »Zagozditve tiskalnika« v skupnem trajanju 2,4 ure na teden.
-   - Preverili so trende stroškov na enoto v **[Stroških delovnih postavk](../Domene/Viri/Pregledi/StroskiOpravil.md)** in v seznamu zaključenih **[Proizvodnih nalogov](../Domene/Proizvodnja/Dokumenti/ProizvodniNalogi.md)** za potrditev vpliva materialnih stroškov.
+    - **[Povzetek slabih kosov](../Domene/Proizvodnja/Analiza/PovzetekSlabihKosov.md)** je pokazal 3,2 % izmeta zaradi »Napačnega tiska etikete« v popoldanski izmeni.
+    - **[Povzetek zastojev](../Domene/Proizvodnja/Analiza/PovzetekZastojev.md)** je izpostavil pogoste »Zagozditve tiskalnika« v skupnem trajanju 2,4 ure na teden.
+    - Preverili so trende stroškov na enoto v **[Stroških delovnih postavk](../Domene/Viri/Pregledi/StroskiOpravil.md)** in v seznamu zaključenih **[Proizvodnih nalogov](../Domene/Proizvodnja/Dokumenti/ProizvodniNalogi.md)** za potrditev vpliva materialnih stroškov.
 4. Ukrepanje
-   - Usposobili so operaterje za pravilno poravnavo etiket; zamenjali so obrabljene valje tiskalnika.
-   - Prilagodili so oskrbo, da so role folije predhodno pripravljene, kar je zmanjšalo čas menjav.
+    - Usposobili so operaterje za pravilno poravnavo etiket; zamenjali so obrabljene valje tiskalnika.
+    - Prilagodili so oskrbo, da so role folije predhodno pripravljene, kar je zmanjšalo čas menjav.
 5. Preverjanje rezultatov
-   - Naslednji mesec: izmet se je zmanjšal na 1,1 %, zastoji zaradi zagozditve za 60 %. Pretok se je izboljšal za 8 %.
+    - Naslednji mesec: izmet se je zmanjšal na 1,1 %, zastoji zaradi zagozditve za 60 %. Pretok se je izboljšal za 8 %.
 
 ------

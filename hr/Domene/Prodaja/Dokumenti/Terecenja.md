@@ -125,22 +125,22 @@ Nakon pokretanja novog terećenja:
 
 1. Izradite novi dokument u statusu **Nacrt** koristeći jedan od navedenih načina.
 
-   ![Novo terećenje](../Images/DebitNoteNewHR.png)
+    ![Novo terećenje](../Images/DebitNoteNewHR.png)
 
 2. Ispunite obavezna zaglavlja dokumenta, kao što su **Kupac**, **Datumi**, **Tip poziva na broj** i **Bankovni račun**.
 
 3. Dodajte stavke u odjeljku **Stavke** upisivanjem ili skeniranjem naziva robe, **EAN** oznake ili serijskog broja.
-   - Sustav prikazuje odgovarajuće stavke za odabir.
+    - Sustav prikazuje odgovarajuće stavke za odabir.
 
-   ![Novo terećenje - stavke](../Images/DebitNoteNewDetailsHR.png)
+    ![Novo terećenje - stavke](../Images/DebitNoteNewDetailsHR.png)
 
 4. Po potrebi uredite količine i iznose te kliknite **Spremi** kako biste potvrdili stavku.
 
-   Za više informacija pogledajte **[Stavke dokumenta](../../../Zajednicko/Koncepti/Stavke.md)**.
+    Za više informacija pogledajte **[Stavke dokumenta](../../../Zajednicko/Koncepti/Stavke.md)**.
 
 5. Kada je dokument spreman, kliknite **Objavi**.
 
-   Dokument prelazi iz statusa **Nacrt** u **Potvrđeno** i postaje financijski važeći.
+    Dokument prelazi iz statusa **Nacrt** u **Potvrđeno** i postaje financijski važeći.
 
 > [!NOTE]
 > Nakon objave terećenje više nije moguće uređivati. Sve ispravke izvode se storno dokumentom.

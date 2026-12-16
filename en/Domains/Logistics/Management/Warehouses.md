@@ -37,6 +37,7 @@ The list displays the basic warehouse details, including the warehouse code and 
 Click on the [action button](../../../Common/UI/ActionButton.md) to add a new warehouse.
 
 The form includes the following fields:
+
 - **Code**
 - **Name**
 - **Description**

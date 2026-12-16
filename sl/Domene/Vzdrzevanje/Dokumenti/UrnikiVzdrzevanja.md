@@ -22,8 +22,8 @@ Urniki vzdrževanja delujejo v tesni povezavi z vzdrževalnimi nalogi:
 
 - vsak urnik samodejno generira **vzdrževalne naloge v obdelavi**
 - ustvarjeni nalogi so vidni v:
-  - [**Vzdrževalni nalogi**](VzdrzevalniNalogi.md)
-  - [**Koledar vzdrževanja**](KoledarVzdrzevanja.md)
+    - [**Vzdrževalni nalogi**](VzdrzevalniNalogi.md)
+    - [**Koledar vzdrževanja**](KoledarVzdrzevanja.md)
 - po zaključku vzdrževalnega naloga urnik nadaljuje z generiranjem
   naslednje izvedbe v skladu s svojo konfiguracijo
 
@@ -38,6 +38,7 @@ planiranih vzdrževalnih nalogov.
 
 Vsak zapis predstavlja **ponavljajočo definicijo vzdrževanja**, ki je
 povezana z:
+
 - določeno opremo
 - vzdrževalnim procesom in verzijo
 - ponavljajočim vzorcem izvedbe (časovni ali števec/uporaba)
@@ -52,10 +53,12 @@ izvedlo **enkratno** ali pa bo ustvarjen **ponavljajoč urnik vzdrževanja**.
 ### Prikazane informacije v seznamu
 
 Za vsak urnik seznam prikazuje:
+
 - **Oprema**
 - **Urnik** (povezava za urejanje urnika)
 - **Naslednji datum izvedbe** (za časovne urnike) ali
   **Naslednji prag izvedbe** (za urnike na podlagi števcev)
+
 - **Vzorec izvedbe**
 - **Proces in verzija**
 
@@ -126,6 +129,7 @@ kako in kdaj se ustvarjajo vzdrževalni nalogi.
 Razdelek **Interval urnika** določa logiko ponavljanja urnika vzdrževanja.
 
 Tukaj lahko nastavite:
+
 - **datum začetka** urnika
 - **vzorec izvedbe** (npr. mesečno, letno, intervalno ali na podlagi števcev)
 - ali je urnik **aktiven**
@@ -154,6 +158,7 @@ izmensko-organizacijskimi omejitvami.
 ### Obseg izvajanja
 
 Razdelek **Obseg izvajanja** določa, kako dolgo je urnik veljaven, na primer:
+
 - izvajanje brez omejitve
 - zaključek po določenem številu izvedb
 - zaključek na določen datum
@@ -161,6 +166,7 @@ Razdelek **Obseg izvajanja** določa, kako dolgo je urnik veljaven, na primer:
 ### Povezani vzdrževalni nalogi
 
 Na dnu zaslona urnik prikazuje:
+
 - **Aktivne vzdrževalne naloge**, ustvarjene iz tega urnika
 - **Zaprte vzdrževalne naloge**, ki predstavljajo zaključene izvedbe
 

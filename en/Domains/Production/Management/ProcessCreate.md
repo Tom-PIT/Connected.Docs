@@ -30,9 +30,9 @@ Open **Production / Management / Processes**.
 
 3. Enter the following information:
 
-   * **Name**
-   * **Description**
-   * **Tags**
+    * **Name**
+    * **Description**
+    * **Tags**
 
 4. Click **Add**.
 
@@ -61,17 +61,17 @@ For this example, create a version called **Standard version**.
 
 2. Click **Versions** under the process name.
 
-   ![Process versions button](../Images/ProcessExampleVersionsButton.png "Process versions button")
+    ![Process versions button](../Images/ProcessExampleVersionsButton.png "Process versions button")
 
-   A screen with all versions of the process is displayed. Since this is a new process, the list is initially empty.
+    A screen with all versions of the process is displayed. Since this is a new process, the list is initially empty.
 
 3. Click the [action button](../../../Common/UI/ActionButton.md).
 
 4. Enter:
 
-   * **Name**
-   * **Description**
-   * **Article (optional)**: Use this field to link the process to a specific [knowledge base article](../../Knowledge/KnowledgeBase/KnowledgeBase.md), for example assembly instructions.
+    * **Name**
+    * **Description**
+    * **Article (optional)**: Use this field to link the process to a specific [knowledge base article](../../Knowledge/KnowledgeBase/KnowledgeBase.md), for example assembly instructions.
 
 5. Click **Add**.
 
@@ -94,9 +94,9 @@ To add operations:
 
 2. Click **Operations** under the newly created version.
 
-   ![Operations button](../Images/ProcessExampleOperationsButton.png "Operations button")
+    ![Operations button](../Images/ProcessExampleOperationsButton.png "Operations button")
 
-   The operations list is displayed. Since this is a new version, the list is initially empty.
+    The operations list is displayed. Since this is a new version, the list is initially empty.
 
 3. Click the [action button](../../../Common/UI/ActionButton.md) and select **New**.
 

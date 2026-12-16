@@ -29,8 +29,8 @@ Available filters:
 * **Accounting date**
 * **View**
 
-  * Draft
-  * Committed
+    * Draft
+    * Committed
 * **Document type**
 
 Summary indicators at the top of the list show:

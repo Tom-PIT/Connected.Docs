@@ -51,11 +51,11 @@ flowchart LR
 
 ### 3. Record execution
 - Use **[Execution](../Domains/Production/Documents/Execution.md)** to record:
-  - Consumed materials
-  - Produced outputs
-  - Loss (scrap/rework) with reasons
-  - Downtime with reasons
-  - Effort (labor time)
+    - Consumed materials
+    - Produced outputs
+    - Loss (scrap/rework) with reasons
+    - Downtime with reasons
+    - Effort (labor time)
 
 ![Record execution events](../Domains/Production/Images/ExecutionProductionScreen.png "Record execution events")
 
@@ -68,12 +68,12 @@ flowchart LR
 
 ### 4. Review KPIs and summaries
 - Open analytics to evaluate performance:
-  - **[Production KPIs](../Domains/Production/Analytics/ProductionKPIs.md)** — overview of throughput, efficiency, and quality
-  - **[Loss Summary](../Domains/Production/Analytics/LossSummary.md)** — scrap and rework by reason and period
-  - **[Downtime Summary](../Domains/Production/Analytics/DowntimeSummary.md)** — equipment stops by reason and duration
-  - **[Equipment Summary](../Domains/Production/Analytics/EquipmentSummary.md)** — performance per machine/line
-  - **[Organization Unit Loss](../Domains/Production/Analytics/OrganizationUnitLoss.md)** — loss by organizational unit
-  - **[Organization Unit Downtime](../Domains/Production/Analytics/OrganizationUnitDowntime.md)** — downtime by organizational unit
+    - **[Production KPIs](../Domains/Production/Analytics/ProductionKPIs.md)** — overview of throughput, efficiency, and quality
+    - **[Loss Summary](../Domains/Production/Analytics/LossSummary.md)** — scrap and rework by reason and period
+    - **[Downtime Summary](../Domains/Production/Analytics/DowntimeSummary.md)** — equipment stops by reason and duration
+    - **[Equipment Summary](../Domains/Production/Analytics/EquipmentSummary.md)** — performance per machine/line
+    - **[Organization Unit Loss](../Domains/Production/Analytics/OrganizationUnitLoss.md)** — loss by organizational unit
+    - **[Organization Unit Downtime](../Domains/Production/Analytics/OrganizationUnitDowntime.md)** — downtime by organizational unit
 
 ![Loss summary](../Domains/Production/Images/LossSummaryView.png "Loss summary")
 
@@ -99,16 +99,16 @@ flowchart LR
 A mid-size packaging branch noticed high scrap and frequent short stops.
 
 1. Define processes and tags
-   - Set expected time per unit/batch in Operations, defined on **[Human resources](../Domains/Production/Management/HumanResources.md)** and **[Non‑human resources](../Domains/Production/Management/NonHumanResources.md)**; ensured all **[Inputs](../Domains/Production/Management/Inputs.md)**/**[Outputs](../Domains/Production/Management/Outputs.md)** were set.
-   - Created concise tags: Loss = "Label misprint", "Seal defect"; Downtime = "Printer jam", "Film change".
+    - Set expected time per unit/batch in Operations, defined on **[Human resources](../Domains/Production/Management/HumanResources.md)** and **[Non‑human resources](../Domains/Production/Management/NonHumanResources.md)**; ensured all **[Inputs](../Domains/Production/Management/Inputs.md)**/**[Outputs](../Domains/Production/Management/Outputs.md)** were set.
+    - Created concise tags: Loss = "Label misprint", "Seal defect"; Downtime = "Printer jam", "Film change".
 2. Record execution for one week
-   - Operators logged consumed film and labels, outputs, and selected loss/downtime reasons per batch in **[Execution](../Domains/Production/Documents/Execution.md)**.
+    - Operators logged consumed film and labels, outputs, and selected loss/downtime reasons per batch in **[Execution](../Domains/Production/Documents/Execution.md)**.
 3. Review KPIs and summaries
-   - **[Loss Summary](../Domains/Production/Analytics/LossSummary.md)** showed 3.2% scrap driven by "Label misprint" on the afternoon shift.
-   - **[Downtime Summary](../Domains/Production/Analytics/DowntimeSummary.md)** highlighted frequent "Printer jam" totaling 2.4 hours/week.
-   - Checked unit cost trends in **[Work items costs](../Domains/Resources/Views/WorkItemsCosts.md)** and the closed list in **[Production orders](../Domains/Production/Documents/ProductionOrders.md)** to confirm material cost impact.
+    - **[Loss Summary](../Domains/Production/Analytics/LossSummary.md)** showed 3.2% scrap driven by "Label misprint" on the afternoon shift.
+    - **[Downtime Summary](../Domains/Production/Analytics/DowntimeSummary.md)** highlighted frequent "Printer jam" totaling 2.4 hours/week.
+    - Checked unit cost trends in **[Work items costs](../Domains/Resources/Views/WorkItemsCosts.md)** and the closed list in **[Production orders](../Domains/Production/Documents/ProductionOrders.md)** to confirm material cost impact.
 4. Act on findings
-   - Trained operators on label alignment; replaced worn printer rollers.
-   - Adjusted replenishment to pre-stage film rolls to reduce changeover time.
+    - Trained operators on label alignment; replaced worn printer rollers.
+    - Adjusted replenishment to pre-stage film rolls to reduce changeover time.
 5. Validate results
-   - Next month: scrap dropped to 1.1%; downtime from jams fell by 60%. Throughput improved by 8%.
+    - Next month: scrap dropped to 1.1%; downtime from jams fell by 60%. Throughput improved by 8%.

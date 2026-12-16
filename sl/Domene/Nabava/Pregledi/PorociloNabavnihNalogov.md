@@ -29,6 +29,7 @@ Poročilo je hierarhično organizirano:
 - Vsaka vrstica materiala združuje podatke iz vseh ustreznih dokumentov [**Nabavni nalogi**](../Dokumenti/NabavniNalogi.md)
 
 Za vsak material poročilo prikazuje:
+
 - Naročeno **količino**
 - **Povprečno ceno**
 - **Skupno ceno s stroški**, vključno z neto vrednostjo in davkom
@@ -50,9 +51,9 @@ Filtre je mogoče kombinirati za natančno analizo specifičnih scenarijev nabav
 - **Količina** predstavlja skupno naročeno količino materiala
 - **Povprečna cena** je izračunana na podlagi vseh ustreznih dokumentov [**Nabavni nalogi**](../Dokumenti/NabavniNalogi.md)
 - **Skupna cena s stroški** vključuje:
-  - Neto ceno
-  - Znesek davka
-  - Končno skupno vrednost
+    - Neto ceno
+    - Znesek davka
+    - Končno skupno vrednost
 
 Vsi zneski so izračunani na podlagi dokumentov [**Nabavni nalogi**](../Dokumenti/NabavniNalogi.md), vključenih glede na izbrane filtre.
 

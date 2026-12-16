@@ -38,20 +38,21 @@ Određuje kako će se proizvodni nalog ponašati:
 - **Standardni** — izrađuje jedan proizvodni nalog za ukupnu količinu.
 - **Nadređeni** — izrađuje nadređeni (glavni) nalog koji služi samo kao spremnik za podređene naloge. Nadređeni nalog **nema operacija** i ne izvodi se. Podređeni nalozi izrađuju se ručno i mogu imati drugačije [verzije procesa](../Upravljanje/Procesi.md#verzije) od nadređenog naloga. Za izradu podređenog naloga otvorite **Povezani dokumenti** → **Kreiraj podređeni proizvodni nalog**.
 
-   ![Izrada podređenog proizvodnog naloga](../Images/ProductionOrderCreateChildHR.png "Izrada podređenog proizvodnog naloga")
+    ![Izrada podređenog proizvodnog naloga](../Images/ProductionOrderCreateChildHR.png "Izrada podređenog proizvodnog naloga")
 
-   Odjeljak **Proces** nadređenog naloga prikazuje planirane **Unosi**, **Ljudski resursi** i **Fizički resursi**.
+    Odjeljak **Proces** nadređenog naloga prikazuje planirane **Unosi**, **Ljudski resursi** i **Fizički resursi**.
 
-   ![Proces nadređenog naloga](../Images/ProductionOrderParentProcessHR.png "Proces nadređenog naloga")
+    ![Proces nadređenog naloga](../Images/ProductionOrderParentProcessHR.png "Proces nadređenog naloga")
 
 - **Nadređeni sa djelomičom izradom** — izrađuje nadređeni nalog i automatski generira nekoliko podređenih proizvodnih naloga, od kojih svaki proizvodi dio ukupne količine.  
   Prikazuju se dva polja:
-  - **Broj djelomičnih izrada** — koliko podređenih naloga treba izraditi  
-  - **Količina djelomične izrade** — automatski se izračunava na temelju ukupne količine
+    - **Broj djelomičnih izrada** — koliko podređenih naloga treba izraditi  
+    - **Količina djelomične izrade** — automatski se izračunava na temelju ukupne količine
 - **Djelomična proizvodnja** — automatski generira nekoliko proizvodnih naloga, od kojih svaki proizvodi dio ukupne količine, bez izrade nadređenog naloga. Prikazuju se ista dva polja kao kod prethodnog načina.
 
 **Primjer:**  
 Ako je ukupna količina = **6 komada**  
+
 - 3 djelomične izrade → svaka = **2 komada**  
 - 2 djelomične izrade → svaka = **3 komada**
 
@@ -60,6 +61,7 @@ Ako je ukupna količina = **6 komada**
 #### Datumi
 
 Po potrebi navedite podatke o rasporedu za potrebe [planiranja](../../Planiranje/Pogledi/Planiranje.md):
+
 - **Datum roka izrade** – datum do kojeg proizvodnja treba biti dovršena.
 - **Planiran datum početka** – kada je planiran početak proizvodnje.
 - **Planirani kraj** – kada je planiran završetak proizvodnje; popunjava se automatski na temelju odabranog [procesa](../Upravljanje/Procesi.md) i njegovih vremena.

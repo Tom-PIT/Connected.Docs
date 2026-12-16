@@ -42,10 +42,10 @@ The Production orders page displays all orders grouped by status. Use the filter
 
 - **Production order dates** – Filter orders by date range.  
 - **View** – Shows orders by life cycle stage:  
-  -  **Draft** — Editable order created through the wizard
-  -  **Pending** — Finalized order, ready to activate
-  -  **Active** — Being executed; visible in **[Execution](Execution.md)**
-  -  **Closed** — Finished; results recorded 
+    -  **Draft** — Editable order created through the wizard
+    -  **Pending** — Finalized order, ready to activate
+    -  **Active** — Being executed; visible in **[Execution](Execution.md)**
+    -  **Closed** — Finished; results recorded 
 - **Organization unit** – Filter orders by organization unit.
 - **Project** – Filter production orders linked to a specific project.
 

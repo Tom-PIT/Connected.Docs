@@ -111,10 +111,10 @@ Za dodavanje novog zapisa:
 
 1. Kliknite [akcijski gumb](../UI/AkcijskiGumb.md) i odaberite **Novi**.
 2. Ispunite sva obavezna polja.
-   - Označite **Kupac** ako stvarate kupca.
-   - Označite **Dobavljač** ako stvarate dobavljača.
-   - Označite **Kooperant** ako stvarate kooperanta.
-   - Označite **Fizička osoba** ako zapis predstavlja fizičku osobu.
+    - Označite **Kupac** ako stvarate kupca.
+    - Označite **Dobavljač** ako stvarate dobavljača.
+    - Označite **Kooperant** ako stvarate kooperanta.
+    - Označite **Fizička osoba** ako zapis predstavlja fizičku osobu.
 3. Kliknite **Dodaj** za spremanje ili **Poništi** za odustajanje.
 
 > [!NOTE]

@@ -41,6 +41,7 @@ Klik na stavku otvara odgovarajuću analizu troškova.
 ### Pokazatelji
 
 Na vrhu popisa prikazuju se dvije kartice:
+
 - **Number of work items** – broj zadataka na popisu
 - **Sum of work items** – zbroj troškova zadataka na popisu
 
@@ -74,9 +75,9 @@ Klik na materijal otvara dodatne podatke o upotrijebljenom materijalu, uključuj
 
 - Troškovi zadataka su **samo za čitanje** i u potpunosti ih izračunava sustav.
 - Točnost ovisi o ispravno konfiguriranim:
-  - troškovima resursa
-  - cijenama materijala
-  - evidenciji vremena rada
+    - troškovima resursa
+    - cijenama materijala
+    - evidenciji vremena rada
 - Ovim pogledom obično se koriste voditelji proizvodnje i analitičari.
 
 ## Izbornik

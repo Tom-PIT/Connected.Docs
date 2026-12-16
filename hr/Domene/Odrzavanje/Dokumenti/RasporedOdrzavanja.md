@@ -17,8 +17,8 @@ Rasporedi održavanja usko surađuju s nalozima za održavanje:
 
 - svaki raspored automatski generira **naloge za održavanje u čekanju**
 - generirani nalozi pojavljuju se u:
-  - [**Nalozima za održavanje**](NaloziZaOdrzavanje.md)
-  - [**Kalendaru održavanja**](KalendarOdrzavanja.md)
+    - [**Nalozima za održavanje**](NaloziZaOdrzavanje.md)
+    - [**Kalendaru održavanja**](KalendarOdrzavanja.md)
 - nakon što je nalog za održavanje dovršen, raspored nastavlja generirati sljedeće izvršavanje prema svojoj konfiguraciji
 
 Tako preventivno održavanje ostaje kontinuirano i ne ovisi o ručnom stvaranju zadataka, bez obzira na to temelji li se na vremenu ili na brojaču korištenja.

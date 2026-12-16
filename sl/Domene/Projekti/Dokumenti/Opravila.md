@@ -19,6 +19,7 @@ Seznam prikazuje opravila iz vseh projektov, ki ustrezajo izbranim filtrom.
 ![Seznam opravil](../Images/TasksListSL.png)
 
 Vsaka kartica opravila prikazuje:
+
 - **Ime opravila**
 - **Stranko**
 - **Projekt**
@@ -31,12 +32,12 @@ S klikom na opravilo se odpre **podroben pogled opravila**.
 Levi panel omogoča filtriranje opravil po:
 
 - **Status**
-  - V obdelavi
-  - Aktivno
-  - Zaprto
+    - V obdelavi
+    - Aktivno
+    - Zaprto
 - **Zadolženost**
-  - Zadolženi
-  - Odprti
+    - Zadolženi
+    - Odprti
 - **Zadolženi**
 - **Projekt**
 - **Datumi**
@@ -66,6 +67,7 @@ Filtre je mogoče kombinirati za hitrejše iskanje ustreznih opravil.
 ## Urediti opravila
 
 S klikom na opravilo se odpre **podrobni pogled**, kjer se lahko:
+
 - pregledajo vse informacije,
 - dodajajo komentarje,
 - pripenjajo datoteke,
@@ -78,6 +80,7 @@ S klikom na opravilo se odpre **podrobni pogled**, kjer se lahko:
 Opravila se ustvarjajo **znotraj projekta**, ne neposredno iz seznama opravil.
 
 Postopek:
+
 1. Odprite projekt na strani **[Projekti](Projekti.md)**  
 2. Kliknite [akcijski gumb](../../../Skupno/UI/AkcijskiGumb.md)
 3. Izpolnite podatke in ustvarite opravilo  
@@ -92,6 +95,7 @@ Med izvajanjem uporabniki posodabljajo **status**, po potrebi beležijo **čas**
 ### 1. Začetek dela na opravilu
 
 Ko uporabnik odpre opravilo:
+
 - prikažejo se podrobnosti opravila,
 - trenutni **status** odraža položaj v projektnem poteku,
 - vidni so komentarji, priponke in zgodovina aktivnosti.
@@ -104,12 +108,14 @@ Vsako opravilo ima polje **Status**.
 Možne vrednosti izhajajo iz **Kanban stolpcev**, definiranih za projekt.
 
 Tipični primeri:
+
 - Za narediti
 - V pripravi
 - V izvajanju
 - Zaključeno
 
 Postopek:
+
 1. Izberite nov **Status**
 2. Shranite opravilo
 
@@ -123,9 +129,10 @@ Uporabniki lahko beležijo čas, porabljen za opravilo.
 Beleženje je **neobvezno** in odvisno od pravil podjetja.
 
 Postopek:
+
 1. V podrobnem pogledu opravila odprite razdelek **Delo**
 
-   ![Delo gumb](../Images/TasksEffortButtonSL.png "Odpri razdelek Delo")
+    ![Delo gumb](../Images/TasksEffortButtonSL.png "Odpri razdelek Delo")
 
 2. Izberite način beleženja
 3. Shranite vnos
@@ -143,6 +150,7 @@ Postopek:
 #### Ročni vnos
 
 Ročno lahko vnesete:
+
 - datum,
 - začetek in konec ali skupno trajanje,
 - oznake (neobvezno),
@@ -155,6 +163,7 @@ Na eno opravilo je mogoče dodati več vnosov časa.
 ### 4. Sodelovanje med izvajanjem
 
 Med delom na opravilu lahko uporabniki:
+
 - dodajajo komentarje,
 - pripenjajo dokumente ali slike,
 - označijo komentarje kot zasebne ali pomembne.
@@ -164,10 +173,12 @@ Vsa komunikacija ostane vezana na opravilo.
 ### 5. Zaključek opravila
 
 Ko je delo končano:
+
 1. Posodobite **Status** na zadnji Kanban stolpec (npr. *Zaključeno*)
 2. Opravilo se označi kot **Zaprto** (glede na pravila podjetja)
 
 Zaprta opravila:
+
 - so vidna ob vklopljenem filtru **Zaprto**,
 - ohranijo celotno zgodovino komentarjev, priponk in časa.
 

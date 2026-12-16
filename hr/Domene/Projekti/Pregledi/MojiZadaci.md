@@ -18,6 +18,7 @@ Popis prikazuje zadatke dodijeljene vama koji odgovaraju odabranim filtrima.
 ![Popis mojih zadataka](../Images/MyTasksListHR.png "Popis mojih zadataka")
 
 Svaka kartica zadatka prikazuje:
+
 - **naziv zadatka**
 - **kupca**
 - **projekt**
@@ -30,9 +31,9 @@ Kliknite zadatak da otvorite njegov **prikaz pojedinosti**, gdje možete pregled
 Lijevi panel omogućuje filtriranje vaših zadataka po:
 
 - **Status**
-  - Čeka na obradu
-  - Aktivan
-  - Zatvoren
+    - Čeka na obradu
+    - Aktivan
+    - Zatvoren
 - **Projekt**
 - **Datumi**
 - **Oznaka**
@@ -56,5 +57,6 @@ Na zaslonu **Moji zadaci** možete:
 Izvođenje zadataka i rukovanje pojedinostima zadatka jednako su kao u općem prikazu **Zadaci**.
 
 Pojedinosti o strukturi zadatka, životnom ciklusu i evidentiranju rada potražite u:
+
 - **[Zadaci](../Dokumenti/Zadaci.md)** — pojedinosti o izvođenju i praćenju zadataka
 - **[Upravljanje projektima](../Upravljanje/UpravljanjeProjektima.md)** — postavljanje i konfiguracija projekata

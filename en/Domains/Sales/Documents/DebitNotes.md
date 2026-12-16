@@ -34,11 +34,13 @@ Debit notes can have **Draft** and **Committed** states.
 ### List view
 
 The debit notes list can be filtered by:
+
 - **Document dates**
 - **View** (Draft / Committed)
 - **Customer**
 
 Each row displays:
+
 - Customer
 - Document code
 - Document date
@@ -143,18 +145,18 @@ Once you start a new debit note, follow these steps:
 
 1. Create a new draft debit note using one of the methods above.
 
-   ![New debit note](../Images/DebitNoteNew.png)
+    ![New debit note](../Images/DebitNoteNew.png)
 
 2. Fill in the required header fields such as **Customer**, **Dates**, **Reference type**, and **Organization bank account**.
 
 3. Add items in the **Details** section by typing or scanning an **asset name**, **EAN**, or **serial number**.
-   - Matching items are displayed for selection.
+    - Matching items are displayed for selection.
 
-   ![Debit note details](../Images/DebitNoteNewDetails.png)
+    ![Debit note details](../Images/DebitNoteNewDetails.png)
 
 4. Edit quantities and values as needed, then click **Save** to confirm the detail.
 
-   For information about working with document details, see [**Document details**](../../../Common/Concepts/DocumentDetails.md).
+    For information about working with document details, see [**Document details**](../../../Common/Concepts/DocumentDetails.md).
 
 5. When ready, click **Publish** at the top of the page.  
    The document moves from **Draft** to **Committed** and becomes financially effective.
@@ -193,6 +195,7 @@ These fields are mandatory for cross-border EU transactions when the organizatio
 Only **Draft** debit notes can be edited.
 
 You can modify:
+
 - Header fields
 - Alternative currency
 - Transport

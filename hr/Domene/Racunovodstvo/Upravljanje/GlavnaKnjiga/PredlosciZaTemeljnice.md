@@ -67,8 +67,8 @@ Svaki predložak nudi pristup njegovim **stavkama**, gdje se definiraju pojedina
 2. Odaberite **Vrsta dokumenta**.
 3. Unesite:
 
-   * **Oznaku**
-   * **Ime**
+    * **Oznaku**
+    * **Ime**
 
 4. Kliknite **Dodaj** za spremanje predloška ili **Poništi** za odbacivanje unosa.
 
@@ -100,11 +100,11 @@ Popis stavki prikazuje sve retke definirane za odabrani predložak. Svaki redak 
 1. Kliknite **Dodaj novu pojedinost za predložak**.
 2. Unesite:
 
-   * **Oznaku**
-   * **Konto**
-   * **Smjer knjiženja**
-   * **Redoslijed**
-   * **Opis**
+    * **Oznaku**
+    * **Konto**
+    * **Smjer knjiženja**
+    * **Redoslijed**
+    * **Opis**
 
 3. Kliknite **Dodaj** za spremanje stavke ili **Poništi** za odbacivanje unosa.
 

@@ -20,8 +20,8 @@ The **Inter warehouse** page displays all transfer documents. You can search for
 
 - **Document dates**
 - **View**  
-  - *Drafts* — documents created but not yet published  
-  - *Committed* — published/confirmed transfers
+    - *Drafts* — documents created but not yet published  
+    - *Committed* — published/confirmed transfers
 - **Author**
 - **Source warehouse**
 - **Destination warehouse**
@@ -72,18 +72,18 @@ Click the [action button](../../../Common/UI/ActionButton.md) to create a new in
 
 1. Click **Add new**. Then select the **Source warehouse** and **Destination warehouse**.
 
-   ![InterWarehouseNew](../Images/InterWarehouseNew.png)
+    ![InterWarehouseNew](../Images/InterWarehouseNew.png)
 
 2. In the **Details** section, scan or type a **serial number**, **EAN**, or material **name**.  
-   - If only one match exists → details autofill immediately.  
-   - If multiple matches exist → a selection list appears:
+    - If only one match exists → details autofill immediately.  
+    - If multiple matches exist → a selection list appears:
 
-   ![InterWarehouseSearchResults](../Images/InterWarehouseSearchResults.png)
+    ![InterWarehouseSearchResults](../Images/InterWarehouseSearchResults.png)
 
 3. Select the correct item, and the system automatically fills all fields.
 4. Adjust **Destination location** or **Quantity** if needed.  
 
-   ![InterWarehouseDetails](../Images/InterWarehouseDetails.png)
+    ![InterWarehouseDetails](../Images/InterWarehouseDetails.png)
 
 5. Click **Save** to save the detail. You can add more items by repeating step 3.
 6. Click **Save** on the top-left corner to save the transfer document.

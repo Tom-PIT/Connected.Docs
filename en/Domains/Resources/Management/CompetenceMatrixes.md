@@ -50,7 +50,7 @@ To create a new competence matrix:
 3. Optionally provide a **Description**.
 4. (Optional) Select a **Parent** competence to place it in the hierarchy.
 
-   ![Select parent competence](../Images/CompetenceMatrixesNewParent.png)
+    ![Select parent competence](../Images/CompetenceMatrixesNewParent.png)
 
 5. Enable **Status** if the competence should be active.
 6. Enable **Time validity** if the competence expires after a certain date.
@@ -92,16 +92,17 @@ Assigned users are now considered competent for that area, optionally at specifi
 Competence matrices support **nested structures**, allowing you to model real-world skill groupings.
 
 Examples:
+
 - *Health & safety*  
-  - Workplace safety training  
-  - Emergency procedures
+    - Workplace safety training  
+    - Emergency procedures
 - *Machine operation*  
-  - CNC machine operation  
+    - CNC machine operation  
     - Basic  
     - Independent  
     - Advanced
 - *Forklift operation*  
-  - Certified operator
+    - Certified operator
 
 This structure helps organize competences clearly and makes them easier to manage at scale.
 
@@ -110,6 +111,7 @@ This structure helps organize competences clearly and makes them easier to manag
 Competence matrices and layers can be deleted from their edit views. Click a matrix or layer name on the list to access its details view, and then click the **Delete** button and confirm the action.
 
 Deleted competences:
+
 - Are removed from the hierarchy
 - Are no longer available for user assignment
 - Do not affect historical records

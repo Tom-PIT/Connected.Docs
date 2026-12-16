@@ -38,20 +38,21 @@ Determines how the production order will behave:
 - **Standard** — Creates a single production order for the total quantity.
 - **Parent** — Creates a parent (master) order that acts only as a container for subordinate orders. The parent order has **no operations** and is not executed. Child orders are created manually and can have different [process versions](../Management/Processes.md#versions) than the parent. To create a child order go to **Linked documents** →  **Create child production order**.
 
-   ![Production Order Create Child](../Images/ProductionOrderCreateChild.png "Parent Production Order Create Child")
+    ![Production Order Create Child](../Images/ProductionOrderCreateChild.png "Parent Production Order Create Child")
 
-   The **Process** section of a parent order lists its planned **Inputs**, **Human resources**, and **Non-human resources**.
+    The **Process** section of a parent order lists its planned **Inputs**, **Human resources**, and **Non-human resources**.
 
-   ![Parent order process](../Images/ProductionOrderParentProcess.png "Parent order process")
+    ![Parent order process](../Images/ProductionOrderParentProcess.png "Parent order process")
 
 - **Parent with partial productions** — Creates a parent order and automatically generates several subordinate production orders that each produce part of the total quantity.  
   Two fields appear:
-  - **Number of partial productions** — how many subordinate orders should be created  
-  - **Partial production quantity** — automatically calculated based on the total quantity
+    - **Number of partial productions** — how many subordinate orders should be created  
+    - **Partial production quantity** — automatically calculated based on the total quantity
 - **Partial productions** — Automatically generates several production orders that each produce part of the total quantity, without creating a parent order. The same two fields appear as with the previous mode.
 
 **Example:**  
 If total quantity = **6 pieces**  
+
 - 3 partial productions → each = **2 piece**  
 - 2 partial productions → each = **3 pieces**
 
@@ -60,6 +61,7 @@ If total quantity = **6 pieces**
 #### Dates
 
 Specify scheduling details for [planning](../../Planning/Views/Planning.md) purposes (optional):
+
 - **Deadline date** - the date by which production should be completed.
 - **Planned start date** - when production is scheduled to begin.
 - **Planned end date** - when production is scheduled to end, filled automatically based on the selected [process](../Management/Processes.md) and its timings.

@@ -7,6 +7,7 @@
 **Merske enote** določajo, kako se količine štejejo ali merijo (na primer: kos, kilogram, meter, liter). Zagotavljajo doslednost količin v dokumentih, zalogah in izračunih ter nadzorujejo zaokroževanje in oblikovanje vrednosti (npr. 2 kos, 1,75 kg, 3,000 m) v vseh domenah.
 
 Primeri:
+
 - Končni izdelki: stoli v kosih (kos), brez decimalnih mest
 - Surovine: barva v litrih z 2 decimalnima mestoma (npr. 1,25 L)
 - Komponente: kabel v metrih s 3 decimalnimi mesti (npr. 12,375 m)
@@ -30,6 +31,7 @@ Za odpiranje seznama pojdite v razdelek **Upravljanje / Merske enote** v nasledn
 Uporabniški vmesnik vsebuje seznam merskih enot. Če zapisi še ne obstajajo, je seznam prazen.
 
 Vsak zapis vključuje indikator stanja levo od imena:
+
 - **Modra** označuje, da je merska enota aktivna
 - **Siva** označuje, da je merska enota neaktivna
 

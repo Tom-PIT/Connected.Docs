@@ -55,5 +55,6 @@ Prikaz **Moj kalendar** obično se koristi za:
 Dopunjuje popis **Moji zadaci** jer pruža vremenski usmjerenu perspektivu dodijeljenog posla.
 
 Pojedinosti o strukturi zadatka, životnom ciklusu i evidentiranju rada potražite u:
+
 - **[Zadaci](../Dokumenti/Zadaci.md)** — pojedinosti o izvođenju i praćenju zadataka
 - **[Upravljanje projektima](../Upravljanje/UpravljanjeProjektima.md)** — postavljanje i konfiguracija projekata

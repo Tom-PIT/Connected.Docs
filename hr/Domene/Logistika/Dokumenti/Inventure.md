@@ -70,7 +70,7 @@ Kliknite dokument za pregled njegovih pojedinosti.
 
 2. Odaberite **Skladište** i **Lokaciju**. Sustav automatski učitava sve materijale evidentirane na odabranoj lokaciji.
 
-   ![Nova inventura](../Images/InventoryNewHR.png "Nova inventura")
+    ![Nova inventura](../Images/InventoryNewHR.png "Nova inventura")
 
 3. U odjeljku **Sažetak** prikazano je trenutno stanje inventure:
 
@@ -80,11 +80,11 @@ Kliknite dokument za pregled njegovih pojedinosti.
 
 4. U odjeljku **Stavke** provjerite svaki materijal i ažurirajte vrijednost u stupcu **Stvarno** tako da odgovara stvarnom stanju na lokaciji.
 
-   Stupac **Knjigovodstveno** služi samo za pregled i nije ga moguće uređivati. Tijekom unosa vrijednosti podaci u odjeljku **Sažetak** automatski se ažuriraju.
+    Stupac **Knjigovodstveno** služi samo za pregled i nije ga moguće uređivati. Tijekom unosa vrijednosti podaci u odjeljku **Sažetak** automatski se ažuriraju.
 
-   ![Uređivanje inventure](../Images/InventoryEditsHR.png "Uređivanje inventure")
+    ![Uređivanje inventure](../Images/InventoryEditsHR.png "Uređivanje inventure")
 
-   Za više informacija o radu sa stavkama pogledajte [**Stavke dokumenta**](../../../Zajednicko/Koncepti/Stavke.md).
+    Za više informacija o radu sa stavkama pogledajte [**Stavke dokumenta**](../../../Zajednicko/Koncepti/Stavke.md).
 
 5. Nakon što su svi materijali pregledani i unesene stvarne količine, kartica **Neraspoređeno** postaje zelena i prikazuje vrijednost **0**.
 

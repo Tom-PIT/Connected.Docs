@@ -20,8 +20,8 @@ The **Writeoffs** page shows all writeoff documents. You can search for a specif
 
 - **Document dates**
 - **View**  
-  - *Drafts* — documents created but not yet published  
-  - *Committed* — completed writeoffs
+    - *Drafts* — documents created but not yet published  
+    - *Committed* — completed writeoffs
 - **Author**
 - **Warehouse**
 
@@ -67,13 +67,13 @@ You can open any document to review its details.
 
 1. Click [action button](../../../Common/UI/ActionButton.md) to create a new writeoff document.
 
-   ![WriteoffsNew](../Images/WriteoffsNew.png)
+    ![WriteoffsNew](../Images/WriteoffsNew.png)
 
 2. Select the **Warehouse** and optionally enter a **Reason**.
 
 3. In the **Details** section, scan or type a **serial number**, **EAN**, or **material name**.
-   - If only one match exists → the system autofills the details.
-   - If multiple matches exist → a selection list appears:
+    - If only one match exists → the system autofills the details.
+    - If multiple matches exist → a selection list appears:
    
      ![WriteoffsDetailsSearch](../Images/WriteoffsDetailsSearch.png)
 
@@ -81,9 +81,9 @@ You can open any document to review its details.
 
 5. Adjust the **Quantity (pc)** to specify the number of damaged/missing pieces. The default value in the field is the total number available.
 
-   ![WriteoffsDetails](../Images/WriteoffsDetails.png)
+    ![WriteoffsDetails](../Images/WriteoffsDetails.png)
 
-   For information about working with document details, see [**Document details**](../../../Common/Concepts/DocumentDetails.md).
+    For information about working with document details, see [**Document details**](../../../Common/Concepts/DocumentDetails.md).
 
 6. Click **Save** to save the detail. Add more items starting from step 3 if needed.
 

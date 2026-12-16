@@ -20,6 +20,7 @@ Popis prikazuje sve definirane troškove s njihovom zadanom neto jediničnom cij
 ![Popis troškova](../Images/ExpensesListHR.png "Popis troškova")
 
 Svaki zapis ima indikator statusa lijevo od naziva:  
+
 - **zelena** boja označava da je trošak **omogućen**  
 - **siva** boja označava da je trošak **onemogućen**
 
@@ -112,6 +113,7 @@ U dijaloškom okviru odaberite **Proces**, **Verziju** i **Operaciju**, a zatim 
 U ovom odjeljku trošak se dodjeljuje odgovarajućem kontu glavne knjige. Pogledajte [**Kontni plan**](../../Racunovodstvo/Upravljanje/GlavnaKnjiga/KontniPlan.md).
 
 Mogućnosti u ovom odjeljku određuju kako se trošak obrađuje u financijskim knjiženjima i izvještavanju. To su:
+
 - **Odbij porez**
 - **Samooporezivanje**
 - **Dodaj za financijsko zalihu** (izostavlja trošak iz financijske vrijednosti zalihe)

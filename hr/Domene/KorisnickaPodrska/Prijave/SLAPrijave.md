@@ -49,8 +49,8 @@ Lijevi panel nudi filtere za sužavanje popisa:
 
 - **Područje** – ograničava rezultate na određeno područje
 - **Pogled**
-  - Aktivacija
-  - Rješavanje
+    - Aktivacija
+    - Rješavanje
 - **Pretraživanje** – pretraživanje po broju prijave ili predmetu
 
 ## Pristup prijavi

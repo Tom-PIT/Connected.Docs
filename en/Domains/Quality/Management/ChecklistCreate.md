@@ -53,13 +53,13 @@ To add a check point:
 
 1. Click the [action button](../../../Common/UI/ActionButton.md).
 2. Enter the basic information:
-   - **Name**
-   - **Description** (optional)
-   - **Ordinal**
-   - **Category** (optional)
-   - **Optional**
-   - **Type**
-   - **Instructions** (optional)
+    - **Name**
+    - **Description** (optional)
+    - **Ordinal**
+    - **Category** (optional)
+    - **Optional**
+    - **Type**
+    - **Instructions** (optional)
 3. Click **Add**.
 
 > [!NOTE]
@@ -138,9 +138,9 @@ When creating the check point:
 * **Selection type**: *Single*
 * **Values**:
 
-  * *Accept* - *Valid*
-  * *Rework* - *Not valid*
-  * *Reject* - *Not valid*
+    * *Accept* - *Valid*
+    * *Rework* - *Not valid*
+    * *Reject* - *Not valid*
 
 This ensures that only valid options will confirm the check point.
 

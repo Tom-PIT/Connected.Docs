@@ -14,6 +14,7 @@ This guide shows the **essential steps** to perform production using the Executi
 ## 1. Select your production order
 
 When you open **Execution**: 
+
 - Make sure the correct organizational unit is selected.
 - Select the production order and operation you will work on.  
 
@@ -40,8 +41,8 @@ Pressing **Produce** will **automatically start the operation**, even if you don
 1. Enter the number of items you produced (for example, **1**).  
 2. Press **Produce**.  
 3. The system updates:  
-   - Produced quantity  
-   - Remaining quantity  
+    - Produced quantity  
+    - Remaining quantity  
 
 ![Execution Step1](Images/ExecutionStep1V2.png)
 
@@ -57,7 +58,7 @@ Repeat whenever more items are completed.
 
 1. Follow the steps shown on screen.  
    
-   ![Quality checklist](Images/ExecutionStep1ChecklistV2.png "Quality checklist")
+    ![Quality checklist](Images/ExecutionStep1ChecklistV2.png "Quality checklist")
 
 2. Complete each step. When you’re done, tap **Finish**.  
 3. If you need to do a checklist again:
@@ -110,6 +111,7 @@ Tap **Start** → work → tap **Stop**.
 
 ### Manual:
 Open **Effort**, then enter:  
+
 - Date  
 - Start/end time or duration  
 - Notes (optional)  

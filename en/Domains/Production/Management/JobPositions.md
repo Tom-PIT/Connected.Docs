@@ -20,6 +20,7 @@ The list displays all recorded job positions, showing their **name** and **code*
 ![Job positions list](../Images/JobPositionsList.png)
 
 Each record includes a status indicator to the left of its name:
+
 - **Blue** indicates the position is active  
 - **Gray** indicates the position is inactive  
 

@@ -8,6 +8,7 @@
 The **Production KPIs** page provides analytical insights into production performance and equipment efficiency.
 
 KPIs help monitor:
+
 - production quality
 - equipment availability
 - downtime
@@ -29,13 +30,14 @@ To access this page, go to **Production / Analytics / Production KPIs** in the [
 ## Equipment requirements
 
 To collect production KPI data:
+
 - non-human resources must contain the ```equipment``` tag
 
-  ![Equipment tag](../Images/ProductionKPIsEquipmentTag.png)
+    ![Equipment tag](../Images/ProductionKPIsEquipmentTag.png)
 
 - the specific equipment must be assigned to production operations
 
-  ![Operation equipment](../Images/ProductionKPIsOperationEquipment.png)
+    ![Operation equipment](../Images/ProductionKPIsOperationEquipment.png)
 
 ## Filters
 
@@ -61,6 +63,7 @@ Select which production indicator to analyze.
 
 ### Entity key
 Defines what type of asset the KPI is measured for:
+
 - **Equipment**
 - **Organization unit**
 
@@ -69,6 +72,7 @@ Select the specific equipment or organizational unit, based on the entity key.
 
 ### Time frame
 Defines the reporting granularity, for example:
+
 - **Quarter hour**
 - **Hour**
 - **Day**
@@ -94,6 +98,7 @@ Select the date and time range for which KPI data should be displayed.
 ## KPI results
 
 The KPI results are displayed at the top of the page and include:
+
 - **AVG** – The average value of the selected KPI over the chosen period  
 - **SUM** – The total value of the selected KPI over the chosen period  
 - A **bar or line chart** showing the KPI trend across the selected time frame  
@@ -107,6 +112,7 @@ The KPI results are displayed at the top of the page and include:
 > The **SUM** value is the total of the values shown in the chart for the selected KPI.
 
 Depending on the selected KPI, additional details may appear below the graph:
+
 - For **downtime KPIs**, downtime reasons and durations  
 - For **production KPIs**, compliant and incompliant quantities  
 - For **equipment KPIs**, daily or hourly performance indicators  

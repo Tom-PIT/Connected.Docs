@@ -6,6 +6,7 @@
 # Izdajnice
 
 Dokument **Izdajnica** se uporablja za evidentiranje blaga, ki zapušča skladišče, na primer ob dobavi kupcu. Ko končni izdelki, materiali ali pakirani artikli zapustijo skladišče v okviru prodajne ali interne izdaje, izdajnica zajame vse relevantne podatke. Primeri vključujejo:
+
 - izdajo **pohištva kupcu**
 - **dobavo rezervnih delov**
 - **izdajo pakiranega blaga** v okviru prodajnega naročila
@@ -23,8 +24,8 @@ Stran **Izdajnice** prikazuje vse izdajnike dokumente. Dokument lahko poiščete
 
 - **Datumi dokumentov**
 - **Pogled:**  
-  - *Osnutki* — dokumenti, ki še niso objavljeni  
-  - *Potrjeni* — dokončni in zaklenjeni dokumenti
+    - *Osnutki* — dokumenti, ki še niso objavljeni  
+    - *Potrjeni* — dokončni in zaklenjeni dokumenti
 - **Avtor**
 - **Skladišče**
 
@@ -71,18 +72,18 @@ S klikom na dokument odprete njegov podroben pregled.
 
 1. Kliknite [akcijski gumb](../../../Skupno/UI/AkcijskiGumb.md) za ustvarjanje osnutka dokumenta, nato izberite **Skladišče** in **Kupca**.
 
-   ![Nova izdajna](../Images/IssueNewSL.png "Nova izdajna")
+    ![Nova izdajna](../Images/IssueNewSL.png "Nova izdajna")
 
 2. V razdelek postavk vnesite ali skenirajte **serijsko številko**, **EAN šifro** ali **ime materiala**.  
-   - Sistem prikaže **vse ujemajoče materiale in serijske številke**.
+    - Sistem prikaže **vse ujemajoče materiale in serijske številke**.
 3. Iz seznama rezultatov izberite ustrezno postavko.
 4. Sistem samodejno izpolni vse znane podatke (material, serijska številka, lokacija, rok uporabe).  
 
-   ![Podrobnosti izdajnice](../Images/IssueNewDetailsSL.png "Podrobnosti izdajnice")
+    ![Podrobnosti izdajnice](../Images/IssueNewDetailsSL.png "Podrobnosti izdajnice")
 
 5. Vnesite **količino**, ki jo želite izdati — to je edino polje, ki ga lahko ročno urejate.  
 
-   Za informacije o delu s postavkami dokumenta glejte [**Postavke dokumenta**](../../../Skupno/Koncepti/PostavkeDokumenta.md).
+    Za informacije o delu s postavkami dokumenta glejte [**Postavke dokumenta**](../../../Skupno/Koncepti/PostavkeDokumenta.md).
 
 6. Kliknite **Shrani**, da dodate postavko v dokument. Po potrebi dodajte nove postavke (ponovite korak 2).
 7. Kliknite **Objavi**, da dokument dokončno potrdite.

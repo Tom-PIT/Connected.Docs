@@ -30,8 +30,8 @@ Na voljo so naslednji filtri:
 
 - **Datum temeljnice**
 - **Pogled**
-  - *Osnutek*
-  - *Objavljeno*
+    - *Osnutek*
+    - *Objavljeno*
 - **Tip dokumenta**
 
 Povzetni indikatorji na vrhu seznama prikazujejo:

@@ -20,6 +20,7 @@ The list view displays all configured directory tags.
 ![DirectoryTagsList](../Images/DirectoryTagsList.png)
 
 Each row shows:
+
 - **Tag** – tag name used to classify Knowledge [articles](Articles.md)
 
 You can use the **Search** bar to quickly filter tags by name.

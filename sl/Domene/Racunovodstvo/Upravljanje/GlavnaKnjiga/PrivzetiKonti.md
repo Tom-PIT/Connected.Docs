@@ -54,10 +54,10 @@ Za ustvarjanje novega privzetega konta:
 
 1. Kliknite [akcijski gumb](../../../../Skupno/UI/AkcijskiGumb.md)
 2. Vnesite:
-   - **Šifro**
-   - **Ime**
-   - **Smer knjiženja**
-   - **Konto**
+    - **Šifro**
+    - **Ime**
+    - **Smer knjiženja**
+    - **Konto**
 3. Kliknite **Dodaj** za shranjevanje ali **Prekliči** za preklic
 
 ![Privzeti konti – novo](../../Images/AccountDefaultsNewSL.png "Privzeti konti – novo")

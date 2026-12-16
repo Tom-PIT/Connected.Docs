@@ -27,6 +27,7 @@ Na vrhu je na voljo iskalno polje za hitro iskanje določenih materialov.
 ![Seznam zaloge](../Images/StockSL.png "Seznam zaloge")
 
 Vsaka vrstica prikazuje:
+
 - **šifro in ime materiala**
 - **količino**
 - **oznako vrste materiala**
@@ -67,14 +68,15 @@ S klikom na **ime materiala** se odpre podroben razčlenjen prikaz, kje je mater
 ![Pogled zaloge po materialu](../Images/StockByMaterialSL.png "Pogled zaloge po materialu")
 
 Ta pogled vključuje:
+
 - **skupno zalogo**
 - **rezervirano zalogo**
 - **Na voljo zalogo**
 - **vizualno lestvico**, ki prikazuje zalogo glede na min/max meje  
 - **razčlenitev po skladiščnih mestih**, vključno z:
-  - skladiščem in lokacijo  
-  - serijskimi številkami (če obstajajo)  
-  - količinami  
+    - skladiščem in lokacijo  
+    - serijskimi številkami (če obstajajo)  
+    - količinami  
 - razdelek **Histogram**, ki prikazuje spremembe zaloge skozi izbrana časovna obdobja
 
 Na voljo je tudi iskalno polje za filtriranje znotraj izbranega materiala.
@@ -84,6 +86,7 @@ Na voljo je tudi iskalno polje za filtriranje znotraj izbranega materiala.
 Zaslon **Pogled zaloge po lokacijah** prikazuje vse materiale, shranjene na določeni **[skladiščni lokaciji](../Upravljanje/Lokacije.md)**, skupaj z njihovimi skupnimi, rezerviranimi in razpoložljivimi količinami. Uporaben je, kadar želite preveriti, kaj je fizično shranjeno na določenem regalu, polici ali skladiščnem območju.
 
 Do tega pogleda lahko dostopate na dva načina:
+
 - prek **Logistika / Pregledi / Pogled zaloge po lokacijah**
 - s klikom na **ime lokacije** v drugih pogledih zaloge (npr. v pogledu zaloge po materialu)
 
@@ -99,6 +102,7 @@ Material ima lahko več **serijskih številk**, ki predstavljajo različne serij
 ![Pogled zaloge po serijski številki](../Images/StockBySerialNumberSL.png "Pogled zaloge po serijski številki")
 
 Ta pogled prikazuje:
+
 - **material in serijsko številko** – konkretno enoto, ki jo pregledujete  
 - **Graf zaloge** – vizualni prikaz skupne in razpoložljive količine  
 - **Dodelitve** – seznam vseh lokacij, kjer je ta serijska številka prisotna, skupaj s količinami  

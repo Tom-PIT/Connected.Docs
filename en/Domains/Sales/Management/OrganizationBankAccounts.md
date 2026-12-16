@@ -19,6 +19,7 @@ To access Organization bank accounts, go to **Sales / Management / Organization 
 ### Bank accounts list
 
 The screen shows the list of bank accounts. Use the left panel to filter bank accounts:
+
 - **Enabled**
 - **Disabled**
 
@@ -43,6 +44,7 @@ Click on an IBAN number to edit an specific bank account.
 Click the [Action Button](../../../Common/UI/ActionButton.md) to add a new bank account.
 
 Enter the required information:
+
 - **Bank**
 - **IBAN**
 - **Active** (optional)

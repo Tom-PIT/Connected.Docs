@@ -57,28 +57,28 @@ Filtri s lijeve strane omogućuju filtriranje prema:
 
 1. Kliknite [akcijski gumb](../../../Zajednicko/UI/AkcijskiGumb.md) kako biste izradili novu opomenu u statusu **Nacrt**.
 
-   ![Nova opomena](../Images/OverdueRemindersNewHR.png)
+    ![Nova opomena](../Images/OverdueRemindersNewHR.png)
 
 2. Ispunite polja:
 
-   - **Kupac**
-   - **Datum dokumenta**
-   - **Trošak opomene** (opcionalno)
+    - **Kupac**
+    - **Datum dokumenta**
+    - **Trošak opomene** (opcionalno)
 
 3. Dodajte stavke u odjeljak **Stavke**:
 
-   - Kliknite **Dodaj stavku**.
-   - Odaberite dospjeli **[Izlazni račun](IzlazniRacuni.md)**.
-   - Sustav automatski učitava **nepodmireni iznos** i primjenjuje **trošak opomene**.
-   - Po potrebi ručno unesite **kamate**.
+    - Kliknite **Dodaj stavku**.
+    - Odaberite dospjeli **[Izlazni račun](IzlazniRacuni.md)**.
+    - Sustav automatski učitava **nepodmireni iznos** i primjenjuje **trošak opomene**.
+    - Po potrebi ručno unesite **kamate**.
 
-   ![Dodavanje stavke](../Images/OverdueRemindersAddDetailHR.png)
+    ![Dodavanje stavke](../Images/OverdueRemindersAddDetailHR.png)
 
-   Za više informacija pogledajte **[Stavke dokumenta](../../../Zajednicko/Koncepti/Stavke.md)**.
+    Za više informacija pogledajte **[Stavke dokumenta](../../../Zajednicko/Koncepti/Stavke.md)**.
 
 4. Kliknite **Spremi** kako biste potvrdili dodanu stavku. Ponovite prethodni korak za dodavanje dodatnih stavki.
 
-   ![Spremljene stavke](../Images/OverdueRemindersNewDetailsSavedHR.png)
+    ![Spremljene stavke](../Images/OverdueRemindersNewDetailsSavedHR.png)
 
 5. Kada je dokument spreman, kliknite **Objavi** na vrhu stranice.
 

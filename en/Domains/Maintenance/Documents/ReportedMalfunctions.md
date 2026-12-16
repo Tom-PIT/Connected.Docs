@@ -28,8 +28,8 @@ Clicking a card filters the list accordingly.
 ### Available filters
 
 - **View**
-  - **New** — Newly reported malfunctions
-  - **Pending** — Malfunctions under review or awaiting action
+    - **New** — Newly reported malfunctions
+    - **Pending** — Malfunctions under review or awaiting action
 - **Priority** — Filter malfunctions by priority
 
 The search bar allows filtering by malfunction code or equipment name.

@@ -28,11 +28,11 @@ Dostupni filteri:
 
 - **Vrijeme posjete**
 - **Status posjete**
-  - Svi
-  - Najavljeni
-  - Na lokaciji
-  - Dovršeni
-  - Otkazani
+    - Svi
+    - Najavljeni
+    - Na lokaciji
+    - Dovršeni
+    - Otkazani
 - **Sektor**
 
 Svaki redak prikazuje posjetitelja, poduzeće, posjećene lokacije i datum i vrijeme posjete.
@@ -136,6 +136,7 @@ Posjeta se premješta u stanje **Otkazani** i tako se prikazuje na popisu.
 Posjete se mogu obrisati ako su stvorene greškom ili više nisu potrebne.
 
 Za brisanje posjete:
+
 1. Otvorite zapis o posjeti.
 2. Kliknite **Izbriši** i potvrdite radnju.
 

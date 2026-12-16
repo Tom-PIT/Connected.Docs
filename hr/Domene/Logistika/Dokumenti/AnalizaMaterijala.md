@@ -25,25 +25,25 @@ Popis prikazuje sve dokumente analize materijala koji su automatski kreirani pri
 
 1. Kliknite dokument na popisu nacrta kako biste ga otvorili.
 
-   ![Analiza materijala](../Images/MaterialAnalysisEditHR.png)
+    ![Analiza materijala](../Images/MaterialAnalysisEditHR.png)
 
 2. Kliknite materijal koji želite analizirati ako dokument sadrži više materijala.
 
-   ![Odabir materijala](../Images/MaterialAnalysisEditMaterialHR.png)
+    ![Odabir materijala](../Images/MaterialAnalysisEditMaterialHR.png)
 
 3. Označite potvrdni okvir ako je materijal uspješno prošao analizu, a zatim kliknite **Spremi**.
 
-   Status analize mijenja se u **Uspješno**, a materijal je na popisu označen zelenom bojom.
+    Status analize mijenja se u **Uspješno**, a materijal je na popisu označen zelenom bojom.
 
-   ![Potvrda analize](../Images/MaterialAnalysisEditMaterialCheckHR.png)
+    ![Potvrda analize](../Images/MaterialAnalysisEditMaterialCheckHR.png)
 
-   - Ako materijal nije prošao analizu, ostavite potvrdni okvir neoznačen i kliknite **Spremi**. Status analize mijenja se u **Neuspješno**, a materijal je na popisu označen crvenom bojom. Nakon objave dokumenta prikazuje se kao neuspješan na popisu obrađenih dokumenata.
+    - Ako materijal nije prošao analizu, ostavite potvrdni okvir neoznačen i kliknite **Spremi**. Status analize mijenja se u **Neuspješno**, a materijal je na popisu označen crvenom bojom. Nakon objave dokumenta prikazuje se kao neuspješan na popisu obrađenih dokumenata.
 
      ![Neuspješna analiza materijala](../Images/MaterialAnalysisEditFailedHR.png)
 
 4. Nakon što su završene sve potrebne analize, kliknite **Objavi** kako biste dovršili dokument analize materijala. Dokument se premješta na popis obrađenih dokumenata.
 
-   ![Popis obrađenih analiza materijala](../Images/MaterialAnalysisListCommitedHR.png)
+    ![Popis obrađenih analiza materijala](../Images/MaterialAnalysisListCommitedHR.png)
 
 ## Analiza s kontrolnom listom
 

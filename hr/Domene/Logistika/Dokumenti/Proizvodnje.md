@@ -17,8 +17,8 @@ Stranica **Proizvodnje** prikazuje sve dokumente proizvodnje stvorene tijekom iz
 
 - **Datumima dokumenata**
 - **Prikazu**
-  - **Nacrt** — proizvodnja je još u tijeku
-  - **Obrađeno** — završeni dokument proizvodnje
+    - **Nacrt** — proizvodnja je još u tijeku
+    - **Obrađeno** — završeni dokument proizvodnje
 - **Skladištu**
 
 ![Productions list](../Images/ProductionsListHR.png)

@@ -68,37 +68,37 @@ Kliknite dokument kako biste otvorili njegove pojedinosti.
 
 1. Kliknite [akcijski gumb](../../../Zajednicko/UI/AkcijskiGumb.md) za izradu novog dokumenta posudbe te odaberite **Skladište** i **Kontakt**.
 
-   ![New loan](../Images/LoansNewHR.png)
+    ![New loan](../Images/LoansNewHR.png)
 
 2. U odjeljku **Stavke** skenirajte ili upišite **serijski broj**, **EAN** ili **naziv materijala**.
 
-   Sustav prikazuje:
+    Sustav prikazuje:
 
-   - točna podudaranja
-   - sve materijale koji odgovaraju unesenom pojmu
-   - ako postoji više podudaranja, prikazuje se popis za odabir
+    - točna podudaranja
+    - sve materijale koji odgovaraju unesenom pojmu
+    - ako postoji više podudaranja, prikazuje se popis za odabir
 
-   ![Multiple matches](../Images/LoansNewDetailsSearchHR.png)
+    ![Multiple matches](../Images/LoansNewDetailsSearchHR.png)
 
 3. Odaberite odgovarajući materijal.
 
-   Sustav automatski popunjava poznate podatke (materijal, serijski broj i skladišnu lokaciju).
+    Sustav automatski popunjava poznate podatke (materijal, serijski broj i skladišnu lokaciju).
 
 4. Unesite **Količinu** koju želite posuditi.
 
-   Količina se unosi u prozoru **Uredi stavku**.
+    Količina se unosi u prozoru **Uredi stavku**.
 
-   ![Loan detail](../Images/LoansNewDetailsHR.png)
+    ![Loan detail](../Images/LoansNewDetailsHR.png)
 
-   Više informacija o radu sa stavkama dokumenta potražite u dokumentu [**Stavke dokumenta**](../../../Zajednicko/Koncepti/Stavke.md).
+    Više informacija o radu sa stavkama dokumenta potražite u dokumentu [**Stavke dokumenta**](../../../Zajednicko/Koncepti/Stavke.md).
 
 5. Kliknite **Spremi** za spremanje stavke.
 
-   Po potrebi ponovite postupak za dodavanje dodatnih stavki.
+    Po potrebi ponovite postupak za dodavanje dodatnih stavki.
 
 6. Kliknite **Objavi** za dovršetak dokumenta.
 
-   Nakon objave dokument prelazi u status **Obrađen** i prikazuje se u prikazu *Obrađeni*.
+    Nakon objave dokument prelazi u status **Obrađen** i prikazuje se u prikazu *Obrađeni*.
 
 Nakon objave svi materijali u posudbi postaju **rezervirani** i nisu dostupni za druge procese.
 

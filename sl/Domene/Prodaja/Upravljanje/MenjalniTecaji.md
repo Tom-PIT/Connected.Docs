@@ -8,6 +8,7 @@
 Šifrant **Menjalni tečaji** določa menjalne tečaje, ki se uporabljajo po celotnem sistemu pri delu z dokumenti v različnih valutah. Ti tečaji se primarno uporabljajo v področju **Prodaja** za pretvorbo zneskov med **osnovno valuto** in **ciljno valuto** na določen datum.
 
 Menjalni tečaji sistemu omogočajo:
+
 - Pretvorbo denarnih vrednosti med valutami
 - Dosledne finančne izračune v prodajnih dokumentih
 - Uporabo datumskih menjalnih tečajev za natančno poročanje in fakturiranje
@@ -30,11 +31,13 @@ Seznam prikazuje vse definirane menjalne tečaje glede na izbrane filtre.
 ![Seznam menjalnih tečajev](../Images/ExchangeRatesListSL.png "Seznam menjalnih tečajev")
 
 Razpoložljivi filtri na levi strani:
+
 - **Datum** — Filtriranje menjalnih tečajev po datumu  
 - **Iz valute** — Filtriranje po osnovni valuti  
 - **V valuto** — Filtriranje po ciljni valuti  
 
 Vsaka vrstica prikazuje:
+
 - Valutni par (Iz → V)
 - Vrednost menjalnega tečaja
 
@@ -53,7 +56,7 @@ Vsaka vrstica prikazuje:
 
 1. Kliknite [akcijski gumb](../../../Skupno/UI/AkcijskiGumb.md) v spodnjem desnem kotu zaslona za ustvarjanje novega zapisa.
 
-   ![Nov menjalni tečaj](../Images/ExchangeRatesNewSL.png "Ustvarjanje novega menjalnega tečaja")
+    ![Nov menjalni tečaj](../Images/ExchangeRatesNewSL.png "Ustvarjanje novega menjalnega tečaja")
 
 2. Izberite **Iz valute** (osnovna valuta).
 3. Izberite **V valuto** (ciljna valuta).

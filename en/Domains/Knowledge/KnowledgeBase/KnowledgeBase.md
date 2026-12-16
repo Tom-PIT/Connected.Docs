@@ -63,6 +63,7 @@ The directory view includes:
 - **Popular topics** – quick access to articles grouped by tag
 
 In the directory view, the menu provides options to: 
+
 - Edit tags and 
 - Edit the directory.
 

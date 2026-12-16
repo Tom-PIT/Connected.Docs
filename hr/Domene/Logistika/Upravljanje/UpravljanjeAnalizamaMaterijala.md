@@ -36,7 +36,7 @@ Status zapisa prikazan je bojom s lijeve strane:
 
 1. Kliknite [akcijski gumb](../../../Zajednicko/UI/AkcijskiGumb.md).
 
-   ![Nova analiza materijala](../Images/MaterialAnalysisManagementNewHR.png)
+    ![Nova analiza materijala](../Images/MaterialAnalysisManagementNewHR.png)
 
 2. Ispunite podatke:
     - Odaberite **Tip** materijala.
