@@ -13169,21 +13169,27 @@
 <p><img alt="Resource work hours &amp; counters list" src="../../Images/ResourceWorkHoursCountersList.png" title="Resource work hours &amp; counters list" /></p>
 <h2 id="overview">Overview<a class="headerlink" href="#overview" title="Permanent link">&para;</a></h2>
 <p>Each row represents a <strong>counter</strong> associated with a specific piece of equipment and a specific <a href="../../../../Common/Management/MeasureUnits/">measure unit</a>.</p>
-<p>The list shows:
-- <strong>Equipment</strong> – The resource being tracked
-- <strong>Last updated</strong> – Date and time of the last value change
-- <strong>Value</strong> – Current counter value</p>
-<p>Filters on the left allow narrowing the list by:
-- <strong>Measure unit</strong>
-- <strong>Resource categories</strong></p>
+<p>The list shows:</p>
+<ul>
+<li><strong>Equipment</strong> – The resource being tracked</li>
+<li><strong>Last updated</strong> – Date and time of the last value change</li>
+<li><strong>Value</strong> – Current counter value</li>
+</ul>
+<p>Filters on the left allow narrowing the list by:</p>
+<ul>
+<li><strong>Measure unit</strong></li>
+<li><strong>Resource categories</strong></li>
+</ul>
 <p>The search field can be used to locate equipment by name.</p>
 <h2 id="add-a-resource-counter">Add a resource counter<a class="headerlink" href="#add-a-resource-counter" title="Permanent link">&para;</a></h2>
 <p>Click the <a href="../../../../Common/UI/ActionButton/">action button</a> to create a new counter.</p>
 <p><img alt="Add resource counter" src="../../Images/ResourceWorkHoursCountersNew.png" title="Add resource counter" /></p>
-<p>Provide:
-- <strong>Measure unit</strong> – Unit used for the counter (for example <em>Piece</em>, <em>Hour</em>, <em>Liter</em>)
-- <strong>Equipment</strong> – Equipment for which the counter is tracked
-- <strong>Value</strong> – Initial counter value</p>
+<p>Provide:</p>
+<ul>
+<li><strong>Measure unit</strong> – Unit used for the counter (for example <em>Piece</em>, <em>Hour</em>, <em>Liter</em>)</li>
+<li><strong>Equipment</strong> – Equipment for which the counter is tracked</li>
+<li><strong>Value</strong> – Initial counter value</li>
+</ul>
 <p>Click <strong>Add</strong> to create the counter.</p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
@@ -13191,40 +13197,46 @@
 </div>
 <h2 id="edit-counter-values">Edit counter values<a class="headerlink" href="#edit-counter-values" title="Permanent link">&para;</a></h2>
 <p>Counter values can be updated directly from the list.</p>
-<p>To edit a value:
-1. Click on the <strong>number in the Value column</strong>
-2. Enter the new value
-3. Confirm the change</p>
+<p>To edit a value:</p>
+<ol>
+<li>Click on the <strong>number in the Value column</strong></li>
+<li>Enter the new value</li>
+<li>Confirm the change</li>
+</ol>
 <p><img alt="Editing counter value" src="../../Images/ResourceWorkHoursCountersListEdit.png" title="Editing a resource counter value" /></p>
 <p>The <strong>Last updated</strong> timestamp is automatically refreshed when the value changes.</p>
 <h2 id="usage-in-maintenance-scheduling">Usage in maintenance scheduling<a class="headerlink" href="#usage-in-maintenance-scheduling" title="Permanent link">&para;</a></h2>
 <p>Counters are typically used together with <strong>count-based maintenance schedules</strong>.</p>
-<p>When a maintenance order is configured with:
-- <strong>Schedule type</strong> = Count<br />
-- <strong>Execution pattern</strong> = Based on a measure unit and value  </p>
+<p>When a maintenance order is configured with:</p>
+<ul>
+<li><strong>Schedule type</strong> = Count  </li>
+<li><strong>Execution pattern</strong> = Based on a measure unit and value  </li>
+</ul>
 <p>The system compares the <strong>current counter value</strong> with the defined schedule interval to determine when a new maintenance order should be generated.</p>
 <h3 id="example-count-based-maintenance">Example – Count-based maintenance<a class="headerlink" href="#example-count-based-maintenance" title="Permanent link">&para;</a></h3>
 <p>The following example illustrates how resource counters are used to trigger maintenance orders.</p>
 <ol>
-<li>A counter is defined for an equipment:</li>
+<li>
+<p>A counter is defined for an equipment:</p>
+<ul>
 <li><strong>Equipment</strong>: Spray booth</li>
 <li><strong>Measure unit</strong>: Piece</li>
-<li>
-<p><strong>Value</strong>: 643</p>
+<li><strong>Value</strong>: 643</li>
+</ul>
 </li>
 <li>
 <p>A maintenance order is created with a <strong>count-based schedule</strong>:</p>
-</li>
+<ul>
 <li><strong>Schedule type</strong>: Count</li>
-<li>
-<p><strong>Every</strong>: 200 pieces</p>
+<li><strong>Every</strong>: 200 pieces</li>
+</ul>
 </li>
 <li>
 <p>The system evaluates the counter value against the schedule:</p>
-</li>
+<ul>
 <li>Maintenance thresholds occur at: 200, 400, 600, 800 pieces</li>
-<li>
-<p>The current value (643) is above 600, so the next maintenance is expected at 800 pieces</p>
+<li>The current value (643) is above 600, so the next maintenance is expected at 800 pieces</li>
+</ul>
 </li>
 <li>
 <p>When the counter value is updated to <strong>800 or higher</strong>, the system automatically generates a new maintenance order.</p>
@@ -13251,7 +13263,7 @@
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="November 18, 2026 08:19:42 UTC">November 18, 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 16, 2026 12:48:10 UTC">December 16, 2026</span>
   </span>
 
     

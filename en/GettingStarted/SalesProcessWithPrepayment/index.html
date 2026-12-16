@@ -13229,25 +13229,31 @@
 <li>Use the <a href="../../Common/UI/ActionButton/">action button</a> to create a draft <a href="../../Domains/Sales/Documents/Offers/">offer</a>.</li>
 <li>Fill <strong>Customer</strong>, <strong>Expiration date</strong>, and add items in the <strong>Details</strong> section.</li>
 <li>Fill any optional fields as needed.</li>
-<li>Click <strong>Publish</strong> to confirm the document.</li>
-</ol>
+<li>
+<p>Click <strong>Publish</strong> to confirm the document.</p>
 <p><img alt="Publish offer" src="../Images/OfferDraft.png" title="Publish offer" /></p>
+</li>
+</ol>
 <!-- app_route: /sales/documents/proforma-invoices -->
 <!-- app_label: Proforma invoices -->
 
 <h3 id="2-create-a-proforma-invoice">2. Create a proforma invoice<a class="headerlink" href="#2-create-a-proforma-invoice" title="Permanent link">&para;</a></h3>
 <p>Turn the agreed offer into a proforma to request an advance and share payment details.</p>
 <ol>
-<li>From the committed offer, use <strong>Linked documents → <a href="../../Domains/Sales/Documents/ProformaInvoices/"><strong>+ Proforma invoice</strong></a></strong>.</li>
-</ol>
+<li>
+<p>From the committed offer, use <strong>Linked documents → <a href="../../Domains/Sales/Documents/ProformaInvoices/"><strong>+ Proforma invoice</strong></a></strong>.</p>
 <p><img alt="Proforma invoice" src="../Images/OfferPrepayment.png" title="Create proforma invoice from offer" /></p>
-<ol>
-<li>Adjust <strong>Reference type</strong>, <strong>Organization bank account</strong>, <strong>Validity date</strong>, and any other optional fields as needed.</li>
-<li>Adjust product quantities according to how much the customer has agreed to pay in advance. Click a product line to open its edit section and set the quantity that will be prepaid; totals update accordingly.</li>
-</ol>
+</li>
+<li>
+<p>Adjust <strong>Reference type</strong>, <strong>Organization bank account</strong>, <strong>Validity date</strong>, and any other optional fields as needed.</p>
+</li>
+<li>
+<p>Adjust product quantities according to how much the customer has agreed to pay in advance. Click a product line to open its edit section and set the quantity that will be prepaid; totals update accordingly.</p>
 <p><img alt="Proforma Open Details" src="../Images/ProformaOpenDetails.png" title="Open the details to adjust quantities if needed" /></p>
-<ol>
-<li>Click <strong>Publish</strong>.</li>
+</li>
+<li>
+<p>Click <strong>Publish</strong>.</p>
+</li>
 </ol>
 <!-- app_route: /sales/documents/prepayments -->
 <!-- app_label: Prepayments -->
@@ -13255,11 +13261,13 @@
 <h3 id="3-record-a-prepayment-partial-or-full">3. Record a prepayment (partial or full)<a class="headerlink" href="#3-record-a-prepayment-partial-or-full" title="Permanent link">&para;</a></h3>
 <p>Record the customer’s advance so the order is financially covered before delivery.</p>
 <ol>
-<li>From the committed proforma invoice, use <strong>Linked documents → <a href="../../Domains/Sales/Documents/Prepayments/">+ Prepayment</a></strong>.</li>
-</ol>
+<li>
+<p>From the committed proforma invoice, use <strong>Linked documents → <a href="../../Domains/Sales/Documents/Prepayments/">+ Prepayment</a></strong>.</p>
 <p><img alt="Proforma Link Prepayment" src="../Images/ProformaLinkPrepayment.png" /></p>
+</li>
+<li>
+<p>Fill: </p>
 <ol>
-<li>Fill: <ol>
 <li><strong>Due date</strong></li>
 <li><strong>Reference type/number</strong></li>
 <li><strong>Organization bank account</strong></li>
@@ -13275,19 +13283,23 @@
 <h3 id="4-create-a-sales-order">4. Create a sales order<a class="headerlink" href="#4-create-a-sales-order" title="Permanent link">&para;</a></h3>
 <p>Create a sales order to reserve stock and plan fulfillment.</p>
 <ol>
-<li>Go back to the previously committed offer, and use <strong>Linked documents → <a href="../../Domains/Sales/Documents/SalesOrdersCreate/">+ Sales order</a></strong>.</li>
-</ol>
+<li>
+<p>Go back to the previously committed offer, and use <strong>Linked documents → <a href="../../Domains/Sales/Documents/SalesOrdersCreate/">+ Sales order</a></strong>.</p>
 <p><img alt="Offer Link Sales Order" src="../Images/OfferSalesOrder.png" title="Create sales order from offer" /></p>
-<ol>
-<li>Confirm quantities and delivery details and click <strong>Publish</strong>.</li>
+</li>
+<li>
+<p>Confirm quantities and delivery details and click <strong>Publish</strong>.</p>
+</li>
 </ol>
 <!-- app_route: /production-orders -->
 <!-- app_label: Production orders -->
 
 <h3 id="4a-restock-or-produce-if-needed">4a. Restock or produce (if needed)<a class="headerlink" href="#4a-restock-or-produce-if-needed" title="Permanent link">&para;</a></h3>
 <p>If items are unavailable, see <strong><a href="../RestockOrProduce/">Restock or produce</a></strong> for options to procure or manufacture before delivery.</p>
-<p>For production companies, a quick way to create a production order is from the published sales order: 
-- <strong>Linked documents → <a href="../../Domains/Production/Documents/ProductionOrderCreate/"><strong>+ Production order</strong></a></strong></p>
+<p>For production companies, a quick way to create a production order is from the published sales order: </p>
+<ul>
+<li><strong>Linked documents → <a href="../../Domains/Production/Documents/ProductionOrderCreate/"><strong>+ Production order</strong></a></strong></li>
+</ul>
 <p>This creates a Production order draft that can be committed later in the <strong><a href="../../Domains/Production/">Production domain</a></strong>.</p>
 <!-- app_route: /sales/documents/delivery-notes -->
 <!-- app_label: Delivery notes -->
@@ -13296,15 +13308,23 @@
 <p>The sales order is ready; prepare the shipment and move stock out of the warehouse.</p>
 <p>Follow these operational steps to move stock out of the warehouse:</p>
 <ol>
-<li>From the sales order, open <strong>Linked documents → <a href="../../Domains/Sales/Documents/DeliveryNotes/">+ Delivery note</a></strong>.<br />
-   Verify customer, delivery address, and add the items to be shipped. You can adjust quantities if only part of the order is being delivered.</li>
-<li>In the delivery note, open <strong>Linked documents → <a href="../../Domains/Logistics/Documents/Issues/">+ Full issue</a></strong>.</li>
-</ol>
+<li>
+<p>From the sales order, open <strong>Linked documents → <a href="../../Domains/Sales/Documents/DeliveryNotes/">+ Delivery note</a></strong>.<br />
+   Verify customer, delivery address, and add the items to be shipped. You can adjust quantities if only part of the order is being delivered.</p>
+</li>
+<li>
+<p>In the delivery note, open <strong>Linked documents → <a href="../../Domains/Logistics/Documents/Issues/">+ Full issue</a></strong>.</p>
 <p><img alt="Delivery Note Full Issue" src="../Images/DeliveryNoteFullIssue.png" title="Create full issue from delivery note" /></p>
-<p>Select the warehouse and location(s), confirm quantities to pick.
-3. Click <strong>Publish</strong> to commit the issue.<br />
-   This moves stock out of our warehouse and updates inventory balances.
-4. (Optional) Verify the change in <strong><a href="../../Domains/Logistics/Views/StockViewByLocation/">Stock view by location</a></strong>.</p>
+<p>Select the warehouse and location(s), confirm quantities to pick.</p>
+</li>
+<li>
+<p>Click <strong>Publish</strong> to commit the issue.<br />
+   This moves stock out of our warehouse and updates inventory balances.</p>
+</li>
+<li>
+<p>(Optional) Verify the change in <strong><a href="../../Domains/Logistics/Views/StockViewByLocation/">Stock view by location</a></strong>.</p>
+</li>
+</ol>
 <!-- app_route: /sales/documents/issued-invoices -->
 <!-- app_label: Issued invoices -->
 
@@ -13312,14 +13332,18 @@
 <p>Issue the final invoice for delivered goods, apply the prepayment, and collect any balance.</p>
 <ol>
 <li>From the delivery note or the sales order, open <strong>Linked documents → <a href="../../Domains/Sales/Documents/IssuedInvoicesCreate/">+ Issued invoice</a></strong>.</li>
-<li>Link the previously recorded prepayment via <strong>Linked documents → <a href="../../Domains/Sales/Documents/Prepayments/">Prepayment</a></strong> to reduce the due amount.</li>
-</ol>
+<li>
+<p>Link the previously recorded prepayment via <strong>Linked documents → <a href="../../Domains/Sales/Documents/Prepayments/">Prepayment</a></strong> to reduce the due amount.</p>
 <p><img alt="Issued Invoice Link Prepayment" src="../Images/IssuedInvoiceLinkPrepayment.png" title="Link the invoice to the recorded prepayment" /></p>
-<ol>
-<li>Review the final totals and add <strong>Payment methods</strong> if needed.</li>
-<li>Click <strong>Publish</strong> and record remaining payments via the <strong>Payment</strong> button to complete the transaction.</li>
-</ol>
+</li>
+<li>
+<p>Review the final totals and add <strong>Payment methods</strong> if needed.</p>
+</li>
+<li>
+<p>Click <strong>Publish</strong> and record remaining payments via the <strong>Payment</strong> button to complete the transaction.</p>
 <p><img alt="Issued Invoices Payment Button" src="../Images/IssuedInvoicesPaymentButton.png" /></p>
+</li>
+</ol>
 <div class="admonition tip">
 <p class="admonition-title">Tip</p>
 <ul>
@@ -13347,7 +13371,7 @@
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="October 27, 2026 08:02:17 UTC">October 27, 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 16, 2026 12:48:10 UTC">December 16, 2026</span>
   </span>
 
     

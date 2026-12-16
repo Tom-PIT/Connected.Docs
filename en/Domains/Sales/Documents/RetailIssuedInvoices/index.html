@@ -13499,9 +13499,11 @@
 </ol>
 <h2 id="stock-handling">Stock handling<a class="headerlink" href="#stock-handling" title="Permanent link">&para;</a></h2>
 <p>Retail proforma invoices <strong>do not decrease stock</strong>, regardless of payment status.</p>
-<p>To adjust inventory:
-- Create an <a href="../../../Logistics/Documents/Issues/">issue</a> document, or<br />
-- Create a <a href="../DeliveryNotes/">delivery note</a> followed by an <a href="../../../Logistics/Documents/Issues/">issue</a>.</p>
+<p>To adjust inventory:</p>
+<ul>
+<li>Create an <a href="../../../Logistics/Documents/Issues/">issue</a> document, or  </li>
+<li>Create a <a href="../DeliveryNotes/">delivery note</a> followed by an <a href="../../../Logistics/Documents/Issues/">issue</a>.</li>
+</ul>
 <h2 id="conditions-for-a-retail-issued-invoice-to-be-fiscalized-if-fiscalization-is-enabled-in-the-system">Conditions for a retail issued invoice to be fiscalized (if fiscalization is enabled in the system)<a class="headerlink" href="#conditions-for-a-retail-issued-invoice-to-be-fiscalized-if-fiscalization-is-enabled-in-the-system" title="Permanent link">&para;</a></h2>
 <p>To ensure that a retail issued invoice can be fiscalized, the following conditions must be met:</p>
 <ol>
@@ -13524,16 +13526,20 @@
 </ul>
 <h3 id="list-view">List view<a class="headerlink" href="#list-view" title="Permanent link">&para;</a></h3>
 <p><img alt="Retail Issued Invoice List" src="../../Images/RetailIssuedInvoiceList.png" /></p>
-<p>The list can be filtered by:
-- <strong>Document dates</strong>
-- <strong>View</strong> (Drafts, Committed, Unpaid, Partially paid, Fully paid)
-- <strong>Customer</strong>
-- <strong>Payment method</strong></p>
-<p>Each row displays:
-- Customer name<br />
-- Document code<br />
-- Document date<br />
-- Paid amount and total amount  </p>
+<p>The list can be filtered by:</p>
+<ul>
+<li><strong>Document dates</strong></li>
+<li><strong>View</strong> (Drafts, Committed, Unpaid, Partially paid, Fully paid)</li>
+<li><strong>Customer</strong></li>
+<li><strong>Payment method</strong></li>
+</ul>
+<p>Each row displays:</p>
+<ul>
+<li>Customer name  </li>
+<li>Document code  </li>
+<li>Document date  </li>
+<li>Paid amount and total amount  </li>
+</ul>
 <p>If a partial amount is recorded, the invoice moves to <strong>Partially paid invoices</strong>. The list shows the whole amount and the already paid amount. On the left side the record shows <strong>blue</strong> color.</p>
 <p><img alt="Partially paid retail invoice" src="../../Images/RetailInvoicePartiallyPaid.png" title="Partially paid retail invoice" /></p>
 <p>When the full amount is paid, the invoice moves to <strong>Fully paid invoices</strong>. The list shows the amount paid. On the left side the record shows <strong>green</strong> color.</p>
@@ -13743,33 +13749,33 @@
 <h3 id="create-a-new-retail-issued-invoice">Create a new retail issued invoice<a class="headerlink" href="#create-a-new-retail-issued-invoice" title="Permanent link">&para;</a></h3>
 <p>Retail issued invoices can only be created manually.</p>
 <ol>
-<li>Click the <a href="../../../../Common/UI/ActionButton/">action button</a> to create a new draft retail issued invoice.</li>
-</ol>
+<li>
+<p>Click the <a href="../../../../Common/UI/ActionButton/">action button</a> to create a new draft retail issued invoice.</p>
 <p><img alt="New retail issued invoice" src="../../Images/RetailIssuedInvoiceNew.png" title="New retail issued invoice" /></p>
-<ol>
-<li>Select a <strong>Customer</strong>. Only records classified as both <strong>Customer</strong> and <strong>Person</strong> in the <a href="../../../../Common/Management/BusinessDirectory/"><strong>Business directory</strong></a> are available.</li>
-</ol>
+</li>
+<li>
+<p>Select a <strong>Customer</strong>. Only records classified as both <strong>Customer</strong> and <strong>Person</strong> in the <a href="../../../../Common/Management/BusinessDirectory/"><strong>Business directory</strong></a> are available.</p>
 <p><img alt="Customer classification" src="../../../../Common/Images/BusinessDirectoryCustomerPerson.png" title="Customer and Person classification" /></p>
-<ol>
+</li>
 <li>
 <p>Fill in required header fields such as <strong>Due date</strong>, <strong>Reference type</strong>, and <strong>Organization bank account</strong>.</p>
 </li>
 <li>
 <p>Add items in the <strong>Details</strong> section by typing or scanning an asset name or code.  </p>
-</li>
-</ol>
 <p><img alt="Edit retail invoice detail" src="../../Images/RetailIssuedInvoiceNewDetailsEdit.png" title="Edit retail invoice detail" /></p>
-<ol>
-<li>Save the detail lines and review totals.</li>
-</ol>
+</li>
+<li>
+<p>Save the detail lines and review totals.</p>
 <p>For information about working with document details, see <a href="../../../../Common/Concepts/DocumentDetails/"><strong>Document details</strong></a>.</p>
-<ol>
-<li>Add <strong>Payment methods</strong> at the bottom of the document.</li>
-</ol>
+</li>
+<li>
+<p>Add <strong>Payment methods</strong> at the bottom of the document.</p>
 <p><img alt="Retail invoice payment methods" src="../../Images/RetailInvoiceNewBottom.png" title="Retail invoice payment methods" /></p>
-<ol>
-<li>Click <strong>Publish</strong> to confirm the invoice.<br />
-   The document moves to <strong>Unpaid invoices</strong>.</li>
+</li>
+<li>
+<p>Click <strong>Publish</strong> to confirm the invoice.<br />
+   The document moves to <strong>Unpaid invoices</strong>.</p>
+</li>
 </ol>
 <h4 id="transport-and-intrastat-sections">Transport and Intrastat sections<a class="headerlink" href="#transport-and-intrastat-sections" title="Permanent link">&para;</a></h4>
 <p>When <strong>Intrastat</strong> is set to <strong>Obliged</strong> in <strong>System / Configuration / Intrastat</strong>, additional sections become available in the receive document form.</p>
@@ -13885,7 +13891,7 @@
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 1, 2026 13:17:40 UTC">December 1, 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 16, 2026 12:48:10 UTC">December 16, 2026</span>
   </span>
 
     

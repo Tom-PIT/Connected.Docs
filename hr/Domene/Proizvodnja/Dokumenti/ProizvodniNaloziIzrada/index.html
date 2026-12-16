@@ -13426,28 +13426,36 @@
 <p>Određuje kako će se proizvodni nalog ponašati:</p>
 <ul>
 <li><strong>Standardni</strong> — izrađuje jedan proizvodni nalog za ukupnu količinu.</li>
-<li><strong>Nadređeni</strong> — izrađuje nadređeni (glavni) nalog koji služi samo kao spremnik za podređene naloge. Nadređeni nalog <strong>nema operacija</strong> i ne izvodi se. Podređeni nalozi izrađuju se ručno i mogu imati drugačije <a href="../../Upravljanje/Procesi/#verzije">verzije procesa</a> od nadređenog naloga. Za izradu podređenog naloga otvorite <strong>Povezani dokumenti</strong> → <strong>Kreiraj podređeni proizvodni nalog</strong>.</li>
-</ul>
+<li>
+<p><strong>Nadređeni</strong> — izrađuje nadređeni (glavni) nalog koji služi samo kao spremnik za podređene naloge. Nadređeni nalog <strong>nema operacija</strong> i ne izvodi se. Podređeni nalozi izrađuju se ručno i mogu imati drugačije <a href="../../Upravljanje/Procesi/#verzije">verzije procesa</a> od nadređenog naloga. Za izradu podređenog naloga otvorite <strong>Povezani dokumenti</strong> → <strong>Kreiraj podređeni proizvodni nalog</strong>.</p>
 <p><img alt="Izrada podređenog proizvodnog naloga" src="../../Images/ProductionOrderCreateChildHR.png" title="Izrada podređenog proizvodnog naloga" /></p>
 <p>Odjeljak <strong>Proces</strong> nadređenog naloga prikazuje planirane <strong>Unosi</strong>, <strong>Ljudski resursi</strong> i <strong>Fizički resursi</strong>.</p>
 <p><img alt="Proces nadređenog naloga" src="../../Images/ProductionOrderParentProcessHR.png" title="Proces nadređenog naloga" /></p>
+</li>
+<li>
+<p><strong>Nadređeni sa djelomičom izradom</strong> — izrađuje nadređeni nalog i automatski generira nekoliko podređenih proizvodnih naloga, od kojih svaki proizvodi dio ukupne količine.<br />
+  Prikazuju se dva polja:</p>
 <ul>
-<li><strong>Nadređeni sa djelomičom izradom</strong> — izrađuje nadređeni nalog i automatski generira nekoliko podređenih proizvodnih naloga, od kojih svaki proizvodi dio ukupne količine.<br />
-  Prikazuju se dva polja:</li>
 <li><strong>Broj djelomičnih izrada</strong> — koliko podređenih naloga treba izraditi  </li>
 <li><strong>Količina djelomične izrade</strong> — automatski se izračunava na temelju ukupne količine</li>
+</ul>
+</li>
 <li><strong>Djelomična proizvodnja</strong> — automatski generira nekoliko proizvodnih naloga, od kojih svaki proizvodi dio ukupne količine, bez izrade nadređenog naloga. Prikazuju se ista dva polja kao kod prethodnog načina.</li>
 </ul>
 <p><strong>Primjer:</strong><br />
-Ako je ukupna količina = <strong>6 komada</strong><br />
-- 3 djelomične izrade → svaka = <strong>2 komada</strong><br />
-- 2 djelomične izrade → svaka = <strong>3 komada</strong></p>
+Ako je ukupna količina = <strong>6 komada</strong>  </p>
+<ul>
+<li>3 djelomične izrade → svaka = <strong>2 komada</strong>  </li>
+<li>2 djelomične izrade → svaka = <strong>3 komada</strong></li>
+</ul>
 <p><img alt="Djelomična proizvodnja" src="../../Images/ProductionOrdersNewStep3PartialProductionsHR.png" title="Djelomična proizvodnja" /></p>
 <h4 id="datumi">Datumi<a class="headerlink" href="#datumi" title="Permanent link">&para;</a></h4>
-<p>Po potrebi navedite podatke o rasporedu za potrebe <a href="../../../Planiranje/Pogledi/Planiranje/">planiranja</a>:
-- <strong>Datum roka izrade</strong> – datum do kojeg proizvodnja treba biti dovršena.
-- <strong>Planiran datum početka</strong> – kada je planiran početak proizvodnje.
-- <strong>Planirani kraj</strong> – kada je planiran završetak proizvodnje; popunjava se automatski na temelju odabranog <a href="../../Upravljanje/Procesi/">procesa</a> i njegovih vremena.</p>
+<p>Po potrebi navedite podatke o rasporedu za potrebe <a href="../../../Planiranje/Pogledi/Planiranje/">planiranja</a>:</p>
+<ul>
+<li><strong>Datum roka izrade</strong> – datum do kojeg proizvodnja treba biti dovršena.</li>
+<li><strong>Planiran datum početka</strong> – kada je planiran početak proizvodnje.</li>
+<li><strong>Planirani kraj</strong> – kada je planiran završetak proizvodnje; popunjava se automatski na temelju odabranog <a href="../../Upravljanje/Procesi/">procesa</a> i njegovih vremena.</li>
+</ul>
 <p>Kliknite <strong>Kraj</strong> za izradu proizvodnog naloga u statusu <strong>Nacrt</strong>.</p>
 
 
@@ -13469,7 +13477,7 @@ Ako je ukupna količina = <strong>6 komada</strong><br />
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="November 26, 2026 11:13:14 UTC">November 26, 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 16, 2026 12:48:10 UTC">December 16, 2026</span>
   </span>
 
     

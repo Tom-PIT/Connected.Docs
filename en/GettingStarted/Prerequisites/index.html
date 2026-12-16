@@ -13286,16 +13286,26 @@
 <h3 id="1-create-essential-common-code-lists">1. Create essential Common code lists<a class="headerlink" href="#1-create-essential-common-code-lists" title="Permanent link">&para;</a></h3>
 <p>These shared code lists are required by <strong><a href="../../Domains/Sales/">Sales</a></strong>, <strong><a href="../../Domains/Supply/">Supply</a></strong>, <strong><a href="../../Domains/Logistics/">Logistics</a></strong>, <strong><a href="../../Domains/Production/">Production</a></strong>, and <strong><a href="../../Domains/System/Settings/Configuration/">System</a></strong>:</p>
 <ul>
-<li><strong><a href="../../Common/Management/Countries/">Countries</a></strong> — list of countries used for addresses, localization, and document formatting<br />
-  Go to: <strong>Sales / Management / Countries</strong></li>
-<li><strong><a href="../../Common/Management/Currencies/">Currencies</a></strong> — currencies available for pricing, documents, and financial reports<br />
-  Go to: <strong>Sales / Management / Currencies</strong></li>
-<li><strong><a href="../../Common/Management/TaxRates/">Tax rates</a></strong> — VAT and other tax definitions applied on sales and supply documents<br />
-  Go to: <strong>Sales / Management / Tax rates</strong></li>
-<li><strong><a href="../../Common/Management/MeasureUnits/">Measure units</a></strong> — base units (kilograms, meters, pieces, etc.) used for quantities and calculations<br />
-  Go to: <strong>Sales / Management / Measure units</strong></li>
-<li><strong><a href="../../Common/Management/Banks/">Banks</a></strong> — list of banks used to register organization and partner bank accounts<br />
-  Go to: <strong>Sales / Management / Banks</strong></li>
+<li>
+<p><strong><a href="../../Common/Management/Countries/">Countries</a></strong> — list of countries used for addresses, localization, and document formatting<br />
+  Go to: <strong>Sales / Management / Countries</strong></p>
+</li>
+<li>
+<p><strong><a href="../../Common/Management/Currencies/">Currencies</a></strong> — currencies available for pricing, documents, and financial reports<br />
+  Go to: <strong>Sales / Management / Currencies</strong></p>
+</li>
+<li>
+<p><strong><a href="../../Common/Management/TaxRates/">Tax rates</a></strong> — VAT and other tax definitions applied on sales and supply documents<br />
+  Go to: <strong>Sales / Management / Tax rates</strong></p>
+</li>
+<li>
+<p><strong><a href="../../Common/Management/MeasureUnits/">Measure units</a></strong> — base units (kilograms, meters, pieces, etc.) used for quantities and calculations<br />
+  Go to: <strong>Sales / Management / Measure units</strong></p>
+</li>
+<li>
+<p><strong><a href="../../Common/Management/Banks/">Banks</a></strong> — list of banks used to register organization and partner bank accounts<br />
+  Go to: <strong>Sales / Management / Banks</strong></p>
+</li>
 </ul>
 <div class="admonition warning">
 <p class="admonition-title">Warning</p>
@@ -13309,20 +13319,30 @@
 <!-- app_label: Configuration -->
 
 <h3 id="2-configure-system-settings">2. Configure System settings<a class="headerlink" href="#2-configure-system-settings" title="Permanent link">&para;</a></h3>
-<p>Set the organization and global defaults used across all modules:
-- <strong><a href="../../Domains/System/Settings/Configuration/">System configuration</a></strong> — organization identity, legal data, footer; default country and currency<br />
-  Go to: <strong>System / Configuration</strong>
-  - Configure Organization (identity, legal details, footer)
-  - Set Common Types (default Country, default Currency)</p>
+<p>Set the organization and global defaults used across all modules:</p>
+<ul>
+<li><strong><a href="../../Domains/System/Settings/Configuration/">System configuration</a></strong> — organization identity, legal data, footer; default country and currency<br />
+  Go to: <strong>System / Configuration</strong><ul>
+<li>Configure Organization (identity, legal details, footer)</li>
+<li>Set Common Types (default Country, default Currency)</li>
+</ul>
+</li>
+</ul>
 <!-- app_route: /sitemap/sales.management -->
 <!-- app_label: Sales Management -->
 
 <h3 id="3-configure-payment-settings-sales">3. Configure payment settings (Sales)<a class="headerlink" href="#3-configure-payment-settings-sales" title="Permanent link">&para;</a></h3>
-<p>If your scenarios include Sales documents, configure payment data:
-- <strong><a href="../../Domains/Sales/Management/PaymentMethods/">Payment methods</a></strong> — supported customer payment types (bank transfer, card, cash, etc.)<br />
-  Go to: <strong>Sales / Management / Payment methods</strong>
-- <strong><a href="../../Domains/Sales/Management/OrganizationBankAccounts/">Organization bank accounts</a></strong> — company bank accounts shown on invoices and used for payments<br />
+<p>If your scenarios include Sales documents, configure payment data:</p>
+<ul>
+<li>
+<p><strong><a href="../../Domains/Sales/Management/PaymentMethods/">Payment methods</a></strong> — supported customer payment types (bank transfer, card, cash, etc.)<br />
+  Go to: <strong>Sales / Management / Payment methods</strong></p>
+</li>
+<li>
+<p><strong><a href="../../Domains/Sales/Management/OrganizationBankAccounts/">Organization bank accounts</a></strong> — company bank accounts shown on invoices and used for payments<br />
   Go to: <strong>Sales / Management / Organization bank accounts</strong></p>
+</li>
+</ul>
 <div class="admonition warning">
 <p class="admonition-title">Warning</p>
 <p>Invoices and prepayments require valid payment definitions.</p>
@@ -13331,9 +13351,11 @@
 <!-- app_label: Business directory -->
 
 <h3 id="4-add-business-partners-business-directory">4. Add business partners (Business directory)<a class="headerlink" href="#4-add-business-partners-business-directory" title="Permanent link">&para;</a></h3>
-<p>Add business partners (customers, vendors, cooperators) to use them across procurement, sales, and logistics:
-- <strong><a href="../../Common/Management/BusinessDirectory/">Business directory</a></strong> — centralized list of customers, suppliers, and partner entities<br />
-  Go to: <strong>Sales / Management / Business directory</strong></p>
+<p>Add business partners (customers, vendors, cooperators) to use them across procurement, sales, and logistics:</p>
+<ul>
+<li><strong><a href="../../Common/Management/BusinessDirectory/">Business directory</a></strong> — centralized list of customers, suppliers, and partner entities<br />
+  Go to: <strong>Sales / Management / Business directory</strong></li>
+</ul>
 <div class="admonition warning">
 <p class="admonition-title">Warning</p>
 <p>Documents need partner data (customer, supplier) to be created.</p>
@@ -13342,18 +13364,30 @@
 <!-- app_label: Assets -->
 
 <h3 id="5-materials-and-assets">5. Materials and Assets<a class="headerlink" href="#5-materials-and-assets" title="Permanent link">&para;</a></h3>
-<p>Add materials and assets that will be used in documents and stock operations according to your use-case:
-- Material types:
-  - <strong><a href="../../Domains/Assets/Materials/Products/">Products</a></strong> — finished goods you sell or stock
-  - <strong><a href="../../Domains/Assets/Materials/SemiProducts/">Semi products</a></strong> — intermediate goods used in production
-  - <strong><a href="../../Domains/Assets/Materials/RawMaterials/">Raw materials</a></strong> — base materials consumed in production
-  - <strong><a href="../../Domains/Assets/Materials/ReproMaterials/">Repro materials</a></strong> — consumables and auxiliary materials (screws, glue, varnish)</p>
-<p>Go to: <strong>Assets / Materials</strong>
-- Packaging:
-  - <strong><a href="../../Domains/Assets/Materials/Packaging/">Packaging</a></strong> — defines how a material is packaged (quantity, weight, dimensions, optional alternative measure units)
-- Assets:
-  - <strong><a href="../../Domains/Assets/Assets/Assets/">Assets</a></strong> — catalog of goods and services with pricing and tax info.<br />
-    Go to: <strong>Assets / Assets</strong></p>
+<p>Add materials and assets that will be used in documents and stock operations according to your use-case:</p>
+<ul>
+<li>
+<p>Material types:</p>
+<ul>
+<li><strong><a href="../../Domains/Assets/Materials/Products/">Products</a></strong> — finished goods you sell or stock</li>
+<li><strong><a href="../../Domains/Assets/Materials/SemiProducts/">Semi products</a></strong> — intermediate goods used in production</li>
+<li><strong><a href="../../Domains/Assets/Materials/RawMaterials/">Raw materials</a></strong> — base materials consumed in production</li>
+<li><strong><a href="../../Domains/Assets/Materials/ReproMaterials/">Repro materials</a></strong> — consumables and auxiliary materials (screws, glue, varnish)</li>
+</ul>
+<p>Go to: <strong>Assets / Materials</strong></p>
+</li>
+<li>
+<p>Packaging:</p>
+<ul>
+<li><strong><a href="../../Domains/Assets/Materials/Packaging/">Packaging</a></strong> — defines how a material is packaged (quantity, weight, dimensions, optional alternative measure units)</li>
+</ul>
+</li>
+<li>Assets:<ul>
+<li><strong><a href="../../Domains/Assets/Assets/Assets/">Assets</a></strong> — catalog of goods and services with pricing and tax info.<br />
+Go to: <strong>Assets / Assets</strong></li>
+</ul>
+</li>
+</ul>
 <div class="admonition warning">
 <p class="admonition-title">Warning</p>
 <p>Sales and production documents require defined items and resources.</p>
@@ -13362,28 +13396,42 @@
 <!-- app_label: Warehouse Management -->
 
 <h3 id="6-set-up-warehouses-and-locations-if-applicable">6. Set up warehouses and locations (if applicable)<a class="headerlink" href="#6-set-up-warehouses-and-locations-if-applicable" title="Permanent link">&para;</a></h3>
-<p>For logistics or production scenarios involving stock:
-- <strong><a href="../../Domains/Logistics/Management/Warehouses/">Warehouses</a></strong> — storage sites where stock is held<br />
-  Go to: <strong>Logistics / Management / Warehouses</strong>
-- <strong><a href="../../Domains/Logistics/Management/Locations/">Locations</a></strong> — bin/shelf locations inside warehouses for precise placement<br />
-  Go to: <strong>Logistics / Management / Locations</strong>
-- <strong><a href="../../Domains/Production/Management/OrganizationUnits/">Organization units</a></strong> — production areas, lines, or cells used for planning and execution<br />
-  Go to: <strong>Production / Management / Organization units</strong>
-- <strong><a href="../../Domains/Production/Management/WarehouseLocations/">Warehouse locations</a></strong> —  links organization units to physical warehouse locations for staging inputs/outputs<br />
+<p>For logistics or production scenarios involving stock:</p>
+<ul>
+<li>
+<p><strong><a href="../../Domains/Logistics/Management/Warehouses/">Warehouses</a></strong> — storage sites where stock is held<br />
+  Go to: <strong>Logistics / Management / Warehouses</strong></p>
+</li>
+<li>
+<p><strong><a href="../../Domains/Logistics/Management/Locations/">Locations</a></strong> — bin/shelf locations inside warehouses for precise placement<br />
+  Go to: <strong>Logistics / Management / Locations</strong></p>
+</li>
+<li>
+<p><strong><a href="../../Domains/Production/Management/OrganizationUnits/">Organization units</a></strong> — production areas, lines, or cells used for planning and execution<br />
+  Go to: <strong>Production / Management / Organization units</strong></p>
+</li>
+<li>
+<p><strong><a href="../../Domains/Production/Management/WarehouseLocations/">Warehouse locations</a></strong> —  links organization units to physical warehouse locations for staging inputs/outputs<br />
   Go to: <strong>Production / Management / Warehouse locations</strong></p>
+</li>
+</ul>
 <div class="admonition warning">
 <p class="admonition-title">Warning</p>
 <p>Stock operations require defined storage sites and locations.</p>
 </div>
 <h2 id="conclusion">Conclusion<a class="headerlink" href="#conclusion" title="Permanent link">&para;</a></h2>
-<p>You have now added the minimum required data to carry out a standard business process. With core code lists, system defaults, payment setup, partners, items, and storage locations in place:
-- Forms and dropdown menus resolve correctly across domains
-- Documents can be created without missing mandatory values
-- Stock movements and invoices can be executed end-to-end</p>
+<p>You have now added the minimum required data to carry out a standard business process. With core code lists, system defaults, payment setup, partners, items, and storage locations in place:</p>
+<ul>
+<li>Forms and dropdown menus resolve correctly across domains</li>
+<li>Documents can be created without missing mandatory values</li>
+<li>Stock movements and invoices can be executed end-to-end</li>
+</ul>
 <h3 id="next-steps">Next steps<a class="headerlink" href="#next-steps" title="Permanent link">&para;</a></h3>
-<p>Explore end-to-end scenarios to see how these prerequisites fit into workflows:
-- <strong><a href="../SalesProcessWithPrepayment/">Sales process (with prepayment)</a></strong>
-- <strong><a href="../SalesProcessWithoutPrepayment/">Sales process (without prepayment)</a></strong></p>
+<p>Explore end-to-end scenarios to see how these prerequisites fit into workflows:</p>
+<ul>
+<li><strong><a href="../SalesProcessWithPrepayment/">Sales process (with prepayment)</a></strong></li>
+<li><strong><a href="../SalesProcessWithoutPrepayment/">Sales process (without prepayment)</a></strong></li>
+</ul>
 
 
 
@@ -13404,7 +13452,7 @@
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="November 18, 2026 08:19:42 UTC">November 18, 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 16, 2026 12:48:10 UTC">December 16, 2026</span>
   </span>
 
     

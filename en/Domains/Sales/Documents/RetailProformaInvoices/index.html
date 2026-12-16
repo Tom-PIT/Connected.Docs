@@ -13451,18 +13451,22 @@ It is typically used when a customer purchases goods in person and payment may b
 <li>A customer visits the shop and selects one or more items.  </li>
 <li>A <strong>Retail proforma invoice</strong> is created manually using the <a href="../../../../Common/UI/ActionButton/">action button</a>.  </li>
 <li>The document is published and moves to the <strong>Unpaid invoices</strong> state.  </li>
-<li>Payments are recorded using the <strong>Payment</strong> button:</li>
+<li>Payments are recorded using the <strong>Payment</strong> button:<ul>
 <li>Partial payments move the document to <strong>Partially paid invoices</strong>.</li>
 <li>Full payment moves the document to <strong>Fully paid invoices</strong>.</li>
+</ul>
+</li>
 <li>The proforma invoice can be printed or sent to the customer.</li>
 <li>Stock is adjusted separately using an <a href="../../../Logistics/Documents/Issues/"><strong>Issue</strong></a> document (or a <a href="../DeliveryNotes/"><strong>Delivery note</strong></a> followed by an Issue).</li>
 </ol>
 <p>Retail proforma invoices <strong>do not affect inventory</strong>.</p>
 <h2 id="stock-handling">Stock handling<a class="headerlink" href="#stock-handling" title="Permanent link">&para;</a></h2>
 <p>Retail proforma invoices <strong>do not decrease stock</strong>, regardless of payment status.</p>
-<p>To adjust inventory:
-- Create an <a href="../../../Logistics/Documents/Issues/">issue</a> document, or<br />
-- Create a <a href="../DeliveryNotes/">delivery note</a> followed by an <a href="../../../Logistics/Documents/Issues/">issue</a>.</p>
+<p>To adjust inventory:</p>
+<ul>
+<li>Create an <a href="../../../Logistics/Documents/Issues/">issue</a> document, or  </li>
+<li>Create a <a href="../DeliveryNotes/">delivery note</a> followed by an <a href="../../../Logistics/Documents/Issues/">issue</a>.</li>
+</ul>
 <h2 id="management">Management<a class="headerlink" href="#management" title="Permanent link">&para;</a></h2>
 <p>Retail proforma invoices support the following states:</p>
 <ul>
@@ -13476,19 +13480,23 @@ It is typically used when a customer purchases goods in person and payment may b
 <p>The list view can be filtered by:</p>
 <ul>
 <li><strong>Document dates</strong></li>
-<li><strong>View</strong></li>
+<li><strong>View</strong><ul>
 <li>Drafts</li>
 <li>Unpaid invoices</li>
 <li>Partially paid invoices</li>
 <li>Fully paid invoices</li>
+</ul>
+</li>
 <li><strong>Customer</strong></li>
 </ul>
-<p>Each row displays:
-- Customer
-- Document code
-- Document date
-- Paid amount
-- Total amount</p>
+<p>Each row displays:</p>
+<ul>
+<li>Customer</li>
+<li>Document code</li>
+<li>Document date</li>
+<li>Paid amount</li>
+<li>Total amount</li>
+</ul>
 <h2 id="fields">Fields<a class="headerlink" href="#fields" title="Permanent link">&para;</a></h2>
 <details open="open">
 <summary><strong>Document</strong></summary>
@@ -13694,35 +13702,33 @@ It is typically used when a customer purchases goods in person and payment may b
 <h3 id="create-a-new-retail-proforma-invoice">Create a new retail proforma invoice<a class="headerlink" href="#create-a-new-retail-proforma-invoice" title="Permanent link">&para;</a></h3>
 <p>Retail proforma invoices can only be created manually.</p>
 <ol>
-<li>Click the <a href="../../../../Common/UI/ActionButton/">action button</a> to create a new draft retail proforma invoice.</li>
-</ol>
+<li>
+<p>Click the <a href="../../../../Common/UI/ActionButton/">action button</a> to create a new draft retail proforma invoice.</p>
 <p><img alt="New retail proforma invoice" src="../../Images/RetailProformaInvoiceNew.png" /></p>
-<ol>
-<li>Select a <strong>Customer</strong>. Only records classified as both <strong>Customer</strong> and <strong>Person</strong> in the <a href="../../../../Common/Management/BusinessDirectory/"><strong>Business directory</strong></a> are available.</li>
-</ol>
+</li>
+<li>
+<p>Select a <strong>Customer</strong>. Only records classified as both <strong>Customer</strong> and <strong>Person</strong> in the <a href="../../../../Common/Management/BusinessDirectory/"><strong>Business directory</strong></a> are available.</p>
 <p><img alt="Customer classification" src="../../../../Common/Images/BusinessDirectoryCustomerPerson.png" title="Customer and Person classification" /></p>
-<ol>
+</li>
 <li>
 <p>Fill in mandatory header fields: <strong>Due date</strong>, <strong>Reference type</strong>, <strong>Reference number</strong>, and <strong><a href="../../Management/OrganizationBankAccounts/">Organization bank account</a></strong>.</p>
 </li>
 <li>
 <p>Add items in the <strong>Details</strong> section by typing or scanning a serial number, EAN, or asset name.</p>
-</li>
-</ol>
 <p><img alt="Retail proforma details" src="../../Images/RetailProformaInvoiceNewDetailsEdit.png" /></p>
 <p>For information about working with document details, see <a href="../../../../Common/Concepts/DocumentDetails/"><strong>Document details</strong></a>.</p>
-<ol>
+</li>
 <li>
 <p>Save the details.</p>
 </li>
 <li>
 <p>Select a <strong>Payment method</strong> at the bottom of the document.</p>
-</li>
-</ol>
 <p><img alt="Retail proforma new bottom" src="../../Images/RetailInvoiceNewBottom.png" /></p>
-<ol>
-<li>When ready, click <strong>Publish</strong> to confirm the document.<br />
-   The document moves from <strong>Draft</strong> to <strong>Unpaid invoices</strong>.</li>
+</li>
+<li>
+<p>When ready, click <strong>Publish</strong> to confirm the document.<br />
+   The document moves from <strong>Draft</strong> to <strong>Unpaid invoices</strong>.</p>
+</li>
 </ol>
 <h4 id="transport-and-intrastat-sections">Transport and Intrastat sections<a class="headerlink" href="#transport-and-intrastat-sections" title="Permanent link">&para;</a></h4>
 <p>When <strong>Intrastat</strong> is set to <strong>Obliged</strong> in <strong>System / Configuration / Intrastat</strong>, additional sections become available in the receive document form.</p>
@@ -13775,11 +13781,13 @@ It is typically used when a customer purchases goods in person and payment may b
 </div>
 <h3 id="edit-a-retail-proforma-invoice">Edit a retail proforma invoice<a class="headerlink" href="#edit-a-retail-proforma-invoice" title="Permanent link">&para;</a></h3>
 <p>A retail proforma invoice can be edited while it is in <strong>Draft</strong> state.</p>
-<p>Editable sections include:
-- Document header
-- Detail lines
-- Delivery information
-- Content texts</p>
+<p>Editable sections include:</p>
+<ul>
+<li>Document header</li>
+<li>Detail lines</li>
+<li>Delivery information</li>
+<li>Content texts</li>
+</ul>
 <p>Once published, edits are no longer allowed unless the document is returned to draft (if permitted).</p>
 <h3 id="delete-a-retail-proforma-invoice">Delete a retail proforma invoice<a class="headerlink" href="#delete-a-retail-proforma-invoice" title="Permanent link">&para;</a></h3>
 <p>Draft documents can be deleted in the edit view, <strong>only if they contain no details</strong>.</p>
@@ -13833,7 +13841,7 @@ It is typically used when a customer purchases goods in person and payment may b
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 1, 2026 13:17:40 UTC">December 1, 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 16, 2026 12:48:10 UTC">December 16, 2026</span>
   </span>
 
     

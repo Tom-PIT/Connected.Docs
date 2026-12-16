@@ -13231,27 +13231,31 @@
 
 <h1 id="operations">Operations<a class="headerlink" href="#operations" title="Permanent link">&para;</a></h1>
 <p>Operations represent the <strong>individual steps inside a process version</strong>. Each process version contains one or more operations, executed in sequence or according to defined conditions. Operations define <strong>what resources are used</strong>, <strong>what inputs and outputs are handled</strong>, <strong>how long the step takes</strong>, and <strong>which organizational units or expenses apply</strong>.</p>
-<p>To access operations: 
-1. Go to <strong>Production / Management / Processes</strong> and select a <a href="../Processes/"><strong>Process</strong></a>
-2. select a <strong>Version</strong>
-3. Click <strong>Operations</strong>.</p>
+<p>To access operations: </p>
+<ol>
+<li>Go to <strong>Production / Management / Processes</strong> and select a <a href="../Processes/"><strong>Process</strong></a></li>
+<li>select a <strong>Version</strong></li>
+<li>Click <strong>Operations</strong>.</li>
+</ol>
 <p><img alt="Open operations" src="../../Images/ProcessesVersionsOperationsButton1.png" title="Open operations" /></p>
 <div class="admonition tip">
 <p class="admonition-title">Tip</p>
 <p>For a full demonstration, see the <strong><a href="https://www.youtube.com/watch?v=rPyLL6pSZA0">Operations</a></strong> video tutorial.</p>
 </div>
 <h2 id="list-view">List view<a class="headerlink" href="#list-view" title="Permanent link">&para;</a></h2>
-<p>The list displays all operations defined inside the selected process version. Each row includes:
-- Operation code and name<br />
-- Start condition<br />
-- Ordinal<br />
-- Quick-access buttons for:<br />
-- <strong><a href="../Inputs/">Inputs</a></strong> – Materials or items consumed by the operation<br />
-- <strong><a href="../HumanResources/">Human resources</a></strong> – Workers or job positions required<br />
-- <strong><a href="../NonHumanResources/">Non-human resources</a></strong> – Machines or equipment<br />
-- <strong><a href="../Outputs/">Outputs</a></strong> – Materials or items produced by the operation<br />
-- <strong><a href="../OperationExpenses/">Expenses</a></strong> – Costs associated with the operation
-- <strong><a href="../QualityChecklists/">Quality</a></strong> – Assigned checklists and quality requirements</p>
+<p>The list displays all operations defined inside the selected process version. Each row includes:</p>
+<ul>
+<li>Operation code and name  </li>
+<li>Start condition  </li>
+<li>Ordinal  </li>
+<li>Quick-access buttons for:  </li>
+<li><strong><a href="../Inputs/">Inputs</a></strong> – Materials or items consumed by the operation  </li>
+<li><strong><a href="../HumanResources/">Human resources</a></strong> – Workers or job positions required  </li>
+<li><strong><a href="../NonHumanResources/">Non-human resources</a></strong> – Machines or equipment  </li>
+<li><strong><a href="../Outputs/">Outputs</a></strong> – Materials or items produced by the operation  </li>
+<li><strong><a href="../OperationExpenses/">Expenses</a></strong> – Costs associated with the operation</li>
+<li><strong><a href="../QualityChecklists/">Quality</a></strong> – Assigned checklists and quality requirements</li>
+</ul>
 <p><img alt="Operations list" src="../../Images/OperationsListV2.png" title="Operations list" /></p>
 <p>Use the <strong>Search</strong> field to filter operations by name or code.</p>
 <h3 id="menu">Menu<a class="headerlink" href="#menu" title="Permanent link">&para;</a></h3>
@@ -13327,46 +13331,58 @@
 <h2 id="create-a-new-operation">Create a new operation<a class="headerlink" href="#create-a-new-operation" title="Permanent link">&para;</a></h2>
 <p>For a step-by-step example that creates a complete process, including its operations, see <a href="../ProcessCreate/">How to create a process</a>.</p>
 <ol>
-<li>Click the <a href="../../../../Common/UI/ActionButton/">action button</a> and choose:  </li>
+<li>
+<p>Click the <a href="../../../../Common/UI/ActionButton/">action button</a> and choose:  </p>
+<ul>
 <li><strong>New</strong>  </li>
 <li><strong>By template</strong> - if templates are available in <a href="../ProtocolOperationsInstanceTemplates/#using-templates-when-creating-operations"><strong>Protocol operations instance templates</strong></a>.</li>
 <li><strong>Copy existing</strong>  </li>
-</ol>
+</ul>
 <p><img alt="Operation action button" src="../../Images/OperationsActionButton.png" /></p>
-<ol>
-<li>Fill in the fields:</li>
-</ol>
+</li>
+<li>
+<p>Fill in the fields:</p>
 <p><img alt="Operation – new (top)" src="../../Images/OperationsNewTop.png" title="Operation – new (top)" /><br />
 <img alt="Operation – new (bottom)" src="../../Images/OperationsNewBottom.png" title="Operation – new (bottom)" /></p>
-<ol>
-<li>Click <strong>Add</strong> to create the operation.</li>
+</li>
+<li>
+<p>Click <strong>Add</strong> to create the operation.</p>
+</li>
 </ol>
 <h2 id="edit-an-operation">Edit an operation<a class="headerlink" href="#edit-an-operation" title="Permanent link">&para;</a></h2>
-<p>To edit an operation:
-1. Click an operation in the list.<br />
-2. Modify any of the fields as needed.<br />
-3. Click <strong>Save</strong> to apply changes.</p>
+<p>To edit an operation:</p>
+<ol>
+<li>Click an operation in the list.  </li>
+<li>Modify any of the fields as needed.  </li>
+<li>Click <strong>Save</strong> to apply changes.</li>
+</ol>
 <p>Operations can be <strong>enabled or disabled</strong>, affecting whether they appear in production workflows.</p>
 <h2 id="completion-conditions-and-sequence">Completion conditions and sequence<a class="headerlink" href="#completion-conditions-and-sequence" title="Permanent link">&para;</a></h2>
-<p>Operations run in the order defined by <strong>Ordinal</strong> unless overridden by the <strong>Start condition</strong>. For example:
-- <strong>Predecessor completed</strong> → waits for the previous step to finish<br />
-- <strong>Anytime</strong> → can run independently<br />
-- <strong>Predecessor activated</strong> → starts when the previous step begins  </p>
+<p>Operations run in the order defined by <strong>Ordinal</strong> unless overridden by the <strong>Start condition</strong>. For example:</p>
+<ul>
+<li><strong>Predecessor completed</strong> → waits for the previous step to finish  </li>
+<li><strong>Anytime</strong> → can run independently  </li>
+<li><strong>Predecessor activated</strong> → starts when the previous step begins  </li>
+</ul>
 <p>These rules define how the process behaves in production.</p>
 <h2 id="related-operation-sections">Related operation sections<a class="headerlink" href="#related-operation-sections" title="Permanent link">&para;</a></h2>
-<p>Each operation contains several sub-pages, each with its own list and screens. These are documented separately:
-- <strong><a href="../Inputs/">Inputs</a></strong>
-- <strong><a href="../HumanResources/">Human resources</a></strong> 
-- <strong><a href="../NonHumanResources/">Non-human resources</a></strong>
-- <strong><a href="../Outputs/">Outputs</a></strong> 
-- <strong><a href="../../../Supply/Management/Expenses/">Expenses</a></strong>
-- <strong><a href="../QualityChecklists/">Quality</a></strong></p>
+<p>Each operation contains several sub-pages, each with its own list and screens. These are documented separately:</p>
+<ul>
+<li><strong><a href="../Inputs/">Inputs</a></strong></li>
+<li><strong><a href="../HumanResources/">Human resources</a></strong> </li>
+<li><strong><a href="../NonHumanResources/">Non-human resources</a></strong></li>
+<li><strong><a href="../Outputs/">Outputs</a></strong> </li>
+<li><strong><a href="../../../Supply/Management/Expenses/">Expenses</a></strong></li>
+<li><strong><a href="../QualityChecklists/">Quality</a></strong></li>
+</ul>
 <p>You can access these from the operation entry:</p>
 <p><img alt="Operation detail buttons" src="../../Images/ProcessesOperationsListDetailV2.png" title="Operation detail buttons" /></p>
 <h2 id="delete-an-operation">Delete an operation<a class="headerlink" href="#delete-an-operation" title="Permanent link">&para;</a></h2>
-<p>Operations <strong>can be deleted</strong> on the Edit page, but only if they are:
-- Not referenced by other operations (for example, as a parent)<br />
-- Not used in active production orders  </p>
+<p>Operations <strong>can be deleted</strong> on the Edit page, but only if they are:</p>
+<ul>
+<li>Not referenced by other operations (for example, as a parent)  </li>
+<li>Not used in active production orders  </li>
+</ul>
 <p>To delete an operation click an operation in the list and select <strong>Delete</strong>. If the operation is eligible for deletion, confirm the action to remove it from the process version.</p>
 
 
@@ -13388,7 +13404,7 @@
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 1, 2026 13:17:40 UTC">December 1, 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 16, 2026 12:48:10 UTC">December 16, 2026</span>
   </span>
 
     

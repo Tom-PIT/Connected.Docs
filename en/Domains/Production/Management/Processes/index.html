@@ -13329,9 +13329,11 @@
 <!-- canonical_source_title: Processes -->
 
 <h1 id="processes">Processes<a class="headerlink" href="#processes" title="Permanent link">&para;</a></h1>
-<p>Processes define the structured steps used across <strong>Production</strong> and <strong>Maintenance</strong> to transform inputs into outputs (finished, intermediate, or serviced equipment states). They form the backbone of operational workflows and are used in <strong>documents</strong> to calculate materials, resources, workloads, and execution steps:
-- <strong><a href="../../Documents/ProductionOrders/">Production orders</a></strong> for production workflows
-- <strong><a href="../../../Maintenance/Documents/MaintenanceOrders/">Maintenance orders</a></strong> for maintenance workflows</p>
+<p>Processes define the structured steps used across <strong>Production</strong> and <strong>Maintenance</strong> to transform inputs into outputs (finished, intermediate, or serviced equipment states). They form the backbone of operational workflows and are used in <strong>documents</strong> to calculate materials, resources, workloads, and execution steps:</p>
+<ul>
+<li><strong><a href="../../Documents/ProductionOrders/">Production orders</a></strong> for production workflows</li>
+<li><strong><a href="../../../Maintenance/Documents/MaintenanceOrders/">Maintenance orders</a></strong> for maintenance workflows</li>
+</ul>
 <p>This page allows you to create and manage processes, their versions, and their operational structure.</p>
 <p>A process may contain one or more <strong>versions</strong>, for example, different versions for different product sizes or maintenance variants. Each version contains a sequence of <a href="../Operations/"><strong>operations</strong></a>, which define inputs, resources (human and non-human), outputs, and quality requirements.</p>
 <pre class="mermaid"><code>flowchart TB
@@ -13422,10 +13424,12 @@
 <p>For a step-by-step guide, see <a href="../ProcessCreate/">How to create a process</a>.</p>
 <ol>
 <li>Click the <a href="../../../../Common/UI/ActionButton/">action button</a> and select <strong>New</strong> or <strong>Copy existing</strong>.</li>
-<li>Fill in the following fields:</li>
+<li>Fill in the following fields:<ul>
 <li><strong>Name</strong> – Required</li>
 <li><strong>Description</strong> – Optional</li>
 <li><strong>Tags</strong> – Optional, but <strong>required</strong> to link the process to specific areas. Add the <strong>Production</strong> tag to make the process available when creating a new <a href="../../Documents/ProductionOrders/"><strong>Production order</strong></a>, or the <strong>Maintenance</strong> tag to make it available when creating a new <a href="../../../Maintenance/Documents/MaintenanceOrders/"><strong>Maintenance order</strong></a>.</li>
+</ul>
+</li>
 <li>Click <strong>Add</strong> to create the new process.</li>
 </ol>
 <div class="admonition warning">
@@ -13521,7 +13525,7 @@
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 1, 2026 13:17:40 UTC">December 1, 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 16, 2026 12:48:10 UTC">December 16, 2026</span>
   </span>
 
     

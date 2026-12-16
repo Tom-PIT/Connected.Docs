@@ -13603,12 +13603,14 @@
 <ol>
 <li>Izradi se <strong><a href="../Ponude/">Ponuda</a></strong>.</li>
 <li>Nakon što kupac potvrdi ponudu, iz nje se putem <strong><a href="../Ponude/#povezani-dokumenti">Povezanih dokumenata</a></strong> kreira <strong>Narudžba kupca</strong>.</li>
-<li>Narudžba kupca pokreće daljnje poslovne procese:</li>
+<li>Narudžba kupca pokreće daljnje poslovne procese:<ul>
 <li><a href="../Otpremnice/"><strong>Otpremnice</strong></a></li>
 <li><a href="../../../Proizvodnja/Dokumenti/ProizvodniNalozi/"><strong>Proizvodni nalozi</strong></a></li>
 <li><a href="../../../Odrzavanje/Dokumenti/NaloziZaOdrzavanje/"><strong>Nalozi za održavanje</strong></a></li>
 <li><a href="../../../Nabava/Dokumenti/Narudzbenice/"><strong>Narudžbenice</strong></a></li>
 <li><a href="../IzlazniRacuni/"><strong>Izlazni računi</strong></a></li>
+</ul>
+</li>
 </ol>
 <p>Nakon što je narudžba u potpunosti izvršena i fakturirana, prelazi u završno stanje.</p>
 <pre class="mermaid"><code>flowchart LR
@@ -13851,23 +13853,25 @@
 <h3 id="izraditi-proizvodne-naloge-iz-narudzbe-kupca">Izraditi proizvodne naloge iz narudžbe kupca<a class="headerlink" href="#izraditi-proizvodne-naloge-iz-narudzbe-kupca" title="Permanent link">&para;</a></h3>
 <p>Proizvodne naloge možete izraditi za artikle narudžbe kupca. Za svaki artikl nastaje zaseban proizvodni nalog s odabranim procesom i datumima.</p>
 <ol>
-<li>Otvorite narudžbu kupca i kliknite <strong>+ Proizvodni nalog</strong> u odjeljku <strong>Povezani dokumenti</strong>. Prikazuje se popis artikala narudžbe s količinama.</li>
-</ol>
+<li>
+<p>Otvorite narudžbu kupca i kliknite <strong>+ Proizvodni nalog</strong> u odjeljku <strong>Povezani dokumenti</strong>. Prikazuje se popis artikala narudžbe s količinama.</p>
 <p><img alt="Popis artikala za proizvodne naloge" src="../../Images/NarudzbaProizvodniNalogSeznam.png" title="Popis artikala za proizvodne naloge" /></p>
-<ol>
-<li>Označite artikl ili kliknite njegov naziv. Otvara se korak 1, <strong>Odaberi proces</strong>. Svaka kartica prikazuje šifru i naziv procesa, verziju te datum izrade. Odaberite verziju i kliknite <strong>Sljedeći</strong>.</li>
-</ol>
+</li>
+<li>
+<p>Označite artikl ili kliknite njegov naziv. Otvara se korak 1, <strong>Odaberi proces</strong>. Svaka kartica prikazuje šifru i naziv procesa, verziju te datum izrade. Odaberite verziju i kliknite <strong>Sljedeći</strong>.</p>
 <p><img alt="Odabir procesa" src="../../Images/NarudzbaProizvodniNalogProces.png" title="Odabir procesa" /></p>
-<ol>
-<li>Korak 2, <strong>Pruži dodatne informacije</strong>, postavlja <strong>Način izvršenja proizvodnog naloga</strong> (na primjer <strong>Standardni</strong>), <strong>Datum roka izrade</strong> i <strong>Planirani datum početka</strong>. <strong>Planirani kraj</strong> izračunava se iz tih datuma. Kliknite <strong>Kraj</strong>.</li>
-</ol>
+</li>
+<li>
+<p>Korak 2, <strong>Pruži dodatne informacije</strong>, postavlja <strong>Način izvršenja proizvodnog naloga</strong> (na primjer <strong>Standardni</strong>), <strong>Datum roka izrade</strong> i <strong>Planirani datum početka</strong>. <strong>Planirani kraj</strong> izračunava se iz tih datuma. Kliknite <strong>Kraj</strong>.</p>
 <p><img alt="Dodatne informacije" src="../../Images/NarudzbaProizvodniNalogPodrobnosti.png" title="Dodatne informacije" /></p>
-<ol>
-<li>Popis se ponovno otvara, a artikl je označen.</li>
-</ol>
+</li>
+<li>
+<p>Popis se ponovno otvara, a artikl je označen.</p>
 <p><img alt="Označeni artikl" src="../../Images/NarudzbaProizvodniNalogIzabrano.png" title="Označeni artikl" /></p>
-<ol>
-<li>Kliknite <strong>Kreiraj proizvodne naloge</strong>. Proizvodne naloge možete izraditi za sve artikle ili samo za označene.</li>
+</li>
+<li>
+<p>Kliknite <strong>Kreiraj proizvodne naloge</strong>. Proizvodne naloge možete izraditi za sve artikle ili samo za označene.</p>
+</li>
 </ol>
 <p>Količinu na popisu možete promijeniti prije nego izradite proizvodne naloge.</p>
 <p>Nakon izrade proizvodni nalozi se prikazuju u odjeljku <strong>Povezani dokumenti</strong> narudžbe kupca.</p>
@@ -13951,7 +13955,7 @@
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 1, 2026 13:17:41 UTC">December 1, 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 16, 2026 12:48:10 UTC">December 16, 2026</span>
   </span>
 
     

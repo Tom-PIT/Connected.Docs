@@ -13370,22 +13370,28 @@ It is used by both managers and workers to track progress, open individual tasks
 <h2 id="tasks-list">Tasks list<a class="headerlink" href="#tasks-list" title="Permanent link">&para;</a></h2>
 <p>The list shows tasks across all projects that match the selected filters.</p>
 <p><img alt="Tasks list" src="../../Images/TasksList.png" title="Tasks list" /></p>
-<p>Each task card displays:
-- <strong>Task name</strong>
-- <strong>Customer</strong>
-- <strong>Project</strong>
-- <strong>Current status</strong></p>
+<p>Each task card displays:</p>
+<ul>
+<li><strong>Task name</strong></li>
+<li><strong>Customer</strong></li>
+<li><strong>Project</strong></li>
+<li><strong>Current status</strong></li>
+</ul>
 <p>Click a task to open its <strong>task detail view</strong>.</p>
 <h3 id="filters">Filters<a class="headerlink" href="#filters" title="Permanent link">&para;</a></h3>
 <p>The left panel allows filtering tasks by:</p>
 <ul>
-<li><strong>Status</strong></li>
+<li><strong>Status</strong><ul>
 <li>Pending</li>
 <li>Active</li>
 <li>Closed</li>
-<li><strong>Responsibility</strong></li>
+</ul>
+</li>
+<li><strong>Responsibility</strong><ul>
 <li>Assigned</li>
 <li>Open</li>
+</ul>
+</li>
 <li><strong>Assigned</strong></li>
 <li><strong>Project</strong></li>
 <li><strong>Dates</strong></li>
@@ -13458,10 +13464,12 @@ It is used by both managers and workers to track progress, open individual tasks
 <p><img alt="Task detail view" src="../../Images/TasksView.png" title="Task detail view" /></p>
 <h2 id="create-a-task">Create a task<a class="headerlink" href="#create-a-task" title="Permanent link">&para;</a></h2>
 <p>Tasks are created <strong>from within a project</strong>, not from the task list.</p>
-<p>To create a task:
-1. Open a project from the <a href="../Projects/"><strong>Projects</strong></a> screen 
-2. Click the <a href="../../../../Common/UI/ActionButton/">action button</a>
-3. Fill in the task details and create the task  </p>
+<p>To create a task:</p>
+<ol>
+<li>Open a project from the <a href="../Projects/"><strong>Projects</strong></a> screen </li>
+<li>Click the <a href="../../../../Common/UI/ActionButton/">action button</a></li>
+<li>Fill in the task details and create the task  </li>
+</ol>
 <p><img alt="Create task" src="../../Images/ProjectsNewTask.png" title="Create task" /></p>
 <h2 id="tasks-user-flow">Tasks user flow<a class="headerlink" href="#tasks-user-flow" title="Permanent link">&para;</a></h2>
 <p>Tasks support a simple, flexible workflow that reflects how work is carried out in practice.<br />
@@ -13477,14 +13485,18 @@ As work progresses, users update the <strong>task status</strong>, optionally re
 <h3 id="2-update-the-task-status-kanban-workflow">2. Update the task status (Kanban workflow)<a class="headerlink" href="#2-update-the-task-status-kanban-workflow" title="Permanent link">&para;</a></h3>
 <p>Each task has a <strong>Status</strong> field.<br />
 The available status values come from the <strong>Kanban columns defined for the project</strong>.</p>
-<p>Typical examples:
-- To do
-- In preparation
-- In process
-- Done</p>
-<p>As work progresses, the worker updates the task by:
-1. Selecting a new <strong>Status</strong> from the dropdown
-2. Saving the task</p>
+<p>Typical examples:</p>
+<ul>
+<li>To do</li>
+<li>In preparation</li>
+<li>In process</li>
+<li>Done</li>
+</ul>
+<p>As work progresses, the worker updates the task by:</p>
+<ol>
+<li>Selecting a new <strong>Status</strong> from the dropdown</li>
+<li>Saving the task</li>
+</ol>
 <p>This allows the task to move through the project workflow step by step, providing clear visibility for both workers and managers.</p>
 <blockquote>
 <p>The task lifecycle (Pending → Active → Closed) is driven by these status changes.</p>
@@ -13492,11 +13504,15 @@ The available status values come from the <strong>Kanban columns defined for the
 <h3 id="3-record-effort-optional">3. Record effort (optional)<a class="headerlink" href="#3-record-effort-optional" title="Permanent link">&para;</a></h3>
 <p>While working on a task, users can record the time spent on it.<br />
 Effort tracking is <strong>optional</strong> and depends on company-specific rules.</p>
-<p>To record effort:
-1. Open the <strong>Effort</strong> section from the task detail view using the action menu</p>
-<p><img alt="Effort button" src="../../Images/TasksEffortButton.png" title="Open effort section" /></p>
+<p>To record effort:</p>
 <ol>
-<li>Choose a recording method  </li>
+<li>
+<p>Open the <strong>Effort</strong> section from the task detail view using the action menu</p>
+<p><img alt="Effort button" src="../../Images/TasksEffortButton.png" title="Open effort section" /></p>
+</li>
+<li>
+<p>Choose a recording method  </p>
+</li>
 <li>Save the effort entry  </li>
 </ol>
 <p><img alt="Effort entry" src="../../Images/TaskEffortScreen.png" title="Record effort" /></p>
@@ -13508,26 +13524,34 @@ Effort tracking is <strong>optional</strong> and depends on company-specific rul
 </ul>
 <p>The time interval is recorded when you click <strong>Stop</strong>.</p>
 <h4 id="manual-entry">Manual entry<a class="headerlink" href="#manual-entry" title="Permanent link">&para;</a></h4>
-<p>Users can also enter effort manually by specifying:
-- Date
-- Start and end time <em>or</em> total duration
-- Tags (optional)
-- Description (optional)</p>
+<p>Users can also enter effort manually by specifying:</p>
+<ul>
+<li>Date</li>
+<li>Start and end time <em>or</em> total duration</li>
+<li>Tags (optional)</li>
+<li>Description (optional)</li>
+</ul>
 <p>Click <strong>Add effort</strong> to save the entry.</p>
 <p>Multiple effort records can be added to the same task.</p>
 <h3 id="4-collaborate-during-execution">4. Collaborate during execution<a class="headerlink" href="#4-collaborate-during-execution" title="Permanent link">&para;</a></h3>
-<p>During task execution, users can:
-- Add comments to share updates or notes
-- Attach documents, images, or files
-- Mark comments as private or high priority</p>
+<p>During task execution, users can:</p>
+<ul>
+<li>Add comments to share updates or notes</li>
+<li>Attach documents, images, or files</li>
+<li>Mark comments as private or high priority</li>
+</ul>
 <p>This keeps all task-related communication in one place.</p>
 <h3 id="5-complete-a-task">5. Complete a task<a class="headerlink" href="#5-complete-a-task" title="Permanent link">&para;</a></h3>
-<p>Once the work is finished:
-1. The worker updates the <strong>Status</strong> to the final Kanban column (for example <em>Done</em>)
-2. The worker or manager (depending on company policy) sets the task as <strong>Closed</strong></p>
-<p>Closed tasks:
-- Remain visible when the <strong>Closed</strong> filter is enabled
-- Keep a full history of comments, attachments, and recorded effort</p>
+<p>Once the work is finished:</p>
+<ol>
+<li>The worker updates the <strong>Status</strong> to the final Kanban column (for example <em>Done</em>)</li>
+<li>The worker or manager (depending on company policy) sets the task as <strong>Closed</strong></li>
+</ol>
+<p>Closed tasks:</p>
+<ul>
+<li>Remain visible when the <strong>Closed</strong> filter is enabled</li>
+<li>Keep a full history of comments, attachments, and recorded effort</li>
+</ul>
 <p><img alt="Closed tasks" src="../../Images/TasksListClosed.png" title="Closed tasks" /></p>
 
 
@@ -13549,7 +13573,7 @@ Effort tracking is <strong>optional</strong> and depends on company-specific rul
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 1, 2026 13:17:40 UTC">December 1, 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 16, 2026 12:48:10 UTC">December 16, 2026</span>
   </span>
 
     

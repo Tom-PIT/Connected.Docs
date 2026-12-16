@@ -13400,21 +13400,27 @@ za samodejno ustvarjanje vzdrževalnih nalogov, ko so doseženi določeni pragov
 <h2 id="pregled">Pregled<a class="headerlink" href="#pregled" title="Permanent link">&para;</a></h2>
 <p>Vsaka vrstica predstavlja <strong>števec</strong>, povezan z določeno <strong>opremo</strong> in določeno
 <strong>mersko enoto</strong>.</p>
-<p>Seznam prikazuje:
-- <strong>Oprema</strong> – Oprema, za katero se spremlja uporaba
-- <strong>Zadnja sprememba</strong> – Datum in čas zadnje spremembe vrednosti
-- <strong>Števec</strong> – Trenutna vrednost števca</p>
-<p>Filtri na levi strani omogočajo zoženje seznama po:
-- <strong>Merska enota</strong>
-- <strong>Kategorije virov</strong></p>
+<p>Seznam prikazuje:</p>
+<ul>
+<li><strong>Oprema</strong> – Oprema, za katero se spremlja uporaba</li>
+<li><strong>Zadnja sprememba</strong> – Datum in čas zadnje spremembe vrednosti</li>
+<li><strong>Števec</strong> – Trenutna vrednost števca</li>
+</ul>
+<p>Filtri na levi strani omogočajo zoženje seznama po:</p>
+<ul>
+<li><strong>Merska enota</strong></li>
+<li><strong>Kategorije virov</strong></li>
+</ul>
 <p>Iskalno polje omogoča iskanje opreme po nazivu.</p>
 <h2 id="ustvariti-stanja-stevca">Ustvariti stanja števca<a class="headerlink" href="#ustvariti-stanja-stevca" title="Permanent link">&para;</a></h2>
 <p>Kliknite <a href="../../../../Skupno/UI/AkcijskiGumb/">akcijski gumb</a>, da ustvarite novo stanje števca.</p>
 <p><img alt="Dodaj stanje števca" src="../../Images/ResourceWorkHoursCountersNewSL.png" /></p>
-<p>Vnesite naslednje podatke:
-- <strong>Merska enota</strong> – Enota, uporabljena za števec (npr. <em>Piece</em>, <em>Hour</em>, <em>Liter</em>)
-- <strong>Oprema</strong> – Oprema, za katero se vodi števec
-- <strong>Števec</strong> – Začetna vrednost števca</p>
+<p>Vnesite naslednje podatke:</p>
+<ul>
+<li><strong>Merska enota</strong> – Enota, uporabljena za števec (npr. <em>Piece</em>, <em>Hour</em>, <em>Liter</em>)</li>
+<li><strong>Oprema</strong> – Oprema, za katero se vodi števec</li>
+<li><strong>Števec</strong> – Začetna vrednost števca</li>
+</ul>
 <p>Kliknite <strong>DODAJ</strong>, da ustvarite novo stanje števca.</p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
@@ -13423,43 +13429,49 @@ stanje števca.</p>
 </div>
 <h2 id="urediti-vrednosti-stevca">Urediti vrednosti števca<a class="headerlink" href="#urediti-vrednosti-stevca" title="Permanent link">&para;</a></h2>
 <p>Vrednosti števcev je mogoče posodabljati neposredno v seznamu.</p>
-<p>Za urejanje vrednosti:
-1. Kliknite <strong>številčno vrednost v stolpcu Števec</strong>
-2. Vnesite novo vrednost
-3. Potrdite spremembo</p>
+<p>Za urejanje vrednosti:</p>
+<ol>
+<li>Kliknite <strong>številčno vrednost v stolpcu Števec</strong></li>
+<li>Vnesite novo vrednost</li>
+<li>Potrdite spremembo</li>
+</ol>
 <p><img alt="Urejanje vrednosti števca" src="../../Images/ResourceWorkHoursCountersListEditSL.png" /></p>
 <p>Polje <strong>Zadnja sprememba</strong> se samodejno posodobi ob vsaki spremembi vrednosti.</p>
 <h2 id="uporaba-pri-planiranju-vzdrzevanja">Uporaba pri planiranju vzdrževanja<a class="headerlink" href="#uporaba-pri-planiranju-vzdrzevanja" title="Permanent link">&para;</a></h2>
 <p>Števci se običajno uporabljajo v kombinaciji z
 <strong>urniki vzdrževanja na podlagi števcev</strong>.</p>
-<p>Ko je vzdrževalni nalog konfiguriran z:
-- <strong>Tip urnika</strong> = Števec
-- <strong>Vzorec izvedbe</strong> = Na podlagi merske enote in vrednosti</p>
+<p>Ko je vzdrževalni nalog konfiguriran z:</p>
+<ul>
+<li><strong>Tip urnika</strong> = Števec</li>
+<li><strong>Vzorec izvedbe</strong> = Na podlagi merske enote in vrednosti</li>
+</ul>
 <p>sistem primerja <strong>trenutno vrednost števca</strong> z definiranim intervalom urnika, da
 določi, kdaj je treba ustvariti nov vzdrževalni nalog.</p>
 <h3 id="primer-vzdrzevanje-na-podlagi-stevca">Primer – vzdrževanje na podlagi števca<a class="headerlink" href="#primer-vzdrzevanje-na-podlagi-stevca" title="Permanent link">&para;</a></h3>
 <p>Naslednji primer prikazuje uporabo števcev za sprožanje vzdrževalnih nalogov:</p>
 <ol>
-<li>Za opremo je definiran števec:</li>
+<li>
+<p>Za opremo je definiran števec:</p>
+<ul>
 <li><strong>Oprema</strong>: Spray booth</li>
 <li><strong>Merska enota</strong>: Piece</li>
-<li>
-<p><strong>Števec</strong>: 643</p>
+<li><strong>Števec</strong>: 643</li>
+</ul>
 </li>
 <li>
 <p>Ustvarjen je vzdrževalni nalog z urnikom na podlagi števca:</p>
-</li>
+<ul>
 <li><strong>Tip urnika</strong>: Števec</li>
-<li>
-<p><strong>Vsakih</strong>: 200 kosov</p>
+<li><strong>Vsakih</strong>: 200 kosov</li>
+</ul>
 </li>
 <li>
 <p>Sistem primerja vrednost števca z urnikom:</p>
-</li>
+<ul>
 <li>Pragovi vzdrževanja: 200, 400, 600, 800 kosov</li>
-<li>
-<p>Trenutna vrednost (643) presega 600, zato je naslednje vzdrževanje
-     predvideno pri 800 kosih</p>
+<li>Trenutna vrednost (643) presega 600, zato je naslednje vzdrževanje
+ predvideno pri 800 kosih</li>
+</ul>
 </li>
 <li>
 <p>Ko je vrednost števca posodobljena na <strong>800 ali več</strong>, sistem samodejno
@@ -13488,7 +13500,7 @@ določi, kdaj je treba ustvariti nov vzdrževalni nalog.</p>
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="July 3, 2026 06:35:08 UTC">July 3, 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 16, 2026 12:48:10 UTC">December 16, 2026</span>
   </span>
 
     

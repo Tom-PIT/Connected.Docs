@@ -13370,28 +13370,34 @@
 <p>Maintenance schedules work in close relation with maintenance orders:</p>
 <ul>
 <li>Each schedule automatically generates <strong>pending maintenance orders</strong></li>
-<li>Generated orders appear in:</li>
+<li>Generated orders appear in:<ul>
 <li><a href="../MaintenanceOrders/"><strong>Maintenance orders</strong></a></li>
 <li><a href="../MaintenanceCalendar/"><strong>Maintenance calendar</strong></a></li>
+</ul>
+</li>
 <li>After a maintenance order is completed, the schedule continues generating the next execution according to its configuration</li>
 </ul>
 <p>This ensures that preventive maintenance is continuous and does not rely on manual task creation—whether based on time or usage counts.</p>
 <h2 id="list-of-maintenance-schedules">List of maintenance schedules<a class="headerlink" href="#list-of-maintenance-schedules" title="Permanent link">&para;</a></h2>
 <p>The Maintenance Schedule page displays all existing schedules created from planned maintenance orders.</p>
-<p>Each entry represents a <strong>recurring maintenance definition</strong> linked to:
-- A specific piece of equipment
-- A maintenance process and version
-- A recurring execution pattern (time-based or count/usage-based)</p>
+<p>Each entry represents a <strong>recurring maintenance definition</strong> linked to:</p>
+<ul>
+<li>A specific piece of equipment</li>
+<li>A maintenance process and version</li>
+<li>A recurring execution pattern (time-based or count/usage-based)</li>
+</ul>
 <p><img alt="Maintenance Schedule List" src="../../Images/MaintenanceScheduleList.png" /></p>
 <p>Click the <a href="../../../../Common/UI/ActionButton/">action button</a> to create a <strong>new</strong> maintenance schedule or <strong>copy an existing</strong> schedule.</p>
 <p>From there, you can define the order details and choose whether the maintenance should be executed <strong>once</strong> or generate a <strong>recurring maintenance schedule</strong>.</p>
 <h3 id="information-shown-in-the-list">Information shown in the list<a class="headerlink" href="#information-shown-in-the-list" title="Permanent link">&para;</a></h3>
-<p>For each schedule, the list displays:
-- <strong>Equipment</strong>
-- <strong>Schedule</strong> (link to edit the schedule)
-- <strong>Next execution date</strong> (for time-based schedules) or <strong>Next execution count threshold</strong> (for count-based schedules)
-- <strong>Execution pattern</strong>
-- <strong>Process and version</strong></p>
+<p>For each schedule, the list displays:</p>
+<ul>
+<li><strong>Equipment</strong></li>
+<li><strong>Schedule</strong> (link to edit the schedule)</li>
+<li><strong>Next execution date</strong> (for time-based schedules) or <strong>Next execution count threshold</strong> (for count-based schedules)</li>
+<li><strong>Execution pattern</strong></li>
+<li><strong>Process and version</strong></li>
+</ul>
 <p>Clicking <strong>Schedule</strong> opens the schedule edit screen.</p>
 <h3 id="available-filters">Available filters<a class="headerlink" href="#available-filters" title="Permanent link">&para;</a></h3>
 <p>Use the filters on the left to narrow down the list:</p>
@@ -13437,10 +13443,12 @@
 <p><img alt="Maintenance Schedule Edit" src="../../Images/MaintenanceScheduleEdit.png" /></p>
 <h3 id="schedule-an-interval">Schedule an interval<a class="headerlink" href="#schedule-an-interval" title="Permanent link">&para;</a></h3>
 <p>The <strong>Schedule interval</strong> section defines the recurrence logic for the maintenance schedule.</p>
-<p>Here you can configure:
-- The <strong>start date</strong> of the schedule
-- The <strong>execution pattern</strong> (for example monthly, yearly, interval-based, or count/usage-based)
-- Whether the schedule is <strong>active</strong></p>
+<p>Here you can configure:</p>
+<ul>
+<li>The <strong>start date</strong> of the schedule</li>
+<li>The <strong>execution pattern</strong> (for example monthly, yearly, interval-based, or count/usage-based)</li>
+<li>Whether the schedule is <strong>active</strong></li>
+</ul>
 <p>The available fields and options change dynamically depending on the selected execution pattern.</p>
 <h3 id="maintenance-order-generation">Maintenance order generation<a class="headerlink" href="#maintenance-order-generation" title="Permanent link">&para;</a></h3>
 <p>By default, maintenance orders are generated according to the interval defined in the schedule.</p>
@@ -13451,14 +13459,18 @@
 <p>The <strong>Working hours</strong> section defines the time window in which generated maintenance orders are planned to start and end.</p>
 <p>This allows maintenance activities to align with operational or shift-based constraints.</p>
 <h3 id="execution-range">Execution range<a class="headerlink" href="#execution-range" title="Permanent link">&para;</a></h3>
-<p>The <strong>Execution range</strong> controls how long the schedule remains valid, such as:
-- Running indefinitely
-- Ending after a defined number of executions
-- Ending on a specific date</p>
+<p>The <strong>Execution range</strong> controls how long the schedule remains valid, such as:</p>
+<ul>
+<li>Running indefinitely</li>
+<li>Ending after a defined number of executions</li>
+<li>Ending on a specific date</li>
+</ul>
 <h3 id="related-maintenance-orders">Related maintenance orders<a class="headerlink" href="#related-maintenance-orders" title="Permanent link">&para;</a></h3>
-<p>At the bottom of the screen, the schedule shows:
-- <strong>Active maintenance orders</strong> generated by this schedule
-- <strong>Closed maintenance orders</strong>, representing completed executions</p>
+<p>At the bottom of the screen, the schedule shows:</p>
+<ul>
+<li><strong>Active maintenance orders</strong> generated by this schedule</li>
+<li><strong>Closed maintenance orders</strong>, representing completed executions</li>
+</ul>
 <p>This provides traceability between the schedule and all maintenance orders created from it.</p>
 <p>Click <strong>Save</strong> to apply changes to the schedule.</p>
 <div class="admonition note">
@@ -13486,7 +13498,7 @@ Maintenance orders that have already been created are not modified.</p>
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="November 3, 2026 14:15:46 UTC">November 3, 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 16, 2026 12:48:10 UTC">December 16, 2026</span>
   </span>
 
     

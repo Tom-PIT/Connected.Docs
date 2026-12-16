@@ -13677,9 +13677,11 @@ Za dostop do te strani pojdite na <strong>Prodaja / Dokumenti / Maloprodajna ava
 <li>Kupec izbere enega ali več izdelkov v trgovini.  </li>
 <li>Uporabnik ročno ustvari <strong>Maloprodajni avansni račun</strong> z uporabo <a href="../../../../Skupno/UI/AkcijskiGumb/">akcijskega gumba</a>.  </li>
 <li>Dokument se objavi in preide v stanje <strong>Neplačani</strong>.  </li>
-<li>Plačila se evidentirajo z gumbom <strong>Plačilo</strong>:</li>
+<li>Plačila se evidentirajo z gumbom <strong>Plačilo</strong>:<ul>
 <li>Delna plačila premaknejo dokument v stanje <strong>Delno plačani</strong>.</li>
 <li>Celotno plačilo premakne dokument v stanje <strong>V celoti plačani</strong>.</li>
+</ul>
+</li>
 <li>Dokument je mogoče natisniti ali poslati stranki.  </li>
 <li>Zaloga se prilagodi <strong>ločeno</strong> z dokumentom <a href="../../../Logistika/Dokumenti/Izdajnice/"><strong>Izdaja</strong></a><br />
    (ali z uporabo <a href="../Dobavnice/"><strong>Dobavnice</strong></a> in nato <strong>Izdaje</strong>).</li>
@@ -13690,9 +13692,11 @@ Za dostop do te strani pojdite na <strong>Prodaja / Dokumenti / Maloprodajna ava
 </div>
 <h2 id="ravnanje-z-zalogo">Ravnanje z zalogo<a class="headerlink" href="#ravnanje-z-zalogo" title="Permanent link">&para;</a></h2>
 <p>Maloprodajni avansni računi <strong>ne zmanjšujejo zaloge</strong>, ne glede na stanje plačila.</p>
-<p>Za prilagoditev zaloge:
-- ustvarite dokument <a href="../../../Logistika/Dokumenti/Izdajnice/"><strong>Izdaja</strong></a>, ali<br />
-- ustvarite <a href="../Dobavnice/"><strong>Dobavnico</strong></a> in nato <a href="../../../Logistika/Dokumenti/Izdajnice/"><strong>Izdajo</strong></a>.</p>
+<p>Za prilagoditev zaloge:</p>
+<ul>
+<li>ustvarite dokument <a href="../../../Logistika/Dokumenti/Izdajnice/"><strong>Izdaja</strong></a>, ali  </li>
+<li>ustvarite <a href="../Dobavnice/"><strong>Dobavnico</strong></a> in nato <a href="../../../Logistika/Dokumenti/Izdajnice/"><strong>Izdajo</strong></a>.</li>
+</ul>
 <h2 id="upravljanje">Upravljanje<a class="headerlink" href="#upravljanje" title="Permanent link">&para;</a></h2>
 <p>Maloprodajni avansni računi podpirajo naslednja stanja:</p>
 <ul>
@@ -13704,16 +13708,20 @@ Za dostop do te strani pojdite na <strong>Prodaja / Dokumenti / Maloprodajna ava
 <p>Po objavi dokumenta postane na voljo gumb <strong>Plačilo</strong>.</p>
 <h3 id="seznam-maloprodajnih-avansnih-racunov">Seznam maloprodajnih avansnih računov<a class="headerlink" href="#seznam-maloprodajnih-avansnih-racunov" title="Permanent link">&para;</a></h3>
 <p><img alt="Seznam maloprodajnih avansnih računov" src="../../Images/RetailProformaInvoicesListSL.png" title="Seznam maloprodajnih avansnih računov" /></p>
-<p>Seznam je mogoče filtrirati po:
-- <strong>Datumih dokumentov</strong>
-- <strong>Pogledu</strong> (Osnutki, Neplačani, Delno plačani, Plačani)
-- <strong>Stranki</strong></p>
-<p>Vsaka vrstica prikazuje:
-- Stranko<br />
-- Kodo dokumenta<br />
-- Datum dokumenta<br />
-- Plačan znesek<br />
-- Skupni znesek  </p>
+<p>Seznam je mogoče filtrirati po:</p>
+<ul>
+<li><strong>Datumih dokumentov</strong></li>
+<li><strong>Pogledu</strong> (Osnutki, Neplačani, Delno plačani, Plačani)</li>
+<li><strong>Stranki</strong></li>
+</ul>
+<p>Vsaka vrstica prikazuje:</p>
+<ul>
+<li>Stranko  </li>
+<li>Kodo dokumenta  </li>
+<li>Datum dokumenta  </li>
+<li>Plačan znesek  </li>
+<li>Skupni znesek  </li>
+</ul>
 <h2 id="polja">Polja<a class="headerlink" href="#polja" title="Permanent link">&para;</a></h2>
 <details open="open">
 <summary><strong>Dokument</strong></summary>
@@ -13919,35 +13927,33 @@ Za dostop do te strani pojdite na <strong>Prodaja / Dokumenti / Maloprodajna ava
 <h3 id="ustvariti-novo-maloprodajno-avansni-racun">Ustvariti novo maloprodajno avansni račun<a class="headerlink" href="#ustvariti-novo-maloprodajno-avansni-racun" title="Permanent link">&para;</a></h3>
 <p>Maloprodajni avansni računi je mogoče ustvariti <strong>samo ročno</strong>.</p>
 <ol>
-<li>Kliknite <a href="../../../../Skupno/UI/AkcijskiGumb/">akcijski gumb</a> za ustvarjanje novega osnutka.</li>
-</ol>
+<li>
+<p>Kliknite <a href="../../../../Skupno/UI/AkcijskiGumb/">akcijski gumb</a> za ustvarjanje novega osnutka.</p>
 <p><img alt="Novo maloprodajno avansni račun" src="../../Images/RetailProformaInvoiceNewSL.png" title="Novo maloprodajno avansni račun" /></p>
-<ol>
-<li>Izberite <strong>Stranko</strong>. Na voljo so le zapisi z oznakama <strong>Stranka</strong> in <strong>Fisična oseba</strong>. Glejte <a href="../../../../Skupno/Upravljanje/PoslovniImenik/"><strong>Poslovni imenik</strong></a>.</li>
-</ol>
+</li>
+<li>
+<p>Izberite <strong>Stranko</strong>. Na voljo so le zapisi z oznakama <strong>Stranka</strong> in <strong>Fisična oseba</strong>. Glejte <a href="../../../../Skupno/Upravljanje/PoslovniImenik/"><strong>Poslovni imenik</strong></a>.</p>
 <p><img alt="Klasifikacija stranke" src="../../../../Skupno/Images/BusinessDirectoryCustomerPersonSL.png" title="Klasifikacija stranke" /></p>
-<ol>
+</li>
 <li>
 <p>Izpolnite obvezna polja: <strong>Datum zapadlosti</strong>, <strong>Tip reference</strong>, <strong>Sklic</strong> in <strong>Bančni račun organizacije</strong>.</p>
 </li>
 <li>
 <p>V razdelku <strong>Postavke</strong> dodajte postavke z vnosom ali skeniranjem <strong>serijske številke</strong>, <strong>EAN</strong> ali <strong>naziva sredstva</strong>.</p>
-</li>
-</ol>
 <p><img alt="Postavke maloprodajnega predplačila" src="../../Images/RetailProformaInvoiceNewDetailsEditSL.png" title="Postavke maloprodajnega predplačila" /></p>
 <p>Za informacije o delu s postavkami dokumenta glejte <a href="../../../../Skupno/Koncepti/PostavkeDokumenta/"><strong>Postavke dokumenta</strong></a>.</p>
-<ol>
+</li>
 <li>
 <p>Shranite postavke.</p>
 </li>
 <li>
 <p>Izberite <strong>Način plačila</strong> na dnu dokumenta.</p>
-</li>
-</ol>
 <p><img alt="Spodnji del dokumenta" src="../../Images/RetailInvoiceNewBottomSL.png" title="Način plačila" /></p>
-<ol>
-<li>Kliknite <strong>Objavi</strong>.<br />
-   Dokument preide iz <strong>Osnutka</strong> v <strong>Neplačani</strong>.</li>
+</li>
+<li>
+<p>Kliknite <strong>Objavi</strong>.<br />
+   Dokument preide iz <strong>Osnutka</strong> v <strong>Neplačani</strong>.</p>
+</li>
 </ol>
 <h4 id="alternativna-valuta">Alternativna valuta<a class="headerlink" href="#alternativna-valuta" title="Permanent link">&para;</a></h4>
 <p>Razdelek Alternativna valuta omogoča izražanje cen v dokumentu v valuti, ki je različna od privzete sistemske valute. To se običajno uporablja pri mednarodni prodaji. Tečaji se povzemajo iz šifranta <a href="../../Upravljanje/MenjalniTecaji/">Devizni tečaji</a>.</p>
@@ -13983,21 +13989,27 @@ Za dostop do te strani pojdite na <strong>Prodaja / Dokumenti / Maloprodajna ava
 <h4 id="evidentirati-placilo">Evidentirati plačilo<a class="headerlink" href="#evidentirati-placilo" title="Permanent link">&para;</a></h4>
 <p>Plačila se evidentirajo z gumbom <strong>Plačilo</strong> na vrhu dokumenta.</p>
 <p><img alt="Plačilo maloprodajnega avansnega računa" src="../../Images/RetailProformaInvoicePaymentScreenSL.png" title="Plačilo" /></p>
-<p>V pogovornem oknu so prikazani:
-- <strong>Skupni znesek</strong><br />
-- <strong>Plačilo</strong> – znesek in datum plačila<br />
-- <strong>Preostali znesek</strong></p>
-<p>Evidentirati je mogoče več plačil. Sistem samodejno posodobi stanje dokumenta:
-- <strong>Neplačani</strong>
-- <strong>Delno plačani</strong>
-- <strong>V celoti plačani</strong></p>
+<p>V pogovornem oknu so prikazani:</p>
+<ul>
+<li><strong>Skupni znesek</strong>  </li>
+<li><strong>Plačilo</strong> – znesek in datum plačila  </li>
+<li><strong>Preostali znesek</strong></li>
+</ul>
+<p>Evidentirati je mogoče več plačil. Sistem samodejno posodobi stanje dokumenta:</p>
+<ul>
+<li><strong>Neplačani</strong></li>
+<li><strong>Delno plačani</strong></li>
+<li><strong>V celoti plačani</strong></li>
+</ul>
 <h3 id="urediti-maloprodajni-avansni-racun">Urediti maloprodajni avansni račun<a class="headerlink" href="#urediti-maloprodajni-avansni-racun" title="Permanent link">&para;</a></h3>
 <p>Dokument je mogoče urejati <strong>le v stanju Osnutek</strong>.</p>
-<p>Urejate lahko:
-- Glavo dokumenta<br />
-- Postavke<br />
-- Dobavne podatke<br />
-- Vsebino zgoraj in spodaj  </p>
+<p>Urejate lahko:</p>
+<ul>
+<li>Glavo dokumenta  </li>
+<li>Postavke  </li>
+<li>Dobavne podatke  </li>
+<li>Vsebino zgoraj in spodaj  </li>
+</ul>
 <p>Po objavi urejanje ni več dovoljeno, razen če je dokument <strong>vrnjen v osnutek</strong> (če to dovoljuje konfiguracija).</p>
 <h3 id="izbrisati-maloprodajni-avansni-racun">Izbrisati maloprodajni avansni račun<a class="headerlink" href="#izbrisati-maloprodajni-avansni-racun" title="Permanent link">&para;</a></h3>
 <p>Dokumente v stanju <strong>Osnutek</strong> je mogoče izbrisati v pogledu za urejanje, <strong>samo če ne vsebujejo postavk</strong>.</p>
@@ -14052,7 +14064,7 @@ Za dostop do te strani pojdite na <strong>Prodaja / Dokumenti / Maloprodajna ava
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 1, 2026 13:17:41 UTC">December 1, 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 16, 2026 12:48:10 UTC">December 16, 2026</span>
   </span>
 
     

@@ -13480,15 +13480,19 @@
 <p>Prepayments can have <strong>Draft</strong> and <strong>Committed</strong> states.</p>
 <h3 id="list-view">List view<a class="headerlink" href="#list-view" title="Permanent link">&para;</a></h3>
 <p><img alt="Prepayments list" src="../../Images/PrepaymentsList.png" title="Prepayments list" /></p>
-<p>The prepayments list can be filtered by:
-- <strong>Document dates</strong>
-- <strong>View</strong> (Draft / Committed)
-- <strong>Customer</strong></p>
-<p>Each row displays:
-- Customer name<br />
-- Document code<br />
-- Document date<br />
-- Prepayment amount  </p>
+<p>The prepayments list can be filtered by:</p>
+<ul>
+<li><strong>Document dates</strong></li>
+<li><strong>View</strong> (Draft / Committed)</li>
+<li><strong>Customer</strong></li>
+</ul>
+<p>Each row displays:</p>
+<ul>
+<li>Customer name  </li>
+<li>Document code  </li>
+<li>Document date  </li>
+<li>Prepayment amount  </li>
+</ul>
 <p>Drafts can be edited; committed prepayments are final unless reversed.</p>
 <h2 id="fields">Fields<a class="headerlink" href="#fields" title="Permanent link">&para;</a></h2>
 <details open="open">
@@ -13723,25 +13727,23 @@
 <h2 id="actions">Actions<a class="headerlink" href="#actions" title="Permanent link">&para;</a></h2>
 <h3 id="create-a-new-prepayment">Create a new prepayment<a class="headerlink" href="#create-a-new-prepayment" title="Permanent link">&para;</a></h3>
 <ol>
-<li>Use the <a href="../../../../Common/UI/ActionButton/">action button</a> to create a new draft prepayment.</li>
-</ol>
+<li>
+<p>Use the <a href="../../../../Common/UI/ActionButton/">action button</a> to create a new draft prepayment.</p>
 <p><img alt="New prepayment" src="../../Images/PrepaymentsNewTop.png" /></p>
-<ol>
+</li>
 <li>
 <p>Fill in mandatory header fields: <strong>Customer</strong> (from the <a href="../../../../Common/Management/BusinessDirectory/"><strong>Business directory</strong></a>), <strong>Due date</strong>, <strong>Reference type</strong>, <strong>Reference number</strong>, and <strong><a href="../../Management/OrganizationBankAccounts/">Organization bank account</a></strong>.</p>
 </li>
 <li>
 <p>Add items in the Details section. Type or scan a <strong>serial number</strong>, <strong>EAN</strong>, or <strong>asset/material name</strong> into the Details bar.</p>
-</li>
-<li>
-<p>The system displays matching assets and materials.</p>
+<ul>
+<li>The system displays matching assets and materials.</li>
+</ul>
 </li>
 <li>
 <p>Save the added details.</p>
-</li>
-</ol>
 <p>For information about working with document details, see <a href="../../../../Common/Concepts/DocumentDetails/"><strong>Document details</strong></a>.</p>
-<ol>
+</li>
 <li>
 <p>Select the <strong><a href="../../Management/PaymentMethods/">Payment method</a></strong>.</p>
 <p><img alt="Prepayments New Bottom" src="../../Images/PrepaymentsNewBottom.png" /></p>
@@ -13758,14 +13760,16 @@
 </div>
 <h3 id="edit-a-prepayment">Edit a prepayment<a class="headerlink" href="#edit-a-prepayment" title="Permanent link">&para;</a></h3>
 <p>A draft prepayment can be modified until it is published.</p>
-<p>Changes can be made to:
-- Header fields (customer, dates, reference numbers, bank account)
-- Alternative currency
-- Transport
-- Delivery information
-- Detail lines (assets, quantities, prices)
-- Payment methods
-- Content text (top/bottom)</p>
+<p>Changes can be made to:</p>
+<ul>
+<li>Header fields (customer, dates, reference numbers, bank account)</li>
+<li>Alternative currency</li>
+<li>Transport</li>
+<li>Delivery information</li>
+<li>Detail lines (assets, quantities, prices)</li>
+<li>Payment methods</li>
+<li>Content text (top/bottom)</li>
+</ul>
 <h4 id="attachments">Attachments<a class="headerlink" href="#attachments" title="Permanent link">&para;</a></h4>
 <p>Use the <strong>Attachments</strong> section to upload and manage files related to the document, such as photos, PDFs, certificates, or supporting records.</p>
 <p>For detailed instructions, see <a href="../../../../Common/Concepts/Attachments/"><strong>Attachments</strong></a>.</p>
@@ -13780,9 +13784,11 @@
 <li>Prepayments can be partially or fully applied during invoice creation.</li>
 </ul>
 </div>
-<p>Available actions may include:
-- <strong><a href="../IssuedInvoices/">+ Issued invoice</a></strong> – Create a final invoice applying the prepayment.
-- <strong>Prepayment</strong> – Duplicate the details from the current prepayment to a new document.</p>
+<p>Available actions may include:</p>
+<ul>
+<li><strong><a href="../IssuedInvoices/">+ Issued invoice</a></strong> – Create a final invoice applying the prepayment.</li>
+<li><strong>Prepayment</strong> – Duplicate the details from the current prepayment to a new document.</li>
+</ul>
 <h4 id="alternative-currency">Alternative currency<a class="headerlink" href="#alternative-currency" title="Permanent link">&para;</a></h4>
 <p>The Alternative currency section allows prices in the document to be expressed in a currency different from the system’s default currency. This is typically used for international sales. Rates are taken from the <a href="../../Management/ExchangeRates/">Exchange rates</a> code list.</p>
 <p><img alt="Sales order – Alternative currency section" src="../../Images/SalesAlternativeCurrency.png" title="Alternative currency section" /></p>
@@ -13869,7 +13875,7 @@
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 1, 2026 13:17:40 UTC">December 1, 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 16, 2026 12:48:10 UTC">December 16, 2026</span>
   </span>
 
     

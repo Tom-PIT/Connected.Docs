@@ -13492,15 +13492,19 @@
 <h2 id="management">Management<a class="headerlink" href="#management" title="Permanent link">&para;</a></h2>
 <p>Proforma invoices can have <strong>Draft</strong> and <strong>Committed</strong> states.</p>
 <h3 id="list-view">List view<a class="headerlink" href="#list-view" title="Permanent link">&para;</a></h3>
-<p>The list can be filtered by:
-- <strong>Document dates</strong>
-- <strong>View</strong> (Draft / Committed)
-- <strong>Customer</strong></p>
-<p>Each row shows:
-- Customer name<br />
-- Document code<br />
-- Document date<br />
-- Document amount  </p>
+<p>The list can be filtered by:</p>
+<ul>
+<li><strong>Document dates</strong></li>
+<li><strong>View</strong> (Draft / Committed)</li>
+<li><strong>Customer</strong></li>
+</ul>
+<p>Each row shows:</p>
+<ul>
+<li>Customer name  </li>
+<li>Document code  </li>
+<li>Document date  </li>
+<li>Document amount  </li>
+</ul>
 <p><img alt="Proforma invoice list" src="../../Images/ProformaInvoiceList.png" title="Proforma invoice list" /></p>
 <p>Drafts can be edited; committed proforma invoices are final unless reversed.</p>
 <h2 id="fields">Fields<a class="headerlink" href="#fields" title="Permanent link">&para;</a></h2>
@@ -13741,26 +13745,28 @@
 </li>
 <li>
 <p>Fill in (or edit) the required header fields:  </p>
-</li>
+<ul>
 <li><a href="../../../../Common/Management/BusinessDirectory/"><strong>Customer</strong></a>  </li>
 <li><strong>Document date</strong>  </li>
 <li><strong>Validity date</strong>  </li>
 <li><strong>Rebate</strong> (optional)  </li>
 <li><strong>Reference type</strong> / <strong>Reference number</strong>  </li>
 <li><a href="../../Management/OrganizationBankAccounts/"><strong>Organization bank account</strong></a></li>
-</ol>
+</ul>
 <p><img alt="Proforma invoice top" src="../../Images/ProformaInvoiceNewTop.png" /></p>
-<ol>
-<li>Add items in the <strong>Details</strong> section by typing or scanning a <strong>serial number</strong>, <strong>EAN</strong>, or <strong>asset name</strong>. The system displays all matching results.</li>
-</ol>
+</li>
+<li>
+<p>Add items in the <strong>Details</strong> section by typing or scanning a <strong>serial number</strong>, <strong>EAN</strong>, or <strong>asset name</strong>. The system displays all matching results.</p>
 <p><img alt="Proforma invoice details edit" src="../../Images/ProformaInvoiceNewDetailsEdit.png" /></p>
-<ol>
-<li>Save the added detail line.</li>
-</ol>
+</li>
+<li>
+<p>Save the added detail line.</p>
 <p><img alt="Proforma invoice detail saved" src="../../Images/ProformaInvoiceNewDetailsSaved.png" /></p>
 <p>For information about working with document details, see <a href="../../../../Common/Concepts/DocumentDetails/"><strong>Document details</strong></a>.</p>
-<ol>
-<li>When the document is ready, click <strong>Publish</strong> to finalize it.  </li>
+</li>
+<li>
+<p>When the document is ready, click <strong>Publish</strong> to finalize it.  </p>
+</li>
 </ol>
 <p>Publishing moves the document from <strong>Draft</strong> to <strong>Committed</strong>.</p>
 <div class="admonition note">
@@ -13785,11 +13791,17 @@ You may change:</p>
 <h3 id="linked-documents">Linked documents<a class="headerlink" href="#linked-documents" title="Permanent link">&para;</a></h3>
 <p>The linked documents section enables the creation of operational or follow-up documents and shows previously linked ones.</p>
 <p>For details about document relationships, traceability, and creating related documents, see <a href="../../../../Common/Concepts/LinkedDocuments/"><strong>Linked documents</strong></a>.</p>
-<p>Typical actions and pre-fills:
-- <strong><a href="../Prepayments/">+ Prepayment</a></strong> – Creates a prepayment from the committed proforma; pre-fills customer, amounts, and references.<br />
-  Inventory impact: none. Financial impact: record advance payment.
-- <strong>Proforma invoice</strong> – Duplicate the details from the current proforma invoice to a new document
-- <strong><a href="../Offers/">Offer</a></strong> – Shows originating offer (if any); provides traceability from offer → proforma.</p>
+<p>Typical actions and pre-fills:</p>
+<ul>
+<li>
+<p><strong><a href="../Prepayments/">+ Prepayment</a></strong> – Creates a prepayment from the committed proforma; pre-fills customer, amounts, and references.<br />
+  Inventory impact: none. Financial impact: record advance payment.</p>
+</li>
+<li>
+<p><strong>Proforma invoice</strong> – Duplicate the details from the current proforma invoice to a new document</p>
+</li>
+<li><strong><a href="../Offers/">Offer</a></strong> – Shows originating offer (if any); provides traceability from offer → proforma.</li>
+</ul>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
 <p>Available actions depend on document status (Draft vs Committed). Pre-fills vary by source document.</p>
@@ -13881,7 +13893,7 @@ You may change:</p>
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 1, 2026 13:17:40 UTC">December 1, 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 16, 2026 12:48:10 UTC">December 16, 2026</span>
   </span>
 
     

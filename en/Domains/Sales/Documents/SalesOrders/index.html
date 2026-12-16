@@ -13393,12 +13393,14 @@ Sales orders define <em>what</em> the customer will receive, <em>when</em>, and 
 <ol>
 <li>A quotation is prepared in an <strong><a href="../Offers/">Offer</a></strong>.  </li>
 <li>When the customer confirms the offer, a <strong>Sales order</strong> is created from the offer (via <a href="../Offers/#linked-documents"><strong>Linked documents</strong></a>).  </li>
-<li>The sales order triggers downstream operational processes:</li>
+<li>The sales order triggers downstream operational processes:<ul>
 <li><a href="../DeliveryNotes/"><strong>Delivery notes</strong></a></li>
 <li><a href="../../../Production/Documents/ProductionOrders/"><strong>Production orders</strong></a></li>
 <li><a href="../../../Maintenance/Documents/MaintenanceOrders/"><strong>Maintenance orders</strong></a></li>
 <li><a href="../../../Supply/Documents/SupplyOrders/"><strong>Supply orders</strong></a></li>
 <li><a href="../IssuedInvoices/"><strong>Issued invoices</strong></a></li>
+</ul>
+</li>
 </ol>
 <p>Once the sales order is fulfilled and invoiced, it moves toward completion.</p>
 <pre class="mermaid"><code>flowchart LR
@@ -13644,19 +13646,21 @@ Sales orders define <em>what</em> the customer will receive, <em>when</em>, and 
 <h3 id="create-production-orders-from-a-sales-order">Create production orders from a sales order<a class="headerlink" href="#create-production-orders-from-a-sales-order" title="Permanent link">&para;</a></h3>
 <p>You can create production orders for the products of a sales order. Each product gets its own production order, with the process and dates you choose for it.</p>
 <ol>
-<li>Open the sales order and click <strong>+ Production order</strong> in the Linked documents section. The dialog lists the products of the sales order with their quantities.</li>
-</ol>
+<li>
+<p>Open the sales order and click <strong>+ Production order</strong> in the Linked documents section. The dialog lists the products of the sales order with their quantities.</p>
 <p><img alt="Production order dialog" src="../../Images/SalesOrderProductionOrderList.png" title="Production order dialog" /></p>
-<ol>
-<li>Tick a product, or click its name. Step 1, <strong>Select process</strong>, opens. Each card shows the process code and name, the version and its creation date. Select the version and click <strong>Next</strong>.</li>
-</ol>
+</li>
+<li>
+<p>Tick a product, or click its name. Step 1, <strong>Select process</strong>, opens. Each card shows the process code and name, the version and its creation date. Select the version and click <strong>Next</strong>.</p>
 <p><img alt="Select process" src="../../Images/SalesOrderProductionOrderProcess.png" title="Select process" /></p>
-<ol>
-<li>Step 2, <strong>Provide additional information</strong>, sets the <strong>Production order mode</strong> (for example <strong>Standard</strong>), the <strong>Deadline date</strong> and the <strong>Planned start date</strong>. The <strong>Planned end</strong> is calculated from them. Click <strong>Finish</strong>.</li>
-</ol>
+</li>
+<li>
+<p>Step 2, <strong>Provide additional information</strong>, sets the <strong>Production order mode</strong> (for example <strong>Standard</strong>), the <strong>Deadline date</strong> and the <strong>Planned start date</strong>. The <strong>Planned end</strong> is calculated from them. Click <strong>Finish</strong>.</p>
 <p><img alt="Provide additional information" src="../../Images/SalesOrderProductionOrderDetails.png" title="Provide additional information" /></p>
-<ol>
-<li>The list opens again, with the product you configured ticked.</li>
+</li>
+<li>
+<p>The list opens again, with the product you configured ticked.</p>
+</li>
 <li>Click <strong>Create production orders</strong>. You can create production orders for all products, or only for the ticked products.</li>
 </ol>
 <p>The <strong>Quantity</strong> column in the list can be edited before you create the production orders.</p>
@@ -13742,7 +13746,7 @@ Sales orders define <em>what</em> the customer will receive, <em>when</em>, and 
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 1, 2026 13:17:40 UTC">December 1, 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 16, 2026 12:48:10 UTC">December 16, 2026</span>
   </span>
 
     

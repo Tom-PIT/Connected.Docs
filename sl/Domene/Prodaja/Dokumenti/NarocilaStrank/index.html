@@ -13619,12 +13619,14 @@ Naročila strank določajo, <em>kaj</em> bo stranka prejela, <em>kdaj</em> in <e
 <ol>
 <li>Ponudba se pripravi v dokumentu <strong><a href="../Ponudbe/">Ponudba</a></strong>.  </li>
 <li>Ko stranka potrdi ponudbo, se iz nje ustvari <strong>Naročilo stranke</strong> (prek razdelka <a href="../Ponudbe/#povezani-dokumenti"><strong>Povezani dokumenti</strong></a>).  </li>
-<li>Naročilo stranke sproži nadaljnje operativne procese:</li>
+<li>Naročilo stranke sproži nadaljnje operativne procese:<ul>
 <li><a href="../Dobavnice/"><strong>Dobavnice</strong></a></li>
 <li><a href="../../../Proizvodnja/Dokumenti/ProizvodniNalogi/"><strong>Proizvodni nalogi</strong></a></li>
 <li><a href="../../../Vzdrzevanje/Dokumenti/VzdrzevalniNalogi/"><strong>Vzdrževalni nalogi</strong></a></li>
 <li><a href="../../../Nabava/Dokumenti/NabavniNalogi/"><strong>Nabavni nalogi</strong></a></li>
 <li><a href="../IzdaniRacuni/"><strong>Izdani računi</strong></a></li>
+</ul>
+</li>
 </ol>
 <pre class="mermaid"><code>flowchart LR
   OF[Ponudba] --&gt; SO[Naročilo stranke] --&gt; DN["Dobavnica&lt;br&gt;+ Izdajnica"] --&gt; II[Izdani račun] --&gt; PA[Plačilo]
@@ -13642,10 +13644,12 @@ Naročila strank določajo, <em>kaj</em> bo stranka prejela, <em>kdaj</em> in <e
 <p>Dokumenti v svojem življenjskem ciklu prehajajo skozi naslednje statuse:</p>
 <ul>
 <li><strong>Osnutki</strong> – Dokument še ni objavljen; vsa polja so prosto uredljiva.</li>
-<li><strong>Obdelan</strong> – Dokument je objavljen; ni ga mogoče izbrisati ali prosto spreminjati.</li>
+<li><strong>Obdelan</strong> – Dokument je objavljen; ni ga mogoče izbrisati ali prosto spreminjati.<ul>
 <li><strong>Na voljo</strong> – Dokument je veljaven in pripravljen za nadaljnjo obdelavo.</li>
 <li><strong>V zaključevanju</strong> – Dokument je delno obdelan (npr. delno dobavljen).</li>
 <li><strong>Zaključen</strong> – Vsa dejanja, povezana z dokumentom, so zaključena.</li>
+</ul>
+</li>
 </ul>
 <h3 id="seznam">Seznam<a class="headerlink" href="#seznam" title="Permanent link">&para;</a></h3>
 <p>Seznam prikazuje vsa naročila strank z njihovim trenutnim statusom in datumi dobave.</p>
@@ -13658,13 +13662,15 @@ Naročila strank določajo, <em>kaj</em> bo stranka prejela, <em>kdaj</em> in <e
 <p><img alt="Naročila strank – Osnutki" src="../../Images/SalesOrdersListDraftsSL.png" title="Naročila strank – Osnutki" /></p>
 <p><strong>Na voljo (potrjena):</strong></p>
 <p><img alt="Naročila strank – Na voljo" src="../../Images/SalesOrdersListAvailableSL.png" title="Naročila strank – Na voljo" /></p>
-<p>Filtri vključujejo:
-- <strong>Datumi dokumentov</strong>
-- <strong>Osnutki</strong>
-- <strong>Obdelan:</strong> Na voljo, V zaključevanju, Zaključen
-- <strong>Stranka</strong>
-- <strong>Poslovni vnos</strong>
-- <strong>Iskalno polje</strong></p>
+<p>Filtri vključujejo:</p>
+<ul>
+<li><strong>Datumi dokumentov</strong></li>
+<li><strong>Osnutki</strong></li>
+<li><strong>Obdelan:</strong> Na voljo, V zaključevanju, Zaključen</li>
+<li><strong>Stranka</strong></li>
+<li><strong>Poslovni vnos</strong></li>
+<li><strong>Iskalno polje</strong></li>
+</ul>
 <h2 id="polja">Polja<a class="headerlink" href="#polja" title="Permanent link">&para;</a></h2>
 <details open="open">
 <summary><strong>Dokument</strong></summary>
@@ -13863,23 +13869,25 @@ Naročila strank določajo, <em>kaj</em> bo stranka prejela, <em>kdaj</em> in <e
 <h3 id="razpisati-proizvodne-naloge-iz-narocila-stranke">Razpisati proizvodne naloge iz naročila stranke<a class="headerlink" href="#razpisati-proizvodne-naloge-iz-narocila-stranke" title="Permanent link">&para;</a></h3>
 <p>Proizvodne naloge lahko razpišete za izdelke naročila stranke. Za vsak izdelek nastane ločen proizvodni nalog z izbranim procesom in datumi.</p>
 <ol>
-<li>Odprite naročilo stranke in kliknite <strong>+ Proizvodni nalog</strong> v razdelku <strong>Povezani dokumenti</strong>. Prikaže se seznam izdelkov naročila s količinami.</li>
-</ol>
+<li>
+<p>Odprite naročilo stranke in kliknite <strong>+ Proizvodni nalog</strong> v razdelku <strong>Povezani dokumenti</strong>. Prikaže se seznam izdelkov naročila s količinami.</p>
 <p><img alt="Seznam izdelkov za proizvodne naloge" src="../../Images/NarociloProizvodniNalogSeznam.png" title="Seznam izdelkov za proizvodne naloge" /></p>
-<ol>
-<li>Označite izdelek ali kliknite njegov naziv. Odpre se korak 1, <strong>Izberi proces</strong>. Vsaka kartica prikazuje šifro in naziv procesa, različico ter datum ustvaritve. Izberite različico in kliknite <strong>Naslednji</strong>.</li>
-</ol>
+</li>
+<li>
+<p>Označite izdelek ali kliknite njegov naziv. Odpre se korak 1, <strong>Izberi proces</strong>. Vsaka kartica prikazuje šifro in naziv procesa, različico ter datum ustvaritve. Izberite različico in kliknite <strong>Naslednji</strong>.</p>
 <p><img alt="Izbira procesa" src="../../Images/NarociloProizvodniNalogProces.png" title="Izbira procesa" /></p>
-<ol>
-<li>Korak 2, <strong>Podaj dodatne informacije</strong>, nastavi <strong>Način</strong> (na primer <strong>Standardni</strong>), <strong>Datum roka izdelave</strong> in <strong>Planiran datum začetka</strong>. <strong>Planiran konec</strong> se izračuna iz teh datumov. Kliknite <strong>Konec</strong>.</li>
-</ol>
+</li>
+<li>
+<p>Korak 2, <strong>Podaj dodatne informacije</strong>, nastavi <strong>Način</strong> (na primer <strong>Standardni</strong>), <strong>Datum roka izdelave</strong> in <strong>Planiran datum začetka</strong>. <strong>Planiran konec</strong> se izračuna iz teh datumov. Kliknite <strong>Konec</strong>.</p>
 <p><img alt="Dodatne informacije" src="../../Images/NarociloProizvodniNalogPodrobnosti.png" title="Dodatne informacije" /></p>
-<ol>
-<li>Seznam se znova odpre, izdelek pa je označen.</li>
-</ol>
+</li>
+<li>
+<p>Seznam se znova odpre, izdelek pa je označen.</p>
 <p><img alt="Označen izdelek" src="../../Images/NarociloProizvodniNalogIzbrano.png" title="Označen izdelek" /></p>
-<ol>
-<li>Kliknite <strong>Razpiši proizvodne naloge</strong>. Proizvodne naloge lahko razpišete za vse izdelke ali samo za označene.</li>
+</li>
+<li>
+<p>Kliknite <strong>Razpiši proizvodne naloge</strong>. Proizvodne naloge lahko razpišete za vse izdelke ali samo za označene.</p>
+</li>
 </ol>
 <p>Količino v seznamu lahko spremenite, preden razpišete proizvodne naloge.</p>
 <p>Ustvarjeni proizvodni nalogi se prikažejo v razdelku <strong>Povezani dokumenti</strong> naročila stranke.</p>
@@ -13961,7 +13969,7 @@ Naročila strank določajo, <em>kaj</em> bo stranka prejela, <em>kdaj</em> in <e
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 1, 2026 13:17:41 UTC">December 1, 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 16, 2026 12:48:10 UTC">December 16, 2026</span>
   </span>
 
     
