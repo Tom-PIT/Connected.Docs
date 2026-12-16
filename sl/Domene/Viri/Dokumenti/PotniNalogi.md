@@ -102,7 +102,7 @@ Za dodajanje kilometrine odprite potni nalog:
 
 1. Razširite razdelek **Podrobnosti**, izberite zavihek **Kilometrina**. 
 2. Kliknite **Dodaj kilometrino**. 
-#. Izberite relacijo iz vnaprej definiranih [**Relacije**](../Upravljanje/Relacije.md), skupna cena pa se izračuna samodejno glede na razdaljo, ceno na enoto in oznako povratne vožnje.
+3. Izberite relacijo iz vnaprej definiranih [**Relacije**](../Upravljanje/Relacije.md), skupna cena pa se izračuna samodejno glede na razdaljo, ceno na enoto in oznako povratne vožnje.
 
 ![Dodaj kilometrino](../Images/TravelOrdersDetailsMileageSL.png)
 

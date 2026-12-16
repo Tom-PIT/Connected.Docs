@@ -21,9 +21,9 @@ Ovaj vodič jednostavnim riječima objašnjava što učiniti kad dobijete narud�
 
 ### 1. Otkrijte manjak
 
-- Otvorite objavljenu **Narudžbu kupca**, pregledajte naručene artikle, zatim otvorite **[Zalihe](../Domene/Logistika/Pogledi/Zaliha.md)** kako biste provjerili trenutna stanja po skladištu i lokaciji.
-- Pri izradi dokumenta **[Izdatnica](../Domene/Logistika/Dokumenti/Izdatnica.md)**, primjerice putem **Povezani dokumenti → + Puna izdatnica**. Ako zaliha nije dovoljna, sustav prikazuje upozorenje i ne dopušta nastavak ili objavu dok količine nisu dostupne.
-- U proizvodnji otvorite **Potrebe** kako biste vidjeli koji su materijali ili poluproizvodi nedostatni za planirane operacije.
+1. Otvorite objavljenu **Narudžbu kupca**, pregledajte naručene artikle, zatim otvorite **[Zalihe](../Domene/Logistika/Pogledi/Zaliha.md)** kako biste provjerili trenutna stanja po skladištu i lokaciji.
+2. Pri izradi dokumenta **[Izdatnica](../Domene/Logistika/Dokumenti/Izdatnica.md)**, primjerice putem **Povezani dokumenti → + Puna izdatnica**. Ako zaliha nije dovoljna, sustav prikazuje upozorenje i ne dopušta nastavak ili objavu dok količine nisu dostupne.
+3. U proizvodnji otvorite **Potrebe** kako biste vidjeli koji su materijali ili poluproizvodi nedostatni za planirane operacije.
 
 ### 2. Odlučite: ponovna nabava ili proizvodnja
 
@@ -92,9 +92,10 @@ Koristite modul **[Izvedba](../Domene/Proizvodnja/Dokumenti/Izvedba.md)** za pra
 
 ### 5. Nastavak prodajnog tijeka
 
-- Vratite se na **Narudžbu kupca** i slijedite vodiče za isporuku i fakturiranje:
-    - **[Proces prodaje (s predujmom)](ProdajniProcesSPredujmom.md)**
-    - **[Proces prodaje (bez predujma)](ProdajniProcesBezPredujma.md)**
+Vratite se na **Narudžbu kupca** i slijedite vodiče za isporuku i fakturiranje:
+
+- **[Proces prodaje (s predujmom)](ProdajniProcesSPredujmom.md)**
+- **[Proces prodaje (bez predujma)](ProdajniProcesBezPredujma.md)**
 
 > [!TIP]
 > Nakon dovršetka pojedinosti možete pregledati na popisu zatvorenih **[Proizvodnih naloga](../Domene/Proizvodnja/Dokumenti/ProizvodniNalozi.md)**.

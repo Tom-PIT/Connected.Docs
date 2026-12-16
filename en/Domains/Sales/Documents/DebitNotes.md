@@ -139,7 +139,7 @@ Drafts can be edited; committed debit notes are final unless reversed.
 Debit notes can be created in two ways:
 
 - Via the [action button](../../../Common/UI/ActionButton.md) on the **Debit notes** screen
-- From an existing [**Issued invoice](IssuedInvoices.md)** via *Linked documents → + Debit note*
+- From an existing [**Issued invoice**](IssuedInvoices.md) via *Linked documents → + Debit note*
 
 Once you start a new debit note, follow these steps:
 

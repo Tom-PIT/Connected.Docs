@@ -38,7 +38,7 @@ Domena je razdeljena na več funkcionalnih področij:
     - **[Repro materiali](Materiali/ReproMateriali.md)**
     - **[Polizdelki](Materiali/Polizdelki.md)**
 
-- **Upravljanje – vsebuje dodatne konfiguracijske elemente, kot so:
+- **Upravljanje** – vsebuje dodatne konfiguracijske elemente, kot so:
     - **[Davčne stopnje](../../Skupno/Upravljanje/DavcneStopnje.md)**
     - **[Merske enote](../../Skupno/Upravljanje/MerskeEnote.md)**
 Te nastavitve določajo strukturo in vedenje sredstev ter način njihove cenitve.

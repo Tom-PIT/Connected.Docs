@@ -21,7 +21,7 @@ Tipičen potek:
 ```mermaid
 flowchart LR
   IN[Povpraševanje] --> SU[Nabavni nalog] --> RE[Prevzem]
-  classDef current fill:#cfe6f2,stroke:#0b5a80,stroke-width:3px,color:#0b1a33
+  classDef current stroke:#0b5a80,stroke-width:3px
   class IN current
 ```
 

@@ -33,8 +33,8 @@ The list displays all downtime tags defined in the system. The **Search** bar fi
 1. Click on the [action button](../../../Common/UI/ActionButton.md) in the bottom-right corner.
 
 2. Fill in the following fields:
-- **Name** – The downtime reason  
-- **Planned** – Enable this option if the downtime is scheduled (such as preventive maintenance)
+    - **Name** – The downtime reason  
+    - **Planned** – Enable this option if the downtime is scheduled (such as preventive maintenance)
 
     ![Add downtime tag](../Images/DowntimeTagsNew.png "Add downtime tag")
 

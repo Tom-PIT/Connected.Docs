@@ -20,7 +20,7 @@ Za pristup stranici **Material requests** idite na **Proizvodnja / Dokumenti / M
 ```mermaid
 flowchart LR
   PO[Proizvodni nalog] --> MR[Material request] --> MS["Međuskladišni promet<br>dokumenti"] --> ST[Zaliha u proizvodnji]
-  classDef current fill:#cfe6f2,stroke:#0b5a80,stroke-width:3px,color:#0b1a33
+  classDef current stroke:#0b5a80,stroke-width:3px
   class MR current
 ```
 

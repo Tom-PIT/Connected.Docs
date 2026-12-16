@@ -20,7 +20,7 @@ To access this page, go to **Production / Documents / Material requests** in the
 ```mermaid
 flowchart LR
   PO[Production order] --> MR[Material request] --> IW["Inter warehouse<br>documents"] --> ST[Stock at production]
-  classDef current fill:#cfe6f2,stroke:#0b5a80,stroke-width:3px,color:#0b1a33
+  classDef current stroke:#0b5a80,stroke-width:3px
   class MR current
 ```
 

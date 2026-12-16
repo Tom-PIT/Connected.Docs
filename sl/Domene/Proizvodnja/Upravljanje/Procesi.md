@@ -66,7 +66,7 @@ Levi stranski panel omogoča filtriranje po:
 | [**Koda**](../../../Skupno/UI/SifreDokumentov.md) | Sistemsko generirana koda verzije (samo za branje). |
 | **Naziv** | Naziv verzije (obvezno). |
 | **Opis** | Dodatne podrobnosti o verziji (neobvezno). |
-| **Članek** | Neobvezna povezava do določenega članka z navodili iz [**Baze znanja**](../../Znanje/BazaZnanja/BazaZnanja.md. |
+| **Članek** | Neobvezna povezava do določenega članka z navodili iz [**Baze znanja**](../../Znanje/BazaZnanja/BazaZnanja.md) |
 
 ## Ustvariti nov proces
 

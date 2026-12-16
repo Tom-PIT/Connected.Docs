@@ -24,7 +24,7 @@ flowchart LR
   OF[Ponuda] --> SO[Narudžba kupca] --> DN["Otpremnica<br>+ izdatnica"] --> II[Izlazni račun] --> PA[Plaćanja]
   LD["Narudžbenica dobavljača<br>Nalog za održavanje<br>Proizvodni nalog"]
   SO -.- LD -.- DN
-  classDef current fill:#cfe6f2,stroke:#0b5a80,stroke-width:3px,color:#0b1a33
+  classDef current stroke:#0b5a80,stroke-width:3px
   class OF current
 ```
 

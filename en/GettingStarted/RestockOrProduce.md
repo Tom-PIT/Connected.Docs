@@ -24,9 +24,9 @@ This tutorial explains, in simple terms, what to do when you get a sales order a
 <!-- app_route: /warehouse/stock/index -->
 <!-- app_label: Stock -->
 
-- Go to the published **Sales Order** and review ordered items, then open **[Stock](../Domains/Logistics/Views/Stock.md)** to check current balances per warehouse/location.
-- When creating an [**Issue**](../Domains/Logistics/Documents/Issues.md) document, for example, via **Linked Documents → + Full Issue**. If stock is insufficient, the system shows a warning and prevents you from continuing or publishing until quantities are available.
-- In production, open **[Requirements](../Domains/Production/Documents/Requirements.md)** to see which materials or semi‑products are short for planned operations.
+1. Go to the published **Sales Order** and review ordered items, then open **[Stock](../Domains/Logistics/Views/Stock.md)** to check current balances per warehouse/location.
+2. When creating an [**Issue**](../Domains/Logistics/Documents/Issues.md) document, for example, via **Linked Documents → + Full Issue**. If stock is insufficient, the system shows a warning and prevents you from continuing or publishing until quantities are available.
+3. In production, open **[Requirements](../Domains/Production/Documents/Requirements.md)** to see which materials or semi‑products are short for planned operations.
 
 ### 2. Decide: Resupply or Produce
 
@@ -110,9 +110,10 @@ Use the **[Execution](../Domains/Production/Documents/Execution.md)** module to 
 
 ### 5. Continue the sales flow
 
-- Return to the **Sales Order** and follow the delivery/invoicing tutorials:
-    - **[Sales process (with prepayment)](SalesProcessWithPrepayment.md)**
-    - **[Sales process (without prepayment)](SalesProcessWithoutPrepayment.md)**
+Return to the **Sales Order** and follow the delivery/invoicing tutorials:
+
+- **[Sales process (with prepayment)](SalesProcessWithPrepayment.md)**
+- **[Sales process (without prepayment)](SalesProcessWithoutPrepayment.md)**
 
 > [!TIP]
 > After completion, you can review any details in the list of closed [**Production orders**](../Domains/Production/Documents/ProductionOrders.md).
