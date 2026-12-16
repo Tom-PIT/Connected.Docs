@@ -48,6 +48,7 @@ plugins:
 
 hooks:
   - hooks/lang_switch.py
+  - hooks/list_indent.py
 
 markdown_extensions:
   - md_in_html
