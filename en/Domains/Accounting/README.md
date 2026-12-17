@@ -71,6 +71,7 @@ Available views include:
 - **[Issued invoices tax book](Views/IssuedInvoicesTaxBook.md)** – Issued invoices that contain tax amounts, with links to their journal entries.
 - **[Received invoices supply of goods](Views/ReceivedInvoicesSupplyOfGoods.md)** – Received invoices related to the supply of goods under specific tax reporting conditions.
 - **[Received invoices tax book](Views/ReceivedInvoicesTaxBook.md)** – Received invoices that contain tax amounts, with links to their journal entries.
+- **[Intrastat entries](Views/IntrastatEntries.md)** – Transactions that are subject to Intrastat reporting.
 - **[Company cards](../Sales/Views/CompanyCards.md)** – Financial overview per business partner.
 
 These views support **audit, reconciliation, and financial analysis**.
