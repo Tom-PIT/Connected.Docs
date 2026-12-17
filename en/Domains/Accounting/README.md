@@ -67,6 +67,10 @@ Available views include:
 - **[Postings](Views/Postings.md)** – Flat list of all accounting postings with filtering options.
 - **[Ledger stock](Views/LedgerStock.md)** – Financial stock valuation by date.
 - **[Stock age structure](Views/StockAgeStructure.md)** – Inventory aging analysis over time.
+- **[Issued invoices supply of goods](Views/IssuedInvoicesSupplyOfGoods.md)** – Issued invoices related to the supply of goods under specific tax reporting conditions.
+- **[Issued invoices tax book](Views/IssuedInvoicesTaxBook.md)** – Issued invoices that contain tax amounts, with links to their journal entries.
+- **[Received invoices supply of goods](Views/ReceivedInvoicesSupplyOfGoods.md)** – Received invoices related to the supply of goods under specific tax reporting conditions.
+- **[Received invoices tax book](Views/ReceivedInvoicesTaxBook.md)** – Received invoices that contain tax amounts, with links to their journal entries.
 - **[Company cards](../Sales/Views/CompanyCards.md)** – Financial overview per business partner.
 
 These views support **audit, reconciliation, and financial analysis**.

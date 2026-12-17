@@ -66,8 +66,12 @@ Dostupni pregledi uključuju:
 - **[Bruto bilanca](Pregledi/BrutoBilanca.md)** – Zbrojeni saldi s početnim stanjem, prometom i završnim stanjem.
 - **[Otvorene stavke](Pregledi/OtvoreneStavke.md)** – Nepodmirena potraživanja i obveze po tvrtki.
 - **[Knjiženja](Pregledi/Knjizenja.md)** – Popis svih knjiženja s mogućnostima filtriranja.
-- **[Zaliha](Pregledi/LedgerStock.md)** – Financijska vrijednost zaliha po datumu.
-- **[Starosna struktura zalihe](Pregledi/StockAgeStructure.md)** – Analiza starenja zaliha kroz vrijeme.
+- **[Zaliha](Pregledi/ZalihaGlavneKnjige.md)** – Financijska vrijednost zaliha po datumu.
+- **[Starosna struktura zalihe](Pregledi/StarosnaStrukturaZalihe.md)** – Analiza starenja zaliha kroz vrijeme.
+- **[Knjiga ulaznih računa](Pregledi/KnjigaUlaznihRacuna.md)** – Filtrirani pregled primljenih računa koji sadrže porezne iznose, s poveznicama na povezane temeljnice.
+- **[Knjiga izdanih računa](Pregledi/KnjigaIzdanihRacuna.md)** – Filtrirani pregled izdanih računa koji sadrže porezne iznose, s poveznicama na povezane temeljnice.
+- **[Knjiga izdanih računa za isporuke robe unutar zajednice](Pregledi/KnjigaIzdanihRacunaZaIsporukeRobe.md)** – Pregled izdanih računa povezanih s isporukom robe prema određenim uvjetima poreznog izvješćivanja.
+- **[Knjiga primljenih računa za pribavljanja robe unutar zajednice](Pregledi/KnjigaPrimljenihRacunaZaPribavljanjeRobe.md)** – Pregled primljenih računa povezanih s pribavljanjem robe prema određenim uvjetima poreznog izvješćivanja.
 - **[Intrastat stavke](Pregledi/IntrastatStavke.md)** – Transakcije koje podliježu Intrastat izvještavanju.
 - **[Kartice tvrtke](../Prodaja/Pogledi/KarticeTvrtke.md)** – Financijski pregled po poslovnom partneru.
 

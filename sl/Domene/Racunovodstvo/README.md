@@ -68,6 +68,10 @@ Na voljo so naslednji pregledi:
 - **[Knjižbe](Pregledi/Knjizbe.md)** – seznam vseh knjižb z možnostmi filtriranja.
 - **[Zaloga glavne knjige](Pregledi/ZalogaGlavneKnjige.md)** – finančna vrednost zaloge na določen datum.
 - **[Starostna struktura zaloge](Pregledi/StarostnaStrukturaZaloge.md)** – analiza staranja zaloge.
+- **[Izdani računi za dobave blaga znotraj skupnosti](Pregledi/KnjIzdRacZaDobaveBlagaZnotrajSkupnosti.md)** – pregled izdanih računov, povezanih z dobavami blaga pod posebnimi davčnimi pogoji poročanja.
+- **[Knjiga izdanih računov](Pregledi/KnjigaIzdanihRacunov.md)** – filtriran pregled izdanih računov, ki vsebujejo davčne zneske, skupaj s povezavami na temeljnice.
+- **[Prejeti računi za pridobitve blaga znotraj skupnosti](Pregledi/KnjPreRacZaPridobitveBlagaZnotrajSkupnosti.md)** – pregled prejetih računov, povezanih s pridobitvijo blaga znotraj EU pod posebnimi davčnimi pogoji poročanja.
+- **[Knjiga prejetih računov](Pregledi/KnjigaPrejetihRacunov.md)** – filtriran pregled prejetih računov, ki vsebujejo davčne zneske, skupaj s povezavami na temeljnice.
 - **[Poslovne kartice](../Prodaja/Pregledi/PoslovneKartice.md)** – finančni pregled po poslovnih partnerjih.
 
 Ti pregledi podpirajo **revizijo, usklajevanje in finančne analize**.
