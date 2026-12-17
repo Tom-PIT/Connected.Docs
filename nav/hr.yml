@@ -266,13 +266,13 @@ Hrvatski:
       - Bruto bilanca: hr/Domene/Racunovodstvo/Pregledi/BrutoBilanca.md
       - Knjiženja: hr/Domene/Racunovodstvo/Pregledi/Knjizenja.md
       - Otvorene stavke: hr/Domene/Racunovodstvo/Pregledi/OtvoreneStavke.md
-      - Stock (Ledger): hr/Domene/Racunovodstvo/Pregledi/LedgerStock.md
-      - Stock age structure: hr/Domene/Racunovodstvo/Pregledi/StockAgeStructure.md
+      - Zaliha: hr/Domene/Racunovodstvo/Pregledi/ZalihaGlavneKnjige.md
+      - Starosna struktura zalihe: hr/Domene/Racunovodstvo/Pregledi/StarosnaStrukturaZalihe.md
       - Intrastat stavke: hr/Domene/Racunovodstvo/Pregledi/IntrastatStavke.md
-      - Issued invoices supply of goods: hr/Domene/Racunovodstvo/Pregledi/IssuedInvoicesSupplyOfGoods.md
-      - Issued invoices tax book: hr/Domene/Racunovodstvo/Pregledi/IssuedInvoicesTaxBook.md
-      - Received invoices supply of goods: hr/Domene/Racunovodstvo/Pregledi/ReceivedInvoicesSupplyOfGoods.md
-      - Received invoices tax book: hr/Domene/Racunovodstvo/Pregledi/ReceivedInvoicesTaxBook.md
+      - Knjiga izdanih računa za isporuke robe unutar zajednice: hr/Domene/Racunovodstvo/Pregledi/KnjigaIzdanihRacunaZaIsporukeRobe.md
+      - Knjiga izdanih računa: hr/Domene/Racunovodstvo/Pregledi/KnjigaIzdanihRacuna.md
+      - Knjiga primljenih računa za pribavljanja robe unutar zajednice: hr/Domene/Racunovodstvo/Pregledi/KnjigaPrimljenihRacunaZaPribavljanjeRobe.md
+      - Knjiga ulaznih računa: hr/Domene/Racunovodstvo/Pregledi/KnjigaUlaznihRacuna.md
     - Upravljanje:
       - Računi:
         - Konfiguracija računa: hr/Domene/Racunovodstvo/Upravljanje/Racuni/KonfiguracijaRacuna.md

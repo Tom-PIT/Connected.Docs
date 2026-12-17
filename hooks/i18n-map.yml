@@ -164,13 +164,13 @@ en/Domains/Accounting/Views/IntrastatEntries.md:
   hr: hr/Domene/Racunovodstvo/Pregledi/IntrastatStavke.md
 en/Domains/Accounting/Views/IssuedInvoicesSupplyOfGoods.md:
   sl: sl/Domene/Racunovodstvo/Pregledi/KnjIzdRacZaDobaveBlagaZnotrajSkupnosti.md
-  hr: hr/Domene/Racunovodstvo/Pregledi/IssuedInvoicesSupplyOfGoods.md
+  hr: hr/Domene/Racunovodstvo/Pregledi/KnjigaIzdanihRacunaZaIsporukeRobe.md
 en/Domains/Accounting/Views/IssuedInvoicesTaxBook.md:
   sl: sl/Domene/Racunovodstvo/Pregledi/KnjigaIzdanihRacunov.md
-  hr: hr/Domene/Racunovodstvo/Pregledi/IssuedInvoicesTaxBook.md
+  hr: hr/Domene/Racunovodstvo/Pregledi/KnjigaIzdanihRacuna.md
 en/Domains/Accounting/Views/LedgerStock.md:
   sl: sl/Domene/Racunovodstvo/Pregledi/ZalogaGlavneKnjige.md
-  hr: hr/Domene/Racunovodstvo/Pregledi/LedgerStock.md
+  hr: hr/Domene/Racunovodstvo/Pregledi/ZalihaGlavneKnjige.md
 en/Domains/Accounting/Views/OpenItems.md:
   sl: sl/Domene/Racunovodstvo/Pregledi/OdprtePostavke.md
   hr: hr/Domene/Racunovodstvo/Pregledi/OtvoreneStavke.md
@@ -179,13 +179,13 @@ en/Domains/Accounting/Views/Postings.md:
   hr: hr/Domene/Racunovodstvo/Pregledi/Knjizenja.md
 en/Domains/Accounting/Views/ReceivedInvoicesSupplyOfGoods.md:
   sl: sl/Domene/Racunovodstvo/Pregledi/KnjPreRacZaPridobitveBlagaZnotrajSkupnosti.md
-  hr: hr/Domene/Racunovodstvo/Pregledi/ReceivedInvoicesSupplyOfGoods.md
+  hr: hr/Domene/Racunovodstvo/Pregledi/KnjigaPrimljenihRacunaZaPribavljanjeRobe.md
 en/Domains/Accounting/Views/ReceivedInvoicesTaxBook.md:
   sl: sl/Domene/Racunovodstvo/Pregledi/KnjigaPrejetihRacunov.md
-  hr: hr/Domene/Racunovodstvo/Pregledi/ReceivedInvoicesTaxBook.md
+  hr: hr/Domene/Racunovodstvo/Pregledi/KnjigaUlaznihRacuna.md
 en/Domains/Accounting/Views/StockAgeStructure.md:
   sl: sl/Domene/Racunovodstvo/Pregledi/StarostnaStrukturaZaloge.md
-  hr: hr/Domene/Racunovodstvo/Pregledi/StockAgeStructure.md
+  hr: hr/Domene/Racunovodstvo/Pregledi/StarosnaStrukturaZalihe.md
 en/Domains/Assets/Assets/AssetPriceLists.md:
   sl: sl/Domene/Sredstva/Sredstva/CenikiSredstev.md
   hr: hr/Domene/RobaIUsluge/RobaIUsluge/CjeniciStavki.md
