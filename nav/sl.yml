@@ -45,74 +45,47 @@ Slovenščina:
 - Kazalo upravljanja: sl/KazaloUpravljanja.md
 - Domene:
   - sl/Domene/README.md
-  - Proizvodnja:
-    - sl/Domene/Proizvodnja/README.md
+  - Prodaja:
+    - sl/Domene/Prodaja/README.md
     - Dokumenti:
-      - Proizvodni nalogi: sl/Domene/Proizvodnja/Dokumenti/ProizvodniNalogi.md
-      - Kako ustvariti proizvodni nalog: sl/Domene/Proizvodnja/Dokumenti/ProizvodniNalogiUstvarjanje.md
-      - Izvedba: sl/Domene/Proizvodnja/Dokumenti/Izvedba.md
-      - Navodila: sl/Domene/Proizvodnja/Dokumenti/Navodila.md
-      - Kvaliteta: sl/Domene/Proizvodnja/Dokumenti/Kvaliteta.md
-      - Zahteve: sl/Domene/Proizvodnja/Dokumenti/Zahteve.md
-      - Zahteve za material: sl/Domene/Proizvodnja/Dokumenti/ZahteveZaMaterial.md
-      - Delo: sl/Domene/Proizvodnja/Dokumenti/Delo.md
-      - Kooperanti: sl/Domene/Proizvodnja/Dokumenti/Kooperanti.md
-      - Poraba: sl/Domene/Proizvodnja/Dokumenti/Poraba.md
-      - Proizvodni nalogi - Kvaliteta: sl/Domene/Proizvodnja/Dokumenti/ProizvodniNalogiKvaliteta.md
-      - Proizvodni nalogi - Stroški: sl/Domene/Proizvodnja/Dokumenti/ProizvodniNalogiStroski.md
-      - Slabi kosi: sl/Domene/Proizvodnja/Dokumenti/SlabiKosi.md
-      - Zastoj: sl/Domene/Proizvodnja/Dokumenti/Zastoj.md
-    - Analiza:
-      - Kazalniki proizvodnje: sl/Domene/Proizvodnja/Analiza/KazalnikiProizvodnje.md
-      - Povzetek zastojev: sl/Domene/Proizvodnja/Analiza/PovzetekZastojev.md
-      - Povzetek slabih kosov: sl/Domene/Proizvodnja/Analiza/PovzetekSlabihKosov.md
-      - Povzetek stroja: sl/Domene/Proizvodnja/Analiza/PovzetekStroja.md
-      - Zastoji organizacijskih enot: sl/Domene/Proizvodnja/Analiza/ZastojiOrganizacijskihEnot.md
-      - Slabi kosi organizacijskih enot: sl/Domene/Proizvodnja/Analiza/SlabiKosiOrganizacijskihEnot.md
-      - Izvajalni časi organizacijskih enot: sl/Domene/Proizvodnja/Analiza/IzvajalniCasiOrganizacijskihEnot.md
-      - Analiza stroška verzije: sl/Domene/Proizvodnja/Analiza/AnalizaStroskaVerzije.md
+      - Naročila strank: sl/Domene/Prodaja/Dokumenti/NarocilaStrank.md
+      - Kako ustvariti naročilo stranke: sl/Domene/Prodaja/Dokumenti/NarocilaStrankUstvarjanje.md
+      - Ponudbe: sl/Domene/Prodaja/Dokumenti/Ponudbe.md
+      - Avansni računi: sl/Domene/Prodaja/Dokumenti/AvansniRacuni.md
+      - Izdani računi: sl/Domene/Prodaja/Dokumenti/IzdaniRacuni.md
+      - Kako ustvariti izdani račun: sl/Domene/Prodaja/Dokumenti/IzdaniRacuniUstvarjanje.md
+      - Dobavnice: sl/Domene/Prodaja/Dokumenti/Dobavnice.md
+      - Predračuni: sl/Domene/Prodaja/Dokumenti/Predracuni.md
+      - Maloprodajna avansni računi: sl/Domene/Prodaja/Dokumenti/MaloprodajnaAvansniRacuni.md
+      - Maloprodajni računi: sl/Domene/Prodaja/Dokumenti/MaloprodajniRacuni.md
+      - Bremepisi: sl/Domene/Prodaja/Dokumenti/Bremepisi.md
+      - Dobropisi: sl/Domene/Prodaja/Dokumenti/Dobropisi.md
+      - Opomini: sl/Domene/Prodaja/Dokumenti/Opomini.md
+    - Pregledi:
+      - Postavke naročil strank: sl/Domene/Prodaja/Pregledi/PostavkeNarocilStrank.md
+      - Poročila naročil strank: sl/Domene/Prodaja/Pregledi/PorocilaNarocilStrank.md
+      - Poročila dobavnic: sl/Domene/Prodaja/Pregledi/PorocilaDobavnic.md
+      - Postavke dobavnic: sl/Domene/Prodaja/Pregledi/PostavkeDobavnic.md
+      - Davčno potrjeni računi: sl/Domene/Prodaja/Pregledi/DavcnoPotrjeniRacuni.md
+      - Poslovne kartice: sl/Domene/Prodaja/Pregledi/PoslovneKartice.md
     - Upravljanje:
-      - Človeški viri: sl/Domene/Proizvodnja/Upravljanje/CloveskiViri.md
-      - Izhodi: sl/Domene/Proizvodnja/Upravljanje/Izhodi.md
-      - Konfiguracija proizvodnje: sl/Domene/Proizvodnja/Upravljanje/KonfiguracijaProizvodnje.md
-      - Kvaliteta – kontrolne liste: sl/Domene/Proizvodnja/Upravljanje/KvalitetaKontrolneListe.md
-      - Operacije: sl/Domene/Proizvodnja/Upravljanje/Operacije.md
-      - Organizacijske enote: sl/Domene/Proizvodnja/Upravljanje/OrganizacijskeEnote.md
-      - Oznake klasifikacije slabega kosa: sl/Domene/Proizvodnja/Upravljanje/OznakeKlasifikacijeSlabegaKosa.md
-      - Oznake zastojev: sl/Domene/Proizvodnja/Upravljanje/OznakeZastojev.md
-      - Predloge za operacije: sl/Domene/Proizvodnja/Upravljanje/PredlogeZaOperacije.md
-      - Procesi: sl/Domene/Proizvodnja/Upravljanje/Procesi.md
-      - Kako ustvariti proces: sl/Domene/Proizvodnja/Upravljanje/ProcesUstvarjanje.md
-      - Uvoz procesov: sl/Domene/Proizvodnja/Upravljanje/UvozProcesov.md
-      - Sistematizacija delovnih mest: sl/Domene/Proizvodnja/Upravljanje/SistematizacijaDelovnihMest.md
-      - Skladiščne lokacije: sl/Domene/Proizvodnja/Upravljanje/SkladiscneLokacije.md
-      - Stvarni viri: sl/Domene/Proizvodnja/Upravljanje/StvarniViri.md
-      - Vhodi: sl/Domene/Proizvodnja/Upravljanje/Vhodi.md
-      - Viri: sl/Domene/Viri/Upravljanje/Viri.md
-      - Stroski operacije: sl/Domene/Proizvodnja/Upravljanje/StroskiOperacije.md
+      - Konfiguracija prodaje: sl/Domene/Prodaja/Upravljanje/KonfiguracijaProdaje.md
+      - Način plačila: sl/Domene/Prodaja/Upravljanje/NacinPlacila.md
+      - Kode namenov plačil: sl/Domene/Prodaja/Upravljanje/KodeNamenovPlacil.md
+      - Predloge klavzul – izdani računi: sl/Domene/Prodaja/Upravljanje/PredlogeKlavzulZaIzdaneRacune.md
+      - Predloge klavzul – dobavnice: sl/Domene/Prodaja/Upravljanje/PredlogeKlavzulZaDobavnice.md
+      - Bančni računi organizacije: sl/Domene/Prodaja/Upravljanje/BancniRacuniOrganizacije.md
+      - Menjalni tečaji: sl/Domene/Prodaja/Upravljanje/MenjalniTecaji.md
+      - Poslovni imenik: sl/Skupno/Upravljanje/PoslovniImenik.md
+      - Banke: sl/Skupno/Upravljanje/Banke.md
+      - Države: sl/Skupno/Upravljanje/Drzave.md
       - Merske enote: sl/Skupno/Upravljanje/MerskeEnote.md
-      - Organizacijske enote: sl/Skupno/Upravljanje/PoslovneEnote.md
-      - Kontrolne liste: sl/Domene/Kvaliteta/Upravljanje/KontrolneListe.md
-  - Sredstva:
-    - sl/Domene/Sredstva/README.md
-    - Sredstva:
-      - Ceniki sredstev: sl/Domene/Sredstva/Sredstva/CenikiSredstev.md
-      - Seznam sredstev: sl/Domene/Sredstva/Sredstva/Sredstva.md
-    - Materiali:
-      - sl/Domene/Sredstva/Materiali/README.md
-      - Izdelki: sl/Domene/Sredstva/Materiali/Izdelki.md
-      - Surovine: sl/Domene/Sredstva/Materiali/Surovine.md
-      - Polizdelki: sl/Domene/Sredstva/Materiali/Polizdelki.md
-      - Repro materiali: sl/Domene/Sredstva/Materiali/ReproMateriali.md
-      - Pakiranje: sl/Domene/Sredstva/Materiali/Pakiranje.md
-    - Upravljanje:
-      - Materiali:
-        - Alternativne merske enote: sl/Domene/Sredstva/Materiali/AlternativneMerskeEnote.md
-        - Ceniki materialov: sl/Domene/Sredstva/Materiali/CenikiMaterialov.md
-        - Garniture: sl/Domene/Sredstva/Materiali/Garniture.md
-        - Uvoz materialov: sl/Domene/Sredstva/Materiali/UvozMaterialov.md
+      - Stroškovna mesta: sl/Skupno/Upravljanje/StroskovnaMesta.md
+      - Valute: sl/Skupno/Upravljanje/Valute.md
+      - Vnaprej določena besedila: sl/Skupno/Upravljanje/VnaprejDolocenaBesedila.md
       - Davčne stopnje: sl/Skupno/Upravljanje/DavcneStopnje.md
-      - Merske enote: sl/Skupno/Upravljanje/MerskeEnote.md
+      - Pogoji dobave: sl/Skupno/Upravljanje/PogojiDobave.md
+      - Vrsta transporta: sl/Skupno/Upravljanje/VrstaTransporta.md
   - Nabava:
     - sl/Domene/Nabava/README.md
     - Dokumenti:
@@ -170,6 +143,84 @@ Slovenščina:
       - Poslovni imenik: sl/Skupno/Upravljanje/PoslovniImenik.md
       - Države: sl/Skupno/Upravljanje/Drzave.md
       - Merske enote: sl/Skupno/Upravljanje/MerskeEnote.md
+  - Sredstva:
+    - sl/Domene/Sredstva/README.md
+    - Sredstva:
+      - Ceniki sredstev: sl/Domene/Sredstva/Sredstva/CenikiSredstev.md
+      - Seznam sredstev: sl/Domene/Sredstva/Sredstva/Sredstva.md
+    - Materiali:
+      - sl/Domene/Sredstva/Materiali/README.md
+      - Izdelki: sl/Domene/Sredstva/Materiali/Izdelki.md
+      - Surovine: sl/Domene/Sredstva/Materiali/Surovine.md
+      - Polizdelki: sl/Domene/Sredstva/Materiali/Polizdelki.md
+      - Repro materiali: sl/Domene/Sredstva/Materiali/ReproMateriali.md
+      - Pakiranje: sl/Domene/Sredstva/Materiali/Pakiranje.md
+    - Upravljanje:
+      - Materiali:
+        - Alternativne merske enote: sl/Domene/Sredstva/Materiali/AlternativneMerskeEnote.md
+        - Ceniki materialov: sl/Domene/Sredstva/Materiali/CenikiMaterialov.md
+        - Garniture: sl/Domene/Sredstva/Materiali/Garniture.md
+        - Uvoz materialov: sl/Domene/Sredstva/Materiali/UvozMaterialov.md
+      - Davčne stopnje: sl/Skupno/Upravljanje/DavcneStopnje.md
+      - Merske enote: sl/Skupno/Upravljanje/MerskeEnote.md
+  - Proizvodnja:
+    - sl/Domene/Proizvodnja/README.md
+    - Dokumenti:
+      - Proizvodni nalogi: sl/Domene/Proizvodnja/Dokumenti/ProizvodniNalogi.md
+      - Kako ustvariti proizvodni nalog: sl/Domene/Proizvodnja/Dokumenti/ProizvodniNalogiUstvarjanje.md
+      - Izvedba: sl/Domene/Proizvodnja/Dokumenti/Izvedba.md
+      - Navodila: sl/Domene/Proizvodnja/Dokumenti/Navodila.md
+      - Kvaliteta: sl/Domene/Proizvodnja/Dokumenti/Kvaliteta.md
+      - Zahteve: sl/Domene/Proizvodnja/Dokumenti/Zahteve.md
+      - Zahteve za material: sl/Domene/Proizvodnja/Dokumenti/ZahteveZaMaterial.md
+      - Delo: sl/Domene/Proizvodnja/Dokumenti/Delo.md
+      - Kooperanti: sl/Domene/Proizvodnja/Dokumenti/Kooperanti.md
+      - Poraba: sl/Domene/Proizvodnja/Dokumenti/Poraba.md
+      - Proizvodni nalogi - Kvaliteta: sl/Domene/Proizvodnja/Dokumenti/ProizvodniNalogiKvaliteta.md
+      - Proizvodni nalogi - Stroški: sl/Domene/Proizvodnja/Dokumenti/ProizvodniNalogiStroski.md
+      - Slabi kosi: sl/Domene/Proizvodnja/Dokumenti/SlabiKosi.md
+      - Zastoj: sl/Domene/Proizvodnja/Dokumenti/Zastoj.md
+    - Analiza:
+      - Kazalniki proizvodnje: sl/Domene/Proizvodnja/Analiza/KazalnikiProizvodnje.md
+      - Povzetek zastojev: sl/Domene/Proizvodnja/Analiza/PovzetekZastojev.md
+      - Povzetek slabih kosov: sl/Domene/Proizvodnja/Analiza/PovzetekSlabihKosov.md
+      - Povzetek stroja: sl/Domene/Proizvodnja/Analiza/PovzetekStroja.md
+      - Zastoji organizacijskih enot: sl/Domene/Proizvodnja/Analiza/ZastojiOrganizacijskihEnot.md
+      - Slabi kosi organizacijskih enot: sl/Domene/Proizvodnja/Analiza/SlabiKosiOrganizacijskihEnot.md
+      - Izvajalni časi organizacijskih enot: sl/Domene/Proizvodnja/Analiza/IzvajalniCasiOrganizacijskihEnot.md
+      - Analiza stroška verzije: sl/Domene/Proizvodnja/Analiza/AnalizaStroskaVerzije.md
+    - Upravljanje:
+      - Človeški viri: sl/Domene/Proizvodnja/Upravljanje/CloveskiViri.md
+      - Izhodi: sl/Domene/Proizvodnja/Upravljanje/Izhodi.md
+      - Konfiguracija proizvodnje: sl/Domene/Proizvodnja/Upravljanje/KonfiguracijaProizvodnje.md
+      - Kvaliteta – kontrolne liste: sl/Domene/Proizvodnja/Upravljanje/KvalitetaKontrolneListe.md
+      - Operacije: sl/Domene/Proizvodnja/Upravljanje/Operacije.md
+      - Organizacijske enote: sl/Domene/Proizvodnja/Upravljanje/OrganizacijskeEnote.md
+      - Oznake klasifikacije slabega kosa: sl/Domene/Proizvodnja/Upravljanje/OznakeKlasifikacijeSlabegaKosa.md
+      - Oznake zastojev: sl/Domene/Proizvodnja/Upravljanje/OznakeZastojev.md
+      - Predloge za operacije: sl/Domene/Proizvodnja/Upravljanje/PredlogeZaOperacije.md
+      - Procesi: sl/Domene/Proizvodnja/Upravljanje/Procesi.md
+      - Kako ustvariti proces: sl/Domene/Proizvodnja/Upravljanje/ProcesUstvarjanje.md
+      - Uvoz procesov: sl/Domene/Proizvodnja/Upravljanje/UvozProcesov.md
+      - Sistematizacija delovnih mest: sl/Domene/Proizvodnja/Upravljanje/SistematizacijaDelovnihMest.md
+      - Skladiščne lokacije: sl/Domene/Proizvodnja/Upravljanje/SkladiscneLokacije.md
+      - Stvarni viri: sl/Domene/Proizvodnja/Upravljanje/StvarniViri.md
+      - Vhodi: sl/Domene/Proizvodnja/Upravljanje/Vhodi.md
+      - Viri: sl/Domene/Viri/Upravljanje/Viri.md
+      - Stroski operacije: sl/Domene/Proizvodnja/Upravljanje/StroskiOperacije.md
+      - Merske enote: sl/Skupno/Upravljanje/MerskeEnote.md
+      - Organizacijske enote: sl/Skupno/Upravljanje/PoslovneEnote.md
+      - Kontrolne liste: sl/Domene/Kvaliteta/Upravljanje/KontrolneListe.md
+  - Kvaliteta:
+    - sl/Domene/Kvaliteta/README.md
+    - Pregledi:
+      - Aktivne kontrolne liste: sl/Domene/Kvaliteta/Pregledi/AktivneKontrolneListe.md
+      - Zaključene kontrolne liste: sl/Domene/Kvaliteta/Pregledi/ZakljuceneKontrolneListe.md
+    - Upravljanje:
+      - Kontrolne liste: sl/Domene/Kvaliteta/Upravljanje/KontrolneListe.md
+      - Kontrolne točke: sl/Domene/Kvaliteta/Upravljanje/KontrolneTocke.md
+      - Kako ustvariti kontrolno listo kakovosti: sl/Domene/Kvaliteta/Upravljanje/KontrolniListUstvarjanje.md
+      - Merske enote: sl/Skupno/Upravljanje/MerskeEnote.md
   - Vzdrževanje:
     - sl/Domene/Vzdrzevanje/README.md
     - Dokumenti:
@@ -191,84 +242,6 @@ Slovenščina:
       - Kontrolni seznami: sl/Domene/Kvaliteta/Upravljanje/KontrolneListe.md
       - Sistematizacija delovnih mest: sl/Domene/Proizvodnja/Upravljanje/SistematizacijaDelovnihMest.md
       - Predloge za operacije: sl/Domene/Proizvodnja/Upravljanje/PredlogeZaOperacije.md
-  - Planiranje:
-    - sl/Domene/Planiranje/README.md
-    - Pogled planiranja: sl/Domene/Planiranje/Pregledi/Planiranje.md
-  - Znanje:
-    - sl/Domene/Znanje/README.md
-    - Baza znanja: sl/Domene/Znanje/BazaZnanja/BazaZnanja.md
-    - Članki: sl/Domene/Znanje/Upravljanje/Clanki.md
-    - Upravljanje:
-      - Imeniki: sl/Domene/Znanje/Upravljanje/Imeniki.md
-      - Oznake imenika: sl/Domene/Znanje/Upravljanje/OznakeImenika.md
-      - Kazalo: sl/Domene/Znanje/Upravljanje/Kazalo.md
-  - Stranke:
-    - sl/Domene/Stranke/README.md
-    - Prijave: sl/Domene/Stranke/Prijave/Prijave.md
-    - Rešene prijave: sl/Domene/Stranke/Prijave/ResenePrijave.md
-    - SLA prijave: sl/Domene/Stranke/Prijave/SLAPrijave.md
-    - Urejanje obiskov: sl/Domene/Stranke/Obiskovalci/UrejanjeObiskov.md
-    - Upravljanje:
-      - NastavitveObvestil: sl/Domene/Stranke/Upravljanje/NastavitveObvestil.md
-      - Podrocja: sl/Domene/Stranke/Upravljanje/Podrocja.md
-      - Institucionalni sektorji: sl/Domene/Stranke/Upravljanje/InstitucionalniSektorji.md
-      - Poslovni imenik: sl/Skupno/Upravljanje/PoslovniImenik.md
-      - Nazivi delovnih mest: sl/Skupno/Upravljanje/NaziviDelovnihMest.md
-  - Projekti:
-    - sl/Domene/Projekti/README.md
-    - Dokumenti:
-      - Opravila: sl/Domene/Projekti/Dokumenti/Opravila.md
-      - Projekti: sl/Domene/Projekti/Dokumenti/Projekti.md
-    - Pregledi:
-      - Moj koledar: sl/Domene/Projekti/Pregledi/MojKoledar.md
-      - Moja opravila: sl/Domene/Projekti/Pregledi/MojaOpravila.md
-    - Upravljanje:
-      - Upravljanje projektov: sl/Domene/Projekti/Upravljanje/UpravljanjeProjektov.md
-  - Dokumenti:
-    - sl/Domene/Dokumenti/README.md
-    - Dokumenti:
-      - Vsebniki: sl/Domene/Dokumenti/Dokumenti/Vsebniki.md
-  - Prodaja:
-    - sl/Domene/Prodaja/README.md
-    - Dokumenti:
-      - Naročila strank: sl/Domene/Prodaja/Dokumenti/NarocilaStrank.md
-      - Kako ustvariti naročilo stranke: sl/Domene/Prodaja/Dokumenti/NarocilaStrankUstvarjanje.md
-      - Ponudbe: sl/Domene/Prodaja/Dokumenti/Ponudbe.md
-      - Avansni računi: sl/Domene/Prodaja/Dokumenti/AvansniRacuni.md
-      - Izdani računi: sl/Domene/Prodaja/Dokumenti/IzdaniRacuni.md
-      - Kako ustvariti izdani račun: sl/Domene/Prodaja/Dokumenti/IzdaniRacuniUstvarjanje.md
-      - Dobavnice: sl/Domene/Prodaja/Dokumenti/Dobavnice.md
-      - Predračuni: sl/Domene/Prodaja/Dokumenti/Predracuni.md
-      - Maloprodajna avansni računi: sl/Domene/Prodaja/Dokumenti/MaloprodajnaAvansniRacuni.md
-      - Maloprodajni računi: sl/Domene/Prodaja/Dokumenti/MaloprodajniRacuni.md
-      - Bremepisi: sl/Domene/Prodaja/Dokumenti/Bremepisi.md
-      - Dobropisi: sl/Domene/Prodaja/Dokumenti/Dobropisi.md
-      - Opomini: sl/Domene/Prodaja/Dokumenti/Opomini.md
-    - Pregledi:
-      - Postavke naročil strank: sl/Domene/Prodaja/Pregledi/PostavkeNarocilStrank.md
-      - Poročila naročil strank: sl/Domene/Prodaja/Pregledi/PorocilaNarocilStrank.md
-      - Poročila dobavnic: sl/Domene/Prodaja/Pregledi/PorocilaDobavnic.md
-      - Postavke dobavnic: sl/Domene/Prodaja/Pregledi/PostavkeDobavnic.md
-      - Davčno potrjeni računi: sl/Domene/Prodaja/Pregledi/DavcnoPotrjeniRacuni.md
-      - Poslovne kartice: sl/Domene/Prodaja/Pregledi/PoslovneKartice.md
-    - Upravljanje:
-      - Konfiguracija prodaje: sl/Domene/Prodaja/Upravljanje/KonfiguracijaProdaje.md
-      - Način plačila: sl/Domene/Prodaja/Upravljanje/NacinPlacila.md
-      - Kode namenov plačil: sl/Domene/Prodaja/Upravljanje/KodeNamenovPlacil.md
-      - Predloge klavzul – izdani računi: sl/Domene/Prodaja/Upravljanje/PredlogeKlavzulZaIzdaneRacune.md
-      - Predloge klavzul – dobavnice: sl/Domene/Prodaja/Upravljanje/PredlogeKlavzulZaDobavnice.md
-      - Bančni računi organizacije: sl/Domene/Prodaja/Upravljanje/BancniRacuniOrganizacije.md
-      - Menjalni tečaji: sl/Domene/Prodaja/Upravljanje/MenjalniTecaji.md
-      - Poslovni imenik: sl/Skupno/Upravljanje/PoslovniImenik.md
-      - Banke: sl/Skupno/Upravljanje/Banke.md
-      - Države: sl/Skupno/Upravljanje/Drzave.md
-      - Merske enote: sl/Skupno/Upravljanje/MerskeEnote.md
-      - Stroškovna mesta: sl/Skupno/Upravljanje/StroskovnaMesta.md
-      - Valute: sl/Skupno/Upravljanje/Valute.md
-      - Vnaprej določena besedila: sl/Skupno/Upravljanje/VnaprejDolocenaBesedila.md
-      - Davčne stopnje: sl/Skupno/Upravljanje/DavcneStopnje.md
-      - Pogoji dobave: sl/Skupno/Upravljanje/PogojiDobave.md
-      - Vrsta transporta: sl/Skupno/Upravljanje/VrstaTransporta.md
   - Računovodstvo:
     - sl/Domene/Racunovodstvo/README.md
     - Dokumenti:
@@ -357,16 +330,43 @@ Slovenščina:
       - Valute: sl/Skupno/Upravljanje/Valute.md
       - Delovna mesta: sl/Domene/Proizvodnja/Upravljanje/SistematizacijaDelovnihMest.md
       - Organizacijske enote: sl/Domene/Proizvodnja/Upravljanje/OrganizacijskeEnote.md
-  - Kvaliteta:
-    - sl/Domene/Kvaliteta/README.md
+  - Planiranje:
+    - sl/Domene/Planiranje/README.md
+    - Pogled planiranja: sl/Domene/Planiranje/Pregledi/Planiranje.md
+  - Projekti:
+    - sl/Domene/Projekti/README.md
+    - Dokumenti:
+      - Opravila: sl/Domene/Projekti/Dokumenti/Opravila.md
+      - Projekti: sl/Domene/Projekti/Dokumenti/Projekti.md
     - Pregledi:
-      - Aktivne kontrolne liste: sl/Domene/Kvaliteta/Pregledi/AktivneKontrolneListe.md
-      - Zaključene kontrolne liste: sl/Domene/Kvaliteta/Pregledi/ZakljuceneKontrolneListe.md
+      - Moj koledar: sl/Domene/Projekti/Pregledi/MojKoledar.md
+      - Moja opravila: sl/Domene/Projekti/Pregledi/MojaOpravila.md
     - Upravljanje:
-      - Kontrolne liste: sl/Domene/Kvaliteta/Upravljanje/KontrolneListe.md
-      - Kontrolne točke: sl/Domene/Kvaliteta/Upravljanje/KontrolneTocke.md
-      - Kako ustvariti kontrolno listo kakovosti: sl/Domene/Kvaliteta/Upravljanje/KontrolniListUstvarjanje.md
-      - Merske enote: sl/Skupno/Upravljanje/MerskeEnote.md
+      - Upravljanje projektov: sl/Domene/Projekti/Upravljanje/UpravljanjeProjektov.md
+  - Stranke:
+    - sl/Domene/Stranke/README.md
+    - Prijave: sl/Domene/Stranke/Prijave/Prijave.md
+    - Rešene prijave: sl/Domene/Stranke/Prijave/ResenePrijave.md
+    - SLA prijave: sl/Domene/Stranke/Prijave/SLAPrijave.md
+    - Urejanje obiskov: sl/Domene/Stranke/Obiskovalci/UrejanjeObiskov.md
+    - Upravljanje:
+      - NastavitveObvestil: sl/Domene/Stranke/Upravljanje/NastavitveObvestil.md
+      - Podrocja: sl/Domene/Stranke/Upravljanje/Podrocja.md
+      - Institucionalni sektorji: sl/Domene/Stranke/Upravljanje/InstitucionalniSektorji.md
+      - Poslovni imenik: sl/Skupno/Upravljanje/PoslovniImenik.md
+      - Nazivi delovnih mest: sl/Skupno/Upravljanje/NaziviDelovnihMest.md
+  - Znanje:
+    - sl/Domene/Znanje/README.md
+    - Baza znanja: sl/Domene/Znanje/BazaZnanja/BazaZnanja.md
+    - Članki: sl/Domene/Znanje/Upravljanje/Clanki.md
+    - Upravljanje:
+      - Imeniki: sl/Domene/Znanje/Upravljanje/Imeniki.md
+      - Oznake imenika: sl/Domene/Znanje/Upravljanje/OznakeImenika.md
+      - Kazalo: sl/Domene/Znanje/Upravljanje/Kazalo.md
+  - Dokumenti:
+    - sl/Domene/Dokumenti/README.md
+    - Dokumenti:
+      - Vsebniki: sl/Domene/Dokumenti/Dokumenti/Vsebniki.md
   - Sistem:
     - sl/Domene/Sistem/README.md
     - Upravljanje:

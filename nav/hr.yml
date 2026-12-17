@@ -45,63 +45,47 @@ Hrvatski:
 - Kazalo upravljanja: hr/IndeksUpravljanja.md
 - Domene:
   - hr/Domene/README.md
-  - Proizvodnja:
-    - hr/Domene/Proizvodnja/README.md
+  - Prodaja:
+    - hr/Domene/Prodaja/README.md
     - Dokumenti:
-      - Proizvodni nalozi: hr/Domene/Proizvodnja/Dokumenti/ProizvodniNalozi.md
-      - Kako kreirati proizvodni nalog: hr/Domene/Proizvodnja/Dokumenti/ProizvodniNaloziIzrada.md
-      - Proizvodni nalozi – kvaliteta: hr/Domene/Proizvodnja/Dokumenti/ProizvodniNaloziKvaliteta.md
-      - Proizvodni nalozi – troškovi: hr/Domene/Proizvodnja/Dokumenti/ProizvodniNaloziTroskovi.md
-      - Izvedba: hr/Domene/Proizvodnja/Dokumenti/Izvedba.md
-      - Upute: hr/Domene/Proizvodnja/Dokumenti/Upute.md
-      - Kvaliteta: hr/Domene/Proizvodnja/Dokumenti/Kvaliteta.md
-      - Zahtjevi: hr/Domene/Proizvodnja/Dokumenti/Zahtjevi.md
-      - Material requests: hr/Domene/Proizvodnja/Dokumenti/MaterialRequests.md
-      - Loši komadi: hr/Domene/Proizvodnja/Dokumenti/LosiKomadi.md
-      - Potrošeno: hr/Domene/Proizvodnja/Dokumenti/Potroseno.md
-      - Zastoj: hr/Domene/Proizvodnja/Dokumenti/Zastoj.md
-      - Rad: hr/Domene/Proizvodnja/Dokumenti/Rad.md
-      - Kooperanti: hr/Domene/Proizvodnja/Dokumenti/Kooperanti.md
-    - Analiza:
-      - Ključni pokazatelji proizvodnje: hr/Domene/Proizvodnja/Analiza/KljucniPokazateljiProizvodnje.md
-      - Sažetak zastoja: hr/Domene/Proizvodnja/Analiza/SazetakZastoja.md
-      - Sažetak gubitka (škarta): hr/Domene/Proizvodnja/Analiza/SazetakGubitka.md
-      - Sažetak stroja: hr/Domene/Proizvodnja/Analiza/SazetakStroja.md
-      - Zastoji organizacijskih jedinica: hr/Domene/Proizvodnja/Analiza/OrganizationUnitDowntime.md
-      - Gubici organizacijskih jedinica: hr/Domene/Proizvodnja/Analiza/OrganizationUnitLoss.md
-      - Organization unit running times: hr/Domene/Proizvodnja/Analiza/OrganizationUnitRunningTimes.md
-      - Analiza troška verzije: hr/Domene/Proizvodnja/Analiza/TrosakVerzije.md
-    - Upravljanje:
-      - Ljudski resursi: hr/Domene/Proizvodnja/Upravljanje/LjudskiResursi.md
-      - Fizički resursi: hr/Domene/Proizvodnja/Upravljanje/FizickiResursi.md
-      - Izlazi: hr/Domene/Proizvodnja/Upravljanje/Izlazi.md
-      - Unosi: hr/Domene/Proizvodnja/Upravljanje/Unosi.md
-      - Konfiguracija proizvodnje: hr/Domene/Proizvodnja/Upravljanje/KonfiguracijaProizvodnje.md
-      - Kontrolni popisi kvalitete: hr/Domene/Proizvodnja/Upravljanje/KontrolniPopisiKvalitete.md
-      - Operacije: hr/Domene/Proizvodnja/Upravljanje/Operacije.md
-      - Organizacijske jedinice: hr/Domene/Proizvodnja/Upravljanje/OrganizacijskeJedinice.md
-      - Oznake klasifikacije gubitka: hr/Domene/Proizvodnja/Upravljanje/OznakeKlasifikacijeGubitka.md
-      - Oznake zastoja: hr/Domene/Proizvodnja/Upravljanje/OznakeZastoja.md
-      - Pravilnici za operacije: hr/Domene/Proizvodnja/Upravljanje/PravilniciZaOperacije.md
-      - Procesi: hr/Domene/Proizvodnja/Upravljanje/Procesi.md
-      - Kako kreirati proces: hr/Domene/Proizvodnja/Upravljanje/ProcesiIzrada.md
-      - Uvoz procesa: hr/Domene/Proizvodnja/Upravljanje/UvozProcesa.md
-      - Sistematizacija radnih mjesta: hr/Domene/Proizvodnja/Upravljanje/SistematizacijaRadnihMjesta.md
-      - Skladišne lokacije: hr/Domene/Proizvodnja/Upravljanje/SkladisneLokacije.md
-      - Troškovi operacije: hr/Domene/Proizvodnja/Upravljanje/TroskoviOperacije.md
-      - Mjerne jedinice: hr/Zajednicko/Upravljanje/MjerneJedinice.md
-      - Kontrolni popisi: hr/Domene/Kvaliteta/Upravljanje/KontrolniPopisi.md
-      - Resursi: hr/Domene/Resursi/Upravljanje/Resursi.md
-  - Kvaliteta:
-    - hr/Domene/Kvaliteta/README.md
+      - Narudžbe kupca: hr/Domene/Prodaja/Dokumenti/NarudzbeKupca.md
+      - Kako izraditi narudžbu kupca: hr/Domene/Prodaja/Dokumenti/NarudzbeKupcaIzrada.md
+      - Ponude: hr/Domene/Prodaja/Dokumenti/Ponude.md
+      - Predujmovi: hr/Domene/Prodaja/Dokumenti/Predujmovi.md
+      - Avansni računi: hr/Domene/Prodaja/Dokumenti/AvansniRacuni.md
+      - Izlazni računi: hr/Domene/Prodaja/Dokumenti/IzlazniRacuni.md
+      - Kako kreirati izlazni račun: hr/Domene/Prodaja/Dokumenti/IzlazniRacuniIzrada.md
+      - Maloprodajni računi: hr/Domene/Prodaja/Dokumenti/MaloprodajniRacuni.md
+      - Maloprodajni računi za predujam: hr/Domene/Prodaja/Dokumenti/MaloprodajniRacuniZaPredujam.md
+      - Otpremnice: hr/Domene/Prodaja/Dokumenti/Otpremnice.md
+      - Terećenja: hr/Domene/Prodaja/Dokumenti/Terecenja.md
+      - Odobrenja: hr/Domene/Prodaja/Dokumenti/Odobrenja.md
+      - Opomene: hr/Domene/Prodaja/Dokumenti/Opomene.md
     - Pregledi:
-      - Aktivni kontrolni popisi: hr/Domene/Kvaliteta/Pregledi/AktivniKontrolniPopisi.md
-      - Gotovi kontrolni popisi: hr/Domene/Kvaliteta/Pregledi/GotoviKontrolniPopisi.md
+      - Stavke narudžbi: hr/Domene/Prodaja/Pogledi/StavkeNarudzbi.md
+      - Izvješće o narudžbama kupcu: hr/Domene/Prodaja/Pogledi/IzvjesceONarudzbamaKupcu.md
+      - Izvješća o otpremnicama: hr/Domene/Prodaja/Pogledi/IzvjescaOOtpremnicama.md
+      - Stavke otpremnica: hr/Domene/Prodaja/Pogledi/StavkeOtpremnica.md
+      - Fiskalni računi: hr/Domene/Prodaja/Pogledi/FiskalniRacuni.md
+      - Kartice tvrtke: hr/Domene/Prodaja/Pogledi/KarticeTvrtke.md
     - Upravljanje:
-      - Kontrolni popisi: hr/Domene/Kvaliteta/Upravljanje/KontrolniPopisi.md
-      - Izrada kontrolnih popisa: hr/Domene/Kvaliteta/Upravljanje/KontrolniPopisiIzrada.md
-      - Kontrolne točke: hr/Domene/Kvaliteta/Upravljanje/KontrolneTocke.md
+      - Konfiguracija prodaje: hr/Domene/Prodaja/Upravljanje/KonfiguracijaProdaje.md
+      - Načini plaćanja: hr/Domene/Prodaja/Upravljanje/NaciniPlacanja.md
+      - Oznake svrha plaćanja: hr/Domene/Prodaja/Upravljanje/OznakeSvrhaPlacanja.md
+      - Bankovni računi organizacije: hr/Domene/Prodaja/Upravljanje/BankovniRacuniOrganizacije.md
+      - Devizni tečajevi: hr/Domene/Prodaja/Upravljanje/DevizniTecajevi.md
+      - Predlošci klauzula za izdane račune: hr/Domene/Prodaja/Upravljanje/PredlosciKlauzulaZaIzdaneRacune.md
+      - Predlošci klauzula za otpremnice: hr/Domene/Prodaja/Upravljanje/PredlosciKlauzulaZaOtpremnice.md
+      - Poslovni imenik: hr/Zajednicko/Upravljanje/PoslovniImenik.md
+      - Banke: hr/Zajednicko/Upravljanje/Banke.md
+      - Države: hr/Zajednicko/Upravljanje/Drzave.md
       - Mjerne jedinice: hr/Zajednicko/Upravljanje/MjerneJedinice.md
+      - Mjesta troška: hr/Zajednicko/Upravljanje/MjestaTroska.md
+      - Valute: hr/Zajednicko/Upravljanje/Valute.md
+      - Unaprijed pripremljeni tekstovi: hr/Zajednicko/Upravljanje/UnaprijedPripremljeniTekstovi.md
+      - Porezne stope: hr/Zajednicko/Upravljanje/PorezneStope.md
+      - Vrsta transporta: hr/Zajednicko/Upravljanje/VrstaTransporta.md
+      - Uvjeti isporuke: hr/Zajednicko/Upravljanje/UvjetiIsporuke.md
   - Nabava:
     - hr/Domene/Nabava/README.md
     - Dokumenti:
@@ -159,6 +143,81 @@ Hrvatski:
       - Poslovni imenik: hr/Zajednicko/Upravljanje/PoslovniImenik.md
       - Države: hr/Zajednicko/Upravljanje/Drzave.md
       - Mjerne jedinice: hr/Zajednicko/Upravljanje/MjerneJedinice.md
+  - Roba i usluge:
+    - hr/Domene/RobaIUsluge/README.md
+    - Materijali:
+      - hr/Domene/RobaIUsluge/Materijali/README.md
+      - Proizvodi: hr/Domene/RobaIUsluge/Materijali/Proizvodi.md
+      - Sirovine: hr/Domene/RobaIUsluge/Materijali/Sirovine.md
+      - Poluproizvodi: hr/Domene/RobaIUsluge/Materijali/Poluproizvodi.md
+      - Pomoćni proizvodi: hr/Domene/RobaIUsluge/Materijali/PomocniProizvodi.md
+      - Pakiranje: hr/Domene/RobaIUsluge/Materijali/Pakiranje.md
+      - Setovi: hr/Domene/RobaIUsluge/Materijali/Setovi.md
+      - Cjenici materijala: hr/Domene/RobaIUsluge/Materijali/CjeniciMaterijala.md
+      - Uvoz materijala: hr/Domene/RobaIUsluge/Materijali/UvozMaterijala.md
+      - Zamjenske mjerne jedinice: hr/Domene/RobaIUsluge/Materijali/ZamjenskeMjerneJedinice.md
+    - Roba ili usluga: hr/Domene/RobaIUsluge/RobaIUsluge/RobaIUsluge.md
+    - Cjenici stavki: hr/Domene/RobaIUsluge/RobaIUsluge/CjeniciStavki.md
+    - Upravljanje:
+      - Porezne stope: hr/Zajednicko/Upravljanje/PorezneStope.md
+      - Mjerne jedinice: hr/Zajednicko/Upravljanje/MjerneJedinice.md
+  - Proizvodnja:
+    - hr/Domene/Proizvodnja/README.md
+    - Dokumenti:
+      - Proizvodni nalozi: hr/Domene/Proizvodnja/Dokumenti/ProizvodniNalozi.md
+      - Kako kreirati proizvodni nalog: hr/Domene/Proizvodnja/Dokumenti/ProizvodniNaloziIzrada.md
+      - Proizvodni nalozi – kvaliteta: hr/Domene/Proizvodnja/Dokumenti/ProizvodniNaloziKvaliteta.md
+      - Proizvodni nalozi – troškovi: hr/Domene/Proizvodnja/Dokumenti/ProizvodniNaloziTroskovi.md
+      - Izvedba: hr/Domene/Proizvodnja/Dokumenti/Izvedba.md
+      - Upute: hr/Domene/Proizvodnja/Dokumenti/Upute.md
+      - Kvaliteta: hr/Domene/Proizvodnja/Dokumenti/Kvaliteta.md
+      - Zahtjevi: hr/Domene/Proizvodnja/Dokumenti/Zahtjevi.md
+      - Material requests: hr/Domene/Proizvodnja/Dokumenti/MaterialRequests.md
+      - Loši komadi: hr/Domene/Proizvodnja/Dokumenti/LosiKomadi.md
+      - Potrošeno: hr/Domene/Proizvodnja/Dokumenti/Potroseno.md
+      - Zastoj: hr/Domene/Proizvodnja/Dokumenti/Zastoj.md
+      - Rad: hr/Domene/Proizvodnja/Dokumenti/Rad.md
+      - Kooperanti: hr/Domene/Proizvodnja/Dokumenti/Kooperanti.md
+    - Analiza:
+      - Ključni pokazatelji proizvodnje: hr/Domene/Proizvodnja/Analiza/KljucniPokazateljiProizvodnje.md
+      - Sažetak zastoja: hr/Domene/Proizvodnja/Analiza/SazetakZastoja.md
+      - Sažetak gubitka (škarta): hr/Domene/Proizvodnja/Analiza/SazetakGubitka.md
+      - Sažetak stroja: hr/Domene/Proizvodnja/Analiza/SazetakStroja.md
+      - Zastoji organizacijskih jedinica: hr/Domene/Proizvodnja/Analiza/OrganizationUnitDowntime.md
+      - Gubici organizacijskih jedinica: hr/Domene/Proizvodnja/Analiza/OrganizationUnitLoss.md
+      - Organization unit running times: hr/Domene/Proizvodnja/Analiza/OrganizationUnitRunningTimes.md
+      - Analiza troška verzije: hr/Domene/Proizvodnja/Analiza/TrosakVerzije.md
+    - Upravljanje:
+      - Ljudski resursi: hr/Domene/Proizvodnja/Upravljanje/LjudskiResursi.md
+      - Fizički resursi: hr/Domene/Proizvodnja/Upravljanje/FizickiResursi.md
+      - Izlazi: hr/Domene/Proizvodnja/Upravljanje/Izlazi.md
+      - Unosi: hr/Domene/Proizvodnja/Upravljanje/Unosi.md
+      - Konfiguracija proizvodnje: hr/Domene/Proizvodnja/Upravljanje/KonfiguracijaProizvodnje.md
+      - Kontrolni popisi kvalitete: hr/Domene/Proizvodnja/Upravljanje/KontrolniPopisiKvalitete.md
+      - Operacije: hr/Domene/Proizvodnja/Upravljanje/Operacije.md
+      - Organizacijske jedinice: hr/Domene/Proizvodnja/Upravljanje/OrganizacijskeJedinice.md
+      - Oznake klasifikacije gubitka: hr/Domene/Proizvodnja/Upravljanje/OznakeKlasifikacijeGubitka.md
+      - Oznake zastoja: hr/Domene/Proizvodnja/Upravljanje/OznakeZastoja.md
+      - Pravilnici za operacije: hr/Domene/Proizvodnja/Upravljanje/PravilniciZaOperacije.md
+      - Procesi: hr/Domene/Proizvodnja/Upravljanje/Procesi.md
+      - Kako kreirati proces: hr/Domene/Proizvodnja/Upravljanje/ProcesiIzrada.md
+      - Uvoz procesa: hr/Domene/Proizvodnja/Upravljanje/UvozProcesa.md
+      - Sistematizacija radnih mjesta: hr/Domene/Proizvodnja/Upravljanje/SistematizacijaRadnihMjesta.md
+      - Skladišne lokacije: hr/Domene/Proizvodnja/Upravljanje/SkladisneLokacije.md
+      - Troškovi operacije: hr/Domene/Proizvodnja/Upravljanje/TroskoviOperacije.md
+      - Mjerne jedinice: hr/Zajednicko/Upravljanje/MjerneJedinice.md
+      - Kontrolni popisi: hr/Domene/Kvaliteta/Upravljanje/KontrolniPopisi.md
+      - Resursi: hr/Domene/Resursi/Upravljanje/Resursi.md
+  - Kvaliteta:
+    - hr/Domene/Kvaliteta/README.md
+    - Pregledi:
+      - Aktivni kontrolni popisi: hr/Domene/Kvaliteta/Pregledi/AktivniKontrolniPopisi.md
+      - Gotovi kontrolni popisi: hr/Domene/Kvaliteta/Pregledi/GotoviKontrolniPopisi.md
+    - Upravljanje:
+      - Kontrolni popisi: hr/Domene/Kvaliteta/Upravljanje/KontrolniPopisi.md
+      - Izrada kontrolnih popisa: hr/Domene/Kvaliteta/Upravljanje/KontrolniPopisiIzrada.md
+      - Kontrolne točke: hr/Domene/Kvaliteta/Upravljanje/KontrolneTocke.md
+      - Mjerne jedinice: hr/Zajednicko/Upravljanje/MjerneJedinice.md
   - Održavanje:
     - hr/Domene/Odrzavanje/README.md
     - Dokumenti:
@@ -180,75 +239,6 @@ Hrvatski:
       - Kontrolni popisi: hr/Domene/Kvaliteta/Upravljanje/KontrolniPopisi.md
       - Radna mjesta: hr/Domene/Proizvodnja/Upravljanje/SistematizacijaRadnihMjesta.md
       - Pravilnici za operacije: hr/Domene/Proizvodnja/Upravljanje/PravilniciZaOperacije.md
-  - Planiranje:
-    - hr/Domene/Planiranje/README.md
-    - Pogled planiranja: hr/Domene/Planiranje/Pogledi/Planiranje.md
-  - Znanje:
-    - hr/Domene/Znanje/README.md
-    - Baza znanja: hr/Domene/Znanje/BazaZnanja/BazaZnanja.md
-    - Članci: hr/Domene/Znanje/Upravljanje/Clanci.md
-    - Upravljanje:
-      - Imenici: hr/Domene/Znanje/Upravljanje/Imenici.md
-      - Kazalo: hr/Domene/Znanje/Upravljanje/Kazalo.md
-      - Oznake imenika: hr/Domene/Znanje/Upravljanje/OznakeImenika.md
-  - Korisnička podrška:
-    - hr/Domene/KorisnickaPodrska/README.md
-    - Prijave:
-      - Prijave: hr/Domene/KorisnickaPodrska/Prijave/Prijave.md
-      - Riješene prijave: hr/Domene/KorisnickaPodrska/Prijave/RijesenePrijave.md
-      - SLA prijave: hr/Domene/KorisnickaPodrska/Prijave/SLAPrijave.md
-    - Posjetitelji: hr/Domene/KorisnickaPodrska/Posjetitelji/UpravljanjePosjetiteljima.md
-    - Upravljanje:
-      - Institucionalni sektori: hr/Domene/KorisnickaPodrska/Upravljanje/InstitucionalniSektori.md
-      - Područja: hr/Domene/KorisnickaPodrska/Upravljanje/Podrucja.md
-      - Postavke obavijesti: hr/Domene/KorisnickaPodrska/Upravljanje/PostavkeObavijesti.md
-      - Poslovni imenik: hr/Zajednicko/Upravljanje/PoslovniImenik.md
-      - Nazivi radnih mjesta: hr/Zajednicko/Upravljanje/NaziviRadnihMjesta.md
-  - Dokumenti:
-    - hr/Domene/Dokumenti/README.md
-    - Dokumenti:
-      - Spremnici: hr/Domene/Dokumenti/Dokumenti/Spremnici.md
-  - Prodaja:
-    - hr/Domene/Prodaja/README.md
-    - Dokumenti:
-      - Narudžbe kupca: hr/Domene/Prodaja/Dokumenti/NarudzbeKupca.md
-      - Kako izraditi narudžbu kupca: hr/Domene/Prodaja/Dokumenti/NarudzbeKupcaIzrada.md
-      - Ponude: hr/Domene/Prodaja/Dokumenti/Ponude.md
-      - Predujmovi: hr/Domene/Prodaja/Dokumenti/Predujmovi.md
-      - Avansni računi: hr/Domene/Prodaja/Dokumenti/AvansniRacuni.md
-      - Izlazni računi: hr/Domene/Prodaja/Dokumenti/IzlazniRacuni.md
-      - Kako kreirati izlazni račun: hr/Domene/Prodaja/Dokumenti/IzlazniRacuniIzrada.md
-      - Maloprodajni računi: hr/Domene/Prodaja/Dokumenti/MaloprodajniRacuni.md
-      - Maloprodajni računi za predujam: hr/Domene/Prodaja/Dokumenti/MaloprodajniRacuniZaPredujam.md
-      - Otpremnice: hr/Domene/Prodaja/Dokumenti/Otpremnice.md
-      - Terećenja: hr/Domene/Prodaja/Dokumenti/Terecenja.md
-      - Odobrenja: hr/Domene/Prodaja/Dokumenti/Odobrenja.md
-      - Opomene: hr/Domene/Prodaja/Dokumenti/Opomene.md
-    - Pregledi:
-      - Stavke narudžbi: hr/Domene/Prodaja/Pogledi/StavkeNarudzbi.md
-      - Izvješće o narudžbama kupcu: hr/Domene/Prodaja/Pogledi/IzvjesceONarudzbamaKupcu.md
-      - Izvješća o otpremnicama: hr/Domene/Prodaja/Pogledi/IzvjescaOOtpremnicama.md
-      - Stavke otpremnica: hr/Domene/Prodaja/Pogledi/StavkeOtpremnica.md
-      - Fiskalni računi: hr/Domene/Prodaja/Pogledi/FiskalniRacuni.md
-      - Kartice tvrtke: hr/Domene/Prodaja/Pogledi/KarticeTvrtke.md
-    - Upravljanje:
-      - Konfiguracija prodaje: hr/Domene/Prodaja/Upravljanje/KonfiguracijaProdaje.md
-      - Načini plaćanja: hr/Domene/Prodaja/Upravljanje/NaciniPlacanja.md
-      - Oznake svrha plaćanja: hr/Domene/Prodaja/Upravljanje/OznakeSvrhaPlacanja.md
-      - Bankovni računi organizacije: hr/Domene/Prodaja/Upravljanje/BankovniRacuniOrganizacije.md
-      - Devizni tečajevi: hr/Domene/Prodaja/Upravljanje/DevizniTecajevi.md
-      - Predlošci klauzula za izdane račune: hr/Domene/Prodaja/Upravljanje/PredlosciKlauzulaZaIzdaneRacune.md
-      - Predlošci klauzula za otpremnice: hr/Domene/Prodaja/Upravljanje/PredlosciKlauzulaZaOtpremnice.md
-      - Poslovni imenik: hr/Zajednicko/Upravljanje/PoslovniImenik.md
-      - Banke: hr/Zajednicko/Upravljanje/Banke.md
-      - Države: hr/Zajednicko/Upravljanje/Drzave.md
-      - Mjerne jedinice: hr/Zajednicko/Upravljanje/MjerneJedinice.md
-      - Mjesta troška: hr/Zajednicko/Upravljanje/MjestaTroska.md
-      - Valute: hr/Zajednicko/Upravljanje/Valute.md
-      - Unaprijed pripremljeni tekstovi: hr/Zajednicko/Upravljanje/UnaprijedPripremljeniTekstovi.md
-      - Porezne stope: hr/Zajednicko/Upravljanje/PorezneStope.md
-      - Vrsta transporta: hr/Zajednicko/Upravljanje/VrstaTransporta.md
-      - Uvjeti isporuke: hr/Zajednicko/Upravljanje/UvjetiIsporuke.md
   - Računovodstvo:
     - hr/Domene/Racunovodstvo/README.md
     - Dokumenti:
@@ -340,34 +330,9 @@ Hrvatski:
       - Valute: hr/Zajednicko/Upravljanje/Valute.md
       - Sistematizacija radnih mjesta: hr/Domene/Proizvodnja/Upravljanje/SistematizacijaRadnihMjesta.md
       - Organizacijske jedinice: hr/Domene/Proizvodnja/Upravljanje/OrganizacijskeJedinice.md
-  - Roba i usluge:
-    - hr/Domene/RobaIUsluge/README.md
-    - Materijali:
-      - hr/Domene/RobaIUsluge/Materijali/README.md
-      - Proizvodi: hr/Domene/RobaIUsluge/Materijali/Proizvodi.md
-      - Sirovine: hr/Domene/RobaIUsluge/Materijali/Sirovine.md
-      - Poluproizvodi: hr/Domene/RobaIUsluge/Materijali/Poluproizvodi.md
-      - Pomoćni proizvodi: hr/Domene/RobaIUsluge/Materijali/PomocniProizvodi.md
-      - Pakiranje: hr/Domene/RobaIUsluge/Materijali/Pakiranje.md
-      - Setovi: hr/Domene/RobaIUsluge/Materijali/Setovi.md
-      - Cjenici materijala: hr/Domene/RobaIUsluge/Materijali/CjeniciMaterijala.md
-      - Uvoz materijala: hr/Domene/RobaIUsluge/Materijali/UvozMaterijala.md
-      - Zamjenske mjerne jedinice: hr/Domene/RobaIUsluge/Materijali/ZamjenskeMjerneJedinice.md
-    - Roba ili usluga: hr/Domene/RobaIUsluge/RobaIUsluge/RobaIUsluge.md
-    - Cjenici stavki: hr/Domene/RobaIUsluge/RobaIUsluge/CjeniciStavki.md
-    - Upravljanje:
-      - Porezne stope: hr/Zajednicko/Upravljanje/PorezneStope.md
-      - Mjerne jedinice: hr/Zajednicko/Upravljanje/MjerneJedinice.md
-  - Sustav:
-    - hr/Domene/Sustav/README.md
-    - Postavke:
-      - Postavke sustava: hr/Domene/Sustav/Postavke/PostavkeSustava.md
-      - Postavke resursa: hr/Domene/Sustav/Postavke/PostavkeResursa.md
-      - Konfiguracija skladišta: hr/Domene/Sustav/Postavke/KonfiguracijaSkladista.md
-      - Postavke Sales Retail SI: hr/Domene/Sustav/Postavke/SalesRetailsSISettings.md
-      - Konfiguracija proizvodnih naloga: hr/Domene/Sustav/Postavke/KonfiguracijaProizvodnihNaloga.md
-    - Upravljanje:
-      - Korisnici: hr/Domene/Sustav/Upravljanje/Korisnici.md
+  - Planiranje:
+    - hr/Domene/Planiranje/README.md
+    - Pogled planiranja: hr/Domene/Planiranje/Pogledi/Planiranje.md
   - Projekti:
     - hr/Domene/Projekti/README.md
     - Dokumenti:
@@ -378,3 +343,38 @@ Hrvatski:
       - Moj kalendar: hr/Domene/Projekti/Pregledi/MojKalendar.md
     - Upravljanje:
       - Upravljanje projektima: hr/Domene/Projekti/Upravljanje/UpravljanjeProjektima.md
+  - Korisnička podrška:
+    - hr/Domene/KorisnickaPodrska/README.md
+    - Prijave:
+      - Prijave: hr/Domene/KorisnickaPodrska/Prijave/Prijave.md
+      - Riješene prijave: hr/Domene/KorisnickaPodrska/Prijave/RijesenePrijave.md
+      - SLA prijave: hr/Domene/KorisnickaPodrska/Prijave/SLAPrijave.md
+    - Posjetitelji: hr/Domene/KorisnickaPodrska/Posjetitelji/UpravljanjePosjetiteljima.md
+    - Upravljanje:
+      - Institucionalni sektori: hr/Domene/KorisnickaPodrska/Upravljanje/InstitucionalniSektori.md
+      - Područja: hr/Domene/KorisnickaPodrska/Upravljanje/Podrucja.md
+      - Postavke obavijesti: hr/Domene/KorisnickaPodrska/Upravljanje/PostavkeObavijesti.md
+      - Poslovni imenik: hr/Zajednicko/Upravljanje/PoslovniImenik.md
+      - Nazivi radnih mjesta: hr/Zajednicko/Upravljanje/NaziviRadnihMjesta.md
+  - Znanje:
+    - hr/Domene/Znanje/README.md
+    - Baza znanja: hr/Domene/Znanje/BazaZnanja/BazaZnanja.md
+    - Članci: hr/Domene/Znanje/Upravljanje/Clanci.md
+    - Upravljanje:
+      - Imenici: hr/Domene/Znanje/Upravljanje/Imenici.md
+      - Kazalo: hr/Domene/Znanje/Upravljanje/Kazalo.md
+      - Oznake imenika: hr/Domene/Znanje/Upravljanje/OznakeImenika.md
+  - Dokumenti:
+    - hr/Domene/Dokumenti/README.md
+    - Dokumenti:
+      - Spremnici: hr/Domene/Dokumenti/Dokumenti/Spremnici.md
+  - Sustav:
+    - hr/Domene/Sustav/README.md
+    - Postavke:
+      - Postavke sustava: hr/Domene/Sustav/Postavke/PostavkeSustava.md
+      - Postavke resursa: hr/Domene/Sustav/Postavke/PostavkeResursa.md
+      - Konfiguracija skladišta: hr/Domene/Sustav/Postavke/KonfiguracijaSkladista.md
+      - Postavke Sales Retail SI: hr/Domene/Sustav/Postavke/SalesRetailsSISettings.md
+      - Konfiguracija proizvodnih naloga: hr/Domene/Sustav/Postavke/KonfiguracijaProizvodnihNaloga.md
+    - Upravljanje:
+      - Korisnici: hr/Domene/Sustav/Upravljanje/Korisnici.md

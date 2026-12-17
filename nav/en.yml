@@ -45,72 +45,48 @@ English:
 - Management index: en/ManagementIndex.md
 - Domains:
   - en/Domains/README.md
-  - Production:
-    - en/Domains/Production/README.md
+  - Sales:
+    - en/Domains/Sales/README.md
     - Documents:
-      - Production orders: en/Domains/Production/Documents/ProductionOrders.md
-      - How to create a new production order: en/Domains/Production/Documents/ProductionOrderCreate.md
-      - Material requests: en/Domains/Production/Documents/MaterialRequests.md
-      - Execution: en/Domains/Production/Documents/Execution.md
-      - Instructions: en/Domains/Production/Documents/Instructions.md
-      - Quality: en/Domains/Production/Documents/Quality.md
-      - Requirements: en/Domains/Production/Documents/Requirements.md
-      - Production orders - Expenses: en/Domains/Production/Documents/ProductionOrderExpenses.md
-      - Production orders - Quality: en/Domains/Production/Documents/ProductionOrderQuality.md
-      - Consumed: en/Domains/Production/Documents/Consumed.md
-      - Cooperators: en/Domains/Production/Documents/Cooperators.md
-      - Downtime: en/Domains/Production/Documents/Downtime.md
-      - Effort: en/Domains/Production/Documents/Effort.md
-      - Loss: en/Domains/Production/Documents/Loss.md
-    - Analytics:
-      - Production KPIs: en/Domains/Production/Analytics/ProductionKPIs.md
-      - Downtime summary: en/Domains/Production/Analytics/DowntimeSummary.md
-      - Loss summary: en/Domains/Production/Analytics/LossSummary.md
-      - Equipment summary: en/Domains/Production/Analytics/EquipmentSummary.md
-      - Organization unit downtime: en/Domains/Production/Analytics/OrganizationUnitDowntime.md
-      - Organization unit loss: en/Domains/Production/Analytics/OrganizationUnitLoss.md
-      - Organization unit running times: en/Domains/Production/Analytics/OrganizationUnitRunningTimes.md
-      - Version cost analysis: en/Domains/Production/Analytics/VersionCostView.md
+      - Sales orders: en/Domains/Sales/Documents/SalesOrders.md
+      - How to create a sales order: en/Domains/Sales/Documents/SalesOrdersCreate.md
+      - Offers: en/Domains/Sales/Documents/Offers.md
+      - Prepayments: en/Domains/Sales/Documents/Prepayments.md
+      - Issued invoices: en/Domains/Sales/Documents/IssuedInvoices.md
+      - How to create an issued invoice: en/Domains/Sales/Documents/IssuedInvoicesCreate.md
+      - Delivery notes: en/Domains/Sales/Documents/DeliveryNotes.md
+      - Proforma invoices: en/Domains/Sales/Documents/ProformaInvoices.md
+      - Retail proforma invoices: en/Domains/Sales/Documents/RetailProformaInvoices.md
+      - Retail issued invoices: en/Domains/Sales/Documents/RetailIssuedInvoices.md
+      - Debit notes: en/Domains/Sales/Documents/DebitNotes.md
+      - Credit notes: en/Domains/Sales/Documents/CreditNotes.md
+      - Overdue reminders: en/Domains/Sales/Documents/OverdueReminders.md
+    - Views:
+      - Sales order details: en/Domains/Sales/Views/SalesOrderDetails.md
+      - Sales order report: en/Domains/Sales/Views/SalesOrderReport.md
+      - Delivery note reports: en/Domains/Sales/Views/DeliveryNoteReports.md
+      - Delivery note details: en/Domains/Sales/Views/DeliveryNoteDetails.md
+      - Fiscal invoices: en/Domains/Sales/Views/FiscalInvoices.md
+      - Company cards: en/Domains/Sales/Views/CompanyCards.md
+    - E-invoices: en/Common/Concepts/E-Invoices.md
     - Management:
-      - Checklists: en/Domains/Quality/Management/Checklists.md
-      - Downtime tags: en/Domains/Production/Management/DowntimeTags.md
-      - Human resources: en/Domains/Production/Management/HumanResources.md
-      - Inputs: en/Domains/Production/Management/Inputs.md
-      - Job positions: en/Domains/Production/Management/JobPositions.md
-      - Loss classification tags: en/Domains/Production/Management/LossClassificationTags.md
-      - Non-human resources: en/Domains/Production/Management/NonHumanResources.md
-      - Operations: en/Domains/Production/Management/Operations.md
-      - Organization units: en/Domains/Production/Management/OrganizationUnits.md
-      - Outputs: en/Domains/Production/Management/Outputs.md
-      - Processes: en/Domains/Production/Management/Processes.md
-      - How to create a process: en/Domains/Production/Management/ProcessCreate.md
-      - Process import: en/Domains/Production/Management/ProcessImport.md
-      - Production configuration: en/Domains/Production/Management/ProductionConfiguration.md
-      - Protocol operations instance templates: en/Domains/Production/Management/ProtocolOperationsInstanceTemplates.md
-      - Quality checklists: en/Domains/Production/Management/QualityChecklists.md
-      - Resources: en/Domains/Resources/Management/Resources.md
-      - Warehouse locations: en/Domains/Production/Management/WarehouseLocations.md
-      - Operation expenses: en/Domains/Production/Management/OperationExpenses.md
+      - Sales configuration: en/Domains/Sales/Management/SalesConfiguration.md
+      - Payment methods: en/Domains/Sales/Management/PaymentMethods.md
+      - Organization bank accounts: en/Domains/Sales/Management/OrganizationBankAccounts.md
+      - Exchange rates: en/Domains/Sales/Management/ExchangeRates.md
+      - External code sets: en/Domains/Sales/Management/ExternalCodeSets.md
+      - Clause templates – issued invoices: en/Domains/Sales/Management/ClauseTemplatesIssuedInvoices.md
+      - Clause templates – delivery notes: en/Domains/Sales/Management/ClauseTemplatesDeliveryNotes.md
+      - Business directory: en/Common/Management/BusinessDirectory.md
+      - Banks: en/Common/Management/Banks.md
+      - Countries: en/Common/Management/Countries.md
       - Measure units: en/Common/Management/MeasureUnits.md
-  - Assets:
-    - en/Domains/Assets/README.md
-    - Assets:
-      - Asset list: en/Domains/Assets/Assets/Assets.md
-      - Asset price lists: en/Domains/Assets/Assets/AssetPriceLists.md
-    - Materials:
-      - en/Domains/Assets/Materials/README.md
-      - Products: en/Domains/Assets/Materials/Products.md
-      - Raw materials: en/Domains/Assets/Materials/RawMaterials.md
-      - Semi products: en/Domains/Assets/Materials/SemiProducts.md
-      - Repro materials: en/Domains/Assets/Materials/ReproMaterials.md
-      - Packaging: en/Domains/Assets/Materials/Packaging.md
-      - Alternative measure units: en/Domains/Assets/Materials/AlternativeMeasureUnits.md
-      - Import materials: en/Domains/Assets/Materials/ImportMaterials.md
-      - Material price lists: en/Domains/Assets/Materials/MaterialPriceLists.md
-      - Sets: en/Domains/Assets/Materials/Sets.md
-    - Management:
+      - Cost centers: en/Common/Management/CostCenters.md
+      - Currencies: en/Common/Management/Currencies.md
+      - Predefined texts: en/Common/Management/PredefinedTexts.md
       - Tax rates: en/Common/Management/TaxRates.md
-      - Measure units: en/Common/Management/MeasureUnits.md
+      - Mode of transport: en/Common/Management/ModeOfTransport.md
+      - Delivery terms: en/Common/Management/DeliveryTerms.md
   - Supply:
     - en/Domains/Supply/README.md
     - Documents:
@@ -167,6 +143,82 @@ English:
       - Business directory: en/Common/Management/BusinessDirectory.md
       - Countries: en/Common/Management/Countries.md
       - Measure units: en/Common/Management/MeasureUnits.md
+  - Assets:
+    - en/Domains/Assets/README.md
+    - Assets:
+      - Asset list: en/Domains/Assets/Assets/Assets.md
+      - Asset price lists: en/Domains/Assets/Assets/AssetPriceLists.md
+    - Materials:
+      - en/Domains/Assets/Materials/README.md
+      - Products: en/Domains/Assets/Materials/Products.md
+      - Raw materials: en/Domains/Assets/Materials/RawMaterials.md
+      - Semi products: en/Domains/Assets/Materials/SemiProducts.md
+      - Repro materials: en/Domains/Assets/Materials/ReproMaterials.md
+      - Packaging: en/Domains/Assets/Materials/Packaging.md
+      - Alternative measure units: en/Domains/Assets/Materials/AlternativeMeasureUnits.md
+      - Import materials: en/Domains/Assets/Materials/ImportMaterials.md
+      - Material price lists: en/Domains/Assets/Materials/MaterialPriceLists.md
+      - Sets: en/Domains/Assets/Materials/Sets.md
+    - Management:
+      - Tax rates: en/Common/Management/TaxRates.md
+      - Measure units: en/Common/Management/MeasureUnits.md
+  - Production:
+    - en/Domains/Production/README.md
+    - Documents:
+      - Production orders: en/Domains/Production/Documents/ProductionOrders.md
+      - How to create a new production order: en/Domains/Production/Documents/ProductionOrderCreate.md
+      - Material requests: en/Domains/Production/Documents/MaterialRequests.md
+      - Execution: en/Domains/Production/Documents/Execution.md
+      - Instructions: en/Domains/Production/Documents/Instructions.md
+      - Quality: en/Domains/Production/Documents/Quality.md
+      - Requirements: en/Domains/Production/Documents/Requirements.md
+      - Production orders - Expenses: en/Domains/Production/Documents/ProductionOrderExpenses.md
+      - Production orders - Quality: en/Domains/Production/Documents/ProductionOrderQuality.md
+      - Consumed: en/Domains/Production/Documents/Consumed.md
+      - Cooperators: en/Domains/Production/Documents/Cooperators.md
+      - Downtime: en/Domains/Production/Documents/Downtime.md
+      - Effort: en/Domains/Production/Documents/Effort.md
+      - Loss: en/Domains/Production/Documents/Loss.md
+    - Analytics:
+      - Production KPIs: en/Domains/Production/Analytics/ProductionKPIs.md
+      - Downtime summary: en/Domains/Production/Analytics/DowntimeSummary.md
+      - Loss summary: en/Domains/Production/Analytics/LossSummary.md
+      - Equipment summary: en/Domains/Production/Analytics/EquipmentSummary.md
+      - Organization unit downtime: en/Domains/Production/Analytics/OrganizationUnitDowntime.md
+      - Organization unit loss: en/Domains/Production/Analytics/OrganizationUnitLoss.md
+      - Organization unit running times: en/Domains/Production/Analytics/OrganizationUnitRunningTimes.md
+      - Version cost analysis: en/Domains/Production/Analytics/VersionCostView.md
+    - Management:
+      - Checklists: en/Domains/Quality/Management/Checklists.md
+      - Downtime tags: en/Domains/Production/Management/DowntimeTags.md
+      - Human resources: en/Domains/Production/Management/HumanResources.md
+      - Inputs: en/Domains/Production/Management/Inputs.md
+      - Job positions: en/Domains/Production/Management/JobPositions.md
+      - Loss classification tags: en/Domains/Production/Management/LossClassificationTags.md
+      - Non-human resources: en/Domains/Production/Management/NonHumanResources.md
+      - Operations: en/Domains/Production/Management/Operations.md
+      - Organization units: en/Domains/Production/Management/OrganizationUnits.md
+      - Outputs: en/Domains/Production/Management/Outputs.md
+      - Processes: en/Domains/Production/Management/Processes.md
+      - How to create a process: en/Domains/Production/Management/ProcessCreate.md
+      - Process import: en/Domains/Production/Management/ProcessImport.md
+      - Production configuration: en/Domains/Production/Management/ProductionConfiguration.md
+      - Protocol operations instance templates: en/Domains/Production/Management/ProtocolOperationsInstanceTemplates.md
+      - Quality checklists: en/Domains/Production/Management/QualityChecklists.md
+      - Resources: en/Domains/Resources/Management/Resources.md
+      - Warehouse locations: en/Domains/Production/Management/WarehouseLocations.md
+      - Operation expenses: en/Domains/Production/Management/OperationExpenses.md
+      - Measure units: en/Common/Management/MeasureUnits.md
+  - Quality:
+    - en/Domains/Quality/README.md
+    - Views:
+      - Active checklists: en/Domains/Quality/Views/ActiveChecklists.md
+      - Completed checklists: en/Domains/Quality/Views/CompletedChecklists.md
+    - Management:
+      - Checklists: en/Domains/Quality/Management/Checklists.md
+      - Check points: en/Domains/Quality/Management/CheckPoints.md
+      - How to create a quality checklist: en/Domains/Quality/Management/ChecklistCreate.md
+      - Measure units: en/Common/Management/MeasureUnits.md
   - Maintenance:
     - en/Domains/Maintenance/README.md
     - Documents:
@@ -182,85 +234,6 @@ English:
     - Management:
       - Maintenance configuration: en/Domains/Maintenance/Management/MaintenanceConfiguration.md
       - Measure units: en/Common/Management/MeasureUnits.md
-  - Planning:
-    - en/Domains/Planning/README.md
-    - Planning view: en/Domains/Planning/Views/Planning.md
-  - Knowledge:
-    - en/Domains/Knowledge/README.md
-    - Knowledge base: en/Domains/Knowledge/KnowledgeBase/KnowledgeBase.md
-    - Articles: en/Domains/Knowledge/Management/Articles.md
-    - Management:
-      - Directories: en/Domains/Knowledge/Management/Directories.md
-      - Directory tags: en/Domains/Knowledge/Management/DirectoryTags.md
-      - Table of contents: en/Domains/Knowledge/Management/TableOfContents.md
-  - Customers:
-    - en/Domains/Customers/README.md
-    - Tickets: en/Domains/Customers/Tickets/Tickets.md
-    - Resolved tickets: en/Domains/Customers/Tickets/ResolvedTickets.md
-    - SLA tickets: en/Domains/Customers/Tickets/SLATickets.md
-    - Visitors: en/Domains/Customers/Visitors/VisitorsManagement.md
-    - Management:
-      - Notifications settings: en/Domains/Customers/Management/NotificationsSettings.md
-      - Desks: en/Domains/Customers/Management/Desks.md
-      - Institutional sectors: en/Domains/Customers/Management/InstitutionalSectors.md
-      - Business directory: en/Common/Management/BusinessDirectory.md
-      - Job titles: en/Common/Management/JobTitles.md
-  - Projects:
-    - en/Domains/Projects/README.md
-    - Documents:
-      - Projects: en/Domains/Projects/Documents/Projects.md
-      - Tasks: en/Domains/Projects/Documents/Tasks.md
-    - Views:
-      - My calendar: en/Domains/Projects/Views/MyCalendar.md
-      - My tasks: en/Domains/Projects/Views/MyTasks.md
-    - Management:
-      - Project Management: en/Domains/Projects/Management/ProjectsManagement.md
-  - Documents:
-    - en/Domains/Documents/README.md
-    - Documents:
-      - Containers: en/Domains/Documents/Documents/Containers.md
-  - Sales:
-    - en/Domains/Sales/README.md
-    - Documents:
-      - Sales orders: en/Domains/Sales/Documents/SalesOrders.md
-      - How to create a sales order: en/Domains/Sales/Documents/SalesOrdersCreate.md
-      - Offers: en/Domains/Sales/Documents/Offers.md
-      - Prepayments: en/Domains/Sales/Documents/Prepayments.md
-      - Issued invoices: en/Domains/Sales/Documents/IssuedInvoices.md
-      - How to create an issued invoice: en/Domains/Sales/Documents/IssuedInvoicesCreate.md
-      - Delivery notes: en/Domains/Sales/Documents/DeliveryNotes.md
-      - Proforma invoices: en/Domains/Sales/Documents/ProformaInvoices.md
-      - Retail proforma invoices: en/Domains/Sales/Documents/RetailProformaInvoices.md
-      - Retail issued invoices: en/Domains/Sales/Documents/RetailIssuedInvoices.md
-      - Debit notes: en/Domains/Sales/Documents/DebitNotes.md
-      - Credit notes: en/Domains/Sales/Documents/CreditNotes.md
-      - Overdue reminders: en/Domains/Sales/Documents/OverdueReminders.md
-    - Views:
-      - Sales order details: en/Domains/Sales/Views/SalesOrderDetails.md
-      - Sales order report: en/Domains/Sales/Views/SalesOrderReport.md
-      - Delivery note reports: en/Domains/Sales/Views/DeliveryNoteReports.md
-      - Delivery note details: en/Domains/Sales/Views/DeliveryNoteDetails.md
-      - Fiscal invoices: en/Domains/Sales/Views/FiscalInvoices.md
-      - Company cards: en/Domains/Sales/Views/CompanyCards.md
-    - E-invoices: en/Common/Concepts/E-Invoices.md
-    - Management:
-      - Sales configuration: en/Domains/Sales/Management/SalesConfiguration.md
-      - Payment methods: en/Domains/Sales/Management/PaymentMethods.md
-      - Organization bank accounts: en/Domains/Sales/Management/OrganizationBankAccounts.md
-      - Exchange rates: en/Domains/Sales/Management/ExchangeRates.md
-      - External code sets: en/Domains/Sales/Management/ExternalCodeSets.md
-      - Clause templates – issued invoices: en/Domains/Sales/Management/ClauseTemplatesIssuedInvoices.md
-      - Clause templates – delivery notes: en/Domains/Sales/Management/ClauseTemplatesDeliveryNotes.md
-      - Business directory: en/Common/Management/BusinessDirectory.md
-      - Banks: en/Common/Management/Banks.md
-      - Countries: en/Common/Management/Countries.md
-      - Measure units: en/Common/Management/MeasureUnits.md
-      - Cost centers: en/Common/Management/CostCenters.md
-      - Currencies: en/Common/Management/Currencies.md
-      - Predefined texts: en/Common/Management/PredefinedTexts.md
-      - Tax rates: en/Common/Management/TaxRates.md
-      - Mode of transport: en/Common/Management/ModeOfTransport.md
-      - Delivery terms: en/Common/Management/DeliveryTerms.md
   - Accounting:
     - en/Domains/Accounting/README.md
     - Documents:
@@ -351,16 +324,43 @@ English:
       - Travel destinations: en/Domains/Resources/Management/TravelDestinations.md
       - Travel order reasons: en/Domains/Resources/Management/TravelOrderReasons.md
       - Currencies: en/Common/Management/Currencies.md
-  - Quality:
-    - en/Domains/Quality/README.md
+  - Planning:
+    - en/Domains/Planning/README.md
+    - Planning view: en/Domains/Planning/Views/Planning.md
+  - Projects:
+    - en/Domains/Projects/README.md
+    - Documents:
+      - Projects: en/Domains/Projects/Documents/Projects.md
+      - Tasks: en/Domains/Projects/Documents/Tasks.md
     - Views:
-      - Active checklists: en/Domains/Quality/Views/ActiveChecklists.md
-      - Completed checklists: en/Domains/Quality/Views/CompletedChecklists.md
+      - My calendar: en/Domains/Projects/Views/MyCalendar.md
+      - My tasks: en/Domains/Projects/Views/MyTasks.md
     - Management:
-      - Checklists: en/Domains/Quality/Management/Checklists.md
-      - Check points: en/Domains/Quality/Management/CheckPoints.md
-      - How to create a quality checklist: en/Domains/Quality/Management/ChecklistCreate.md
-      - Measure units: en/Common/Management/MeasureUnits.md
+      - Project Management: en/Domains/Projects/Management/ProjectsManagement.md
+  - Customers:
+    - en/Domains/Customers/README.md
+    - Tickets: en/Domains/Customers/Tickets/Tickets.md
+    - Resolved tickets: en/Domains/Customers/Tickets/ResolvedTickets.md
+    - SLA tickets: en/Domains/Customers/Tickets/SLATickets.md
+    - Visitors: en/Domains/Customers/Visitors/VisitorsManagement.md
+    - Management:
+      - Notifications settings: en/Domains/Customers/Management/NotificationsSettings.md
+      - Desks: en/Domains/Customers/Management/Desks.md
+      - Institutional sectors: en/Domains/Customers/Management/InstitutionalSectors.md
+      - Business directory: en/Common/Management/BusinessDirectory.md
+      - Job titles: en/Common/Management/JobTitles.md
+  - Knowledge:
+    - en/Domains/Knowledge/README.md
+    - Knowledge base: en/Domains/Knowledge/KnowledgeBase/KnowledgeBase.md
+    - Articles: en/Domains/Knowledge/Management/Articles.md
+    - Management:
+      - Directories: en/Domains/Knowledge/Management/Directories.md
+      - Directory tags: en/Domains/Knowledge/Management/DirectoryTags.md
+      - Table of contents: en/Domains/Knowledge/Management/TableOfContents.md
+  - Documents:
+    - en/Domains/Documents/README.md
+    - Documents:
+      - Containers: en/Domains/Documents/Documents/Containers.md
   - System:
     - en/Domains/System/README.md
     - Management:
